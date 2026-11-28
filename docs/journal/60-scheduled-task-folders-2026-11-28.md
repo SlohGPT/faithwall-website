@@ -74,3 +74,5 @@ Karol's first account (karchi, `e6f3f6c5…`) used up its weekly limit, and he m
 **Still open:** Karol decides whether he wants tomorrow's first runs on this account checked (FaithWall after 10:30, Vocabee after 14:45), or leaves it to the gates' own logs.
 
 **18:45, re-checked when Karol asked "so everything ran in vocabee and everything is successful?"** Yes for today. On karchi, the 13:20 autopilot session (13:20–13:26) and the 14:30 gate session (14:30–14:33) each finished their one turn in `vocabee-website`, with no error and no limit message. In the repo, p4 is `525ff6c` (Vocabee Bot), the merge is `df9a831` and `seo-log/01` is `419b984`. Live, `build.txt` = `df9a831`, and the post answers 200. Main is ahead of the live build only by docs and seo-log, and no `claude/*` branch is left unmerged. The weekly review hasn't run yet; its first run is Mon 11-30 16:09.
+
+**18:50, session closed.** Karol closed it without asking for a check of tomorrow's first runs on this account, so no check is scheduled. The next gate logs (FaithWall 11-29 ~10:12, Vocabee 11-29 ~14:30) will show whether they fired.
