@@ -44,3 +44,31 @@ The session re-read the signed-in account's `scheduled-tasks.json` after the sav
   3. Check whether `curl -s https://getvocabee.com/build.txt` equals `git rev-parse origin/main`.
 - At 15:15, `vocabee-website` origin/main was still at this session's `17abe07`, so the gate had pushed nothing. That is normal on a day with nothing due, and wrong if the autopilot pushed a branch. Step 1 tells which.
 - **Correction, 15:18: the last line above is wrong, and the check is done here, not handed over.** The Vocabee gate had already merged and deployed. The session misread a level `git status`, because the gate moves the local checkout too. The first day worked: the autopilot wrote p4 (`525ff6c`), and the gate merged it (`df9a831`), deployed it and wrote `seo-log/01`. `build.txt` = `df9a831`, and the new post answers 200. Details are in `vocabee-website` journal 06. Nothing is left to hand over except Karol's optional gloss question in that seo-log entry.
+
+## Update, 18:30: the tasks on Karol's other account (read-only check)
+
+Karol's first account (karchi, `e6f3f6c5…`) used up its weekly limit, and he moved to the account that now runs the desktop app (`6f77f507…`, Ultra). A session started from his new session asked: which FaithWall and Vocabee SEO tasks exist and are enabled on this account, which exist only on the old one, and will tomorrow's runs fire. Nothing was created, enabled, disabled or edited.
+
+**What was read:** the scheduled-tasks tool (it shows the signed-in account), all three accounts' `scheduled-tasks.json` (read with python), the run history of each task, the cloud routines (`RemoteTrigger list`, read-only) and this account's plan usage.
+
+**What was found:**
+
+| Task | On this account | Folder | Next run |
+|---|---|---|---|
+| FaithWall autopilot, local (`faithwall-seo-autopilot-local`) | enabled | faithwall-website-main | Sun 11-29 08:08 |
+| FaithWall merge gate (`faithwall-merge-bot-work`) | enabled | faithwall-website-main | Sun 11-29 10:12 |
+| FaithWall weekly refresh (`faithwall-seo-refresh`) | enabled | faithwall-website-main | Mon 11-30 09:06 |
+| FaithWall cloud autopilot (`faithwall-seo-autopilot`, routine `trig_012PjEgYKAiT9BXL34grCqHQ`) | enabled, belongs to this account | cloud clone | Sun 11-29 06:33 |
+| Vocabee autopilot (`vocabee-seo-autopilot-local`) | enabled, bypass saved | vocabee-website | Sun 11-29 13:20 |
+| Vocabee merge gate (`vocabee-merge-bot`) | enabled | vocabee-website | Sun 11-29 14:30 |
+| Vocabee weekly review (`vocabee-seo-refresh`) | enabled | vocabee-website | Mon 11-30 16:09 |
+
+- **No FaithWall or Vocabee task exists only on the old account.** The old account holds the same six local tasks. Its FaithWall copies carry a `-2` suffix, and their `SKILL.md` files differ from this account's only in that name. Cron, folder, mode and worktree match on all six. The only task the old account has that this one lacks is `zk-first-sms-run-check`, which is disabled and outside this work.
+- The cloud FaithWall autopilot was always on this account (created by `6f77f507…`), and it ran every morning through 11-28 05:34 UTC. The karchi limit doesn't touch it.
+- The app copies `lastRunAt` into every account's file, so this account already counts today's 13:20 and 14:30 Vocabee runs as done and will not repeat them tonight. No task shows a run waiting.
+- Run history per account: the FaithWall local tasks last ran on this account on 11-24 and on karchi from 11-25. **The Vocabee tasks have never run on this account** (they were made on karchi on 11-27 and synced here). Tomorrow's 13:20 is their first run here.
+- This account's weekly usage is at 0 % and resets on 12-05, so it can carry the runs.
+
+**Will tomorrow's runs fire:** yes, with three conditions. The desktop app must stay signed in to this account, it must be open, and the Mac must be awake. A run only proves it; none has run here since the switch. If the app is switched back to karchi before that account's weekly reset, the local runs would start there and stop at their first reply, as on 11-27 (memory `autopilot-usage-limit-death`).
+
+**Still open:** Karol decides whether he wants tomorrow's first runs on this account checked (FaithWall after 10:30, Vocabee after 14:45), or leaves it to the gates' own logs.
