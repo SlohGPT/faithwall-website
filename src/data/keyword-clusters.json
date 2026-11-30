@@ -1,7 +1,7 @@
 {
   "engine_version": "1.2.0",
   "site": "faithwall.app",
-  "updated": "2026-11-23",
+  "updated": "2026-11-30",
   "clusters": [
     {
       "id": "random-bible-verse-generator",
@@ -305,7 +305,10 @@
         "bible verse widget iphone free",
         "bible verse lock screen widget",
         "verse of the day widget app",
-        "daily bible verse app widget"
+        "daily bible verse app widget",
+        "best bible verse widget",
+        "best bible widget",
+        "best bible lock screen widget"
       ],
       "intent": "app-install",
       "content_type": "blog",
@@ -395,7 +398,10 @@
         "christian iphone wallpaper",
         "christian phone wallpaper",
         "christian wallpapers for phone",
-        "christian wallpaper for phone"
+        "christian wallpaper for phone",
+        "religious wallpaper for phone",
+        "religious phone wallpaper",
+        "christian wallpaper hd"
       ],
       "intent": "compare",
       "content_type": "blog",
@@ -942,12 +948,17 @@
       "intent": "informational",
       "content_type": "blog",
       "target_url": "/blog/psalm-91-wallpaper-iphone",
-      "decision": "new-post",
+      "decision": "monitor",
       "evidence": [
         {
           "type": "autocomplete",
           "fetched": "2026-11-20",
           "note": "The Psalm 91 wallpaper seed returns phone, iPhone, black, aesthetic and HD phrasings"
+        },
+        {
+          "type": "gsc",
+          "fetched": "2026-11-30",
+          "note": "Indexed the day after publishing, with first visibility low on the first results page"
         }
       ],
       "queue_id": "p80",
@@ -974,7 +985,7 @@
       "intent": "mood",
       "content_type": "blog",
       "target_url": "/blog/bible-verses-for-sleep-lock-screen",
-      "decision": "new-post",
+      "decision": "monitor",
       "evidence": [
         {
           "type": "autocomplete",
@@ -985,6 +996,11 @@
           "type": "autocomplete",
           "fetched": "2026-11-23",
           "note": "The singular sleep seed returns the same family"
+        },
+        {
+          "type": "gsc",
+          "fetched": "2026-11-30",
+          "note": "Indexed the day after publishing; no visibility yet"
         }
       ],
       "queue_id": "p81",

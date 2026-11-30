@@ -2,8 +2,9 @@
 
 Session journal for this repo. One entry per session, append-only, numbered in order (next entry = highest number + 1). Public repo: entries describe search performance qualitatively and never contain raw Search Console numbers. Direction lives in `SEO-STRATEGY.md`, the work order in `src/data/seo-priorities.json`, and human tasks in `TODO-KAROL.md`.
 
-## Status (2026-11-29)
+## Status (2026-11-30)
 
+- **Weekly SEO refresh 11-30 (entry 62).** Google's November core update ended 11-24 and the 11-19/20 dip has recovered; a December core update is preannounced with no date (noted on p66 and p72). All four v3 posts indexed within a day, brake clear, p67/p68 pass the new-page gate. p54-p56 archived; no new items; Lent goes in from a December refresh.
 - **Merge gate 11-29 (entry 61).** No branch to merge. The 3-day count trips on the count alone (last bot output 11-26, p81), but the queue is starved, not blocked: no pending item opens before p69 on 12-01, and today's local autopilot succeeded with nothing due.
 - **Scheduled task folders (entry 60).** Karol moved the Vocabee tasks (from this repo's folder) and the NoteWall tasks (from `ASO`) to their own repos. The Vocabee permission-mode item was a false alarm: tasks with no saved mode inherit the global `bypassPermissions`. 18:30 check after Karol moved to his other account: all six FaithWall and Vocabee tasks and the cloud FaithWall autopilot are enabled there, nothing exists only on the old account, and tomorrow's runs fire if the app stays on that account.
 - **Merge gate 11-28 (entry 59).** No branch to merge. Last bot output 11-26 (p81); today's local autopilot succeeded with nothing due, so the routine is healthy and the queue starved until p69 on 12-01. The 3-day count trips on 11-29 on the count alone.
@@ -171,3 +172,4 @@ Session journal for this repo. One entry per session, append-only, numbered in o
 - [59 — Merge gate, 2026-11-28](journal/59-merge-gate-2026-11-28.md): no branch; last bot output 11-26 (p81); today's autopilot healthy with nothing due; starved queue until p69 on 12-01.
 - [60 — Scheduled task folders and modes, 2026-11-28](journal/60-scheduled-task-folders-2026-11-28.md): Vocabee and NoteWall tasks now start in their own repos; unsaved modes inherit the global bypass, which corrects entry 58; where the app stores folder and mode. Update 18:30: the tasks on Karol's other account, read-only (all enabled; Vocabee's first run there is 11-29 13:20).
 - [61 — Merge gate, 2026-11-29](journal/61-merge-gate-2026-11-29.md): no branch; the 3-day count trips (last bot output 11-26, p81), but the queue is starved until p69 on 12-01 and today's autopilot was healthy with nothing due.
+- [62 — Weekly SEO refresh, 2026-11-30](journal/62-weekly-seo-refresh-2026-11-30.md): November core update ended 11-24, dip recovered, December update preannounced; all four v3 posts indexed; p54-p56 archived; no new items.

@@ -2,26 +2,24 @@
 
 Items the SEO autopilot can't do itself. Newest first. Resolved items are deleted at each weekly refresh, not archived here — the queue and `SEO-STRATEGY.md` carry the history.
 
+## 2026-11-30 (weekly refresh)
+
+- **Google's November core update is over, and the site is back.** Google's status page marks it complete on 11-24. The 11-19/20 dip has recovered: the latest days are back at the level before it. Nothing for you to do.
+- **A December core update is coming.** Google pre-announced it on 11-24 without a date. If it lands around 12-07, the control-group read-out still runs and records the overlap. Nothing for you to do.
+- **All four new posts are indexed.** The Christmas, men's, Psalm 91 and sleep posts were each indexed within a day, so the two Request indexing asks for Psalm 91 and sleep are done. `/blog/bible-app-vs-olive-tree` is still unknown to Google; p63's audit from 12-02 decides it.
+- **The hub's NLT row still swaps on 12-08** (p66, to Literal Word: Bible & Lexicon). If you'd rather drop the row, keep it, or name another app, add a line here before 12-08.
+- **Brand KPI, for your information:** the one-word "faithwall" query still ranks first, and its clicks eased a little further. Branded share of clicks keeps falling because generator clicks keep growing. Nothing is credited to outreach.
+- **Facts check:** `check-facts` passed with no change (title, iOS minimum and rating all match the App Store).
+- **Still waiting on you, unchanged:** the Apple agreement (11-16 night, first item), which the first campaign read around 12-15 needs (11-16 evening, item 1). The control-group read-out runs on the 12-07 refresh.
+- **Google-change watch:** nothing new deprecates or penalizes anything the site does. **Still proposed from 10-26 (your call):** Google's generative-AI content guide (updated 10-01) asks sites to fact-check AI output by hand, titles, meta descriptions, structured data and alt text included, and suggests telling readers how the content was made. Options: a short, honest "how these pages are made" line on the About page, and/or a weekly spot-check by you of one autopilot page.
+
 ## 2026-11-26 (autopilot: p81, the sleep verses post)
 
-- **Request indexing once the merge gate has deployed it (1 minute).** The new URL is `/blog/bible-verses-for-sleep-lock-screen`. In Search Console → URL Inspection, click **Request indexing** once.
 - **Keep the sleep link if either linking post is merged or retired.** `lock-screen-verses-for-anxiety` and `psalm-23-wallpaper-iphone` now carry this post's day-one links. Whichever page absorbs one of them should keep a link to `/blog/bible-verses-for-sleep-lock-screen`.
 
 ## 2026-11-23 (autopilot: p80, the Psalm 91 wallpaper post)
 
-- **Request indexing once the merge gate has deployed it (1 minute).** The new URL is `/blog/psalm-91-wallpaper-iphone`. In Search Console → URL Inspection, click **Request indexing** once.
 - **If you merge or retire `daily-scripture-wallpaper-iphone` (one of the five daily-change posts, 11-17 item 1 below), keep the Psalm 91 link.** It and `psalm-23-wallpaper-iphone` now carry this post's day-one links. Whichever page absorbs it should keep a link to `/blog/psalm-91-wallpaper-iphone`.
-
-## 2026-11-23 (weekly refresh)
-
-- **Google's November core update is still rolling, and the site had a two-day dip.** Google's status page still shows the update (it began 11-10) with no end date. On 11-19 and 11-20 FaithWall's search visibility fell sharply across every page, country and device, and it came back on 11-21. QuranWall and NoteWall were normal on those days, and every live check on faithwall.app was clean: pages return 200 and are indexable, canonicals are right, www redirects, and 58 of 59 URLs are indexed. It reads as update volatility, not a site fault. Nothing for you to do; the refresh keeps watching.
-- **Watch: the prayer-app roundup stepped down from 11-17.** That day had both the core update and the price-wording removal (81f4eac), so the two can't be separated yet. The 11-30 refresh re-reads it, and nothing changes on the page before then.
-- **Three of the four October posts are indexed now.** The 11-20 Request Indexing worked for `/blog/short-bible-verses-for-lock-screen` and `/blog/scripture-based-prayer-prompts`, and the grief post has been indexed since 11-12. `/blog/bible-app-vs-olive-tree` is still unknown to Google. Nothing for you to do: asking again doesn't speed Google up, and p63's audit from 12-02 decides it.
-- **The hub's NLT row now swaps from 12-08, not 11-25.** p66 replaces the row with Literal Word: Bible & Lexicon. The core update is still running and the hub is in the control group, so the swap waits until after the 12-07 read-out. If you'd rather drop the row, keep it as it is, or name another app, add a line here before 12-08.
-- **Brand KPI, for your information:** the one-word "faithwall" query still ranks first. Its clicks eased back from the October high toward the old baseline. Branded share of clicks fell further, because generator clicks keep growing. Nothing is credited to outreach.
-- **Facts check:** `check-facts` passed with no change.
-- **Still waiting on you, unchanged:** the Apple agreement (11-16 night, first item), which the first campaign read around 12-15 needs (11-16 evening, item 1). The control-group read-out runs on the 12-07 refresh.
-- **Google-change watch:** nothing new affects the site beyond the core update. **Still proposed from 10-26 (your call):** Google's generative-AI content guide (updated 10-01) asks sites to fact-check AI output by hand, titles, meta descriptions, structured data and alt text included, and suggests telling readers how the content was made. Options: a short, honest "how these pages are made" line on the About page, and/or a weekly spot-check by you of one autopilot page.
 
 ## 2026-11-18 (autopilot: p68, the men's verse wallpaper post)
 
