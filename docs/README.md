@@ -2,8 +2,9 @@
 
 Session journal for this repo. One entry per session, append-only, numbered in order (next entry = highest number + 1). Public repo: entries describe search performance qualitatively and never contain raw Search Console numbers. Direction lives in `SEO-STRATEGY.md`, the work order in `src/data/seo-priorities.json`, and human tasks in `TODO-KAROL.md`.
 
-## Status (2026-11-30)
+## Status (2026-12-01)
 
+- **Merge gate 12-01 (entry 64).** p69 landed: the New Year KJV verses post is live (`7deae30`), with day-one links from three posts and the pillar untouched. Typecheck, build and facts lint clean; all 12 verses match the KJV files; IndexNow sent; Karol asked to Request indexing once. No branch left.
 - **Merge gate 11-30 (entry 63).** No branch to merge. Four dry days since p81 (11-26), but the queue is still starved after today's refresh: p69 opens 12-01, and today's local autopilot succeeded with nothing due. Tomorrow's gate should find p69's branch.
 - **Weekly SEO refresh 11-30 (entry 62).** Google's November core update ended 11-24 and the 11-19/20 dip has recovered; a December core update is preannounced with no date (noted on p66 and p72). All four v3 posts indexed within a day, brake clear, p67/p68 pass the new-page gate. p54-p56 archived; no new items; Lent goes in from a December refresh.
 - **Merge gate 11-29 (entry 61).** No branch to merge. The 3-day count trips on the count alone (last bot output 11-26, p81), but the queue is starved, not blocked: no pending item opens before p69 on 12-01, and today's local autopilot succeeded with nothing due.
@@ -175,3 +176,4 @@ Session journal for this repo. One entry per session, append-only, numbered in o
 - [61 — Merge gate, 2026-11-29](journal/61-merge-gate-2026-11-29.md): no branch; the 3-day count trips (last bot output 11-26, p81), but the queue is starved until p69 on 12-01 and today's autopilot was healthy with nothing due.
 - [62 — Weekly SEO refresh, 2026-11-30](journal/62-weekly-seo-refresh-2026-11-30.md): November core update ended 11-24, dip recovered, December update preannounced; all four v3 posts indexed; p54-p56 archived; no new items.
 - [63 — Merge gate, 2026-11-30](journal/63-merge-gate-2026-11-30.md): no branch; four dry days since p81, but starved until p69 on 12-01; today's autopilot healthy with nothing due.
+- [64 — Merge gate, 2026-12-01](journal/64-merge-gate-2026-12-01.md): p69 New Year KJV verses post verified, fast-forwarded, live and submitted; branch deleted.
