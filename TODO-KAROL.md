@@ -2,6 +2,10 @@
 
 Items the SEO autopilot can't do itself. Newest first. Resolved items are deleted at each weekly refresh, not archived here — the queue and `SEO-STRATEGY.md` carry the history.
 
+## 2026-12-01 (merge gate: p69, the New Year verses post)
+
+- **Request indexing once for the New Year post.** In Search Console, inspect `https://faithwall.app/blog/new-year-bible-verses-lock-screen` and click Request indexing. It went live today about 10:00 CET and IndexNow was sent; Google has no ping.
+
 ## 2026-11-30 (weekly refresh)
 
 - **Google's November core update is over, and the site is back.** Google's status page marks it complete on 11-24. The 11-19/20 dip has recovered: the latest days are back at the level before it. Nothing for you to do.
