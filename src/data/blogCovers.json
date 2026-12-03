@@ -702,6 +702,27 @@
       "text": "Thou crownest the year with thy goodness; and thy paths drop fatness.",
       "file": "/blog-thumbnails/psalm-65-11-bible-verse-iphone-wallpaper.jpg",
       "alt": "iPhone lock screen showing Psalm 65:11 (KJV) as a wallpaper"
+    },
+    {
+      "slug": "jeremiah-29-11-wallpaper-iphone",
+      "ref": "Jeremiah 29:11",
+      "palette": "ember",
+      "hook": "A promise to *exiles*",
+      "tag": "Jeremiah 29",
+      "icon": "Compass",
+      "badge": "In context",
+      "layout": "fan",
+      "fan": [
+        "Jeremiah 29:12",
+        "Jeremiah 29:13"
+      ],
+      "fanPalettes": [
+        "sand",
+        "dark-gradient"
+      ],
+      "text": "For I know the thoughts that I think toward you, saith the Lord, thoughts of peace, and not of evil, to give you an expected end.",
+      "file": "/blog-thumbnails/jeremiah-29-11-bible-verse-iphone-wallpaper.jpg",
+      "alt": "iPhone lock screen showing Jeremiah 29:11 (KJV) as a wallpaper"
     }
   ]
 }
