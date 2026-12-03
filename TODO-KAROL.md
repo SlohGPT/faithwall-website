@@ -2,6 +2,10 @@
 
 Items the SEO autopilot can't do itself. Newest first. Resolved items are deleted at each weekly refresh, not archived here — the queue and `SEO-STRATEGY.md` carry the history.
 
+## 2026-12-03 (merge gate: p82, the Jeremiah 29:11 wallpaper post)
+
+- **Request indexing once for the Jeremiah 29:11 post.** In Search Console, inspect `https://faithwall.app/blog/jeremiah-29-11-wallpaper-iphone` and click Request indexing. It went live today about 10:20 CET and IndexNow was sent; Google has no ping.
+
 ## 2026-12-02 (autopilot: p63, the audit of the four October posts)
 
 - **Fold the Olive Tree post into the Bible study app page after p72? (your call).** `/blog/bible-app-vs-olive-tree` is still unknown to Google, and the hub and `/blog/best-bible-study-app-iphone-2026` already answer reading versus study between them. The audit proposes a permanent redirect into the study page, carrying over the post's at-a-glance table and its "which app is the Bible App" line. The study page is a held control page, so nothing can run before p72. The short-verses, prayer-prompts and grief posts stay: each is indexed and covers something no other page does (the full audit is in p63's close-out notes). Write yes or no here, and the weekly refresh queues or drops the merge.
