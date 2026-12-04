@@ -20,7 +20,7 @@ const SITE = 'https://faithwall.app';
 // Nothing else can do it for you — the generator cannot detect the edit.
 const STATIC_ROUTES = [
   { path: '/', lastmod: '2026-11-16', changefreq: 'weekly', priority: '1.0' },
-  { path: '/random-bible-verse', lastmod: '2026-11-16', changefreq: 'monthly', priority: '0.7' },
+  { path: '/random-bible-verse', lastmod: '2026-12-04', changefreq: 'monthly', priority: '0.7' },
   { path: '/bible-verse-wallpaper-maker', lastmod: '2026-11-16', changefreq: 'monthly', priority: '0.8' },
   { path: '/blog', lastmod: '2026-05-19', changefreq: 'weekly', priority: '0.9' },
   { path: '/about/karol-billik', lastmod: '2026-05-19', changefreq: 'monthly', priority: '0.5' },

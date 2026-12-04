@@ -19,9 +19,9 @@ import {
 } from '../lib/bibleData';
 
 const URL = 'https://faithwall.app/random-bible-verse';
-const TITLE = 'Random Bible Verse Generator — All 31,102 Verses (KJV) | FaithWall';
+const TITLE = 'Random Bible Verse Generator — Verse, Chapter or Topic (KJV)';
 const DESC =
-  'Random Bible verse generator: a truly random pick from all 31,102 KJV verses, or 100+ curated verses by topic. Random chapter mode shows the full text.';
+  'Get a random Bible verse in one tap, picked with equal odds from all 31,102 KJV verses. Or draw from 100 verses in 10 themes, or read a random chapter.';
 
 const THEMES = Array.from(new Set(verses.map((v) => v.theme))).sort();
 
