@@ -2,8 +2,9 @@
 
 Session journal for this repo. One entry per session, append-only, numbered in order (next entry = highest number + 1). Public repo: entries describe search performance qualitatively and never contain raw Search Console numbers. Direction lives in `SEO-STRATEGY.md`, the work order in `src/data/seo-priorities.json`, and human tasks in `TODO-KAROL.md`.
 
-## Status (2026-12-03)
+## Status (2026-12-04)
 
+- **Merge gate 12-04 (entry 67).** p70 landed (`1ab1f84`): the random Bible verse generator's title and meta description test is live (H1, body and schema untouched). Typecheck, build and facts lint clean; live about 30 s after the push; IndexNow 200 OK for the one URL. Before/after click-rate read from 12-18. No branch left.
 - **Merge gate 12-03 (entry 66).** p82 landed: the Jeremiah 29:11 wallpaper post is live (`009287a`), with day-one links from two posts and the pillar untouched. Typecheck, build and facts lint clean; IndexNow --all 200 OK; Karol asked to Request indexing once. No branch left.
 - **Merge gate 12-02 (entry 65).** p63 landed (`d718664`): the audit of the four October posts keeps three, proposes folding the Olive Tree post into the study app page after p72, and finds the held study-group post fails the demand test. Queue and TODO files only, so no deploy check or IndexNow. Gates clean; branch deleted. Karol: two yes/no lines in TODO-KAROL.
 - **Merge gate 12-01 (entry 64).** p69 landed: the New Year KJV verses post is live (`7deae30`), with day-one links from three posts and the pillar untouched. Typecheck, build and facts lint clean; all 12 verses match the KJV files; IndexNow sent; Karol asked to Request indexing once. No branch left.
@@ -181,3 +182,4 @@ Session journal for this repo. One entry per session, append-only, numbered in o
 - [64 — Merge gate, 2026-12-01](journal/64-merge-gate-2026-12-01.md): p69 New Year KJV verses post verified, fast-forwarded, live and submitted; branch deleted.
 - [65 — Merge gate, 2026-12-02](journal/65-merge-gate-2026-12-02.md): p63 October-posts audit verified and fast-forwarded (queue and TODO only, no deploy step); branch deleted.
 - [66 — Merge gate, 2026-12-03](journal/66-merge-gate-2026-12-03.md): p82 Jeremiah 29:11 wallpaper post verified, fast-forwarded, live, IndexNow 200; branch deleted.
+- [67 — Merge gate, 2026-12-04](journal/67-merge-gate-2026-12-04.md): p70 generator title and meta description test verified, fast-forwarded, live, IndexNow 200; branch deleted.
