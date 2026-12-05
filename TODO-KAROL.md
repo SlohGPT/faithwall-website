@@ -2,6 +2,10 @@
 
 Items the SEO autopilot can't do itself. Newest first. Resolved items are deleted at each weekly refresh, not archived here — the queue and `SEO-STRATEGY.md` carry the history.
 
+## 2026-12-05 (autopilot: p71, the Bible memorization apps depth-pass)
+
+- **Optional phone check: does the Verses app still open?** `/blog/bible-memorization-apps-iphone` now says Verses (Verses, Ltd. Co.) was last updated on 2020-03-13 and tells readers to weigh that. The run has no iPhone, so the post says nothing about whether the app still works. If you install it, write one line here (opens or not, and your iOS version), and a later run adds it to the post as a dated note.
+
 ## 2026-12-03 (merge gate: p82, the Jeremiah 29:11 wallpaper post)
 
 - **Request indexing once for the Jeremiah 29:11 post.** In Search Console, inspect `https://faithwall.app/blog/jeremiah-29-11-wallpaper-iphone` and click Request indexing. It went live today about 10:20 CET and IndexNow was sent; Google has no ping.
