@@ -2,8 +2,9 @@
 
 Session journal for this repo. One entry per session, append-only, numbered in order (next entry = highest number + 1). Public repo: entries describe search performance qualitatively and never contain raw Search Console numbers. Direction lives in `SEO-STRATEGY.md`, the work order in `src/data/seo-priorities.json`, and human tasks in `TODO-KAROL.md`.
 
-## Status (2026-12-04)
+## Status (2026-12-05)
 
+- **Merge gate 12-05 (entry 68).** p71 landed (`1e9f1d0`): the depth-pass on the Bible memorization apps post is live (new passages, a facts table and a visible FAQ; title, description, cover and links unchanged). The gate waited for the local autopilot, which ran an hour late, and re-checked every App Store fact against Apple's public data. Typecheck, build and facts lint clean; live within a minute of the push; IndexNow 200 OK for two URLs. Position read from 12-26. No branch left.
 - **Merge gate 12-04 (entry 67).** p70 landed (`1ab1f84`): the random Bible verse generator's title and meta description test is live (H1, body and schema untouched). Typecheck, build and facts lint clean; live about 30 s after the push; IndexNow 200 OK for the one URL. Before/after click-rate read from 12-18. No branch left.
 - **Merge gate 12-03 (entry 66).** p82 landed: the Jeremiah 29:11 wallpaper post is live (`009287a`), with day-one links from two posts and the pillar untouched. Typecheck, build and facts lint clean; IndexNow --all 200 OK; Karol asked to Request indexing once. No branch left.
 - **Merge gate 12-02 (entry 65).** p63 landed (`d718664`): the audit of the four October posts keeps three, proposes folding the Olive Tree post into the study app page after p72, and finds the held study-group post fails the demand test. Queue and TODO files only, so no deploy check or IndexNow. Gates clean; branch deleted. Karol: two yes/no lines in TODO-KAROL.
@@ -183,3 +184,4 @@ Session journal for this repo. One entry per session, append-only, numbered in o
 - [65 — Merge gate, 2026-12-02](journal/65-merge-gate-2026-12-02.md): p63 October-posts audit verified and fast-forwarded (queue and TODO only, no deploy step); branch deleted.
 - [66 — Merge gate, 2026-12-03](journal/66-merge-gate-2026-12-03.md): p82 Jeremiah 29:11 wallpaper post verified, fast-forwarded, live, IndexNow 200; branch deleted.
 - [67 — Merge gate, 2026-12-04](journal/67-merge-gate-2026-12-04.md): p70 generator title and meta description test verified, fast-forwarded, live, IndexNow 200; branch deleted.
+- [68 — Merge gate, 2026-12-05](journal/68-merge-gate-2026-12-05.md): p71 Bible memorization apps depth-pass verified (app facts re-checked), fast-forwarded, live, IndexNow 200; branch deleted.
