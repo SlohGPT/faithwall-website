@@ -1,4 +1,12 @@
 // Dump rich GSC data for faithwall.app to JSON for analysis agents.
+//
+// Generative AI report (AI Overviews + AI Mode): NOT in the API. Checked 2026-12-06 against the
+// discovery doc (revision 20261205) and live queries: `type` accepts only web, image, video, news,
+// discover, googleNews and webMultimodal; AI values such as aiMode are rejected, and searchAppearance
+// has no AI value. So the report is read in Chrome once a week (machine-v4 section 8).
+// Re-check: curl -s 'https://searchconsole.googleapis.com/$discovery/rest?version=v1' and look at the
+// SearchAnalyticsQueryRequest `type` enum. If an AI type appears, add a pages28 query with it below.
+// pages28/pages28prev use rowLimit 1000 so every URL is listed (the index governor reads pages28).
 import { readFileSync, writeFileSync } from 'node:fs';
 import { createSign } from 'node:crypto';
 import { homedir } from 'node:os';
@@ -52,8 +60,8 @@ const data = {
   daily90: await q({ startDate: start90, endDate: end, dimensions: ['date'], rowLimit: 100 }),
   queries28: await q({ startDate: start28, endDate: end, dimensions: ['query'], rowLimit: 250 }),
   queries28prev: await q({ startDate: prevStart, endDate: prevEnd, dimensions: ['query'], rowLimit: 250 }),
-  pages28: await q({ startDate: start28, endDate: end, dimensions: ['page'], rowLimit: 100 }),
-  pages28prev: await q({ startDate: prevStart, endDate: prevEnd, dimensions: ['page'], rowLimit: 100 }),
+  pages28: await q({ startDate: start28, endDate: end, dimensions: ['page'], rowLimit: 1000 }),
+  pages28prev: await q({ startDate: prevStart, endDate: prevEnd, dimensions: ['page'], rowLimit: 1000 }),
   pageQuery28: await q({ startDate: start28, endDate: end, dimensions: ['page', 'query'], rowLimit: 500 }),
   // Google Images surface (wallpaper gallery, 2026-10-02). Image search reports separately from web.
   imagePages28: await q({ startDate: start28, endDate: end, dimensions: ['page'], type: 'image', rowLimit: 100 }),

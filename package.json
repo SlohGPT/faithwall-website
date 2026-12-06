@@ -14,6 +14,10 @@
     "inspect:urls": "node scripts/inspect-urls.mjs",
     "kw": "node scripts/keyword-research.mjs",
     "kw:check": "node scripts/keyword-research.mjs check",
+    "governor": "node scripts/index-governor.mjs",
+    "corpus:export": "node scripts/dedupe-check.mjs --export --live https://faithwall.app",
+    "gates": "node scripts/dedupe-check.mjs --gate --dist dist; d=$?; node scripts/page-checks.mjs --dist dist; p=$?; exit $((d|p))",
+    "test:engines": "node --test scripts/tests/*.test.mjs",
     "lint": "eslint .",
     "preview": "vite preview",
     "typecheck": "tsc --noEmit -p tsconfig.app.json"

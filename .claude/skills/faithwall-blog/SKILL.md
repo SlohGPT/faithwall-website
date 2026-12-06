@@ -32,6 +32,7 @@ After running this skill end-to-end:
 3. The new post is inserted at **index 0** of `src/data/blogPosts.json`.
 4. The post's slug is added to the matching pillar's `featured` array in `src/data/pillars.json` (drop the oldest if >6).
 5. You report back the slug, cluster, word count, and the cover verse in one paragraph. Offer to commit.
+6. (machine v4, 2026-12-06) The SERP brief `src/data/briefs/{slug}.json` exists (Step 1b), and the duplicate check and the page checks pass on the built post (Step 8).
 
 ## The 8 steps
 
@@ -52,12 +53,40 @@ Otherwise — **first check `src/data/seo-priorities.json`**: if it exists and h
 
 Generate the slug from the keyword. Confirm it doesn't already exist in `src/data/posts/`.
 
+### Step 1b — SERP brief (machine v4, 2026-12-06)
+
+Before you plan the post, read what already ranks and save a short brief. The brief says what our post adds. It is not a template to copy.
+
+1. **Read the results.** WebSearch the exact query, then WebFetch the top 3-5 results. Note which page types rank: help page, guide, video, forum, list, comparison, tool. Never script Google result pages or consumer chat apps (their terms forbid it). The WebSearch and WebFetch tools are fine.
+2. **Collect the questions people ask:** from People Also Ask and the related questions in the results you read, and from the queue item's notes and cluster. The daily autopilot never calls the keyword engine. In the weekly refresh or a manual session you may add `npm run kw -- expand "<query>"` (the only way to call autocomplete; it keeps the daily allowance).
+3. **Write `src/data/briefs/{slug}.json`** with exactly these keys. `scripts/page-checks.mjs` rejects unknown keys, and it FAILs a new post that has no brief.
+
+   ```json
+   {
+     "query": "the target query",
+     "page_types": ["guide", "help"],
+     "must_answer": ["a question every ranking page answers"],
+     "sub_questions": ["3 to 5 questions the post's headings answer"],
+     "gap": "the one thing no top page gives: our named information gain (SEO-STRATEGY §5 (d))",
+     "app_fact": "the fact from the app code or our own data that the post uses",
+     "written": "YYYY-MM-DD",
+     "sources": [{ "url": "https://...", "title": "..." }]
+   }
+   ```
+
+   - `page_types` values: help, guide, video, forum, list, comparison, tool, news, product, other.
+   - `sources` is optional, at most 5: the pages you read.
+   - No word counts, no averages and no copied text. A post stitched from the top results is a rewrite, and at scale that counts as scaled-content abuse [Google spam policies].
+4. **Write to the brief.** The title holds every main word of the query. At least 2 H2s answer `sub_questions`, using each sub-question's key words. The Quick Answer gives the answer in at most 60 words. The `gap` is the part of the post no other page has.
+
+If you can't name a gap (the top pages already say everything we would), don't write the post: note why on the queue item and take an improvement item instead.
+
 ### Step 2 — Strategy (think this through internally)
 
 Sketch (don't write yet):
 - **Target reader**: one sentence describing who searches this keyword.
 - **Angle**: what's the specific take? Not "ultimate guide" — something with a point of view.
-- **Outline**: 5–7 H2 sections. Each H2 must move the reader forward, not pad word count.
+- **Outline**: 5–7 H2 sections, built from the brief's sub-questions. Each H2 must move the reader forward, not pad word count. Pick a shape from **Outline shapes** below that differs from the shapes of the last 3 posts (read their H2s in `src/data/posts/`). `scripts/dedupe-check.mjs` FAILs a post whose H2 outline matches one of the last 20 posts on this site or the last 50 across our sites.
 - **Semantic keyword sidebar**: 8–12 related terms to weave in naturally (e.g. for "bible verse lock screen iphone": *scripture*, *daily verse*, *iOS 17 wallpaper*, *widget*, *KJV/ESV*, *Psalm*, *encouragement*, *anxiety*).
 - **Internal links**: pick 2–3 existing post slugs from `blogPosts.json` to link, by keyword overlap. If only the seed post exists, link to the relevant **pillar URL** instead.
 - **Pillar URL** for the chosen cluster (always link to this once):
@@ -66,6 +95,32 @@ Sketch (don't write yet):
   - `faith-based-productivity` → `/faith-based-productivity`
   - `bible-study-tools-ios` → `/bible-study-tools-ios`
   - `christian-app-comparisons` → `/christian-app-comparisons`
+
+#### Outline shapes (machine v4, 2026-12-06)
+
+Every post opens with the Quick Answer callout and a first paragraph (see Structure). The H2s after that follow one of these shapes. Pick the one that fits the intent, and not the one the last 3 posts used. The H2 wording always comes from the brief's sub-questions, never from this list.
+
+**Setup how-to** (the app is the answer):
+- **A.** Setup in FaithWall → what to choose (verse, translation, font) → fixes by symptom → where this gets hard → FAQ
+- **B.** The choice first (which verse for which moment) → setup → what changes on each iPhone or iOS version → where this gets hard
+- **C.** A morning with it and without it → setup → three ways people use it → where this gets hard → FAQ
+
+**Verse or passage pages:**
+- **D.** The passage and why it fits a lock screen (our length check) → which verse for which moment → setup → where this gets hard
+- **E.** The verses ranked by fit (our measured line counts) → when a verse is too long → setup → FAQ
+
+**Comparisons** (X vs Y):
+- **F.** The verdict by need → side-by-side table → where each one wins → where this gets hard → which to pick
+- **G.** The job each app does → a day with each → what you keep and lose when you switch → verdict
+
+**Lists** (best X; last in the queue, machine v4 §7):
+- **H.** How we picked → the picks, one real check each → which to choose by situation → where this gets hard
+
+**A situation or a struggle** (a habit, a hard season):
+- **I.** Why it happens (the cited statistic) → three fixes ranked by effort → the FaithWall setup for it → where this gets hard
+- **J.** A real scenario → what helps and what doesn't → setup → FAQ
+
+The conversion rules still hold in every shape: Step 1 of a steps block is "Download FaithWall", the setup H2 sits within the first 4 sections on FaithWall-native posts, and "Where this gets hard" is always there.
 
 ### Step 3 — Pick the cover verse and generate the cover
 
@@ -172,7 +227,7 @@ Create `src/data/posts/{slug}.json` matching this exact structure (reference [sr
 
 - **800–1100 words total** across all `paragraph` and list `text` content.
 - **Exact-match keyword** appears in: `meta.title`, the first `paragraph` section (within first 100 words), and bolded with `**...**` 3–5 times in the body.
-- **First content section MUST be**: `{ "type": "callout", "icon": "zap", "title": "Quick Answer", "content": "..." }` — a 1–3 sentence direct answer to the search query. **Sentence 1 names FaithWall** as the solution (see Lead with FaithWall above). This is snippet bait AND the conversion hook.
+- **First content section MUST be**: `{ "type": "callout", "icon": "zap", "title": "Quick Answer", "content": "..." }` — a 1–3 sentence direct answer to the search query, **at most 60 words** (machine v4: `scripts/page-checks.mjs` FAILs a new post whose Quick Answer is longer or missing). **Sentence 1 names FaithWall** as the solution (see Lead with FaithWall above). This is snippet bait AND the conversion hook.
 - **Answer first (2026-11-17).** The first 100 words of the body answer the title's question directly: the Quick Answer callout gives the answer, and the first `paragraph` right after it restates it with the exact keyword. Nothing else (intro story, definitions, an image) comes before them. [Surfer, a vendor study scraped June 2026: 38% of AI Overview citations come from a page's first 100 words. Vendor study, not Google guidance.] Each H2 also opens with a 40-60 word direct answer [SEO-STRATEGY.md §5 AEO].
 - **Effort signals (SEO-STRATEGY.md §5).** At least two things a scraper cannot fake: a measured first-party fact, a version-specific setting path, an original screenshot that already exists in the repo, or a named-author judgment call with reasoning. A device-less (cloud) run never writes a first-person testing claim ("we tested", "we timed", observed timings): it ships with one signal plus a dated line in `TODO-KAROL.md` for the device test. Whenever the post gives Settings steps, name the iOS version they were written for.
 - **Day-one in-links (SEO-STRATEGY.md §4 rule 8, §5).** In the same commit that publishes the post, at least two already-indexed pages that rank (the pillar, a money page or a ranking sibling) get an in-body link to it, within the 5-link cap and its replacement rule. Stage every file you edit for this.
@@ -240,7 +295,9 @@ Run through this checklist on your generated JSON **before** writing it:
 - [ ] **Day-one in-links:** at least two already-indexed ranking pages link in-body to this post in the same commit (5-link cap respected).
 - [ ] **Structured data:** no new FAQPage or HowTo JSON-LD (a visible FAQ block is fine).
 - [ ] **Originality:** run `node scripts/lint-originality.mjs --slug <slug>` and fix any WARN (same first six words, same H2 set, a repeated cited statistic) unless there is a reason. It guards against templated posts; it is not a quota.
-- [ ] First section is the Quick Answer callout.
+- [ ] First section is the Quick Answer callout, at most 60 words.
+- [ ] **SERP brief (Step 1b):** `src/data/briefs/{slug}.json` exists with a real gap and the app fact; the title holds the query's main words; at least 2 H2s answer its sub-questions.
+- [ ] **Outline shape** differs from the last 3 posts.
 - [ ] Last section is the App Store CTA with the right URL.
 - [ ] At least one `verse` block.
 - [ ] At least one cited statistic with the source name.
@@ -311,10 +368,18 @@ Always commit and push at the end of the skill — that's the deploy trigger for
 node scripts/lint-facts.mjs --diff origin/main --worktree
 ```
 
+Then build and run the machine v4 quality gates (the merge gate runs the same; fix every FAIL before you commit). The first command refreshes the corpus of live posts, so the checks compare against what is live now:
+
+```bash
+npm run build
+npm run corpus:export
+npm run gates
+```
+
 Then run these in order:
 
 ```bash
-git add src/data/posts/{slug}.json src/data/blogPosts.json src/data/blogCovers.json src/data/coverVariants.json src/data/pillars.json public/sitemap.xml public/blog-thumbnails
+git add src/data/posts/{slug}.json src/data/briefs/{slug}.json src/data/blogPosts.json src/data/blogCovers.json src/data/coverVariants.json src/data/pillars.json public/sitemap.xml public/blog-thumbnails
 git commit -m "$(cat <<'EOF'
 blog: {title}
 
