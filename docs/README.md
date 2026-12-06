@@ -2,8 +2,9 @@
 
 Session journal for this repo. One entry per session, append-only, numbered in order (next entry = highest number + 1). Public repo: entries describe search performance qualitatively and never contain raw Search Console numbers. Direction lives in `SEO-STRATEGY.md`, the work order in `src/data/seo-priorities.json`, and human tasks in `TODO-KAROL.md`.
 
-## Status (2026-12-05)
+## Status (2026-12-06)
 
+- **Merge gate 12-06 (entry 69).** p75 landed (`8b9b7dd`): `trailingSlash: false` plus 308s from `/index.html` paths, the first merge checked under the `vercel.json` rule. Live about 30 s after the push; all 63 sitemap URLs still 200 with no redirect, `/blog/` and `/index.html` now 308 to the canonical, 404 page intact. Routing-only, so no IndexNow. No branch left.
 - **Merge gate 12-05 (entry 68).** p71 landed (`1e9f1d0`): the depth-pass on the Bible memorization apps post is live (new passages, a facts table and a visible FAQ; title, description, cover and links unchanged). The gate waited for the local autopilot, which ran an hour late, and re-checked every App Store fact against Apple's public data. Typecheck, build and facts lint clean; live within a minute of the push; IndexNow 200 OK for two URLs. Position read from 12-26. No branch left.
 - **Merge gate 12-04 (entry 67).** p70 landed (`1ab1f84`): the random Bible verse generator's title and meta description test is live (H1, body and schema untouched). Typecheck, build and facts lint clean; live about 30 s after the push; IndexNow 200 OK for the one URL. Before/after click-rate read from 12-18. No branch left.
 - **Merge gate 12-03 (entry 66).** p82 landed: the Jeremiah 29:11 wallpaper post is live (`009287a`), with day-one links from two posts and the pillar untouched. Typecheck, build and facts lint clean; IndexNow --all 200 OK; Karol asked to Request indexing once. No branch left.
@@ -185,3 +186,4 @@ Session journal for this repo. One entry per session, append-only, numbered in o
 - [66 — Merge gate, 2026-12-03](journal/66-merge-gate-2026-12-03.md): p82 Jeremiah 29:11 wallpaper post verified, fast-forwarded, live, IndexNow 200; branch deleted.
 - [67 — Merge gate, 2026-12-04](journal/67-merge-gate-2026-12-04.md): p70 generator title and meta description test verified, fast-forwarded, live, IndexNow 200; branch deleted.
 - [68 — Merge gate, 2026-12-05](journal/68-merge-gate-2026-12-05.md): p71 Bible memorization apps depth-pass verified (app facts re-checked), fast-forwarded, live, IndexNow 200; branch deleted.
+- [69 — Merge gate, 2026-12-06](journal/69-merge-gate-2026-12-06.md): p75 vercel.json trailing-slash and /index.html 308s verified, fast-forwarded, deploy checks passed (63/63 sitemap URLs 200); no IndexNow (routing-only); branch deleted.
