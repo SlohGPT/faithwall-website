@@ -188,3 +188,18 @@ Weak spots in the drafts, for the sister sessions:
 - In the 12-cover sheet, the 30-cover share window is still mostly v1 iPhone covers, so the share cap does not
   bind yet. Dawn took 4 of 12 against a 25 % weight. Over a full window of v2 covers, the cap holds every style
   within 10 points of its weight.
+
+## Shipped (12-07, 00:24 CET)
+- Commit `cb64640` on main (author SlohGPT), rebased on `42df511`, pushed outside the merge-gate window. It holds
+  the engine, the FaithWall brand data and kit, the v2 script, the empty registry (`"approved": null`), the covers
+  skill's v2 section, this entry and the hub lines.
+- Gates on that exact tree before the push:
+  - build OK, prerender 63 of 63 pages;
+  - `lint-facts --diff origin/main --worktree --dist`: 0 FAIL, 0 WARN;
+  - engine tests (`npm run test:engines`): 81 of 81;
+  - cover `check`: 0 errors; cover self-test: 48 of 48;
+  - typecheck: only the 5 known `src/entry-server.tsx` errors, because this worktree's `node_modules` lacks
+    `@types/node` (an environment gap, not code; the commit changes no TypeScript file).
+- Vercel: the deployment for `cb64640` reported success at 00:26:55 CET. Live check right after: `/`, `/blog`, the
+  Jeremiah 29:11 post and its v1 cover image all 200; the sitemap still lists 63 URLs. Nothing in the site build
+  reads the v2 files, so the live site is unchanged and there is nothing to send to IndexNow.
