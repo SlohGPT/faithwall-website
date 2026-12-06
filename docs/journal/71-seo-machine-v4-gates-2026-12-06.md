@@ -66,3 +66,12 @@ Karol's 12-06 message is the yes for the pace and prompt changes. It is not a ye
 - **The cloud routine's prompt** (Karol's older account) was not edited. It has been silent since at least 11-10.
 - **The fast tier** needs a full 28-56-day impressions read: the 12-07 refresh writes the first dump with every page. The first refresh-or-merge list can appear from 2027-01-03.
 - **New in the Search Console API, not used yet:** the `webMultimodal` type and the `brandedClassification` dimension.
+
+## Update (12-06, after the landing)
+
+- **Landed.** Pushed `4a7d4f8..cf1ca24` to main at 22:15 as SlohGPT, after the covers session's OK. Vercel finished the deployment at 22:16.
+- **Live card check.** The mid-post install card (`ct=web-blog-mid`) shows once on `/blog/verse-mapping-iphone-app` (not held) and not at all on `/blog/faithwall-vs-pray-com` (held). No change, as planned.
+- **Live page checks.** `page-checks.mjs --live https://faithwall.app`: 63 pages, 47 posts (0 new, 0 changed), 0 FAIL, 28 WARN (the old quick-answer backlog, counted, not listed), no fetch errors.
+- **Governor from a clean copy of main.** Exit 0, tier normal, 1 new post allowed. The three engine files on main match the sha256 values in `docs/seo-engines/README.md`.
+- **Prompts switched.** The six FaithWall prompt copies were edited at 22:17, after the deployment, so no run could meet a prompt that names missing scripts. Every planned edit matched its text exactly once. Backups of the old prompts are kept outside the repo. `lint-facts --prompts` on all six: 0 FAIL, 0 WARN. The 12-07 runs are the first on v4.
+- **No scheduled task** was moved, re-timed, paused or added.
