@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" data-name="door" data-tags="door,open,welcome,knock,new,beginning,year,invitation,home" data-ground="1" data-flip="0">
+<circle cx="120" cy="112" r="100" fill="#000004" opacity=".22" stroke="none"/>
+<path d="M48 16H192V204H48ZM66 34V196H174V34Z" fill="#000001"/>
+<path d="M66 34L122 52V184L66 196Z" fill="#000002"/>
+<path d="M132 34H174V196H132Z" fill="#000003"/>
+<path d="M78 64V172L110 164V72Z" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="113" cy="122" r="5" fill="#000003"/>
+<path d="M66 212H174L218 228H22Z" fill="#000003"/>
+</svg>

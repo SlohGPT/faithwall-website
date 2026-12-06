@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" data-name="lily" data-tags="lily,flower,worry,anxiety,spring,easter,beauty,women,trust" data-ground="1">
+<circle cx="116" cy="78" r="64" fill="#000004" opacity=".24" stroke="none"/>
+<path d="M120 226C92 214 62 186 52 140C84 154 112 184 120 226Z" fill="#000001"/>
+<path d="M120 226C146 220 176 200 188 168C158 172 128 190 120 226Z" fill="#000002"/>
+<path d="M116 226C114 190 108 150 120 108L128 110C118 150 124 190 124 226Z" fill="#000001"/>
+<path d="M114 168C138 150 164 142 190 144L190 152C166 152 142 162 122 178Z" fill="#000001"/>
+<path d="M190 148C174 126 176 100 192 80C208 100 206 126 190 148Z" fill="#000003"/>
+<path d="M190 148C180 138 178 126 180 118C188 126 198 126 204 118C206 130 200 140 190 148Z" fill="#000001"/>
+<path d="M124 106C92 118 56 114 30 92C60 82 100 86 124 106Z" fill="#000001"/>
+<path d="M124 106C156 118 192 114 218 92C188 82 148 86 124 106Z" fill="#000002"/>
+<path d="M124 106C98 94 66 72 58 34C92 42 118 70 124 106Z" fill="#000001"/>
+<path d="M124 106C150 94 182 72 190 34C156 42 130 70 124 106Z" fill="#000002"/>
+<path d="M124 108C98 88 96 46 124 12C152 46 150 88 124 108Z" fill="#000003"/>
+<path d="M124 104L110 56M124 104L138 54M124 104V46" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round"/>
+<ellipse cx="108" cy="52" rx="5" ry="8" fill="currentColor" transform="rotate(-14 108 52)"/>
+<ellipse cx="140" cy="50" rx="5" ry="8" fill="currentColor" transform="rotate(14 140 50)"/>
+<ellipse cx="124" cy="42" rx="5" ry="8" fill="currentColor"/>
+</svg>

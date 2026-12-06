@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" data-name="star" data-tags="star,guide,light,hope,bethlehem,shine,christmas,advent" data-ground="0">
+<circle cx="120" cy="120" r="78" fill="#000004" opacity=".28" stroke="none"/>
+<path d="M111.6 99.7L120 14L128.4 99.7L162.4 77.6L140.3 111.6L226 120L140.3 128.4L162.4 162.4L128.4 140.3L120 226L111.6 140.3L77.6 162.4L99.7 128.4L14 120L99.7 111.6L77.6 77.6Z" fill="#000001"/>
+<path d="M120 120L120 14L128.4 99.7ZM120 120L162.4 77.6L140.3 111.6ZM120 120L226 120L140.3 128.4ZM120 120L162.4 162.4L128.4 140.3ZM120 120L120 226L111.6 140.3ZM120 120L77.6 162.4L99.7 128.4ZM120 120L14 120L99.7 111.6ZM120 120L77.6 77.6L111.6 99.7Z" fill="#000002"/>
+<circle cx="120" cy="120" r="17" fill="#000004"/>
+<circle cx="120" cy="120" r="8" fill="#000003"/>
+</svg>

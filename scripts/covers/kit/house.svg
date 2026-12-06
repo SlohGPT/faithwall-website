@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" data-name="house" data-tags="house,home,family,shelter,welcome,warmth" data-ground="1">
+<rect x="158" y="40" width="28" height="64" rx="7" fill="#000001"/>
+<rect x="46" y="108" width="148" height="120" rx="12" fill="#000001"/>
+<path d="M166 108H182Q194 108 194 120V216Q194 228 182 228H166Z" fill="#000002"/>
+<path d="M14 124Q9 116 16 108L108 30Q120 20 132 30L224 108Q230 114 225 124Q222 128 214 128H26Q18 128 14 124Z" fill="#000002"/>
+<circle cx="120" cy="84" r="13" fill="#000004" stroke="currentColor" stroke-width="6"/>
+<path d="M92 228V182Q92 164 110 164H130Q148 164 148 182V228Z" fill="#000001"/>
+<path d="M92 228V182Q92 164 110 164H130Q148 164 148 182V228Z" fill="#000003"/>
+<circle cx="135" cy="198" r="5" fill="currentColor"/>
+<rect x="60" y="140" width="22" height="26" rx="6" fill="#000004" stroke="currentColor" stroke-width="6"/>
+</svg>

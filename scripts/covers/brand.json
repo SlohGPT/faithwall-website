@@ -1,0 +1,76 @@
+{
+  "_comment": "FaithWall cover brand (cover engine 2.0.0, schema in scripts/cover-engine.mjs, section BRAND DATA). Morning light in a dark room: Scripture as quiet, warm light. Colours are the site's own tokens (src/index.css, tailwind.config) and the app icon's. Lint: COVER_DEPS=/tmp/cover-deps node scripts/cover-engine.mjs check scripts/covers",
+  "site": "faithwall",
+  "name": "FaithWall",
+  "tone": {
+    "default": "dark",
+    "mood": "warm, calm, reverent, hopeful",
+    "text": "Dark by default. No faces or drawn Jesus, no halos, no clip-art crosses or glitter, no denominational symbols, no fear imagery, no purple, teal or neon, no gold on indigo."
+  },
+  "colors": {
+    "brand": "#D97B3B",
+    "brandLight": "#E9A06A",
+    "brandDark": "#C06A2E",
+    "ground": "#0A0A0F",
+    "elevated": "#12121A",
+    "card": "#1A1A24",
+    "emberTop": "#1B1410",
+    "emberBottom": "#08080B",
+    "dawnSky": "#2A1A10",
+    "amber": "#E6AD64",
+    "brown": "#995C34",
+    "creamIcon": "#EFDBAC",
+    "cream": "#F1EBD8"
+  },
+  "fonts": {
+    "files": [
+      { "file": "../fonts/DMSans-Bold.ttf", "family": "DM Sans", "weight": 700, "style": "normal", "licence": "../fonts/OFL-DMSans.txt" },
+      { "file": "../fonts/Gelasio-Italic.ttf", "family": "Gelasio", "weight": 400, "style": "italic", "licence": "../fonts/OFL-Gelasio.txt" },
+      { "file": "../fonts/Gelasio-Regular.ttf", "family": "Gelasio", "weight": 400, "style": "normal", "licence": "../fonts/OFL-Gelasio.txt" }
+    ],
+    "roles": {
+      "hook": { "family": "DM Sans", "weight": 700, "lineHeight": 1.04, "tracking": -0.015 },
+      "accent": { "family": "Gelasio", "weight": 400, "style": "italic", "scale": 1.08 },
+      "display": { "family": "Gelasio", "weight": 400 },
+      "label": { "family": "DM Sans", "weight": 700, "case": "upper", "tracking": 0.14 },
+      "wordmark": { "family": "DM Sans", "weight": 700, "tracking": -0.01 }
+    }
+  },
+  "accent": { "color": "accent", "palettes": { "cream-page": { "underline": "brand" } } },
+  "kicker": { "shape": "rule", "color": "accent", "text": "accent" },
+  "mark": { "icon": "../../public/icon-app-512.png", "wordmark": "FaithWall", "corner": "bl", "px": 56, "mask": "none", "size": 28, "gap": 14, "color": "text" },
+  "depth": "glow",
+  "palettes": {
+    "lamplight": { "bg": "ground", "bg2": "elevated", "bg3": "card", "text": "cream", "accent": "brand", "ink": "ground", "body": "brand", "shade": "brandDark", "light": "cream", "glow": "brandLight", "pop": "brand", "popText": "ground", "paper": "cream" },
+    "ember": { "bg": "emberTop", "bg2": "emberBottom", "bg3": "elevated", "text": "cream", "accent": "brandLight", "ink": "emberBottom", "body": "brandDark", "shade": "brown", "light": "creamIcon", "glow": "brandLight", "pop": "brandLight", "popText": "emberBottom", "paper": "creamIcon" },
+    "night-window": { "bg": "elevated", "bg2": "card", "bg3": "ground", "text": "cream", "accent": "brand", "ink": "ground", "body": "brown", "shade": "card", "light": "creamIcon", "glow": "brand", "pop": "creamIcon", "popText": "elevated", "paper": "creamIcon" },
+    "dawn": { "bg": "dawnSky", "bg2": "emberTop", "bg3": "ground", "text": "cream", "accent": "brandLight", "ink": "ground", "body": "brown", "shade": "emberTop", "light": "creamIcon", "glow": "brandLight", "pop": "brand", "popText": "ground", "paper": "cream" },
+    "cream-page": { "bg": "cream", "bg2": "creamIcon", "bg3": "amber", "text": "elevated", "accent": "elevated", "ink": "elevated", "body": "brand", "shade": "brown", "light": "cream", "glow": "brandLight", "pop": "brand", "popText": "ground", "paper": "cream" }
+  },
+  "shapes": {
+    "arch": { "w": 100, "h": 170, "d": "M0 170V50A50 50 0 0 1 100 50V170Z" }
+  },
+  "signature": [
+    "The lit arch window from the app icon, glowing, on every cover (Lamplight frames the object in it, Dawn lights it in the house, The reference sets the verse inside it).",
+    "The soft orange radial glow of the site's hero."
+  ],
+  "templates": {
+    "left": { "kind": "split", "text": [280, 110, 520, 440], "hero": [830, 80, 310, 500], "align": "left" },
+    "right": { "kind": "split", "text": [480, 110, 520, 440], "hero": [140, 80, 320, 480], "align": "left" },
+    "corner": { "kind": "corner", "text": [280, 90, 590, 340], "hero": [810, 220, 330, 420], "align": "left" },
+    "low": { "kind": "band", "text": [280, 90, 720, 240], "hero": [470, 320, 340, 400], "align": "center", "bleed": "bottom" },
+    "dawn-r": { "kind": "band", "text": [280, 90, 720, 250], "hero": [800, 330, 280, 290], "align": "center" },
+    "dawn-l": { "kind": "band", "text": [280, 90, 720, 250], "hero": [380, 330, 280, 290], "align": "center" },
+    "stack": { "kind": "center", "text": [280, 110, 720, 420], "hero": [440, 100, 400, 440], "align": "center", "square": "both" }
+  },
+  "styles": [
+    { "id": "lamplight", "engine": "duotone", "name": "Lamplight", "weight": 50, "templates": ["left", "right", "low", "corner"], "palettes": ["lamplight", "ember", "night-window", "dawn"], "options": { "frame": "arch", "silhouette": "brown", "lampObjects": ["oil-lamp", "candle"], "lampShare": 0 }, "avoid": ["door", "house"] },
+    { "id": "dawn", "engine": "flat-scene", "name": "Dawn", "weight": 25, "templates": ["dawn-r", "dawn-l"], "palettes": ["dawn", "ember", "night-window"], "options": { "window": "arch", "skyObjects": ["dove", "moon", "star"] }, "avoid": ["sunrise", "house"] },
+    { "id": "reference", "engine": "type-only", "name": "The reference", "weight": 10, "templates": ["stack", "left"], "palettes": ["lamplight", "night-window", "cream-page", "ember"], "options": { "ref": true, "frame": "arch", "rule": true } },
+    { "id": "iphone", "engine": "iphone", "name": "iPhone (how-to posts)", "weight": 15, "howToOnly": true }
+  ],
+  "outputs": [{ "frame": "3:2", "width": 1600, "format": "jpg", "quality": 86 }],
+  "banned": ["download", "ad-free", "no ads"],
+  "ignoreWords": ["iphone", "lock", "screen", "wallpaper", "app", "apps", "verse", "verses", "bible", "kjv"],
+  "howTo": { "titleRegex": "^how to\\b|\\bset ?up\\b|\\bstep[- ]by[- ]step\\b" }
+}

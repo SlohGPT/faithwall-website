@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" data-name="olive-branch" data-tags="olive,branch,peace,hope,leaf,sprig" data-ground="0">
+<g transform="translate(-7.6 0.8)">
+<path d="M0 0Q35 -29.4 70 0Q35 29.4 0 0Z" fill="#000001" transform="translate(66.6 187.5) rotate(-77.1)"/>
+<path d="M0 0Q35 29.4 70 0Z" fill="#000002" transform="translate(66.6 187.5) rotate(-77.1)"/>
+<path d="M0 0Q36 -30.2 72 0Q36 30.2 0 0Z" fill="#000001" transform="translate(92.2 168.8) rotate(4.6)"/>
+<path d="M0 0Q36 30.2 72 0Z" fill="#000002" transform="translate(92.2 168.8) rotate(4.6)"/>
+<path d="M0 0Q34 -28.6 68 0Q34 28.6 0 0Z" fill="#000001" transform="translate(115.8 142.9) rotate(-100.5)"/>
+<path d="M0 0Q34 28.6 68 0Z" fill="#000002" transform="translate(115.8 142.9) rotate(-100.5)"/>
+<path d="M0 0Q32 -26.9 64 0Q32 26.9 0 0Z" fill="#000001" transform="translate(141.5 92.1) rotate(-12.7)"/>
+<path d="M0 0Q32 26.9 64 0Z" fill="#000002" transform="translate(141.5 92.1) rotate(-12.7)"/>
+<path d="M0 0Q30 -25.2 60 0Q30 25.2 0 0Z" fill="#000001" transform="translate(158.5 71.5) rotate(-88)"/>
+<path d="M0 0Q30 25.2 60 0Z" fill="#000002" transform="translate(158.5 71.5) rotate(-88)"/>
+<path d="M0 0Q26 -21.8 52 0Q26 21.8 0 0Z" fill="#000001" transform="translate(176.6 58.4) rotate(15.2)"/>
+<path d="M0 0Q26 21.8 52 0Z" fill="#000002" transform="translate(176.6 58.4) rotate(15.2)"/>
+<path d="M0 0Q22 -18.5 44 0Q22 18.5 0 0Z" fill="#000001" transform="translate(188 52) rotate(-29.1)"/>
+<path d="M0 0Q22 18.5 44 0Z" fill="#000002" transform="translate(188 52) rotate(-29.1)"/>
+<path d="M31.6 209.3L47.3 203.4L63 195.5L78.4 185.8L93.1 174.4L106.6 161.3L118.5 146.7L128.4 130.6L135.8 113.3L141.1 100.7L147.1 90L153.7 81.2L160.7 73.9L167.9 67.8L175.1 62.7L182.3 58.2L189.2 54.2L186.8 49.8L179.7 53.6L172.1 57.8L164.2 62.9L156.3 69.1L148.5 76.7L141.1 86L134.3 97.2L128.2 110.7L121 126.7L111.4 141.5L99.9 155L86.9 167.1L72.8 177.7L58.1 186.5L43.1 193.6L28.4 198.7Z" fill="#000002"/>
+<ellipse cx="79.5" cy="208.9" rx="15" ry="19" fill="#000004" transform="rotate(-31.1 79.5 208.9)"/>
+<ellipse cx="74.5" cy="202.9" rx="3.5" ry="6" fill="#000003" transform="rotate(-31.1 79.5 208.9)"/>
+<ellipse cx="174.4" cy="90.9" rx="15" ry="19" fill="#000004" transform="rotate(-43 174.4 90.9)"/>
+<ellipse cx="169.4" cy="84.9" rx="3.5" ry="6" fill="#000003" transform="rotate(-43 174.4 90.9)"/>
+</g>
+</svg>

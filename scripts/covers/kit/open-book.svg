@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" data-name="open-book" data-tags="bible,book,scripture,read,word,pages,study" data-ground="0">
+<g transform="translate(0 -20)">
+<path d="M12 78Q12 68 24 72L120 100L216 72Q228 68 228 78V170Q228 180 216 178L120 206L24 178Q12 180 12 170Z" fill="#000002"/>
+<path d="M24 62Q76 52 120 80V196Q76 168 24 176Z" fill="#000001"/>
+<path d="M216 62Q164 52 120 80V196Q164 168 216 176Z" fill="#000001"/>
+<path d="M24 56Q76 46 120 74V186Q76 160 24 168Z" fill="#000001"/>
+<path d="M216 56Q164 46 120 74V186Q164 160 216 168Z" fill="#000001"/>
+<path d="M24 56Q76 46 120 74V186Q76 160 24 168Z" fill="#000003"/>
+<path d="M216 56Q164 46 120 74V186Q164 160 216 168Z" fill="#000003"/>
+<path d="M44 90Q70 88 98 102M44 112Q70 110 98 124M44 134Q60 132 78 138" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M142 102Q170 88 196 90M142 124Q170 110 196 112M142 146Q160 136 176 136" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M104 178H126V228L115 218L104 228Z" fill="#000004"/>
+</g>
+</svg>

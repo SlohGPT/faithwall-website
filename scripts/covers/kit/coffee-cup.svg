@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" data-name="coffee-cup" data-tags="coffee,morning,devotion,routine,daily,quiet,time,study,habit" data-ground="1">
+<circle cx="96" cy="84" r="62" fill="#000004" opacity=".24" stroke="none"/>
+<path d="M79 94Q67 80 79 66Q91 52 79 38L85 38Q97 52 85 66Q73 80 85 94ZM107 94Q95 80 107 66Q119 52 107 38L113 38Q125 52 113 66Q101 80 113 94Z" fill="#000001" stroke="#000001" stroke-width="3" stroke-linejoin="round"/>
+<path d="M62 128H44Q20 128 20 152V168Q20 192 44 192H62V178H46Q34 178 34 166V154Q34 142 46 142H62Z" fill="#000001"/>
+<path d="M56 112H136V204Q136 228 112 228H80Q56 228 56 204Z" fill="#000001"/>
+<path d="M104 112H136V204Q136 228 112 228H104Z" fill="#000002"/>
+<ellipse cx="96" cy="112" rx="40" ry="10" fill="#000002"/>
+<ellipse cx="96" cy="112" rx="31" ry="6" fill="#000003"/>
+<rect x="66" y="134" width="7" height="58" rx="3.5" fill="#000003"/>
+<rect x="146" y="168" width="82" height="60" rx="7" fill="#000001"/>
+<rect x="156" y="182" width="68" height="32" rx="2" fill="#000003"/>
+<rect x="146" y="168" width="16" height="60" rx="7" fill="#000002"/>
+<rect x="152" y="168" width="76" height="9" rx="4" fill="#000002"/>
+</svg>

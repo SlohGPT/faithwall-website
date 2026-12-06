@@ -14,6 +14,9 @@ Cards and the post hero crop it to 16:9, so everything important sits in the cen
 People click covers that say one clear thing and look different from their neighbours. Same style, different
 idea: the layout, the palette and the float card change from post to post.
 
+**v1 is the live flow.** A brand-first v2 (vector covers in the FaithWall look, last section) is built but stays
+off until Karol approves its sheet: until then every new cover is made with steps 1-3 below.
+
 ## 1. Write the entry
 
 Append to `covers` in `src/data/blogCovers.json`:
@@ -87,3 +90,34 @@ The post template draws the cover-style pictures in the body by itself: the spot
 lock-screen phone and stat blocks as a chart. It keeps a healthy ratio (`src/lib/visualRhythm.ts`): about one big
 picture per 250 words and none closer than about 110 words to another; the rest render as quiet quotes and
 numbers. So write verse and stat blocks where they help the text; do not add image blocks to fill space.
+
+## v2: brand-first vector covers (built 12-06, journal 70; NOT live until Karol approves)
+
+`scripts/build-covers-v2.mjs` draws flat vector covers from the shared engine (`scripts/cover-engine.mjs` 2.0.0,
+the same file on every app site, checked by sha256) and FaithWall's own brand data in `scripts/covers/`
+(`brand.json`, `kit/`; fonts in `scripts/fonts/`). Every cover carries the lit arch window from the app icon, the
+soft orange glow and the app mark bottom left. Styles: **Lamplight** (the hero object in the lit window, 50 %),
+**Dawn** (the object on a hill against the sunrise, a house with a lit window, 25 %), **The reference**
+(single-verse posts: the reference set big in an arched frame, 10 %) and the v1 iPhone cover for how-to posts
+(15 %). The engine picks the design (neighbour rule, seeded on the slug) and refuses any cover that fails a gate
+(contrast, 112 px card legibility, brand colours and fonts only, uniqueness, file size).
+
+**Go-live gate (in the code):** `"approved": null` in `src/data/blogCoversV2.json` makes the script refuse to touch
+the site. After Karol's yes on the sheet, set `"approved": "YYYY-MM-DD"`; from then on new posts get v2. Old covers
+are re-rendered only by a separate decision, and held control-group pages keep their covers while the hold runs.
+
+After approval, a new post's cover:
+1. Append `{ "slug", "hook", "pill" }` to `covers` in `src/data/blogCoversV2.json`. Add `"ref": "John 3:16"` for
+   a single-verse post. The hook follows the rules in section 1: 2-5 words, exactly one `*accent*`, never the
+   title, no price words. The pill is at most 22 characters.
+2. `COVER_DEPS=/tmp/cover-deps node scripts/build-covers-v2.mjs <slug>`, then the variants:
+   `SHARP_DIR=/tmp/cover-deps node scripts/build-blog-image-variants.mjs <file without .jpg>`. Install the deps
+   outside the repo first; never add them to package.json:
+   `npm i --prefix /tmp/cover-deps @resvg/resvg-js@2.6.2 sharp@0.35.6 --no-save --silent`.
+3. Look at the cover next to its grid neighbours, then commit the jpg, its variants, `coverVariants.json`,
+   `blogCoversV2.json`, the post JSON and `blogPosts.json`.
+
+Before approval, preview only (writes nothing in the repo):
+`COVER_DEPS=/tmp/cover-deps node scripts/build-covers-v2.mjs --sheet /tmp/v2-sheet.jpg --posts list.json`, where
+list.json is `[{ "slug", "hook", "pill", "ref"? }]`. Brand data lint:
+`COVER_DEPS=/tmp/cover-deps node scripts/cover-engine.mjs check scripts/covers`. Engine self-test: `... test scripts/covers`.

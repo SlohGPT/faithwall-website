@@ -1,0 +1,7 @@
+{
+  "_comment": "FaithWall v2 covers (scripts/build-covers-v2.mjs, the faithwall-covers skill). Write slug + hook + pill (optional: ref for single-verse posts, objects, howTo, force {style, template, palette}); the script fills the rest. approved stays null until Karol approves the v2 sheet: until then the script writes nothing into the site. Old v1 iPhone covers live in blogCovers.json and stay.",
+  "site": "faithwall",
+  "engine": "2.0.0",
+  "approved": null,
+  "covers": []
+}

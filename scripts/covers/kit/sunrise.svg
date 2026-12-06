@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" data-name="sunrise" data-tags="sunrise,dawn,morning,new-day,sun,horizon" data-ground="1">
+<rect x="108" y="84" width="24" height="36" rx="12" fill="#000001"/>
+<rect x="108" y="84" width="24" height="36" rx="12" fill="#000001" transform="rotate(-72 120 196)"/>
+<rect x="108" y="84" width="24" height="36" rx="12" fill="#000001" transform="rotate(72 120 196)"/>
+<rect x="108" y="92" width="24" height="28" rx="12" fill="#000001" transform="rotate(-54 120 196)"/>
+<rect x="108" y="92" width="24" height="28" rx="12" fill="#000001" transform="rotate(54 120 196)"/>
+<rect x="108" y="84" width="24" height="36" rx="12" fill="#000001" transform="rotate(-36 120 196)"/>
+<rect x="108" y="84" width="24" height="36" rx="12" fill="#000001" transform="rotate(36 120 196)"/>
+<rect x="108" y="92" width="24" height="28" rx="12" fill="#000001" transform="rotate(-18 120 196)"/>
+<rect x="108" y="92" width="24" height="28" rx="12" fill="#000001" transform="rotate(18 120 196)"/>
+<path d="M52 200A68 68 0 0 1 188 200Z" fill="#000004"/>
+<path d="M76 200A44 44 0 0 1 164 200Z" fill="#000003"/>
+<path d="M12 196H228V214Q228 228 214 228H26Q12 228 12 214Z" fill="#000002"/>
+<rect x="40" y="206" width="64" height="7" rx="3.5" fill="#000003"/>
+<rect x="128" y="214" width="56" height="7" rx="3.5" fill="#000003"/>
+</svg>

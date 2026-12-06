@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" data-name="shield" data-tags="shield,protection,faith,armor,safe,strength" data-ground="0">
+<g transform="translate(0 -8)">
+<path d="M36 36Q36 28 44 28H196Q204 28 204 36V104Q204 170 120 228Q36 170 36 104Z" fill="#000001"/>
+<path d="M120 28H196Q204 28 204 36V104Q204 170 120 228Z" fill="#000002"/>
+<path d="M36 56H204V92H36Z" fill="#000004"/>
+<path d="M108 108H132V138H156V162H132V190H108V162H84V138H108Z" fill="#000003"/>
+</g>
+</svg>

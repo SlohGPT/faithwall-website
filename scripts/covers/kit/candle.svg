@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" data-name="candle" data-tags="candle,light,prayer,vigil,flame,warmth,grief,comfort,advent" data-ground="1">
+<circle cx="120" cy="66" r="50" fill="#000004" opacity=".28" stroke="none"/>
+<path d="M44 206H196Q196 228 172 228H68Q44 228 44 206Z" fill="#000002"/>
+<rect x="86" y="112" width="68" height="100" rx="14" fill="#000001"/>
+<path d="M130 112H140Q154 112 154 126V198Q154 212 140 212H130Z" fill="#000002"/>
+<ellipse cx="120" cy="116" rx="34" ry="9" fill="#000003"/>
+<rect x="97" y="134" width="9" height="56" rx="4.5" fill="#000003"/>
+<path d="M120 100V118" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M120 18C140 46 148 62 148 78C148 94 136 104 120 104C104 104 92 94 92 78C92 62 100 46 120 18Z" fill="#000004"/>
+<path d="M120 54C130 68 134 76 134 84C134 92 128 98 120 98C112 98 106 92 106 84C106 76 110 68 120 54Z" fill="#000003"/>
+</svg>

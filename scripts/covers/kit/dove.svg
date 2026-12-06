@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" data-name="dove" data-tags="dove,peace,spirit,hope,bird,flight" data-ground="0">
+<g transform="translate(0 10)">
+<path d="M152 124C152 78 120 38 70 16A22 22 0 0 0 64 50A22 22 0 0 0 66 84A22 22 0 0 0 82 112A22 22 0 0 0 108 126Z" fill="#000002" transform="translate(30 6)"/>
+<path d="M90 160Q60 144 28 152Q60 164 90 166Z" fill="#000002"/>
+<path d="M90 164Q56 168 32 186Q64 188 94 172Z" fill="#000002"/>
+<path d="M92 168Q70 184 62 208Q90 198 102 176Z" fill="#000002"/>
+<path d="M172 84C190 82 202 96 198 110C194 126 176 146 146 158C126 166 106 170 84 166C80 150 84 134 100 118C118 100 146 86 172 84Z" fill="#000001"/>
+<path d="M198 100L222 106L198 114Z" fill="#000004"/>
+<circle cx="184" cy="98" r="5" fill="currentColor"/>
+<path d="M152 124C152 78 120 38 70 16A22 22 0 0 0 64 50A22 22 0 0 0 66 84A22 22 0 0 0 82 112A22 22 0 0 0 108 126Z" fill="#000001"/>
+<path d="M152 124C152 78 120 38 70 16A22 22 0 0 0 64 50A22 22 0 0 0 66 84A22 22 0 0 0 82 112A22 22 0 0 0 108 126Z" fill="#000003" transform="translate(7 5)"/>
+</g>
+</svg>

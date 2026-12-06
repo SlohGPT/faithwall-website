@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" data-name="sheep" data-tags="sheep,shepherd,flock,psalm-23,wool,care" data-ground="1">
+<g transform="translate(-8 0)">
+<rect x="68" y="176" width="18" height="52" rx="9" fill="#000002"/>
+<rect x="94" y="176" width="18" height="52" rx="9" fill="#000002"/>
+<rect x="132" y="176" width="18" height="52" rx="9" fill="#000002"/>
+<rect x="158" y="176" width="18" height="52" rx="9" fill="#000002"/>
+<ellipse cx="178" cy="130" rx="8" ry="16" transform="rotate(50 178 130)" fill="#000002"/>
+<ellipse cx="202" cy="148" rx="24" ry="31" fill="#000002"/>
+<circle cx="68" cy="152" r="28" fill="#000001"/>
+<circle cx="92" cy="120" r="34" fill="#000001"/>
+<circle cx="130" cy="106" r="38" fill="#000001"/>
+<circle cx="166" cy="122" r="32" fill="#000001"/>
+<circle cx="116" cy="158" r="40" fill="#000001"/>
+<circle cx="154" cy="166" r="32" fill="#000001"/>
+<circle cx="84" cy="180" r="26" fill="#000001"/>
+<circle cx="200" cy="120" r="19" fill="#000001"/>
+<circle cx="63" cy="146" r="28" fill="#000003"/>
+<circle cx="87" cy="114" r="34" fill="#000003"/>
+<circle cx="125" cy="100" r="38" fill="#000003"/>
+<circle cx="161" cy="116" r="32" fill="#000003"/>
+<circle cx="111" cy="152" r="40" fill="#000003"/>
+<circle cx="149" cy="160" r="32" fill="#000003"/>
+<circle cx="79" cy="174" r="26" fill="#000003"/>
+<circle cx="195" cy="114" r="19" fill="#000003"/>
+<circle cx="208" cy="144" r="5" fill="currentColor"/>
+<ellipse cx="216" cy="162" rx="5" ry="4" fill="currentColor"/>
+</g>
+</svg>

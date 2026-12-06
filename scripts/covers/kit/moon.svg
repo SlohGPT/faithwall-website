@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" data-name="moon" data-tags="moon,night,sleep,rest,stars,evening" data-ground="0">
+<path d="M107.3 38A86 86 0 1 0 187.1 157.7A72 72 0 0 1 107.3 38Z" fill="#000001"/>
+<circle cx="62" cy="118" r="13" fill="#000002"/>
+<circle cx="88" cy="164" r="9" fill="#000002"/>
+<circle cx="70" cy="74" r="8" fill="#000002"/>
+<path d="M186 54Q186 76 208 78Q186 80 186 102Q186 80 164 78Q186 76 186 54Z" fill="#000004"/>
+<path d="M206 130Q206 142 218 144Q206 146 206 158Q206 146 194 144Q206 142 206 130Z" fill="#000004"/>
+<circle cx="150" cy="104" r="6" fill="#000004"/>
+</svg>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" data-name="oil-lamp" data-tags="lamp,oil,light,word,guidance,flame" data-ground="1">
+<g transform="translate(-14 0)">
+<circle cx="214" cy="76" r="28" fill="#000004" opacity=".28" stroke="none"/>
+<path d="M26 164A24 24 0 1 0 74 164A24 24 0 1 0 26 164ZM38 164A12 12 0 1 1 62 164A12 12 0 1 1 38 164Z" fill="#000001"/>
+<path d="M56 152Q48 138 66 138H150Q176 138 192 134Q206 130 210 120Q214 114 218 120Q224 140 214 160L204 170Q120 198 46 176Z" fill="#000001"/>
+<path d="M46 176Q120 198 204 170Q194 204 150 222H98Q58 212 46 176Z" fill="#000002"/>
+<rect x="88" y="214" width="68" height="14" rx="7" fill="#000002"/>
+<ellipse cx="108" cy="138" rx="24" ry="8" fill="#000002"/>
+<ellipse cx="108" cy="137" rx="12" ry="3.5" fill="#000003"/>
+<rect x="72" y="156" width="26" height="8" rx="4" fill="#000003"/>
+<path d="M214 118V108" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M214 36C228 56 234 68 234 80C234 96 225 108 214 108C203 108 194 96 194 80C194 68 200 56 214 36Z" fill="#000004"/>
+<path d="M214 66C222 76 225 83 225 89C225 96 220 101 214 101C208 101 203 96 203 89C203 83 206 76 214 66Z" fill="#000003"/>
+</g>
+</svg>

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" data-name="wheat" data-tags="wheat,harvest,bread,thanksgiving,provision,gratitude,growth,seed" data-ground="1">
+<path d="M120 226C92 214 62 194 52 160C86 168 112 190 120 226Z" fill="#000001"/>
+<path d="M120 226C148 214 178 194 188 160C154 168 128 190 120 226Z" fill="#000002"/>
+<g transform="rotate(-26 120 228)">
+<rect x="116" y="132" width="8" height="96" rx="4" fill="#000001"/>
+<ellipse cx="108" cy="126" rx="9" ry="15" fill="#000001" transform="rotate(-26 108 126)"/>
+<ellipse cx="132" cy="126" rx="9" ry="15" fill="#000002" transform="rotate(26 132 126)"/>
+<ellipse cx="108" cy="107" rx="9" ry="15" fill="#000001" transform="rotate(-26 108 107)"/>
+<ellipse cx="132" cy="107" rx="9" ry="15" fill="#000002" transform="rotate(26 132 107)"/>
+<ellipse cx="108" cy="88" rx="9" ry="15" fill="#000001" transform="rotate(-26 108 88)"/>
+<ellipse cx="132" cy="88" rx="9" ry="15" fill="#000002" transform="rotate(26 132 88)"/>
+<ellipse cx="108" cy="69" rx="9" ry="15" fill="#000001" transform="rotate(-26 108 69)"/>
+<ellipse cx="132" cy="69" rx="9" ry="15" fill="#000002" transform="rotate(26 132 69)"/>
+<ellipse cx="120" cy="52" rx="9" ry="16" fill="#000001"/>
+</g>
+<g transform="rotate(26 120 228)">
+<rect x="116" y="132" width="8" height="96" rx="4" fill="#000001"/>
+<ellipse cx="108" cy="126" rx="9" ry="15" fill="#000001" transform="rotate(-26 108 126)"/>
+<ellipse cx="132" cy="126" rx="9" ry="15" fill="#000002" transform="rotate(26 132 126)"/>
+<ellipse cx="108" cy="107" rx="9" ry="15" fill="#000001" transform="rotate(-26 108 107)"/>
+<ellipse cx="132" cy="107" rx="9" ry="15" fill="#000002" transform="rotate(26 132 107)"/>
+<ellipse cx="108" cy="88" rx="9" ry="15" fill="#000001" transform="rotate(-26 108 88)"/>
+<ellipse cx="132" cy="88" rx="9" ry="15" fill="#000002" transform="rotate(26 132 88)"/>
+<ellipse cx="108" cy="69" rx="9" ry="15" fill="#000001" transform="rotate(-26 108 69)"/>
+<ellipse cx="132" cy="69" rx="9" ry="15" fill="#000002" transform="rotate(26 132 69)"/>
+<ellipse cx="120" cy="52" rx="9" ry="16" fill="#000001"/>
+</g>
+<g transform="rotate(0 120 228)">
+<rect x="116" y="106" width="8" height="122" rx="4" fill="#000001"/>
+<ellipse cx="108" cy="100" rx="9" ry="15" fill="#000003" transform="rotate(-26 108 100)"/>
+<ellipse cx="132" cy="100" rx="9" ry="15" fill="#000003" transform="rotate(26 132 100)"/>
+<ellipse cx="108" cy="81" rx="9" ry="15" fill="#000003" transform="rotate(-26 108 81)"/>
+<ellipse cx="132" cy="81" rx="9" ry="15" fill="#000003" transform="rotate(26 132 81)"/>
+<ellipse cx="108" cy="62" rx="9" ry="15" fill="#000003" transform="rotate(-26 108 62)"/>
+<ellipse cx="132" cy="62" rx="9" ry="15" fill="#000003" transform="rotate(26 132 62)"/>
+<ellipse cx="108" cy="43" rx="9" ry="15" fill="#000003" transform="rotate(-26 108 43)"/>
+<ellipse cx="132" cy="43" rx="9" ry="15" fill="#000003" transform="rotate(26 132 43)"/>
+<ellipse cx="120" cy="26" rx="9" ry="16" fill="#000003"/>
+</g>
+<rect x="94" y="182" width="52" height="16" rx="8" fill="#000002"/>
+<rect x="100" y="185" width="26" height="4" rx="2" fill="#000001"/>
+</svg>
