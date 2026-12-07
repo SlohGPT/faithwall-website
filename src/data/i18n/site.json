@@ -1,5 +1,5 @@
 {
-  "_note": "Site facts per language that are not part of the shared language list: the App Store storefront of the language (`store.url` without campaign parameters, `store.name` = the listing title there) and the Bible the app ships for it (`bible.id` = folder under public/bible/, `label` = short name shown next to a verse, `name` = full name, `credit` = line a licence asks for). Spanish is labelled RV1909, never RVR. Verified against the public App Store lookup on 2026-12-07 and the app's BibleModels.swift. `number` = how the language writes a number: `group` = the sign between thousands (\\u00a0 is a no-break space), `decimal` = the decimal sign, `groupFrom` = the smallest number that gets grouped (Spanish, Polish and Russian leave four-digit numbers whole: 1000, 10 000). English has none and keeps its own formatting. Read by src/pages/Localized.tsx (translated pages only) and the Node scripts.",
+  "_note": "Site facts per language that are not part of the shared language list: the App Store storefront of the language (`store.url` without campaign parameters, `store.name` = the listing title there) and the Bible the app ships for it (`bible.id` = folder under public/bible/, `label` = short name shown next to a verse, `name` = full name, `credit` = line a licence asks for). Spanish is labelled RV1909, never RVR. Verified against the public App Store lookup on 2026-12-07 and the app's BibleModels.swift. `number` = how the language writes a number: `group` = the sign between thousands (\\u00a0 is a no-break space), `decimal` = the decimal sign, `groupFrom` = the smallest number that gets grouped (Spanish, Polish and Russian leave four-digit numbers whole: 1000, 10 000). English has none and keeps its own formatting. Read by src/pages/Localized.tsx (translated pages only) and the Node scripts. `store.badge` = Apple's own localized \"Download on the App Store\" badge (white) for the language, the file under public/badges/app-store/ exactly as Apple's badge service (tools.applemediaservices.com) served it on 2026-12-07; `width` and `height` are the file's viewBox, the buttons scale it by height. Never redraw or edit a badge. English has none and keeps /badges/app-store-white.svg.",
   "languages": {
     "en": {
       "store": {
@@ -18,7 +18,12 @@
       "store": {
         "country": "es",
         "url": "https://apps.apple.com/es/app/id6756815070",
-        "name": "Bible Verse Lock Screen"
+        "name": "Bible Verse Lock Screen",
+        "badge": {
+          "src": "/badges/app-store/es.svg",
+          "width": 119.66407,
+          "height": 40.0
+        }
       },
       "bible": {
         "id": "sparv",
@@ -36,7 +41,12 @@
       "store": {
         "country": "br",
         "url": "https://apps.apple.com/br/app/id6756815070",
-        "name": "Bíblia na Tela de Bloqueio"
+        "name": "Bíblia na Tela de Bloqueio",
+        "badge": {
+          "src": "/badges/app-store/pt.svg",
+          "width": 119.66407,
+          "height": 40.0
+        }
       },
       "bible": {
         "id": "porblivre",
@@ -53,7 +63,12 @@
       "store": {
         "country": "fr",
         "url": "https://apps.apple.com/fr/app/id6756815070",
-        "name": "Bible Verse écran verrouillé"
+        "name": "Bible Verse écran verrouillé",
+        "badge": {
+          "src": "/badges/app-store/fr.svg",
+          "width": 126.51549,
+          "height": 40.0
+        }
       },
       "bible": {
         "id": "frejnd",
@@ -70,7 +85,12 @@
       "store": {
         "country": "de",
         "url": "https://apps.apple.com/de/app/id6756815070",
-        "name": "Bible Verse Sperrbildschirm"
+        "name": "Bible Verse Sperrbildschirm",
+        "badge": {
+          "src": "/badges/app-store/de.svg",
+          "width": 119.66407,
+          "height": 40.0
+        }
       },
       "bible": {
         "id": "gersch",
@@ -87,7 +107,12 @@
       "store": {
         "country": "it",
         "url": "https://apps.apple.com/it/app/id6756815070",
-        "name": "Versetti Bibbia Blocco Schermo"
+        "name": "Versetti Bibbia Blocco Schermo",
+        "badge": {
+          "src": "/badges/app-store/it.svg",
+          "width": 119.66407,
+          "height": 40.0
+        }
       },
       "bible": {
         "id": "riveduta",
@@ -104,7 +129,12 @@
       "store": {
         "country": "ru",
         "url": "https://apps.apple.com/ru/app/id6756815070",
-        "name": "Стихи Библии экран блокировки"
+        "name": "Стихи Библии экран блокировки",
+        "badge": {
+          "src": "/badges/app-store/ru.svg",
+          "width": 119.66407,
+          "height": 40.0
+        }
       },
       "bible": {
         "id": "russynodal",
@@ -122,7 +152,12 @@
       "store": {
         "country": "cn",
         "url": "https://apps.apple.com/cn/app/id6756815070",
-        "name": "FaithWall圣经锁屏经文"
+        "name": "FaithWall圣经锁屏经文",
+        "badge": {
+          "src": "/badges/app-store/zh-hans.svg",
+          "width": 108.85157,
+          "height": 40.0
+        }
       },
       "bible": {
         "id": "chiuns",
@@ -139,7 +174,12 @@
       "store": {
         "country": "pl",
         "url": "https://apps.apple.com/pl/app/id6756815070",
-        "name": "Bible Verse Lock Screen"
+        "name": "Bible Verse Lock Screen",
+        "badge": {
+          "src": "/badges/app-store/pl.svg",
+          "width": 119.66407,
+          "height": 40.0
+        }
       },
       "bible": {
         "id": "polugdanska",
@@ -157,7 +197,12 @@
       "store": {
         "country": "kr",
         "url": "https://apps.apple.com/kr/app/id6756815070",
-        "name": "FaithWall 성경 말씀 잠금화면"
+        "name": "FaithWall 성경 말씀 잠금화면",
+        "badge": {
+          "src": "/badges/app-store/ko.svg",
+          "width": 129.70071,
+          "height": 40.0
+        }
       },
       "bible": {
         "id": "korrv",

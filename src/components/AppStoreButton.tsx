@@ -1,6 +1,6 @@
 import { ComponentProps } from 'react';
 import en from '../data/i18n/en/ui.json';
-import { useCopy } from '../i18n/LangContext';
+import { useCopy, useLangSite } from '../i18n/LangContext';
 
 interface AppStoreButtonProps extends Omit<ComponentProps<'a'>, 'children'> {
     theme?: 'dark' | 'light';
@@ -18,18 +18,22 @@ export const CTA_BUTTON_CLASS =
 // The files' viewBox is 119.66407 x 40; scaled to 44 px tall that is 131.63 px wide (132 here), so the box is
 // reserved up front (no layout shift). Apple's rules: never alter or recolor the artwork, keep it at least 40 px
 // tall, leave clear space of at least a quarter of its height around it, one badge per card or section.
-const BADGE_HEIGHT = 44;
-const BADGE_WIDTH = Math.round((119.66407 / 40) * BADGE_HEIGHT); // 132
+const BADGE_HEIGHT = 44; // width 132
 // The cta size is set by height in CSS (width:auto keeps the aspect ratio); the attributes reserve the 48 px box.
-const CTA_BADGE_HEIGHT = 48;
-const CTA_BADGE_WIDTH = Math.round((119.66407 / 40) * CTA_BADGE_HEIGHT); // 144
-const XL_BADGE_HEIGHT = 56;
-const XL_BADGE_WIDTH = Math.round((119.66407 / 40) * XL_BADGE_HEIGHT); // 168
+const CTA_BADGE_HEIGHT = 48; // width 144
+const XL_BADGE_HEIGHT = 56; // width 168
+const EN_BADGE_RATIO = 119.66407 / 40;
 
 export default function AppStoreButton({ theme = 'light', size = 'md', className = '', ...props }: AppStoreButtonProps) {
     // theme 'light' = the white badge, theme 'dark' = the black badge.
     const t = useCopy('ui', en).appStore;
-    const src = theme === 'dark' ? '/badges/app-store-black.svg' : '/badges/app-store-white.svg';
+    // A translated page shows Apple's own badge of its language (site.json `store.badge`, white only). The files
+    // differ in width, so the box is reserved from each file's viewBox, scaled by height.
+    const localBadge = useLangSite().store.badge;
+    const local = theme === 'dark' ? undefined : localBadge;
+    const src = local ? local.src : theme === 'dark' ? '/badges/app-store-black.svg' : '/badges/app-store-white.svg';
+    const height = size === 'xl' ? XL_BADGE_HEIGHT : size === 'cta' ? CTA_BADGE_HEIGHT : BADGE_HEIGHT;
+    const width = Math.round((local ? local.width / local.height : EN_BADGE_RATIO) * height);
 
     return (
         <a
@@ -41,8 +45,8 @@ export default function AppStoreButton({ theme = 'light', size = 'md', className
             <img
                 src={src}
                 alt={t.badgeAlt}
-                width={size === 'xl' ? XL_BADGE_WIDTH : size === 'cta' ? CTA_BADGE_WIDTH : BADGE_WIDTH}
-                height={size === 'xl' ? XL_BADGE_HEIGHT : size === 'cta' ? CTA_BADGE_HEIGHT : BADGE_HEIGHT}
+                width={width}
+                height={height}
                 className={size === 'xl' ? 'block h-14 w-auto lg:h-16' : size === 'cta' ? 'block h-12 w-auto lg:h-14' : 'block'}
                 decoding="async"
             />

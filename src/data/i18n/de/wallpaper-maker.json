@@ -210,7 +210,7 @@
     }
   },
   "download": {
-    "heading": "Download",
+    "heading": "Herunterladen",
     "button": "PNG herunterladen",
     "busy": "Wird erstellt...",
     "facts": "{width}×{height} px, kein Wasserzeichen, nichts wird hochgeladen",

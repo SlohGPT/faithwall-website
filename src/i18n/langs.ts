@@ -24,7 +24,8 @@ export interface Lang {
 
 /** Site facts of a language (src/data/i18n/site.json): its App Store storefront, its Bible, how it writes numbers. */
 export interface LangSite {
-  store: { country: string; url: string; name: string };
+  /** `badge`: Apple's localized App Store badge of the language (white), sizes from the file's viewBox. */
+  store: { country: string; url: string; name: string; badge?: { src: string; width: number; height: number } };
   bible: { id: string; label: string; name: string; credit?: string };
   number?: { group: string; decimal: string; groupFrom?: number };
 }

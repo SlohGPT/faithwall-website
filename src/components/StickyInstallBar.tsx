@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react';
 import { X } from 'lucide-react';
 import en from '../data/i18n/en/ui.json';
-import { useAppStoreUrl, useCopy } from '../i18n/LangContext';
+import { useAppStoreUrl, useCopy, useLangSite } from '../i18n/LangContext';
 import { useIsAndroid } from '../hooks/useIsAndroid';
 import { useStaticBars } from '../lib/useVisualZoom';
 
@@ -42,6 +42,8 @@ export default function StickyInstallBar({ kind }: { kind: InstallBarKind }) {
   const ui = useCopy('ui', en);
   const t = ui.stickyBar;
   const storeUrl = useAppStoreUrl()(CAMPAIGN[kind]);
+  // A translated page shows Apple's own badge of its language (site.json `store.badge`), 40 px tall like the English one.
+  const badge = useLangSite().store.badge;
   const [mounted, setMounted] = useState(false);
   const [isMobile, setIsMobile] = useState(false);
   const [dismissed, setDismissed] = useState(false);
@@ -214,9 +216,9 @@ export default function StickyInstallBar({ kind }: { kind: InstallBarKind }) {
             className="ml-3 shrink-0 rounded-[8px] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white"
           >
             <img
-              src="/badges/app-store-white.svg"
+              src={badge ? badge.src : '/badges/app-store-white.svg'}
               alt={ui.appStore.badgeAlt}
-              width={120}
+              width={badge ? Math.round((badge.width / badge.height) * 40) : 120}
               height={40}
               className="block h-10 w-auto max-w-none"
               decoding="async"
