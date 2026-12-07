@@ -3,12 +3,17 @@ import BlogRenderer from './BlogRenderer';
 import BlogCard from './BlogCard';
 import Breadcrumbs from './Breadcrumbs';
 import PillarHeaderVisual from './visual-pages/PillarHeaderScene';
+import { useCopy, useIsLocalized, useLang, usePagePath } from '../i18n/LangContext';
+import { longDate, parts } from '../i18n/format';
+import enArticle from '../data/i18n/en/article.json';
 import type { PillarConfig, BlogPostListing, BlogCluster } from '../types/blog';
 
 interface Props {
   pillar: PillarConfig;
   featured: BlogPostListing[];
   allPosts?: BlogPostListing[];
+  /** Translated pages only: the other pages of the same language, listed under the guide. */
+  more?: { to: string; label: string }[];
 }
 
 function formatDate(iso: string): string {
@@ -18,28 +23,32 @@ function formatDate(iso: string): string {
   return d.toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' });
 }
 
-export default function PillarPageView({ pillar, featured, allPosts = [] }: Props) {
+export default function PillarPageView({ pillar, featured, allPosts = [], more = [] }: Props) {
+  const t = useCopy('article', enArticle);
+  const localized = useIsLocalized();
+  const lang = useLang();
+  const pathOf = usePagePath();
   const updated = pillar.dateModified || pillar.datePublished;
   return (
     <div className="container-main !overflow-clip pt-[76px] pb-20 md:pt-[104px]">
       <div className="post-layout">
         <div className="post-crumbs">
           <Breadcrumbs
-            crumbs={[
-              { label: 'Home', to: '/' },
-              { label: 'Blog', to: '/blog' },
-              { label: pillar.title },
-            ]}
+            crumbs={
+              localized
+                ? [{ label: t.crumbHome, to: pathOf('home') ?? '/' }, { label: pillar.title }]
+                : [{ label: 'Home', to: '/' }, { label: 'Blog', to: '/blog' }, { label: pillar.title }]
+            }
           />
         </div>
 
         <header className="post-head">
-          <p className="mb-3 text-[13px] font-semibold uppercase tracking-widest text-brand">Pillar Guide</p>
+          <p className="mb-3 text-[13px] font-semibold uppercase tracking-widest text-brand">{t.pillarKicker}</p>
           <h1 className="post-h1 text-balance font-extrabold text-white">{pillar.title}</h1>
           <p className="post-dek">{pillar.intro}</p>
           {updated && (
             <p className="post-byline">
-              Last updated {formatDate(updated)} · By Karol Billik
+              {parts(t.updatedBy, { date: localized ? longDate(updated, lang.htmlLang) : formatDate(updated) })}
             </p>
           )}
         </header>
@@ -60,7 +69,21 @@ export default function PillarPageView({ pillar, featured, allPosts = [] }: Prop
         </div>
       )}
 
-      {allPosts.length > 0 && (
+      {/* One slot for both lists: a new sibling here would change React's useId values (SVG ids) on the English pages. */}
+      {more.length > 0 ? (
+        <div className="max-w-3xl mx-auto mt-16">
+          <h2 className="text-2xl md:text-3xl font-black text-white mb-6">{t.moreHeading}</h2>
+          <ul className="divide-y divide-white/10 border-t border-b border-white/10">
+            {more.map((m) => (
+              <li key={m.to}>
+                <Link to={m.to} className="block py-3 text-white/80 hover:text-brand transition-colors">
+                  {m.label}
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </div>
+      ) : allPosts.length > 0 && (
         <div className="max-w-3xl mx-auto mt-16">
           <h2 className="text-2xl md:text-3xl font-black text-white mb-6">All {pillar.title} guides</h2>
           <ul className="divide-y divide-white/10 border-t border-b border-white/10">

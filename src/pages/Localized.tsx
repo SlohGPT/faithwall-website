@@ -31,7 +31,7 @@ function namespaces(type: PageType, id: string): string[] {
     case 'generator':
       return ['ui', 'random-verse', 'random-verses'];
     case 'pillar':
-      return ['ui', `pillar-${id}`];
+      return ['ui', 'article', `pillar-${id}`];
   }
 }
 

@@ -1,5 +1,8 @@
 import { useEffect, useRef, useState } from 'react';
 import { ChevronDown } from 'lucide-react';
+import { useCopy } from '../i18n/LangContext';
+import { parts } from '../i18n/format';
+import enArticle from '../data/i18n/en/article.json';
 
 export interface ContentsItem {
   id: string;
@@ -18,6 +21,7 @@ const OPEN_QUERY = '(min-width: 768px)';
  * prerendered markup is always closed and every link is in the HTML either way.
  */
 export default function PostContents({ items, variant = 'rail' }: { items: ContentsItem[]; variant?: 'rail' | 'inline' }) {
+  const t = useCopy('article', enArticle);
   const ref = useRef<HTMLDetailsElement>(null);
   const [active, setActive] = useState<string | null>(null);
   const rail = variant === 'rail';
@@ -94,7 +98,7 @@ export default function PostContents({ items, variant = 'rail' }: { items: Conte
   return (
     <details ref={ref} className={`post-contents group ${rail ? 'post-contents--rail' : ''}`}>
       <summary className="post-contents-summary">
-        <span className="post-contents-title">On this page ({items.length})</span>
+        <span className="post-contents-title">{parts(t.contents, { count: items.length })}</span>
         <ChevronDown className="post-contents-chev h-4 w-4 transition-transform group-open:rotate-180" aria-hidden="true" />
       </summary>
       <ul className="post-contents-list">

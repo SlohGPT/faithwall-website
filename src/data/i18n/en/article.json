@@ -1,0 +1,29 @@
+{
+  "$note": "Text of the article templates (guide pages now, posts later): src/components/BlogRenderer.tsx, PostContents.tsx, PillarPageView.tsx, src/pages/LocalPillar.tsx. Keep {placeholders} as they are. installLine is the only place that may say the download is free: it sits on download cards only.",
+  "breadcrumb": "Breadcrumb",
+  "crumbHome": "Home",
+  "pillarKicker": "Pillar Guide",
+  "updatedBy": "Last updated {date} · By Karol Billik",
+  "contents": "On this page ({count})",
+  "tip": "Tip",
+  "important": "Important",
+  "swipeToCompare": "Swipe to compare",
+  "tableLabel": "Table: {columns}",
+  "comparisonTable": "Comparison table",
+  "download": "Download",
+  "installLine": "Free to download.",
+  "requirements": "iPhone · iOS 15.0 or later",
+  "madeForIphone": "FaithWall is made for iPhone.",
+  "stepName": "Step {n}",
+  "moreHeading": "More from FaithWall",
+  "pages": {
+    "home": "FaithWall: Bible verses on your lock screen",
+    "wallpaper-maker": "Bible verse wallpaper maker",
+    "random-verse": "Random Bible verse generator",
+    "daily-scripture-lock-screen": "Daily Scripture on your lock screen",
+    "prayer-life-iphone": "Prayer life on iPhone",
+    "faith-based-productivity": "Faith-based productivity",
+    "bible-study-tools-ios": "Bible study tools for iPhone",
+    "christian-app-comparisons": "Christian app comparisons"
+  }
+}

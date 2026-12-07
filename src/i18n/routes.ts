@@ -15,6 +15,7 @@ interface PageEntry {
   held?: string | boolean;
   heldLangs?: string[];
   lastmod?: string;
+  lastmodByLang?: Record<string, string>;
   paths: Record<string, string>;
 }
 
@@ -68,4 +69,10 @@ export function pageCampaign(id: string): string {
 /** Ids of the pages (optionally of one type) that are live in a language, in routes.json order. */
 export function livePages(code: string, type?: PageType): string[] {
   return Object.keys(PAGES).filter((id) => isLive(id, code) && (!type || PAGES[id].type === type));
+}
+
+/** Date a page was last changed in a language (YYYY-MM-DD): the same value the sitemap gets. */
+export function pageLastmod(id: string, code: string): string {
+  const page = PAGES[id];
+  return page?.lastmodByLang?.[code] ?? page?.lastmod ?? '';
 }
