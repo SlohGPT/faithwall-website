@@ -3,6 +3,10 @@
  * (same section types as the English pillars in src/data/pillars.json, written for that country, not word for
  * word) and is drawn by the same PillarPageView as the English page. No English post lists: a translated guide
  * links only to pages that exist in its own language.
+ *
+ * A translated post (kind "post", text in src/data/i18n/<lang>/post-<id>.json, same fields) uses the same view:
+ * its kicker and second breadcrumb are the guide it belongs to (routes.json `guide`), it has no header scene,
+ * and its install links carry the post campaign tokens (web-blog-*).
  */
 import { Helmet } from 'react-helmet-async';
 import Navigation from '../components/Navigation';
@@ -12,7 +16,7 @@ import PillarPageView from '../components/PillarPageView';
 import NotFound from './NotFound';
 import { useCopy, useLang } from '../i18n/LangContext';
 import { SITE } from '../i18n/langs';
-import { livePages, pageLastmod, pagePath } from '../i18n/routes';
+import { livePages, pageGuide, pageLastmod, pagePath, pageType } from '../i18n/routes';
 import { fill } from '../i18n/format';
 import { plain } from '../i18n/Rich';
 import enArticle from '../data/i18n/en/article.json';
@@ -31,9 +35,9 @@ export interface PillarCopy {
   sections: BlogSection[];
 }
 
-export default function LocalPillar({ id }: { id: string }) {
+export default function LocalPillar({ id, kind = 'pillar' }: { id: string; kind?: 'pillar' | 'post' }) {
   const lang = useLang();
-  const copy = useCopy<PillarCopy | null>(`pillar-${id}`, null);
+  const copy = useCopy<PillarCopy | null>(`${kind}-${id}`, null);
   const t = useCopy('article', enArticle);
   const ui = useCopy('ui', enUi);
   const path = pagePath(id, lang.code);
@@ -58,18 +62,34 @@ export default function LocalPillar({ id }: { id: string }) {
     featured: [],
   };
 
+  // A post names its guide in the kicker and the breadcrumb (when the guide is live in this language).
+  const guide = kind === 'post' ? pageGuide(id) : undefined;
+  const guidePath = guide ? pagePath(guide, lang.code) : null;
+  const guideName = guide && guidePath ? pageNames[guide] : undefined;
+
   // The other pages of this language, tools first (routes.json order), without the home page and this page.
+  // Posts are listed only with their own guide: under that guide and under the other posts of that guide.
+  const ownGuide = kind === 'post' ? guide : id;
   const more = livePages(lang.code)
     .filter((other) => other !== id && other !== 'home' && pageNames[other])
+    .filter((other) => pageType(other) !== 'post' || pageGuide(other) === ownGuide)
     .map((other) => ({ to: pagePath(other, lang.code) as string, label: pageNames[other] }));
+
+  const crumbs = [
+    ...(home ? [{ name: t.crumbHome, path: home }] : []),
+    ...(guideName && guidePath ? [{ name: guideName, path: guidePath }] : []),
+    { name: copy.title, path },
+  ];
 
   const breadcrumbSchema = {
     '@context': 'https://schema.org',
     '@type': 'BreadcrumbList',
-    itemListElement: [
-      ...(home ? [{ '@type': 'ListItem', position: 1, name: t.crumbHome, item: `${SITE}${home}` }] : []),
-      { '@type': 'ListItem', position: home ? 2 : 1, name: copy.title, item: url },
-    ],
+    itemListElement: crumbs.map((crumb, i) => ({
+      '@type': 'ListItem',
+      position: i + 1,
+      name: crumb.name,
+      item: `${SITE}${crumb.path}`,
+    })),
   };
 
   const articleSchema = {
@@ -137,9 +157,21 @@ export default function LocalPillar({ id }: { id: string }) {
         {howToSchema && <script type="application/ld+json">{JSON.stringify(howToSchema)}</script>}
       </Helmet>
       <Navigation />
-      <PillarPageView pillar={pillar} featured={[]} more={more} />
+      <PillarPageView
+        pillar={pillar}
+        featured={[]}
+        more={more}
+        post={
+          kind === 'post'
+            ? {
+                kicker: guideName ?? '',
+                crumbs: crumbs.map((crumb, i) => (i < crumbs.length - 1 ? { label: crumb.name, to: crumb.path } : { label: crumb.name })),
+              }
+            : undefined
+        }
+      />
       <Footer />
-      <StickyInstallBar kind="pillar" />
+      <StickyInstallBar kind={kind === 'post' ? 'blog' : 'pillar'} />
     </div>
   );
 }

@@ -32,6 +32,8 @@ function namespaces(type: PageType, id: string): string[] {
       return ['ui', 'random-verse', 'random-verses'];
     case 'pillar':
       return ['ui', 'article', `pillar-${id}`];
+    case 'post':
+      return ['ui', 'article', `post-${id}`];
   }
 }
 
@@ -66,6 +68,7 @@ export default function Localized({ code }: { code: string }) {
       {type === 'maker' && <WallpaperMaker />}
       {type === 'generator' && <LocalRandomVerse />}
       {type === 'pillar' && <LocalPillar id={hit.id} />}
+      {type === 'post' && <LocalPillar id={hit.id} kind="post" />}
     </LangProvider>
   );
 }

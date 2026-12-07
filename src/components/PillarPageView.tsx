@@ -14,6 +14,8 @@ interface Props {
   allPosts?: BlogPostListing[];
   /** Translated pages only: the other pages of the same language, listed under the guide. */
   more?: { to: string; label: string }[];
+  /** A translated post drawn with this view: its own kicker and breadcrumb, no header scene, post campaign tokens. */
+  post?: { kicker: string; crumbs: { label: string; to?: string }[] };
 }
 
 function formatDate(iso: string): string {
@@ -23,7 +25,7 @@ function formatDate(iso: string): string {
   return d.toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' });
 }
 
-export default function PillarPageView({ pillar, featured, allPosts = [], more = [] }: Props) {
+export default function PillarPageView({ pillar, featured, allPosts = [], more = [], post }: Props) {
   const t = useCopy('article', enArticle);
   const localized = useIsLocalized();
   const lang = useLang();
@@ -35,7 +37,9 @@ export default function PillarPageView({ pillar, featured, allPosts = [], more =
         <div className="post-crumbs">
           <Breadcrumbs
             crumbs={
-              localized
+              post
+                ? post.crumbs
+                : localized
                 ? [{ label: t.crumbHome, to: pathOf('home') ?? '/' }, { label: pillar.title }]
                 : [{ label: 'Home', to: '/' }, { label: 'Blog', to: '/blog' }, { label: pillar.title }]
             }
@@ -43,7 +47,9 @@ export default function PillarPageView({ pillar, featured, allPosts = [], more =
         </div>
 
         <header className="post-head">
-          <p className="mb-3 text-[13px] font-semibold uppercase tracking-widest text-brand">{t.pillarKicker}</p>
+          {(!post || post.kicker) && (
+            <p className="mb-3 text-[13px] font-semibold uppercase tracking-widest text-brand">{post ? post.kicker : t.pillarKicker}</p>
+          )}
           <h1 className="post-h1 text-balance font-extrabold text-white">{pillar.title}</h1>
           <p className="post-dek">{pillar.intro}</p>
           {updated && (
@@ -53,9 +59,9 @@ export default function PillarPageView({ pillar, featured, allPosts = [], more =
           )}
         </header>
 
-        <PillarHeaderVisual cluster={pillar.slug as BlogCluster} />
+        {!post && <PillarHeaderVisual cluster={pillar.slug as BlogCluster} />}
 
-        <BlogRenderer sections={pillar.sections} slug={pillar.slug} title={pillar.title} pageType="pillar" inlineContents />
+        <BlogRenderer sections={pillar.sections} slug={pillar.slug} title={pillar.title} pageType={post ? 'blog' : 'pillar'} inlineContents />
       </div>
 
       {featured.length > 0 && (

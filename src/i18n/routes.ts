@@ -7,11 +7,13 @@
 import { pages } from '../data/i18n/routes.json';
 import { DEFAULT_LANG, LANGS, SITE, getLang, langOfPath, normalizePath, type Lang } from './langs';
 
-export type PageType = 'home' | 'maker' | 'generator' | 'pillar';
+export type PageType = 'home' | 'maker' | 'generator' | 'pillar' | 'post';
 
 interface PageEntry {
   type: PageType;
   ct: string;
+  /** Posts: id of the guide (pillar) the post belongs to. */
+  guide?: string;
   held?: string | boolean;
   heldLangs?: string[];
   lastmod?: string;
@@ -23,6 +25,11 @@ const PAGES = pages as unknown as Record<string, PageEntry>;
 
 export function pageType(id: string): PageType | undefined {
   return PAGES[id]?.type;
+}
+
+/** Posts: id of the guide the post belongs to (routes.json `guide`). */
+export function pageGuide(id: string): string | undefined {
+  return PAGES[id]?.guide;
 }
 
 /** True when the page is published in that language. The default language is always live. */

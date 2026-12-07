@@ -88,7 +88,7 @@ ${lastmod ? `    <lastmod>${lastmod}</lastmod>\n` : ''}    <changefreq>${changef
 }
 
 const localized = localizedRoutes();
-const LOCAL_PRIORITY = { home: '0.8', maker: '0.7', generator: '0.7', pillar: '0.6' };
+const LOCAL_PRIORITY = { home: '0.8', maker: '0.7', generator: '0.7', pillar: '0.6', post: '0.6' };
 
 // /blog changes when a post is published or edited: use the newest published post date.
 const newestPostDate = posts

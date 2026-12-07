@@ -101,6 +101,20 @@
     },
     {
       "bible": "chiuns",
+      "at": "19:90:12",
+      "from": "著",
+      "to": "着",
+      "why": "simplified Chinese prints this particle as 着; the digitized text keeps the traditional 著"
+    },
+    {
+      "bible": "chiuns",
+      "at": "50:3:14",
+      "from": "著",
+      "to": "着",
+      "why": "simplified Chinese prints this particle as 着; the digitized text keeps the traditional 著"
+    },
+    {
+      "bible": "chiuns",
       "at": "47:5:7",
       "from": "著",
       "to": "着",
@@ -308,6 +322,13 @@
       "from": "「",
       "to": "“",
       "why": "corner quotation mark of the traditional edition; simplified text uses “ ” and ‘ ’"
+    },
+    {
+      "bible": "porblivre",
+      "at": "19:90:12",
+      "from": "Ensina -nos",
+      "to": "Ensina-nos",
+      "why": "split word; the pronoun joins the verb with a hyphen and no space"
     }
   ]
 }

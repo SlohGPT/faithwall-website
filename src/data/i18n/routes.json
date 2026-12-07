@@ -1,5 +1,5 @@
 {
-  "_note": "Which pages exist in which language, and at which URL. One entry per page: `paths` holds the full path per language code (English at the root, every other language under its prefix from languages.json, ASCII slugs only). A page is live in a language when the language is `live` in languages.json, the page has a path for it, the page is not `held`, and the language is not in the page's `heldLangs`. Held twins are not routed, not prerendered, not in the sitemap and not linked, and the English page then carries no hreflang. `ct` is the page's App Store campaign token (the language code is added as a suffix). `lastmod` is the sitemap date of the translated twins (optional `lastmodByLang` per language). Read by src/i18n/routes.ts and scripts/i18n-lib.mjs. Held now: `random-verse` (`held: \"drop-watch\"`): the drop watch on /random-bible-verse (re-check 2026-12-09, deadline 2026-12-15) allows no change to the English page, not even hreflang in its head. Remove the `held` key only after the watch closes as recovered: that one change routes, prerenders, links and sitemaps the nine twins and adds hreflang to the English page.",
+  "_note": "Which pages exist in which language, and at which URL. One entry per page: `paths` holds the full path per language code (English at the root, every other language under its prefix from languages.json, ASCII slugs only). A page is live in a language when the language is `live` in languages.json, the page has a path for it, the page is not `held`, and the language is not in the page's `heldLangs`. Held twins are not routed, not prerendered, not in the sitemap and not linked, and the English page then carries no hreflang. `ct` is the page's App Store campaign token (the language code is added as a suffix). `lastmod` is the sitemap date of the translated twins (optional `lastmodByLang` per language). A translated blog post is `type: \"post\"`: its id is the English post's slug, `paths.en` is the English post, the twins live under `/<lang>/blog/<slug>`, `guide` names the guide (pillar id) it belongs to (kicker, breadcrumb, link lists), and its text is `<lang>/post-<id>.json` in the guide file format. A post need not exist in every language: no path, no page. Read by src/i18n/routes.ts and scripts/i18n-lib.mjs. Held now: `random-verse` (`held: \"drop-watch\"`): the drop watch on /random-bible-verse (re-check 2026-12-09, deadline 2026-12-15) allows no change to the English page, not even hreflang in its head. Remove the `held` key only after the watch closes as recovered: that one change routes, prerenders, links and sitemaps the nine twins and adds hreflang to the English page.",
   "pages": {
     "home": {
       "type": "home",
@@ -136,6 +136,23 @@
         "zh-hans": "/zh-hans/christian-app-comparisons",
         "pl": "/pl/porownanie-aplikacji-chrzescijanskich",
         "ko": "/ko/christian-app-comparisons"
+      }
+    },
+    "new-year-bible-verses-lock-screen": {
+      "type": "post",
+      "guide": "daily-scripture-lock-screen",
+      "ct": "web-blog-body",
+      "lastmod": "2026-12-07",
+      "paths": {
+        "en": "/blog/new-year-bible-verses-lock-screen",
+        "es": "/es/blog/versiculos-para-ano-nuevo",
+        "pt": "/pt/blog/versiculos-de-ano-novo",
+        "fr": "/fr/blog/verset-biblique-nouvelle-annee",
+        "de": "/de/blog/bibelverse-neujahr",
+        "ru": "/ru/blog/bibleiskie-stihi-na-novyi-god",
+        "zh-hans": "/zh-hans/blog/new-year-bible-verses-lock-screen",
+        "pl": "/pl/blog/cytaty-z-biblii-na-nowy-rok",
+        "ko": "/ko/blog/new-year-bible-verses-lock-screen"
       }
     }
   }

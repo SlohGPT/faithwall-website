@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * No-price rule for translated text (src/data/i18n/<lang>/*.json). Version 1.0.0.
+ * No-price rule for translated text (src/data/i18n/<lang>/*.json). Version 1.0.1.
  *
  * The site never talks about price, subscription, trial or premium, and says "free to download" only at a
  * download point (button, card, hero, closing install card), never in prose. The English text is checked by
@@ -10,7 +10,7 @@
  *  1. Files that mirror an English file key by key (ui, home, the tool pages, ...): a translated string may
  *     carry a free word or a price word only where its English string carries one of the same kind. The English
  *     text is the reviewed place list, so "free to download" can only appear at the download points it has.
- *  2. Guide pages (pillar-<id>.json, written per country): a sentence with a free or price word fails, unless it
+ *  2. Guide pages and translated posts (pillar-<id>.json, post-<id>.json, written per country): a sentence with a free or price word fails, unless it
  *     names another app and not ours (a fact about that app). The closing card (section type "cta") is no
  *     exception: the site prints the "free to download" line under it from ui.json, so its text carries none.
  *
@@ -25,7 +25,7 @@ import { readFileSync, readdirSync, existsSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 
-export const VERSION = '1.0.0';
+export const VERSION = '1.0.1';
 const readJson = (p) => JSON.parse(readFileSync(p, 'utf-8'));
 
 function matcher(spec, kind) {
@@ -107,8 +107,8 @@ export function lintI18n(root, opts = {}) {
         continue;
       }
 
-      if (!name.startsWith('pillar-')) continue;
-      // 2. guide pages
+      if (!name.startsWith('pillar-') && !name.startsWith('post-')) continue;
+      // 2. guide pages and translated posts (same file format)
       const check = (text, where) => {
         if (typeof text !== 'string') return;
         for (const s of sentences(text)) {

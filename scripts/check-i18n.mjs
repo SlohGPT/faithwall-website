@@ -12,7 +12,7 @@
  *   - the same {placeholders} and the same [[link targets]] as the English text, link targets are real pages
  *     ({bibleName} and {bibleLabel} count as one: a language whose Bible has one name may keep either),
  *   - verse objects ({"$v": …}) have ref and text (their wording is checked by scripts/i18n-verses.mjs check).
- * Guide pages (pillar-<id>.json, written per country, not key by key): the fields and section types of
+ * Guide pages and translated posts (pillar-<id>.json, post-<id>.json, written per country, not key by key): the fields and section types of
  * src/pages/LocalPillar.tsx, links only as [[page-id|text]], no Markdown links into the English site.
  * English: the home page verses are the KJV text of src/data/randomVerses.json.
  * Warnings (never fail): a text of five words or more that is still exactly the English text.
@@ -177,17 +177,24 @@ for (const lang of live) {
     compare(`${lang.code}/${file.replace(/\.json$/, '')}`, readJson(join(enDir, file)), tr);
   }
   for (const [id, page] of Object.entries(pages)) {
-    if (page.type !== 'pillar' || !page.paths[lang.code]) continue;
-    const path = join(dir, `pillar-${id}.json`);
+    // Guides and translated posts share one file format; the file name starts with the page type.
+    if ((page.type !== 'pillar' && page.type !== 'post') || !page.paths[lang.code]) continue;
+    const name = `${page.type}-${id}`;
+    const path = join(dir, `${name}.json`);
     if (!existsSync(path)) {
-      fail(`${lang.code}/pillar-${id}.json`, 'file is missing (the page has a path in routes.json)');
+      fail(`${lang.code}/${name}.json`, 'file is missing (the page has a path in routes.json)');
       continue;
     }
     files++;
     try {
-      checkPillar(`${lang.code}/pillar-${id}`, readJson(path));
+      checkPillar(`${lang.code}/${name}`, readJson(path));
     } catch (e) {
-      fail(`${lang.code}/pillar-${id}.json`, `not valid JSON (${e.message})`);
+      fail(`${lang.code}/${name}.json`, `not valid JSON (${e.message})`);
+    }
+    if (page.type === 'post') {
+      if (!page.guide || pages[page.guide]?.type !== 'pillar') fail(`routes.json ${id}`, 'a post needs `guide`: the id of the guide it belongs to');
+      else if (!page.paths[lang.code].startsWith(`${lang.path}/blog/`)) fail(`routes.json ${id}.paths.${lang.code}`, `a translated post lives under ${lang.path}/blog/`);
+      if (!(id in (readJson(join(dir, 'ui.json')).links ?? {}))) fail(`${lang.code}/ui.links.${id}`, 'is missing: the short name the guide and the other posts link this post with');
     }
   }
 }
