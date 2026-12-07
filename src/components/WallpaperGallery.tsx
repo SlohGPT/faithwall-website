@@ -2,9 +2,18 @@ import { useMemo, useState } from 'react';
 import { Helmet } from 'react-helmet-async';
 import { Download, Pencil } from 'lucide-react';
 import gallery from '../data/wallpaperGallery.json';
+import { NS, en, fill, type MakerCopy } from './maker/copy';
+import { useCopy, useLangSite } from '../i18n/LangContext';
 
+/*
+ * English page only for now (WallpaperMaker.tsx does not render it on translated pages): the images, their alt
+ * texts and theme names in src/data/wallpaperGallery.json are English KJV. The section's own texts already come
+ * from the language file (`gallery` in wallpaper-maker.json), so only the image data is missing for other languages.
+ */
 const SITE = 'https://faithwall.app';
 const PAGE_URL = `${SITE}/bible-verse-wallpaper-maker`;
+
+type GalleryCopy = MakerCopy['gallery'];
 
 type Item = (typeof gallery)[number];
 
@@ -22,7 +31,7 @@ function customizeHref(item: Item) {
   return `/bible-verse-wallpaper-maker?${params.toString()}`;
 }
 
-function Tile({ item }: { item: Item }) {
+function Tile({ item, copy }: { item: Item; copy: GalleryCopy }) {
   return (
     <figure className="min-w-0 flex flex-col rounded-2xl bg-surface-card border border-white/10 overflow-hidden">
       <img
@@ -46,7 +55,7 @@ function Tile({ item }: { item: Item }) {
             className="inline-flex items-center justify-center gap-1 rounded-full bg-brand px-2 py-1.5 text-xs font-semibold text-surface hover:bg-brand-dark transition-colors"
           >
             <Download className="w-3.5 h-3.5 shrink-0" aria-hidden="true" />
-            Download
+            {copy.download}
           </a>
           <a
             href={customizeHref(item)}
@@ -54,7 +63,7 @@ function Tile({ item }: { item: Item }) {
             className="inline-flex items-center justify-center gap-1 rounded-full bg-surface-elevated px-2 py-1.5 text-xs font-semibold text-white/80 hover:text-white transition-colors"
           >
             <Pencil className="w-3.5 h-3.5 shrink-0" aria-hidden="true" />
-            Customize
+            {copy.customize}
           </a>
         </div>
       </figcaption>
@@ -64,13 +73,16 @@ function Tile({ item }: { item: Item }) {
 
 export default function WallpaperGallery() {
   const [theme, setTheme] = useState<string>('all');
+  const c = useCopy(NS, en).gallery;
+  const bibleName = useLangSite().bible.name;
+  const source = fill(c.source, { bibleName });
 
   const imageSchema = useMemo(
     () => ({
       '@context': 'https://schema.org',
       '@type': 'ImageGallery',
       '@id': `${PAGE_URL}#wallpaper-gallery`,
-      name: 'Ready-made Bible verse wallpapers',
+      name: c.heading,
       url: PAGE_URL,
       mainEntityOfPage: PAGE_URL,
       image: gallery.map((g) => ({
@@ -78,19 +90,19 @@ export default function WallpaperGallery() {
         contentUrl: `${SITE}${g.file}`,
         thumbnailUrl: `${SITE}${g.thumb}`,
         url: `${SITE}${g.file}`,
-        name: `${g.ref} ${g.translation} Bible verse wallpaper`,
+        name: fill(c.imageName, { reference: g.ref, translation: g.translation }),
         description: g.alt,
-        caption: `${g.ref} ${g.translation}: ${g.text}`,
+        caption: fill(c.imageCaption, { reference: g.ref, translation: g.translation, text: g.text }),
         encodingFormat: 'image/jpeg',
         width: g.width,
         height: g.height,
         inLanguage: 'en',
         creator: { '@type': 'Organization', name: 'FaithWall', url: SITE },
         creditText: 'FaithWall',
-        copyrightNotice: 'Verse text is the King James Version, which is in the public domain.',
+        copyrightNotice: source,
       })),
     }),
-    []
+    [c, source]
   );
 
   const visible = gallery.filter((g) => theme === 'all' || g.theme === theme);
@@ -108,20 +120,13 @@ export default function WallpaperGallery() {
         <script type="application/ld+json">{JSON.stringify(imageSchema)}</script>
       </Helmet>
       <h2 id="wg-heading" className="text-2xl md:text-3xl font-black text-white mb-3">
-        Ready-made Bible verse wallpapers
+        {c.heading}
       </h2>
-      <p className="max-w-3xl text-white/75 leading-relaxed mb-6">
-        Each one is a full-size image: iPhone wallpapers are 1179 by 2556
-        and the desktop ones are 4K. To use one on an iPhone, save it to Photos (open the image,
-        touch and hold, then choose Add to Photos), open it in Photos, tap Share, then Use as
-        Wallpaper. The verse sits lower than the middle on purpose, because the lock screen draws
-        the date, clock and widgets over the top third of the picture. Tap Customize to open the
-        same verse and style in the maker above and change anything.
-      </p>
+      <p className="max-w-3xl text-white/75 leading-relaxed mb-6">{c.intro}</p>
 
-      <div className="flex flex-wrap gap-2 mb-6" role="group" aria-label="Filter wallpapers by theme">
+      <div className="flex flex-wrap gap-2 mb-6" role="group" aria-label={c.filterLabel}>
         <button type="button" className={pill(theme === 'all')} aria-pressed={theme === 'all'} onClick={() => setTheme('all')}>
-          All
+          {c.all}
         </button>
         {THEMES.map((t) => (
           <button key={t} type="button" className={pill(theme === t)} aria-pressed={theme === t} onClick={() => setTheme(t)}>
@@ -132,27 +137,25 @@ export default function WallpaperGallery() {
 
       {phones.length > 0 && (
         <>
-          <h3 className="text-lg font-bold text-white mb-3">iPhone lock screen wallpapers</h3>
+          <h3 className="text-lg font-bold text-white mb-3">{c.phones}</h3>
           <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-3 sm:gap-4 mb-10">
             {phones.map((g) => (
-              <Tile key={g.slug} item={g} />
+              <Tile key={g.slug} item={g} copy={c} />
             ))}
           </div>
         </>
       )}
       {desktops.length > 0 && (
         <>
-          <h3 className="text-lg font-bold text-white mb-3">4K desktop and laptop wallpapers</h3>
+          <h3 className="text-lg font-bold text-white mb-3">{c.desktops}</h3>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3 sm:gap-4">
             {desktops.map((g) => (
-              <Tile key={g.slug} item={g} />
+              <Tile key={g.slug} item={g} copy={c} />
             ))}
           </div>
         </>
       )}
-      <p className="mt-6 text-xs text-white/65">
-        Verse text is the King James Version, which is in the public domain.
-      </p>
+      <p className="mt-6 text-xs text-white/65">{source}</p>
     </section>
   );
 }

@@ -10,8 +10,22 @@ export const MAX_PHOTO_EDGE = 4096;
 /** Refuse absurd files up front instead of freezing the tab. */
 export const MAX_PHOTO_BYTES = 60 * 1024 * 1024;
 
-export const PHOTO_DECODE_ERROR =
-  'We could not open that photo. HEIC and some very large files are not supported in every browser. Try saving it as a JPG or PNG and choose it again.';
+/**
+ * Why a photo could not be opened: not an image file, over MAX_PHOTO_BYTES, or the browser could not decode it
+ * (HEIC and some very large files). The message for each code is in the page's text file
+ * (src/data/i18n/<lang>/wallpaper-maker.json, photo.errors), so it is shown in the page's language.
+ */
+export type PhotoErrorCode = 'not-image' | 'too-large' | 'decode';
+
+/** Error thrown by loadPhotoFile. */
+export class PhotoError extends Error {
+  code: PhotoErrorCode;
+  constructor(code: PhotoErrorCode) {
+    super(code);
+    this.name = 'PhotoError';
+    this.code = code;
+  }
+}
 
 export interface LoadedPhoto {
   /** Decoded pixels, already downscaled when the original was huge. */
@@ -37,10 +51,10 @@ function decode(url: string): Promise<HTMLImageElement> {
 
 export async function loadPhotoFile(file: File): Promise<LoadedPhoto> {
   if (!looksLikeImage(file)) {
-    throw new Error('That file is not an image. Choose a JPG or PNG photo.');
+    throw new PhotoError('not-image');
   }
   if (file.size > MAX_PHOTO_BYTES) {
-    throw new Error('That photo is very large (over 60 MB). Try a smaller JPG or PNG.');
+    throw new PhotoError('too-large');
   }
   const url = URL.createObjectURL(file);
   try {
@@ -59,7 +73,7 @@ export async function loadPhotoFile(file: File): Promise<LoadedPhoto> {
     return { image: canvas, width: canvas.width, height: canvas.height, name: file.name, downscaled: scale < 1 };
   } catch (err) {
     if (err instanceof Error && err.message !== 'decode') throw err;
-    throw new Error(PHOTO_DECODE_ERROR);
+    throw new PhotoError('decode');
   } finally {
     URL.revokeObjectURL(url);
   }

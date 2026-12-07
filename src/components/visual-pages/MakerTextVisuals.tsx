@@ -30,10 +30,14 @@ const SET: DiagramStep[] = [
   { label: 'Use as Wallpaper', icon: <Smartphone {...iconProps} /> },
 ];
 
-export function MakerMakeSteps() {
-  return <StepDiagram steps={MAKE} />;
+/** The same steps with the labels of the page's language (src/data/i18n/<lang>/wallpaper-maker.json, guide.*.diagram). */
+const withLabels = (steps: DiagramStep[], labels?: string[]) =>
+  labels ? steps.map((s, i) => ({ ...s, label: labels[i] ?? s.label })) : steps;
+
+export function MakerMakeSteps({ labels }: { labels?: string[] }) {
+  return <StepDiagram steps={withLabels(MAKE, labels)} />;
 }
 
-export function MakerSetSteps() {
-  return <StepDiagram steps={SET} />;
+export function MakerSetSteps({ labels }: { labels?: string[] }) {
+  return <StepDiagram steps={withLabels(SET, labels)} />;
 }
