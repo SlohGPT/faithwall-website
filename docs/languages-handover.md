@@ -147,7 +147,12 @@ credit gap is fixed by adding the credit. A port only adds.
 7. Publish with a held switch for anything under a watch or a control group, write the annotation row, check
    hreflang two-way on the live pages.
 
-## 6. Prompt changes the scheduled tasks need (not done here: prompts are not this session's to edit)
+## 6. Prompt changes the scheduled tasks need
+
+**Done on 2026-12-07 (journal 74, part 2, unit 2):** every point below is in the six FaithWall prompt files (three
+tasks, two copies each) as insert-only lines tagged `[LANG-2026-12-07]`, together with the hub's LANGUAGES step.
+Undo = delete the tagged lines. The cloud routine's prompt is unchanged. A sister site needs the same lines in its
+own prompts when its layer is live; take the text from journal 74 and change the folder and site names.
 
 - **Autopilot (08:00) and merge gate (10:00):** the build now starts with `check-i18n`; a failure there is a
   language file problem, not a code fault. Add to the gate list: `node scripts/i18n-verses.mjs check` (needs the
