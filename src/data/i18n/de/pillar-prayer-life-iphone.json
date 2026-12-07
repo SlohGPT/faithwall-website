@@ -1,0 +1,68 @@
+{
+  "title": "Gebetsleben stärken: eine Gebetsroutine mit dem iPhone",
+  "intro": "Das Handy ist das Gerät, das dein Gebet am ehesten unterbricht. Es kann auch das Gerät sein, das dich zurück ins Gebet ruft. Dieser Ratgeber zeigt, wie du iOS bewusst einsetzt (Wecker, Erinnerungen, Fokus, Sperrbildschirm), um ein Gebetsleben zu stützen, das auf Dauer trägt.",
+  "metaTitle": "Gebetsleben mit dem iPhone: Wecker, Erinnerung, Vers",
+  "metaDescription": "Ein regelmäßiges Gebetsleben mit dem iPhone: Wecker, Erinnerungen, Fokus und ein Bibelvers auf dem Sperrbildschirm machen aus dem Vorsatz einen Rhythmus.",
+  "howToName": "Das iPhone so einrichten, dass es dein Gebetsleben stützt",
+  "sections": [
+    {
+      "type": "callout",
+      "icon": "zap",
+      "title": "Kurz gesagt",
+      "content": "**Ein Gebetsleben mit dem iPhone aufbauen** heißt, Wecker, Erinnerungen und Fokus in iOS so zu nutzen, dass sie regelmäßiges Gebet stützen, nicht ersetzen. Das Minimum: drei benannte Wecker (7 Uhr, 12 Uhr, 21 Uhr), ein Fokus „Stille Zeit“ und auf dem Sperrbildschirm ein Vers, der dich zum Beten einlädt. Der Rhythmus entsteht durch Wiederholung, nicht durch noch eine App."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Beginne mit dem Auslöser, nicht mit der App"
+    },
+    {
+      "type": "paragraph",
+      "text": "Die meisten Gebets-Apps scheitern auf dieselbe Weise: Sie verlangen, dass du daran denkst, sie zu öffnen. So funktioniert Gewohnheit nicht. Bau zuerst den Auslöser (einen Ton, einen Ort, einen Zeitpunkt) und stell dann das Handy in seinen Dienst."
+    },
+    {
+      "type": "tip",
+      "content": "**Häng das Gebet an etwas, das du ohnehin tust:** der erste Schluck Kaffee, der Moment, in dem du dich in die Bahn oder ins Auto setzt, der Augenblick, in dem du das Handy für die Nacht weglegst. Leg die iPhone-Erinnerung auf diese bestehende Handlung, statt eine Gewohnheit aus dem Nichts zu erfinden."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Vier iPhone-Einstellungen, die den Unterschied machen"
+    },
+    {
+      "type": "steps",
+      "items": [
+        "**Ein Vers auf dem Sperrbildschirm**: Wähle in FaithWall einen Vers, der dich zum Gebet ruft; du siehst ihn jedes Mal, wenn du zum Handy greifst.",
+        "**Drei Wecker am Tag**: 7 Uhr, 12 Uhr und 21 Uhr in der Uhr-App. Gib jedem den Namen eines Gebets („Danke“, „Vergib“, „Tagesrückblick“). Eine Minute reicht.",
+        "**Ein Fokus „Stille Zeit“**: Lege unter Einstellungen, Fokus einen Fokus an, der alles außer der Familie stumm schaltet, und plane ihn zum Beispiel von 6:30 bis 7:00 Uhr.",
+        "**Sprachnotizen fürs Gebet**: Wenn dich etwas bewegt, sprich es in die App „Sprachmemos“. Das geht schneller als Tippen und ist oft ehrlicher."
+      ]
+    },
+    {
+      "type": "verse",
+      "$v": "52:5:17",
+      "reference": "1. Thessalonicher 5,17",
+      "text": "Betet ohne Unterlaß!"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Den ganzen Tag im Gebet bleiben, ganz praktisch mit dem iPhone"
+    },
+    {
+      "type": "paragraph",
+      "text": "Paulus meinte keinen ununterbrochenen Monolog. Er beschrieb eine Haltung: das fortwährende Bewusstsein, dass Gott da ist. Das iPhone kann diese Haltung mit **kleinen, wiederholten Anstößen** stützen: ein Vers auf dem Sperrbildschirm, eine Erinnerung in der App „Erinnerungen“, die nur sagt „Atme. Er ist da“, eine Liste der Menschen, für die du heute beten willst."
+    },
+    {
+      "type": "paragraph",
+      "text": "Wie du deinen Vers Schritt für Schritt einrichtest, steht im [[daily-scripture-lock-screen|Ratgeber zum Bibelvers auf dem Sperrbildschirm]]. Und wenn du einen Vers für den Anfang brauchst, liefert dir der [[random-verse|Bibelvers-Generator]] bei jedem Tippen einen."
+    },
+    {
+      "type": "cta",
+      "title": "Ein Vers, der dich zum Gebet ruft, auf deinem Sperrbildschirm",
+      "description": "Wähle ihn in FaithWall: Er ist da, wann immer du zu deinem iPhone greifst.",
+      "buttonText": "FaithWall laden",
+      "buttonUrl": "https://apps.apple.com/de/app/id6756815070"
+    }
+  ]
+}

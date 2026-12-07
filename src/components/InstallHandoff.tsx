@@ -1,6 +1,8 @@
 import { useEffect, useId, useRef, useState } from 'react';
 import { Check, ChevronDown, Copy, QrCode } from 'lucide-react';
 import { HANDOFF_URL } from '../lib/appStore';
+import en from '../data/i18n/en/ui.json';
+import { useCopy } from '../i18n/LangContext';
 
 /*
  * Desktop-to-phone handoff: a QR code plus a "Copy link" button.
@@ -15,6 +17,7 @@ import { HANDOFF_URL } from '../lib/appStore';
 type CopyState = 'idle' | 'copied' | 'manual';
 
 function HandoffPanel({ className = '' }: { className?: string }) {
+  const t = useCopy('ui', en).handoff;
   const [state, setState] = useState<CopyState>('idle');
   const inputId = useId();
   const inputRef = useRef<HTMLInputElement>(null);
@@ -43,20 +46,20 @@ function HandoffPanel({ className = '' }: { className?: string }) {
       <div className="flex flex-col items-center gap-2 rounded-2xl bg-white p-3 text-center">
         <img
           src="/qr/web-handoff.svg"
-          alt="QR code: download FaithWall from the App Store"
+          alt={t.qrAlt}
           width={120}
           height={120}
           loading="lazy"
           decoding="async"
           className="block h-[120px] w-[120px]"
         />
-        <p className="text-[13px] leading-snug font-medium text-neutral-800">Scan with your iPhone camera</p>
+        <p className="text-[13px] leading-snug font-medium text-neutral-800">{t.scan}</p>
       </div>
 
       {state === 'manual' ? (
         <div className="w-full">
           <label htmlFor={inputId}className="mb-1 block text-[13px] text-white/70">
-            Copy this link:
+            {t.copyThisLink}
           </label>
           <input
             id={inputId}
@@ -79,12 +82,12 @@ function HandoffPanel({ className = '' }: { className?: string }) {
           ) : (
             <Copy className="h-4 w-4" aria-hidden="true" />
           )}
-          {state === 'copied' ? 'Copied' : 'Copy link'}
+          {state === 'copied' ? t.copied : t.copy}
         </button>
       )}
 
       <span className="sr-only" aria-live="polite">
-        {state === 'copied' ? 'Link copied' : ''}
+        {state === 'copied' ? t.copiedStatus : ''}
       </span>
     </div>
   );
@@ -96,12 +99,13 @@ function HandoffPanel({ className = '' }: { className?: string }) {
  * Same QR file, same HANDOFF_URL and campaign token, so the web-handoff numbers stay comparable.
  */
 export default function InstallHandoff({ className = '', collapsed = false }: { className?: string; collapsed?: boolean }) {
+  const t = useCopy('ui', en).handoff;
   if (!collapsed) return <HandoffPanel className={className} />;
   return (
     <details className={`group hidden lg:block ${className}`}>
       <summary className="mx-auto flex w-fit cursor-pointer list-none items-center gap-2 rounded-full px-3 py-1.5 text-[14px] font-medium text-white/55 transition-colors hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/40 [&::-webkit-details-marker]:hidden">
         <QrCode className="h-4 w-4" aria-hidden="true" />
-        On a computer? Scan a code with your iPhone
+        {t.onComputer}
         <ChevronDown className="h-4 w-4 transition-transform group-open:rotate-180" aria-hidden="true" />
       </summary>
       <HandoffPanel className="mx-auto mt-4" />

@@ -1,0 +1,313 @@
+{
+  "$note": "Hand-checked corrections of slips in a Bible's digitized text (a missing accent, a split or wrong word), applied by scripts/i18n-verses.mjs when it reads a verse. `bible` = the Bible id of site.json, `at` = the verse's own place in that Bible (book:chapter:verse), `from` = the exact wrong words (every occurrence in that verse is replaced), `to` = the right ones, `why` = how it was checked. Keep the list short: a fix is for a plain typo only, never for wording. The script stops when `from` is no longer in the verse, so a corrected source is noticed and the fix can be deleted. The app's own data still has these slips (reported to the app's owner).",
+  "fixes": [
+    {
+      "bible": "porblivre",
+      "at": "13:16:34",
+      "from": "Celebrai a o SENHOR",
+      "to": "Celebrai ao SENHOR",
+      "why": "split word; Portuguese has no \"a o\""
+    },
+    {
+      "bible": "porblivre",
+      "at": "20:3:6",
+      "from": "em todas os teus caminhos",
+      "to": "em todos os teus caminhos",
+      "why": "gender slip; \"caminhos\" is masculine"
+    },
+    {
+      "bible": "riveduta",
+      "at": "19:34:18",
+      "from": "L’Eterno e vicino",
+      "to": "L’Eterno è vicino",
+      "why": "missing accent; the Riveduta 1927 reads \"è vicino\""
+    },
+    {
+      "bible": "porblivre",
+      "at": "19:34:18",
+      "from": "e sava os aflitos",
+      "to": "e salva os aflitos",
+      "why": "missing letter: \"sava\" is no word, the verb is \"salva\""
+    },
+    {
+      "bible": "porblivre",
+      "at": "43:14:27",
+      "from": "dá- la",
+      "to": "dá-la",
+      "why": "stray space inside a hyphenated verb form"
+    },
+    {
+      "bible": "porblivre",
+      "at": "47:5:17",
+      "from": "criatura é ;",
+      "to": "criatura é;",
+      "why": "stray space before the semicolon"
+    },
+    {
+      "bible": "porblivre",
+      "at": "19:32:8",
+      "from": "e de ensinarei",
+      "to": "e te ensinarei",
+      "why": "wrong letter: \"te ensinarei\" matches \"te instruirei\" and \"te aconselharei\" in the same verse"
+    },
+    {
+      "bible": "porblivre",
+      "at": "23:43:2",
+      "from": "nem a chamas arderão",
+      "to": "nem as chamas arderão",
+      "why": "article without its plural s: noun and verb are plural"
+    },
+    {
+      "bible": "porblivre",
+      "at": "58:11:6",
+      "from": "a Deus . Pois",
+      "to": "a Deus. Pois",
+      "why": "stray space before the full stop"
+    },
+    {
+      "bible": "riveduta",
+      "at": "19:30:5",
+      "from": "benevolenza e per tutta una vita",
+      "to": "benevolenza è per tutta una vita",
+      "why": "missing accent: the verb \"è\", as in the first half of the verse"
+    },
+    {
+      "bible": "riveduta",
+      "at": "25:3:22",
+      "from": "E’ una grazia",
+      "to": "È una grazia",
+      "why": "typewriter form of the capital È"
+    },
+    {
+      "bible": "korrv",
+      "at": "19:121:7",
+      "from": "여호와께 너를",
+      "to": "여호와께서 너를",
+      "why": "missing syllable: the subject form is 여호와께서, as in verses 5 and 8 of the same psalm"
+    },
+    {
+      "bible": "korrv",
+      "at": "6:1:5",
+      "from": "너의 함께",
+      "to": "너와 함께",
+      "why": "wrong particle: \"with you\" is 너와 함께, as in verse 9"
+    },
+    {
+      "bible": "chiuns",
+      "at": "50:4:13",
+      "from": "著",
+      "to": "着",
+      "why": "simplified Chinese prints this particle as 着; the digitized text keeps the traditional 著"
+    },
+    {
+      "bible": "chiuns",
+      "at": "47:5:7",
+      "from": "著",
+      "to": "着",
+      "why": "simplified Chinese prints this particle as 着; the digitized text keeps the traditional 著"
+    },
+    {
+      "bible": "chiuns",
+      "at": "50:4:6",
+      "from": "著",
+      "to": "着",
+      "why": "simplified Chinese prints this particle as 着; the digitized text keeps the traditional 著"
+    },
+    {
+      "bible": "chiuns",
+      "at": "45:15:13",
+      "from": "著",
+      "to": "着",
+      "why": "simplified Chinese prints this particle as 着; the digitized text keeps the traditional 著"
+    },
+    {
+      "bible": "chiuns",
+      "at": "45:5:1",
+      "from": "著",
+      "to": "着",
+      "why": "simplified Chinese prints this particle as 着; the digitized text keeps the traditional 著"
+    },
+    {
+      "bible": "chiuns",
+      "at": "45:15:4",
+      "from": "著",
+      "to": "着",
+      "why": "simplified Chinese prints this particle as 着; the digitized text keeps the traditional 著"
+    },
+    {
+      "bible": "chiuns",
+      "at": "23:43:2",
+      "from": "著",
+      "to": "着",
+      "why": "simplified Chinese prints this particle as 着; the digitized text keeps the traditional 著"
+    },
+    {
+      "bible": "chiuns",
+      "at": "41:11:24",
+      "from": "著",
+      "to": "着",
+      "why": "simplified Chinese prints this particle as 着; the digitized text keeps the traditional 著"
+    },
+    {
+      "bible": "chiuns",
+      "at": "49:2:8",
+      "from": "著",
+      "to": "着",
+      "why": "simplified Chinese prints this particle as 着; the digitized text keeps the traditional 著"
+    },
+    {
+      "bible": "chiuns",
+      "at": "51:3:17",
+      "from": "著",
+      "to": "着",
+      "why": "simplified Chinese prints this particle as 着; the digitized text keeps the traditional 著"
+    },
+    {
+      "bible": "chiuns",
+      "at": "6:1:9",
+      "from": "─",
+      "to": "—",
+      "why": "a box-drawing line (U+2500) stands where the text has a dash"
+    },
+    {
+      "bible": "chiuns",
+      "at": "5:31:6",
+      "from": "─",
+      "to": "—",
+      "why": "a box-drawing line (U+2500) stands where the text has a dash"
+    },
+    {
+      "bible": "chiuns",
+      "at": "19:71:5",
+      "from": "─",
+      "to": "—",
+      "why": "a box-drawing line (U+2500) stands where the text has a dash"
+    },
+    {
+      "bible": "chiuns",
+      "at": "23:41:13",
+      "from": "─",
+      "to": "—",
+      "why": "a box-drawing line (U+2500) stands where the text has a dash"
+    },
+    {
+      "bible": "chiuns",
+      "at": "5:3:22",
+      "from": "─",
+      "to": "—",
+      "why": "a box-drawing line (U+2500) stands where the text has a dash"
+    },
+    {
+      "bible": "chiuns",
+      "at": "43:3:16",
+      "from": "「",
+      "to": "“",
+      "why": "corner quotation mark of the traditional edition; simplified text uses “ ” and ‘ ’"
+    },
+    {
+      "bible": "chiuns",
+      "at": "6:1:9",
+      "from": "」",
+      "to": "”",
+      "why": "corner quotation mark of the traditional edition; simplified text uses “ ” and ‘ ’"
+    },
+    {
+      "bible": "chiuns",
+      "at": "5:31:6",
+      "from": "」",
+      "to": "”",
+      "why": "corner quotation mark of the traditional edition; simplified text uses “ ” and ‘ ’"
+    },
+    {
+      "bible": "chiuns",
+      "at": "16:8:10",
+      "from": "「",
+      "to": "“",
+      "why": "corner quotation mark of the traditional edition; simplified text uses “ ” and ‘ ’"
+    },
+    {
+      "bible": "chiuns",
+      "at": "16:8:10",
+      "from": "」",
+      "to": "”",
+      "why": "corner quotation mark of the traditional edition; simplified text uses “ ” and ‘ ’"
+    },
+    {
+      "bible": "chiuns",
+      "at": "40:5:16",
+      "from": "」",
+      "to": "”",
+      "why": "corner quotation mark of the traditional edition; simplified text uses “ ” and ‘ ’"
+    },
+    {
+      "bible": "chiuns",
+      "at": "43:16:33",
+      "from": "」",
+      "to": "”",
+      "why": "corner quotation mark of the traditional edition; simplified text uses “ ” and ‘ ’"
+    },
+    {
+      "bible": "chiuns",
+      "at": "47:12:9",
+      "from": "「",
+      "to": "“",
+      "why": "corner quotation mark of the traditional edition; simplified text uses “ ” and ‘ ’"
+    },
+    {
+      "bible": "chiuns",
+      "at": "47:12:9",
+      "from": "」",
+      "to": "”",
+      "why": "corner quotation mark of the traditional edition; simplified text uses “ ” and ‘ ’"
+    },
+    {
+      "bible": "chiuns",
+      "at": "4:6:24",
+      "from": "『",
+      "to": "‘",
+      "why": "corner quotation mark of the traditional edition; simplified text uses “ ” and ‘ ’"
+    },
+    {
+      "bible": "chiuns",
+      "at": "4:6:26",
+      "from": "』",
+      "to": "’",
+      "why": "corner quotation mark of the traditional edition; simplified text uses “ ” and ‘ ’"
+    },
+    {
+      "bible": "chiuns",
+      "at": "23:30:21",
+      "from": "「",
+      "to": "“",
+      "why": "corner quotation mark of the traditional edition; simplified text uses “ ” and ‘ ’"
+    },
+    {
+      "bible": "chiuns",
+      "at": "23:30:21",
+      "from": "」",
+      "to": "”",
+      "why": "corner quotation mark of the traditional edition; simplified text uses “ ” and ‘ ’"
+    },
+    {
+      "bible": "chiuns",
+      "at": "5:3:22",
+      "from": "』",
+      "to": "’",
+      "why": "corner quotation mark of the traditional edition; simplified text uses “ ” and ‘ ’"
+    },
+    {
+      "bible": "chiuns",
+      "at": "5:3:22",
+      "from": "」",
+      "to": "”",
+      "why": "corner quotation mark of the traditional edition; simplified text uses “ ” and ‘ ’"
+    },
+    {
+      "bible": "chiuns",
+      "at": "43:15:11",
+      "from": "「",
+      "to": "“",
+      "why": "corner quotation mark of the traditional edition; simplified text uses “ ” and ‘ ’"
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "title": "Życie modlitewne z iPhone’em: jak zbudować codzienny rytm modlitwy",
+  "intro": "Telefon to urządzenie, które najczęściej przerywa ci modlitwę. Może też być urządzeniem, które cię do niej przywołuje. Ten poradnik pokazuje, jak świadomie używać iOS (budzików, przypomnień, trybu skupienia, ekranu blokady), by wspierać życie modlitewne, które wytrzyma próbę czasu.",
+  "metaTitle": "Życie modlitewne z iPhone’em: budziki i przypomnienia",
+  "metaDescription": "Regularna modlitwa z iPhone’em: budziki, przypomnienia, tryb skupienia i werset biblijny na ekranie blokady zamieniają postanowienie w codzienny rytm.",
+  "howToName": "Jak ustawić iPhone’a, żeby wspierał twoje życie modlitewne",
+  "sections": [
+    {
+      "type": "callout",
+      "icon": "zap",
+      "title": "W skrócie",
+      "content": "**Budowanie życia modlitewnego z iPhone’em** polega na tym, by budziki, przypomnienia i tryb skupienia w iOS wspierały regularną modlitwę, a nie ją zastępowały. Minimum: trzy nazwane budziki (7:00, 12:00, 21:00), tryb skupienia „Cichy czas” i na ekranie blokady werset, który zaprasza cię do modlitwy. Rytm rodzi się z powtarzania, a nie z kolejnej aplikacji."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Zacznij od wyzwalacza, nie od aplikacji"
+    },
+    {
+      "type": "paragraph",
+      "text": "Większość aplikacji do modlitwy zawodzi w ten sam sposób: wymagają pamiętania o tym, żeby je otworzyć. Nawyk tak nie działa. Najpierw zbuduj wyzwalacz (dźwięk, miejsce, porę), a dopiero potem zaprzęgnij do niego telefon."
+    },
+    {
+      "type": "tip",
+      "content": "**Zaczep modlitwę o coś, co i tak robisz:** pierwszy łyk kawy, chwila, gdy siadasz w tramwaju albo w samochodzie, moment, gdy odkładasz telefon na noc. Ustaw przypomnienie na iPhonie przy tej istniejącej czynności, zamiast wymyślać nawyk od zera."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Cztery ustawienia iPhone’a, które robią różnicę"
+    },
+    {
+      "type": "steps",
+      "items": [
+        "**Werset na ekranie blokady**: wybierz w FaithWall werset, który przywołuje cię do modlitwy; widzisz go za każdym razem, gdy sięgasz po telefon.",
+        "**Trzy budziki dziennie**: 7:00, 12:00 i 21:00 w aplikacji Zegar. Nadaj każdemu nazwę modlitwy („Dziękuję”, „Przebacz”, „Rachunek sumienia”). Wystarczy minuta.",
+        "**Tryb skupienia „Cichy czas”**: w Ustawieniach, w sekcji Tryb skupienia, utwórz tryb, który wycisza wszystko poza rodziną, i zaplanuj go na przykład od 6:30 do 7:00.",
+        "**Notatki głosowe do modlitwy**: gdy coś cię porusza, powiedz to do aplikacji Dyktafon. To szybsze niż pisanie i często bardziej szczere."
+      ]
+    },
+    {
+      "type": "verse",
+      "$v": "52:5:17",
+      "reference": "I Tesaloniczan 5:17",
+      "text": "Nieustannie się módlcie."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Modlitwa przez cały dzień, w praktyce, z iPhone’em"
+    },
+    {
+      "type": "paragraph",
+      "text": "Paweł nie miał na myśli nieprzerwanego monologu. Opisywał postawę: stałą świadomość, że Bóg jest obecny. iPhone może tę postawę wspierać **małymi, powtarzanymi impulsami**: wersetem na ekranie blokady, przypomnieniem w aplikacji Przypomnienia, które mówi tylko „Oddychaj. On jest tutaj”, listą osób, za które chcesz się dziś modlić."
+    },
+    {
+      "type": "paragraph",
+      "text": "Jak ustawić werset krok po kroku, przeczytasz w [[daily-scripture-lock-screen|poradniku o wersecie biblijnym na ekranie blokady]]. A jeśli potrzebujesz wersetu na początek, [[random-verse|generator wersetów biblijnych]] podsuwa nowy przy każdym stuknięciu."
+    },
+    {
+      "type": "cta",
+      "title": "Werset, który przywołuje cię do modlitwy, na ekranie blokady",
+      "description": "Wybierz go w FaithWall: jest na miejscu za każdym razem, gdy sięgasz po iPhone’a.",
+      "buttonText": "Pobierz FaithWall",
+      "buttonUrl": "https://apps.apple.com/pl/app/id6756815070"
+    }
+  ]
+}

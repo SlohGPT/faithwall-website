@@ -1,31 +1,66 @@
-import randomVerses from './randomVerses.json';
+import en from './i18n/en/home.json';
+import { useCopy } from '../i18n/LangContext';
 
 /**
- * Verses shown in the homepage mockups (hero, features, How it works). The text is looked up in
- * randomVerses.json, never typed by hand, and must be the KJV. A missing reference or another
- * translation fails the build, so a mockup can never show a verse the site does not carry.
+ * Verses shown in the homepage mockups (hero, features, How it works). They live in the language files
+ * (src/data/i18n/<lang>/home.json `verses`: `$v` = book:chapter:verse, `ref` and `text` filled from the language's
+ * own Bible by scripts/i18n-verses.mjs, never typed by hand). The English ones must be the KJV text of
+ * randomVerses.json: scripts/check-i18n.mjs fails the build on a missing reference, another translation or another
+ * wording, so a mockup can never show a verse the site does not carry.
  */
 export interface ShowcaseVerse {
   reference: string;
   text: string;
 }
 
-const SHOWCASE_REFERENCES = [
-  'Psalm 23:1',
-  'Philippians 4:13',
-  'Psalm 46:1',
-  'Psalm 119:105',
-  '2 Corinthians 5:7',
-  'Matthew 11:28',
-] as const;
+interface VerseCopy {
+  $v: string;
+  ref: string;
+  text: string;
+}
 
-export const SHOWCASE_VERSES: ShowcaseVerse[] = SHOWCASE_REFERENCES.map((reference) => {
-  const row = (randomVerses as { reference: string; text: string; translation: string }[]).find(
-    (v) => v.reference === reference,
-  );
-  if (!row) throw new Error(`showcaseVerses: ${reference} is missing from randomVerses.json`);
-  if (row.translation !== 'KJV') {
-    throw new Error(`showcaseVerses: ${reference} is ${row.translation} in randomVerses.json, expected KJV`);
+const toShowcase = (verses: VerseCopy[]): ShowcaseVerse[] => verses.map((v) => ({ reference: v.ref, text: v.text }));
+
+export const SHOWCASE_VERSES: ShowcaseVerse[] = toShowcase(en.verses);
+
+// One array per language file, so a verse keeps its identity between renders (the mockups crossfade on identity).
+const cache = new WeakMap<object, ShowcaseVerse[]>([[en.verses, SHOWCASE_VERSES]]);
+
+/** The showcase verses in the language of the page (the English ones outside a translated page). */
+export function useShowcaseVerses(): ShowcaseVerse[] {
+  const { verses } = useCopy('home', en);
+  let hit = cache.get(verses);
+  if (!hit) {
+    hit = toShowcase(verses);
+    cache.set(verses, hit);
   }
-  return { reference: row.reference, text: row.text };
-});
+  return hit;
+}
+
+/*
+ * The verse serif ("FW Verse Serif", a Lora subset) and Gelasio hold Latin letters only (the unicode-range of their
+ * @font-face rules in src/index.css). A verse with any other letter (Polish, Russian, Chinese, Korean) would mix two
+ * typefaces inside one word, so a language whose showcase verses leave that range gets system serifs for all of them.
+ */
+const VERSE_SERIF = "'FW Verse Serif', 'Gelasio', Georgia, serif";
+const SYSTEM_SERIF =
+  "Georgia, 'Times New Roman', 'Songti SC', 'Noto Serif CJK SC', 'Source Han Serif SC', 'AppleMyungjo', 'Noto Serif KR', 'Noto Serif', serif";
+// A letter outside the subset (spaces and stray punctuation do not decide: one fallback glyph there does not show).
+const OUTSIDE_VERSE_SERIF = /(?![A-Za-z\u00A0-\u00FF\u0152\u0153])\p{L}/u;
+const fontCache = new WeakMap<object, boolean>();
+
+/** True when the page's showcase verses can be set in the verse serif (always on English pages). */
+export function useVerseSerif(): boolean {
+  const verses = useShowcaseVerses();
+  let latin = fontCache.get(verses);
+  if (latin === undefined) {
+    latin = !verses.some((v) => OUTSIDE_VERSE_SERIF.test(v.text + v.reference));
+    fontCache.set(verses, latin);
+  }
+  return latin;
+}
+
+/** font-family of the Lock Screen verse in the mockups. */
+export function useVerseFont(): string {
+  return useVerseSerif() ? VERSE_SERIF : SYSTEM_SERIF;
+}

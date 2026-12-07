@@ -1,0 +1,15 @@
+{
+  "$note": "Text of the article templates (guide pages now, posts later): src/components/BlogRenderer.tsx, PostContents.tsx, Breadcrumbs.tsx, PillarPageView.tsx, src/pages/LocalPillar.tsx. Keep {placeholders} as they are.",
+  "crumbHome": "Home",
+  "pillarKicker": "Pillar Guide",
+  "updatedBy": "Last updated {date} · By Karol Billik",
+  "contents": "On this page ({count})",
+  "tip": "Tip",
+  "important": "Important",
+  "swipeToCompare": "Swipe to compare",
+  "tableLabel": "Table: {columns}",
+  "comparisonTable": "Comparison table",
+  "download": "Download",
+  "stepName": "Step {n}",
+  "moreHeading": "More from FaithWall"
+}

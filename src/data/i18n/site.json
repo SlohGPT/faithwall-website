@@ -1,0 +1,174 @@
+{
+  "_note": "Site facts per language that are not part of the shared language list: the App Store storefront of the language (`store.url` without campaign parameters, `store.name` = the listing title there) and the Bible the app ships for it (`bible.id` = folder under public/bible/, `label` = short name shown next to a verse, `name` = full name, `credit` = line a licence asks for). Spanish is labelled RV1909, never RVR. Verified against the public App Store lookup on 2026-12-07 and the app's BibleModels.swift. `number` = how the language writes a number: `group` = the sign between thousands (\\u00a0 is a no-break space), `decimal` = the decimal sign, `groupFrom` = the smallest number that gets grouped (Spanish, Polish and Russian leave four-digit numbers whole: 1000, 10 000). English has none and keeps its own formatting. Read by src/pages/Localized.tsx (translated pages only) and the Node scripts.",
+  "languages": {
+    "en": {
+      "store": {
+        "country": "us",
+        "url": "https://apps.apple.com/us/app/lock-screen-bible-verse/id6756815070",
+        "name": "Lock Screen Bible Verse"
+      },
+      "bible": {
+        "id": "kjv",
+        "label": "KJV",
+        "name": "King James Version",
+        "credit": ""
+      }
+    },
+    "es": {
+      "store": {
+        "country": "es",
+        "url": "https://apps.apple.com/es/app/id6756815070",
+        "name": "Bible Verse Lock Screen"
+      },
+      "bible": {
+        "id": "sparv",
+        "label": "RV1909",
+        "name": "Reina-Valera (1909)",
+        "credit": ""
+      },
+      "number": {
+        "group": "\u00a0",
+        "decimal": ",",
+        "groupFrom": 10000
+      }
+    },
+    "pt": {
+      "store": {
+        "country": "br",
+        "url": "https://apps.apple.com/br/app/id6756815070",
+        "name": "Bíblia na Tela de Bloqueio"
+      },
+      "bible": {
+        "id": "porblivre",
+        "label": "Bíblia Livre",
+        "name": "Bíblia Livre (BLIVRE)",
+        "credit": "Texto bíblico: Bíblia Livre (BLIVRE), licença Creative Commons Atribuição (CC BY)."
+      },
+      "number": {
+        "group": ".",
+        "decimal": ","
+      }
+    },
+    "fr": {
+      "store": {
+        "country": "fr",
+        "url": "https://apps.apple.com/fr/app/id6756815070",
+        "name": "Bible Verse écran verrouillé"
+      },
+      "bible": {
+        "id": "frejnd",
+        "label": "Darby",
+        "name": "Bible Darby",
+        "credit": ""
+      },
+      "number": {
+        "group": "\u00a0",
+        "decimal": ","
+      }
+    },
+    "de": {
+      "store": {
+        "country": "de",
+        "url": "https://apps.apple.com/de/app/id6756815070",
+        "name": "Bible Verse Sperrbildschirm"
+      },
+      "bible": {
+        "id": "gersch",
+        "label": "Schlachter 1951",
+        "name": "Schlachter (1951)",
+        "credit": ""
+      },
+      "number": {
+        "group": ".",
+        "decimal": ","
+      }
+    },
+    "it": {
+      "store": {
+        "country": "it",
+        "url": "https://apps.apple.com/it/app/id6756815070",
+        "name": "Versetti Bibbia Blocco Schermo"
+      },
+      "bible": {
+        "id": "riveduta",
+        "label": "Riveduta 1927",
+        "name": "Riveduta (1927)",
+        "credit": ""
+      },
+      "number": {
+        "group": ".",
+        "decimal": ","
+      }
+    },
+    "ru": {
+      "store": {
+        "country": "ru",
+        "url": "https://apps.apple.com/ru/app/id6756815070",
+        "name": "Стихи Библии экран блокировки"
+      },
+      "bible": {
+        "id": "russynodal",
+        "label": "Синодальный перевод",
+        "name": "Синодальный перевод",
+        "credit": ""
+      },
+      "number": {
+        "group": "\u00a0",
+        "decimal": ",",
+        "groupFrom": 10000
+      }
+    },
+    "zh-hans": {
+      "store": {
+        "country": "cn",
+        "url": "https://apps.apple.com/cn/app/id6756815070",
+        "name": "FaithWall圣经锁屏经文"
+      },
+      "bible": {
+        "id": "chiuns",
+        "label": "和合本",
+        "name": "和合本",
+        "credit": ""
+      },
+      "number": {
+        "group": ",",
+        "decimal": "."
+      }
+    },
+    "pl": {
+      "store": {
+        "country": "pl",
+        "url": "https://apps.apple.com/pl/app/id6756815070",
+        "name": "Bible Verse Lock Screen"
+      },
+      "bible": {
+        "id": "polugdanska",
+        "label": "UBG",
+        "name": "Uwspółcześniona Biblia Gdańska",
+        "credit": ""
+      },
+      "number": {
+        "group": "\u00a0",
+        "decimal": ",",
+        "groupFrom": 10000
+      }
+    },
+    "ko": {
+      "store": {
+        "country": "kr",
+        "url": "https://apps.apple.com/kr/app/id6756815070",
+        "name": "FaithWall 성경 말씀 잠금화면"
+      },
+      "bible": {
+        "id": "korrv",
+        "label": "개역성경",
+        "name": "개역성경",
+        "credit": ""
+      },
+      "number": {
+        "group": ",",
+        "decimal": "."
+      }
+    }
+  }
+}

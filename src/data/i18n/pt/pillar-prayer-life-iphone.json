@@ -1,0 +1,73 @@
+{
+  "title": "Vida de oração com o iPhone: guia prático",
+  "intro": "O celular é o que mais interrompe a oração. Ele também pode ser o que chama você de volta para ela. Este guia fala de usar o iOS com intenção (alarmes, lembretes, modos de Foco e um versículo sempre à vista) para sustentar uma vida de oração que dure de verdade.",
+  "metaTitle": "Vida de oração com o iPhone: alarmes e versículos",
+  "metaDescription": "Construa uma vida de oração com o iPhone: alarmes, lembretes, modos de Foco e um versículo na tela de bloqueio que chama você para orar.",
+  "howToName": "Configurar o iPhone para sustentar sua vida de oração",
+  "sections": [
+    {
+      "type": "callout",
+      "icon": "zap",
+      "title": "Resposta rápida",
+      "content": "**Construir uma vida de oração com o iPhone** é usar os alarmes, os lembretes e os modos de Foco do iOS para sustentar uma oração constante, não para substituí-la. O mínimo: três alarmes com nome (manhã, meio-dia e noite), um modo de Foco para o seu tempo a sós com Deus e um versículo na tela de bloqueio que lembre você de orar. Dê algumas semanas para o ritmo se firmar."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Comece pelo gatilho, não pelo app"
+    },
+    {
+      "type": "paragraph",
+      "text": "Quase todo app de oração falha no mesmo ponto: pede que você se lembre de abri-lo. Hábito não funciona assim. Primeiro crie o gatilho (um som, um lugar, um horário) e deixe o celular a serviço dele."
+    },
+    {
+      "type": "tip",
+      "content": "**Ancore a oração em algo que você já faz:** o primeiro gole de café, o trajeto de ônibus ou de metrô, a hora em que o celular vai para a mesa de cabeceira. Coloque o lembrete do iPhone em cima desse costume, em vez de inventar um novo do zero."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Quatro ajustes do iPhone que fazem diferença"
+    },
+    {
+      "type": "steps",
+      "items": [
+        "**Um versículo na tela de bloqueio:** escolha no FaithWall um versículo que chame você para orar, e ele estará na sua frente toda vez que você pegar o celular.",
+        "**Três alarmes por dia:** manhã, meio-dia e noite. Dê a cada um o nome da oração (“Gratidão”, “Confissão”, “Revisão do dia”). Tocou, você desliga e ora por um instante.",
+        "**Um modo de Foco “Com o Senhor”:** silencie tudo, menos a família, e programe para o seu horário de oração, por exemplo das 6h30 às 7h.",
+        "**Um diário no app Gravador:** quando algo tocar seu coração, diga em voz alta. É mais rápido que digitar e mais sincero."
+      ]
+    },
+    {
+      "type": "verse",
+      "$v": "52:5:17",
+      "reference": "1 Tessalonicenses 5:17",
+      "text": "Orai sem cessar."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Como fica o “orai sem cessar” em um iPhone"
+    },
+    {
+      "type": "paragraph",
+      "text": "Paulo não pedia um monólogo sem pausa. Ele descrevia uma postura: uma consciência contínua da presença de Deus. O iPhone pode acompanhar essa postura com **toques pequenos e repetidos**: um versículo na tela de bloqueio, um lembrete que diz só “respire, Ele está aqui”, uma nota fixada com os pedidos do seu grupo de oração e os nomes das pessoas por quem você prometeu orar hoje."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Que versículo escolher para lembrar de orar"
+    },
+    {
+      "type": "paragraph",
+      "text": "Os que falam de oração e de descanso funcionam muito bem, porque são curtos e vão direto ao ponto: 1 Tessalonicenses 5:17, Filipenses 4:6-7 ou Mateus 11:28. No [[daily-scripture-lock-screen|guia do versículo do dia na tela de bloqueio]] mostramos o passo a passo para colocá-lo, e com o [[random-verse|gerador de versículos bíblicos aleatórios]] você pode deixar que um deles surpreenda você."
+    },
+    {
+      "type": "cta",
+      "title": "Um versículo que chama você para orar",
+      "description": "Escolha no FaithWall o versículo que você quer ter presente e deixe-o na sua tela de bloqueio.",
+      "buttonText": "Baixar o FaithWall",
+      "buttonUrl": "https://apps.apple.com/br/app/id6756815070"
+    }
+  ]
+}

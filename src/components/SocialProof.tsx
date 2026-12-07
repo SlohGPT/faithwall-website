@@ -1,6 +1,9 @@
 import { useRef, useEffect, useState } from 'react';
 import { armOnApproach, belowTheFold, neverHide } from '../lib/revealObserver';
 import facts from '../data/facts.json';
+import en from '../data/i18n/en/home.json';
+import { useCopy, useNumberFormat } from '../i18n/LangContext';
+import { localNumber, type NumberFormat } from '../i18n/format';
 import GlassCard from './ui/GlassCard';
 import Reveal from './ui/Reveal';
 import GlowDisc from './ui/GlowDisc';
@@ -11,15 +14,17 @@ import GlowDisc from './ui/GlowDisc';
 // translationCount = translations in the verse picker, and the rating is the US
 // App Store value, shown only while facts.rating.show is true
 // (scripts/check-facts.mjs keeps it current). No survey percentages without a source.
-const stats: { value: number; label: string; suffix?: string; decimals?: number }[] = [
-  { value: facts.userFloor, label: 'People have installed FaithWall', suffix: '+' },
-  { value: facts.translationCount, label: 'Bible translations to pick from' },
-  ...(facts.rating.show ? [{ value: Number(facts.rating.value), label: 'US App Store rating', decimals: 1 }] : []),
+const STATS: { id: keyof typeof en.stats; value: number; suffix?: string; decimals?: number }[] = [
+  { id: 'installed', value: facts.userFloor, suffix: '+' },
+  { id: 'translations', value: facts.translationCount },
+  ...(facts.rating.show ? [{ id: 'rating' as const, value: Number(facts.rating.value), decimals: 1 }] : []),
 ];
 
 const DURATION_MS = 1000;
 
-function formatCount(n: number, decimals: number, suffix: string) {
+function formatCount(n: number, decimals: number, suffix: string, nf?: NumberFormat) {
+  // A translated page writes the number its own way (site.json `number`); English keeps the lines below.
+  if (nf) return localNumber(decimals === 0 ? Math.floor(n) : n, decimals, nf) + suffix;
   if (decimals === 0) {
     return Math.floor(n).toLocaleString('en-US') + suffix; // floor, so a count in progress never rounds up past the final value
   }
@@ -39,9 +44,9 @@ function easeOut(t: number): number {
   return at(y1, y2, u);
 }
 
-function Counter({ value, suffix = '', decimals = 0, className = '' }: { value: number; suffix?: string; decimals?: number; className?: string }) {
+function Counter({ value, suffix = '', decimals = 0, className = '', nf }: { value: number; suffix?: string; decimals?: number; className?: string; nf?: NumberFormat }) {
   const ref = useRef<HTMLSpanElement>(null);
-  const final = formatCount(value, decimals, suffix);
+  const final = formatCount(value, decimals, suffix, nf);
   // SSR renders the FINAL value, so crawlers, link previews and no-JS readers see real numbers (it used to ship
   // "0+" and "0%"). After hydration only a counter that is still below the fold resets to 0; it then counts up as it
   // nears the viewport (15% early, see lib/revealObserver). A counter already visible at hydration, or any counter
@@ -52,13 +57,13 @@ function Counter({ value, suffix = '', decimals = 0, className = '' }: { value: 
     const el = ref.current;
     if (!el || neverHide() || !belowTheFold(el)) return;
     let raf = 0;
-    setDisplay(formatCount(0, decimals, suffix));
+    setDisplay(formatCount(0, decimals, suffix, nf));
     const disarm = armOnApproach(el, () => {
       let start = 0;
       const tick = (now: number) => {
         if (!start) start = now;
         const t = Math.min(1, (now - start) / DURATION_MS);
-        setDisplay(formatCount(t >= 1 ? value : value * easeOut(t), decimals, suffix));
+        setDisplay(formatCount(t >= 1 ? value : value * easeOut(t), decimals, suffix, nf));
         if (t < 1) raf = requestAnimationFrame(tick);
       };
       raf = requestAnimationFrame(tick);
@@ -68,7 +73,7 @@ function Counter({ value, suffix = '', decimals = 0, className = '' }: { value: 
       cancelAnimationFrame(raf);
       setDisplay(final);
     };
-  }, [value, suffix, decimals, final]);
+  }, [value, suffix, decimals, final, nf]);
 
   // fw-count: tabular figures, and the final value reserved as width (::after from data-final), so the line never jitters.
   return (
@@ -79,6 +84,9 @@ function Counter({ value, suffix = '', decimals = 0, className = '' }: { value: 
 }
 
 export default function SocialProof() {
+  const t = useCopy('home', en).stats;
+  const nf = useNumberFormat();
+  const stats = STATS.map((stat) => ({ ...stat, label: t[stat.id] }));
   return (
     <section className="relative bg-surface py-16 sm:py-20">
       <div className="container-main">
@@ -96,6 +104,7 @@ export default function SocialProof() {
                     value={stat.value}
                     suffix={stat.suffix}
                     decimals={stat.decimals}
+                    nf={nf}
                     className="bg-gradient-to-b from-white to-white/70 bg-clip-text text-transparent"
                   />
                 </div>

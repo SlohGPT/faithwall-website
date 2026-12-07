@@ -1,0 +1,225 @@
+{
+  "meta": {
+    "title": "FaithWall — Verset biblique sur l’écran verrouillé iPhone",
+    "description": "FaithWall (Faith Wall) est une app iPhone, à télécharger gratuitement, qui met les versets bibliques que tu choisis sur ton écran verrouillé.",
+    "imageAlt": "FaithWall — des versets bibliques sur l’écran verrouillé de ton iPhone"
+  },
+  "schema": {
+    "appDescription": "FaithWall est une app iOS qui affiche un verset biblique sur l’écran verrouillé de l’iPhone, en fond d’écran ou dans un widget. Tu choisis ton verset et tu vois la Parole chaque fois que tu regardes ton téléphone. Téléchargement gratuit.",
+    "offerDescription": "Téléchargement gratuit.",
+    "operatingSystem": "iOS {minIOS} ou version ultérieure"
+  },
+  "verses": [
+    {
+      "$v": "19:23:1",
+      "ref": "Psaume 23:1",
+      "text": "L’Éternel est mon berger : je ne manquerai de rien."
+    },
+    {
+      "$v": "50:4:13",
+      "ref": "Philippiens 4:13",
+      "text": "Je puis toutes choses en celui qui me fortifie."
+    },
+    {
+      "$v": "19:46:1",
+      "ref": "Psaume 46:2",
+      "text": "Dieu est notre refuge et notre force, un secours dans les détresses, toujours facile à trouver."
+    },
+    {
+      "$v": "19:119:105",
+      "ref": "Psaume 119:105",
+      "text": "Ta parole est une lampe à mon pied, et une lumière à mon sentier."
+    },
+    {
+      "$v": "47:5:7",
+      "ref": "2 Corinthiens 5:7",
+      "text": "car nous marchons par la foi, non par la vue"
+    },
+    {
+      "$v": "40:11:28",
+      "ref": "Matthieu 11:28",
+      "text": "Venez à moi, vous tous qui vous fatiguez et qui êtes chargés, et moi, je vous donnerai du repos."
+    }
+  ],
+  "usedBy": "Utilisée par {users} personnes",
+  "getFaithWall": "Obtenir FaithWall",
+  "hero": {
+    "title": {
+      "lead": "Ton verset biblique",
+      "accent": "sur l’écran verrouillé"
+    },
+    "sub": "Choisis n’importe quel verset, dans {translations} traductions : FaithWall l’affiche en fond d’écran sur l’écran verrouillé de ton iPhone. Change-le quand tu veux.",
+    "listedAs": "Référencée sur l’App Store sous le nom {storeName}",
+    "stageLabel": "Exemple FaithWall : un écran verrouillé d’iPhone avec un verset biblique choisi, et un widget d’écran d’accueil qui affiche ton verset (il peut afficher d’autres versets si tu actives « Rotation automatique des versets »)",
+    "labels": {
+      "widget": "Widget",
+      "autoRotateOn": "Rotation automatique activée",
+      "lockScreen": "Écran verrouillé",
+      "verseYouPick": "le verset que tu choisis",
+      "dayYourVerse": "Jour {n} · ton verset",
+      "dayNextVerse": "Jour {n} · verset suivant"
+    },
+    "chips": {
+      "translations": "{translations} traductions",
+      "appLanguages": "App en {languages} langues",
+      "lockOrWidget": "Écran verrouillé ou widget"
+    }
+  },
+  "stats": {
+    "installed": "Personnes ont installé FaithWall",
+    "translations": "Traductions de la Bible au choix",
+    "rating": "Note sur l’App Store américain"
+  },
+  "features": {
+    "eyebrow": "Fonctionnalités",
+    "title": {
+      "lead": "Tout ce qu’il faut pour",
+      "accent": "grandir dans la foi chaque jour"
+    },
+    "tiles": {
+      "lockScreen": {
+        "title": "Le verset qu’il te faut, sur ton écran verrouillé",
+        "text": "Choisis un verset par livre, chapitre et verset, ou cherche-le, dans {translations} traductions. FaithWall en fait ton fond d’écran, et il reste en place jusqu’à ce que tu en choisisses un autre."
+      },
+      "widget": {
+        "title": "Un widget qui affiche ton verset",
+        "text": "Sous iOS 16 ou version ultérieure, ajoute un widget à l’écran verrouillé ou à l’écran d’accueil : il affiche le verset que tu as choisi. Si tu actives « Rotation automatique des versets », il montre à la place des versets au hasard, chaque heure, toutes les 8 heures ou chaque jour."
+      },
+      "reminders": {
+        "title": "Rappels quotidiens",
+        "text": "Des rappels quotidiens de versets qui te ramènent à Lui."
+      },
+      "wallpapers": {
+        "title": "Fonds de foi",
+        "text": "Des fonds au rendu cinématographique, inspirés des Écritures. Choisis parmi une sélection de fonds d’écran ou utilise tes propres photos."
+      },
+      "preview": {
+        "title": "Aperçu en direct",
+        "text": "Prévisualise n’importe quel fond d’écran en direct avant de l’appliquer.",
+        "makerLink": "Essayer le créateur de fonds d’écran →"
+      }
+    },
+    "art": {
+      "homeScreen": "Écran d’accueil",
+      "lockScreen": "Écran verrouillé",
+      "notification": {
+        "time": "maintenant",
+        "title": "Un petit moment de paix 🕊️",
+        "body": "Ton verset du jour est prêt. Respire et lis."
+      }
+    },
+    "customiser": {
+      "background": "Fond",
+      "text": "Texte",
+      "backgrounds": {
+        "faithwall": "FaithWall",
+        "ocean-blue": "Bleu océan",
+        "lavender-purple": "Violet lavande",
+        "forest-green": "Vert forêt",
+        "midnight-blue": "Bleu nuit",
+        "sunset-orange": "Orange du couchant"
+      },
+      "textColors": {
+        "white": "Blanc",
+        "gold": "Or",
+        "sky": "Ciel"
+      }
+    }
+  },
+  "howItWorks": {
+    "eyebrow": "Comment ça marche",
+    "title": {
+      "lead": "Choisis ton verset une fois.",
+      "accent": "Vois-le à chaque regard."
+    },
+    "steps": [
+      {
+        "title": "Télécharge",
+        "description": "Télécharge FaithWall sur l’App Store (téléchargement gratuit)."
+      },
+      {
+        "title": "Choisis ton verset",
+        "description": "Choisis le verset que tu veux voir sur ton écran verrouillé."
+      },
+      {
+        "title": "Prévisualise et applique",
+        "description": "Regarde l’aperçu en direct avant d’appliquer. FaithWall applique le fond d’écran avec un raccourci Apple, et il reste en place jusqu’à ce que tu choisisses un autre verset."
+      }
+    ],
+    "app": {
+      "chooseYourVerse": "Choisis ton verset",
+      "explore": "Explorer",
+      "search": "Rechercher",
+      "write": "Écrire",
+      "continue": "Continuer",
+      "setAsWallpaper": "Définir comme fond d’écran",
+      "updating": "Mise à jour du fond...",
+      "updated": "Fond mis à jour !"
+    }
+  },
+  "faq": {
+    "eyebrow": "FAQ",
+    "title": "Questions fréquentes",
+    "items": [
+      {
+        "$id": "what-is",
+        "q": "Qu’est-ce que FaithWall ?",
+        "a": "FaithWall est une app iPhone, à télécharger gratuitement, qui met un verset biblique que tu choisis sur ton écran verrouillé, en fond d’écran ou dans un widget d’écran verrouillé qui affiche le verset choisi (un réglage facultatif, « Rotation automatique des versets », désactivé par défaut, lui fait afficher des versets au hasard à la place). Elle s’installe sous iOS {minIOS} ou version ultérieure ; le widget d’écran verrouillé demande iOS 16 ou version ultérieure."
+      },
+      {
+        "$id": "how-it-works",
+        "$visual": "setup",
+        "q": "Comment fonctionne FaithWall ?",
+        "a": "Tu choisis toi-même ton verset, par livre, chapitre et verset ou par recherche, dans {translations} traductions. Puis tu choisis comment l’afficher : en fond d’écran qui occupe tout l’écran verrouillé, appliqué par un raccourci Apple, ou dans un widget compact d’écran verrouillé qui affiche le verset choisi (un réglage facultatif, « Rotation automatique des versets », désactivé par défaut, lui fait afficher des versets au hasard à la place, toutes les heures, toutes les 8 heures ou une fois par jour). FaithWall permet de parcourir toute la Bible (tous les livres et chapitres) pour trouver ton verset, mais l’app est pensée pour l’écran verrouillé, pas pour l’étude."
+      },
+      {
+        "$id": "which-iphones",
+        "q": "Sur quels iPhone FaithWall fonctionne-t-elle ?",
+        "a": "FaithWall s’installe sur les iPhone sous iOS {minIOS} ou version ultérieure. Le widget d’écran verrouillé demande iOS 16 ou version ultérieure, car Apple a ajouté les widgets d’écran verrouillé avec iOS 16."
+      },
+      {
+        "$id": "random-verse",
+        "$requires": "random-verse",
+        "q": "Puis-je obtenir un verset biblique au hasard sans rien télécharger ?",
+        "a": "Oui : essaie notre générateur de versets bibliques au hasard pour obtenir un verset tout de suite, sans rien télécharger. FaithWall, c’est l’étape suivante si tu veux garder sur ton écran verrouillé un verset que tu as choisi.",
+        "link": {
+          "$page": "random-verse",
+          "$path": "/random-bible-verse",
+          "text": "Essayer le générateur de versets au hasard"
+        }
+      }
+    ],
+    "diagram": {
+      "pick": "Choisis ton verset",
+      "choose": "Choisis l’affichage",
+      "wallpaperOrWidget": "Fond d’écran ou widget"
+    }
+  },
+  "finalCta": {
+    "title": {
+      "lead": "Commence chaque journée",
+      "accent": "avec la Parole"
+    },
+    "text": "Choisis un verset biblique et mets-le sur ton écran verrouillé : tu le verras chaque fois que tu prendras ton téléphone."
+  },
+  "phone": {
+    "search": "Rechercher",
+    "apps": {
+      "calendar": "Calendrier",
+      "photos": "Photos",
+      "weather": "Météo",
+      "notes": "Notes",
+      "clock": "Horloge",
+      "maps": "Plans",
+      "camera": "Appareil photo",
+      "books": "Livres",
+      "music": "Musique",
+      "files": "Fichiers",
+      "mail": "Mail",
+      "health": "Santé",
+      "settings": "Réglages",
+      "messages": "Messages",
+      "compass": "Boussole"
+    }
+  }
+}

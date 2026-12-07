@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react';
 import { X } from 'lucide-react';
-import { appStoreUrl } from '../lib/appStore';
+import en from '../data/i18n/en/ui.json';
+import { useAppStoreUrl, useCopy } from '../i18n/LangContext';
 import { useIsAndroid } from '../hooks/useIsAndroid';
 import { useStaticBars } from '../lib/useVisualZoom';
 
@@ -38,6 +39,9 @@ const BAR_HEIGHT = 'calc(88px + env(safe-area-inset-bottom, 0px))';
  * it never covers the last content, and publishes --install-bar-h and an `install-bar-on` class on <html> so other fixed UI can clear it.
  */
 export default function StickyInstallBar({ kind }: { kind: InstallBarKind }) {
+  const ui = useCopy('ui', en);
+  const t = ui.stickyBar;
+  const storeUrl = useAppStoreUrl()(CAMPAIGN[kind]);
   const [mounted, setMounted] = useState(false);
   const [isMobile, setIsMobile] = useState(false);
   const [dismissed, setDismissed] = useState(false);
@@ -163,7 +167,7 @@ export default function StickyInstallBar({ kind }: { kind: InstallBarKind }) {
       <div aria-hidden="true" style={{ height: BAR_HEIGHT }} />
       <div
         role="complementary"
-        aria-label="Install FaithWall"
+        aria-label={t.label}
         aria-hidden={covered ? true : undefined}
         className={`fixed inset-x-2 z-30 md:hidden transition-[transform,opacity,visibility] duration-300 ease-out ${
           entered && !covered ? 'visible translate-y-0 opacity-100' : 'invisible translate-y-[calc(100%+16px)] opacity-0'
@@ -175,14 +179,14 @@ export default function StickyInstallBar({ kind }: { kind: InstallBarKind }) {
           <button
             type="button"
             onClick={dismiss}
-            aria-label="Dismiss install banner"
+            aria-label={t.dismiss}
             className="flex h-11 w-9 shrink-0 items-center justify-center rounded-full text-white/45 hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand"
           >
             <X className="h-4 w-4" strokeWidth={2.5} aria-hidden="true" />
           </button>
           {/* the app's name and icon also open the App Store (same link; the badge is the one in the tab order) */}
           <a
-            href={appStoreUrl(CAMPAIGN[kind])}
+            href={storeUrl}
             target="_blank"
             rel="noopener noreferrer"
             tabIndex={-1}
@@ -199,19 +203,19 @@ export default function StickyInstallBar({ kind }: { kind: InstallBarKind }) {
             />
             <span className="min-w-0">
               <span className="block truncate text-[15px] font-semibold leading-tight text-white">FaithWall</span>
-              <span className="mt-0.5 line-clamp-2 text-[12.5px] leading-snug text-white/60">A Bible verse on your Lock Screen</span>
+              <span className="mt-0.5 line-clamp-2 text-[12.5px] leading-snug text-white/60">{t.line}</span>
             </span>
           </a>
           {/* Apple's badge, unaltered: 40 px tall (the minimum on screen), at least 10 px (a quarter of its height) clear on every side */}
           <a
-            href={appStoreUrl(CAMPAIGN[kind])}
+            href={storeUrl}
             target="_blank"
             rel="noopener noreferrer"
             className="ml-3 shrink-0 rounded-[8px] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white"
           >
             <img
               src="/badges/app-store-white.svg"
-              alt="Download on the App Store"
+              alt={ui.appStore.badgeAlt}
               width={120}
               height={40}
               className="block h-10 w-auto max-w-none"

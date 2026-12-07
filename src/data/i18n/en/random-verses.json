@@ -1,0 +1,605 @@
+{
+  "$note": "The verse list of the translated random verse page (src/pages/LocalRandomVerse.tsx). The English page /random-bible-verse does not read this file: this English copy only gives the list its shape and is the same 100 verses as src/data/randomVerses.json. `$v` = <book 1-66>:<chapter>:<verse or verse-verse> in KJV numbering and `$theme` stay the same in every language. `ref` and `text` are filled from the language's own Bible by `node scripts/i18n-verses.mjs fill` and checked by `... check`; add `$native` where that Bible numbers the verse differently. Never type or correct a verse by hand, only shorten it to a contiguous part.",
+  "verses": [
+    {
+      "$v": "43:3:16",
+      "$theme": "love",
+      "ref": "John 3:16",
+      "text": "For God so loved the world, that he gave his only begotten Son, that whosoever believeth in him should not perish, but have everlasting life."
+    },
+    {
+      "$v": "50:4:13",
+      "$theme": "strength",
+      "ref": "Philippians 4:13",
+      "text": "I can do all things through Christ which strengtheneth me."
+    },
+    {
+      "$v": "19:23:1",
+      "$theme": "peace",
+      "ref": "Psalm 23:1",
+      "text": "The LORD is my shepherd; I shall not want."
+    },
+    {
+      "$v": "20:3:5-6",
+      "$theme": "guidance",
+      "ref": "Proverbs 3:5-6",
+      "text": "Trust in the LORD with all thine heart; and lean not unto thine own understanding. In all thy ways acknowledge him, and he shall direct thy paths."
+    },
+    {
+      "$v": "23:41:10",
+      "$theme": "strength",
+      "ref": "Isaiah 41:10",
+      "text": "Fear thou not; for I am with thee: be not dismayed; for I am thy God: I will strengthen thee; yea, I will help thee; yea, I will uphold thee with the right hand of my righteousness."
+    },
+    {
+      "$v": "24:29:11",
+      "$theme": "hope",
+      "ref": "Jeremiah 29:11",
+      "text": "For I know the thoughts that I think toward you, saith the LORD, thoughts of peace, and not of evil, to give you an expected end."
+    },
+    {
+      "$v": "45:8:28",
+      "$theme": "hope",
+      "ref": "Romans 8:28",
+      "text": "And we know that all things work together for good to them that love God, to them who are the called according to his purpose."
+    },
+    {
+      "$v": "6:1:9",
+      "$theme": "courage",
+      "ref": "Joshua 1:9",
+      "text": "Have not I commanded thee? Be strong and of a good courage; be not afraid, neither be thou dismayed: for the LORD thy God is with thee whithersoever thou goest."
+    },
+    {
+      "$v": "19:46:1",
+      "$theme": "comfort",
+      "ref": "Psalm 46:1",
+      "text": "God is our refuge and strength, a very present help in trouble."
+    },
+    {
+      "$v": "40:11:28",
+      "$theme": "comfort",
+      "ref": "Matthew 11:28",
+      "text": "Come unto me, all ye that labour and are heavy laden, and I will give you rest."
+    },
+    {
+      "$v": "47:5:17",
+      "$theme": "hope",
+      "ref": "2 Corinthians 5:17",
+      "text": "Therefore if any man be in Christ, he is a new creature: old things are passed away; behold, all things are become new."
+    },
+    {
+      "$v": "49:2:10",
+      "$theme": "faith",
+      "ref": "Ephesians 2:10",
+      "text": "For we are his workmanship, created in Christ Jesus unto good works, which God hath before ordained that we should walk in them."
+    },
+    {
+      "$v": "50:4:6-7",
+      "$theme": "peace",
+      "ref": "Philippians 4:6-7",
+      "text": "Be careful for nothing; but in every thing by prayer and supplication with thanksgiving let your requests be made known unto God. And the peace of God, which passeth all understanding, shall keep your hearts and minds through Christ Jesus."
+    },
+    {
+      "$v": "19:34:18",
+      "$theme": "comfort",
+      "ref": "Psalm 34:18",
+      "text": "The LORD is nigh unto them that are of a broken heart; and saveth such as be of a contrite spirit."
+    },
+    {
+      "$v": "20:18:10",
+      "$theme": "strength",
+      "ref": "Proverbs 18:10",
+      "text": "The name of the LORD is a strong tower: the righteous runneth into it, and is safe."
+    },
+    {
+      "$v": "60:5:7",
+      "$theme": "peace",
+      "ref": "1 Peter 5:7",
+      "text": "Casting all your care upon him; for he careth for you."
+    },
+    {
+      "$v": "19:55:22",
+      "$theme": "peace",
+      "ref": "Psalm 55:22",
+      "text": "Cast thy burden upon the LORD, and he shall sustain thee: he shall never suffer the righteous to be moved."
+    },
+    {
+      "$v": "5:31:6",
+      "$theme": "courage",
+      "ref": "Deuteronomy 31:6",
+      "text": "Be strong and of a good courage, fear not, nor be afraid of them: for the LORD thy God, he it is that doth go with thee; he will not fail thee, nor forsake thee."
+    },
+    {
+      "$v": "19:118:24",
+      "$theme": "gratitude",
+      "ref": "Psalm 118:24",
+      "text": "This is the day which the LORD hath made; we will rejoice and be glad in it."
+    },
+    {
+      "$v": "16:8:10",
+      "$theme": "joy",
+      "ref": "Nehemiah 8:10",
+      "text": "Then he said unto them, Go your way, eat the fat, and drink the sweet, and send portions unto them for whom nothing is prepared: for this day is holy unto our Lord: neither be ye sorry; for the joy of the LORD is your strength."
+    },
+    {
+      "$v": "45:15:13",
+      "$theme": "hope",
+      "ref": "Romans 15:13",
+      "text": "Now the God of hope fill you with all joy and peace in believing, that ye may abound in hope, through the power of the Holy Ghost."
+    },
+    {
+      "$v": "19:27:1",
+      "$theme": "courage",
+      "ref": "Psalm 27:1",
+      "text": "The LORD is my light and my salvation; whom shall I fear? the LORD is the strength of my life; of whom shall I be afraid?"
+    },
+    {
+      "$v": "23:40:31",
+      "$theme": "strength",
+      "ref": "Isaiah 40:31",
+      "text": "But they that wait upon the LORD shall renew their strength; they shall mount up with wings as eagles; they shall run, and not be weary; and they shall walk, and not faint."
+    },
+    {
+      "$v": "40:6:33",
+      "$theme": "faith",
+      "ref": "Matthew 6:33",
+      "text": "But seek ye first the kingdom of God, and his righteousness; and all these things shall be added unto you."
+    },
+    {
+      "$v": "48:5:22-23",
+      "$theme": "faith",
+      "ref": "Galatians 5:22-23",
+      "text": "But the fruit of the Spirit is love, joy, peace, longsuffering, gentleness, goodness, faith, Meekness, temperance: against such there is no law."
+    },
+    {
+      "$v": "46:13:4",
+      "$theme": "love",
+      "ref": "1 Corinthians 13:4",
+      "text": "Charity suffereth long, and is kind; charity envieth not; charity vaunteth not itself, is not puffed up."
+    },
+    {
+      "$v": "19:121:1-2",
+      "$theme": "guidance",
+      "ref": "Psalm 121:1-2",
+      "text": "I will lift up mine eyes unto the hills, from whence cometh my help. My help cometh from the LORD, which made heaven and earth."
+    },
+    {
+      "$v": "19:91:1-2",
+      "$theme": "peace",
+      "ref": "Psalm 91:1-2",
+      "text": "He that dwelleth in the secret place of the most High shall abide under the shadow of the Almighty. I will say of the LORD, He is my refuge and my fortress: my God; in him will I trust."
+    },
+    {
+      "$v": "58:11:1",
+      "$theme": "faith",
+      "ref": "Hebrews 11:1",
+      "text": "Now faith is the substance of things hoped for, the evidence of things not seen."
+    },
+    {
+      "$v": "55:1:7",
+      "$theme": "courage",
+      "ref": "2 Timothy 1:7",
+      "text": "For God hath not given us the spirit of fear; but of power, and of love, and of a sound mind."
+    },
+    {
+      "$v": "19:37:4",
+      "$theme": "joy",
+      "ref": "Psalm 37:4",
+      "text": "Delight thyself also in the LORD; and he shall give thee the desires of thine heart."
+    },
+    {
+      "$v": "20:16:3",
+      "$theme": "guidance",
+      "ref": "Proverbs 16:3",
+      "text": "Commit thy works unto the LORD, and thy thoughts shall be established."
+    },
+    {
+      "$v": "51:3:23",
+      "$theme": "guidance",
+      "ref": "Colossians 3:23",
+      "text": "And whatsoever ye do, do it heartily, as to the Lord, and not unto men."
+    },
+    {
+      "$v": "52:5:16-18",
+      "$theme": "gratitude",
+      "ref": "1 Thessalonians 5:16-18",
+      "text": "Rejoice evermore. Pray without ceasing. In every thing give thanks: for this is the will of God in Christ Jesus concerning you."
+    },
+    {
+      "$v": "19:16:11",
+      "$theme": "joy",
+      "ref": "Psalm 16:11",
+      "text": "Thou wilt shew me the path of life: in thy presence is fulness of joy; at thy right hand there are pleasures for evermore."
+    },
+    {
+      "$v": "25:3:22-23",
+      "$theme": "hope",
+      "ref": "Lamentations 3:22-23",
+      "text": "It is of the LORD's mercies that we are not consumed, because his compassions fail not. They are new every morning: great is thy faithfulness."
+    },
+    {
+      "$v": "33:6:8",
+      "$theme": "guidance",
+      "ref": "Micah 6:8",
+      "text": "He hath shewed thee, O man, what is good; and what doth the LORD require of thee, but to do justly, and to love mercy, and to walk humbly with thy God?"
+    },
+    {
+      "$v": "40:5:16",
+      "$theme": "faith",
+      "ref": "Matthew 5:16",
+      "text": "Let your light so shine before men, that they may see your good works, and glorify your Father which is in heaven."
+    },
+    {
+      "$v": "43:14:27",
+      "$theme": "peace",
+      "ref": "John 14:27",
+      "text": "Peace I leave with you, my peace I give unto you: not as the world giveth, give I unto you. Let not your heart be troubled, neither let it be afraid."
+    },
+    {
+      "$v": "19:139:14",
+      "$theme": "gratitude",
+      "ref": "Psalm 139:14",
+      "text": "I will praise thee; for I am fearfully and wonderfully made: marvellous are thy works; and that my soul knoweth right well."
+    },
+    {
+      "$v": "45:12:2",
+      "$theme": "faith",
+      "ref": "Romans 12:2",
+      "text": "And be not conformed to this world: but be ye transformed by the renewing of your mind, that ye may prove what is that good, and acceptable, and perfect, will of God."
+    },
+    {
+      "$v": "19:34:8",
+      "$theme": "gratitude",
+      "ref": "Psalm 34:8",
+      "text": "O taste and see that the LORD is good: blessed is the man that trusteth in him."
+    },
+    {
+      "$v": "20:31:25",
+      "$theme": "strength",
+      "ref": "Proverbs 31:25",
+      "text": "Strength and honour are her clothing; and she shall rejoice in time to come."
+    },
+    {
+      "$v": "19:73:26",
+      "$theme": "strength",
+      "ref": "Psalm 73:26",
+      "text": "My flesh and my heart faileth: but God is the strength of my heart, and my portion for ever."
+    },
+    {
+      "$v": "23:26:3",
+      "$theme": "peace",
+      "ref": "Isaiah 26:3",
+      "text": "Thou wilt keep him in perfect peace, whose mind is stayed on thee: because he trusteth in thee."
+    },
+    {
+      "$v": "19:30:5",
+      "$theme": "hope",
+      "ref": "Psalm 30:5",
+      "text": "For his anger endureth but a moment; in his favour is life: weeping may endure for a night, but joy cometh in the morning."
+    },
+    {
+      "$v": "43:16:33",
+      "$theme": "courage",
+      "ref": "John 16:33",
+      "text": "These things I have spoken unto you, that in me ye might have peace. In the world ye shall have tribulation: but be of good cheer; I have overcome the world."
+    },
+    {
+      "$v": "19:121:7-8",
+      "$theme": "comfort",
+      "ref": "Psalm 121:7-8",
+      "text": "The LORD shall preserve thee from all evil: he shall preserve thy soul. The LORD shall preserve thy going out and thy coming in from this time forth, and even for evermore."
+    },
+    {
+      "$v": "59:1:2-3",
+      "$theme": "faith",
+      "ref": "James 1:2-3",
+      "text": "My brethren, count it all joy when ye fall into divers temptations; Knowing this, that the trying of your faith worketh patience."
+    },
+    {
+      "$v": "52:5:17",
+      "$theme": "faith",
+      "ref": "1 Thessalonians 5:17",
+      "text": "Pray without ceasing."
+    },
+    {
+      "$v": "45:5:8",
+      "$theme": "love",
+      "ref": "Romans 5:8",
+      "text": "But God commendeth his love toward us, in that, while we were yet sinners, Christ died for us."
+    },
+    {
+      "$v": "62:4:19",
+      "$theme": "love",
+      "ref": "1 John 4:19",
+      "text": "We love him, because he first loved us."
+    },
+    {
+      "$v": "62:4:8",
+      "$theme": "love",
+      "ref": "1 John 4:8",
+      "text": "He that loveth not knoweth not God; for God is love."
+    },
+    {
+      "$v": "43:15:13",
+      "$theme": "love",
+      "ref": "John 15:13",
+      "text": "Greater love hath no man than this, that a man lay down his life for his friends."
+    },
+    {
+      "$v": "43:13:34",
+      "$theme": "love",
+      "ref": "John 13:34",
+      "text": "A new commandment I give unto you, That ye love one another; as I have loved you, that ye also love one another."
+    },
+    {
+      "$v": "46:13:13",
+      "$theme": "love",
+      "ref": "1 Corinthians 13:13",
+      "text": "And now abideth faith, hope, charity, these three; but the greatest of these is charity."
+    },
+    {
+      "$v": "19:28:7",
+      "$theme": "strength",
+      "ref": "Psalm 28:7",
+      "text": "The LORD is my strength and my shield; my heart trusted in him, and I am helped: therefore my heart greatly rejoiceth; and with my song will I praise him."
+    },
+    {
+      "$v": "2:15:2",
+      "$theme": "strength",
+      "ref": "Exodus 15:2",
+      "text": "The LORD is my strength and song, and he is become my salvation: he is my God, and I will prepare him an habitation; my father's God, and I will exalt him."
+    },
+    {
+      "$v": "47:12:9",
+      "$theme": "strength",
+      "ref": "2 Corinthians 12:9",
+      "text": "And he said unto me, My grace is sufficient for thee: for my strength is made perfect in weakness. Most gladly therefore will I rather glory in my infirmities, that the power of Christ may rest upon me."
+    },
+    {
+      "$v": "35:3:19",
+      "$theme": "strength",
+      "ref": "Habakkuk 3:19",
+      "text": "The LORD God is my strength, and he will make my feet like hinds' feet, and he will make me to walk upon mine high places."
+    },
+    {
+      "$v": "34:1:7",
+      "$theme": "strength",
+      "ref": "Nahum 1:7",
+      "text": "The LORD is good, a strong hold in the day of trouble; and he knoweth them that trust in him."
+    },
+    {
+      "$v": "4:6:24-26",
+      "$theme": "peace",
+      "ref": "Numbers 6:24-26",
+      "text": "The LORD bless thee, and keep thee: The LORD make his face shine upon thee, and be gracious unto thee: The LORD lift up his countenance upon thee, and give thee peace."
+    },
+    {
+      "$v": "51:3:15",
+      "$theme": "peace",
+      "ref": "Colossians 3:15",
+      "text": "And let the peace of God rule in your hearts, to the which also ye are called in one body; and be ye thankful."
+    },
+    {
+      "$v": "45:5:1",
+      "$theme": "peace",
+      "ref": "Romans 5:1",
+      "text": "Therefore being justified by faith, we have peace with God through our Lord Jesus Christ."
+    },
+    {
+      "$v": "19:29:11",
+      "$theme": "peace",
+      "ref": "Psalm 29:11",
+      "text": "The LORD will give strength unto his people; the LORD will bless his people with peace."
+    },
+    {
+      "$v": "19:119:105",
+      "$theme": "guidance",
+      "ref": "Psalm 119:105",
+      "text": "Thy word is a lamp unto my feet, and a light unto my path."
+    },
+    {
+      "$v": "20:16:9",
+      "$theme": "guidance",
+      "ref": "Proverbs 16:9",
+      "text": "A man's heart deviseth his way: but the LORD directeth his steps."
+    },
+    {
+      "$v": "23:30:21",
+      "$theme": "guidance",
+      "ref": "Isaiah 30:21",
+      "text": "And thine ears shall hear a word behind thee, saying, This is the way, walk ye in it, when ye turn to the right hand, and when ye turn to the left."
+    },
+    {
+      "$v": "59:1:5",
+      "$theme": "guidance",
+      "ref": "James 1:5",
+      "text": "If any of you lack wisdom, let him ask of God, that giveth to all men liberally, and upbraideth not; and it shall be given him."
+    },
+    {
+      "$v": "19:32:8",
+      "$theme": "guidance",
+      "ref": "Psalm 32:8",
+      "text": "I will instruct thee and teach thee in the way which thou shalt go: I will guide thee with mine eye."
+    },
+    {
+      "$v": "19:39:7",
+      "$theme": "hope",
+      "ref": "Psalm 39:7",
+      "text": "And now, Lord, what wait I for? my hope is in thee."
+    },
+    {
+      "$v": "45:15:4",
+      "$theme": "hope",
+      "ref": "Romans 15:4",
+      "text": "For whatsoever things were written aforetime were written for our learning, that we through patience and comfort of the scriptures might have hope."
+    },
+    {
+      "$v": "56:2:13",
+      "$theme": "hope",
+      "ref": "Titus 2:13",
+      "text": "Looking for that blessed hope, and the glorious appearing of the great God and our Saviour Jesus Christ."
+    },
+    {
+      "$v": "19:71:5",
+      "$theme": "hope",
+      "ref": "Psalm 71:5",
+      "text": "For thou art my hope, O Lord GOD: thou art my trust from my youth."
+    },
+    {
+      "$v": "25:3:24",
+      "$theme": "hope",
+      "ref": "Lamentations 3:24",
+      "text": "The LORD is my portion, saith my soul; therefore will I hope in him."
+    },
+    {
+      "$v": "46:16:13",
+      "$theme": "courage",
+      "ref": "1 Corinthians 16:13",
+      "text": "Watch ye, stand fast in the faith, quit you like men, be strong."
+    },
+    {
+      "$v": "19:27:14",
+      "$theme": "courage",
+      "ref": "Psalm 27:14",
+      "text": "Wait on the LORD: be of good courage, and he shall strengthen thine heart: wait, I say, on the LORD."
+    },
+    {
+      "$v": "23:41:13",
+      "$theme": "courage",
+      "ref": "Isaiah 41:13",
+      "text": "For I the LORD thy God will hold thy right hand, saying unto thee, Fear not; I will help thee."
+    },
+    {
+      "$v": "5:3:22",
+      "$theme": "courage",
+      "ref": "Deuteronomy 3:22",
+      "text": "Ye shall not fear them: for the LORD your God he shall fight for you."
+    },
+    {
+      "$v": "6:1:5",
+      "$theme": "courage",
+      "ref": "Joshua 1:5",
+      "text": "As I was with Moses, so I will be with thee: I will not fail thee, nor forsake thee."
+    },
+    {
+      "$v": "47:1:3-4",
+      "$theme": "comfort",
+      "ref": "2 Corinthians 1:3-4",
+      "text": "Blessed be God, even the Father of our Lord Jesus Christ, the Father of mercies, and the God of all comfort; Who comforteth us in all our tribulation, that we may be able to comfort them which are in any trouble, by the comfort wherewith we ourselves are comforted of God."
+    },
+    {
+      "$v": "19:34:17",
+      "$theme": "comfort",
+      "ref": "Psalm 34:17",
+      "text": "The righteous cry, and the LORD heareth, and delivereth them out of all their troubles."
+    },
+    {
+      "$v": "23:43:2",
+      "$theme": "comfort",
+      "ref": "Isaiah 43:2",
+      "text": "When thou passest through the waters, I will be with thee; and through the rivers, they shall not overflow thee: when thou walkest through the fire, thou shalt not be burned; neither shall the flame kindle upon thee."
+    },
+    {
+      "$v": "19:147:3",
+      "$theme": "comfort",
+      "ref": "Psalm 147:3",
+      "text": "He healeth the broken in heart, and bindeth up their wounds."
+    },
+    {
+      "$v": "40:5:4",
+      "$theme": "comfort",
+      "ref": "Matthew 5:4",
+      "text": "Blessed are they that mourn: for they shall be comforted."
+    },
+    {
+      "$v": "58:11:6",
+      "$theme": "faith",
+      "ref": "Hebrews 11:6",
+      "text": "But without faith it is impossible to please him: for he that cometh to God must believe that he is, and that he is a rewarder of them that diligently seek him."
+    },
+    {
+      "$v": "41:11:24",
+      "$theme": "faith",
+      "ref": "Mark 11:24",
+      "text": "Therefore I say unto you, What things soever ye desire, when ye pray, believe that ye receive them, and ye shall have them."
+    },
+    {
+      "$v": "47:5:7",
+      "$theme": "faith",
+      "ref": "2 Corinthians 5:7",
+      "text": "For we walk by faith, not by sight."
+    },
+    {
+      "$v": "45:10:17",
+      "$theme": "faith",
+      "ref": "Romans 10:17",
+      "text": "So then faith cometh by hearing, and hearing by the word of God."
+    },
+    {
+      "$v": "49:2:8",
+      "$theme": "faith",
+      "ref": "Ephesians 2:8",
+      "text": "For by grace are ye saved through faith; and that not of yourselves: it is the gift of God."
+    },
+    {
+      "$v": "43:15:11",
+      "$theme": "joy",
+      "ref": "John 15:11",
+      "text": "These things have I spoken unto you, that my joy might remain in you, and that your joy might be full."
+    },
+    {
+      "$v": "35:3:18",
+      "$theme": "joy",
+      "ref": "Habakkuk 3:18",
+      "text": "Yet I will rejoice in the LORD, I will joy in the God of my salvation."
+    },
+    {
+      "$v": "19:5:11",
+      "$theme": "joy",
+      "ref": "Psalm 5:11",
+      "text": "But let all those that put their trust in thee rejoice: let them ever shout for joy, because thou defendest them: let them also that love thy name be joyful in thee."
+    },
+    {
+      "$v": "45:12:12",
+      "$theme": "joy",
+      "ref": "Romans 12:12",
+      "text": "Rejoicing in hope; patient in tribulation; continuing instant in prayer."
+    },
+    {
+      "$v": "50:4:4",
+      "$theme": "joy",
+      "ref": "Philippians 4:4",
+      "text": "Rejoice in the Lord alway: and again I say, Rejoice."
+    },
+    {
+      "$v": "19:100:4",
+      "$theme": "gratitude",
+      "ref": "Psalm 100:4",
+      "text": "Enter into his gates with thanksgiving, and into his courts with praise: be thankful unto him, and bless his name."
+    },
+    {
+      "$v": "51:3:17",
+      "$theme": "gratitude",
+      "ref": "Colossians 3:17",
+      "text": "And whatsoever ye do in word or deed, do all in the name of the Lord Jesus, giving thanks to God and the Father by him."
+    },
+    {
+      "$v": "13:16:34",
+      "$theme": "gratitude",
+      "ref": "1 Chronicles 16:34",
+      "text": "O give thanks unto the LORD; for he is good; for his mercy endureth for ever."
+    },
+    {
+      "$v": "19:92:1",
+      "$theme": "gratitude",
+      "ref": "Psalm 92:1",
+      "text": "It is a good thing to give thanks unto the LORD, and to sing praises unto thy name, O most High."
+    },
+    {
+      "$v": "49:5:20",
+      "$theme": "gratitude",
+      "ref": "Ephesians 5:20",
+      "text": "Giving thanks always for all things unto God and the Father in the name of our Lord Jesus Christ."
+    }
+  ]
+}

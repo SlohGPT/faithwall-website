@@ -1,7 +1,9 @@
 import { useEffect, useRef, useState, type CSSProperties, type ReactNode } from 'react';
 import { ArrowRight, Check, ChevronDown, ChevronLeft, X } from 'lucide-react';
 import DeviceMockup from '../DeviceMockup';
-import { SHOWCASE_VERSES } from '../../data/showcaseVerses';
+import en from '../../data/i18n/en/home.json';
+import { useShowcaseVerses } from '../../data/showcaseVerses';
+import { useCopy, useLangSite } from '../../i18n/LangContext';
 import { HomeScreen } from '../showcase/HomeScreen';
 import AppLockScreen from '../showcase/AppLockScreen';
 import { SYSTEM_FONT, usePageVisible, usePrefersReducedMotion } from '../showcase/utils';
@@ -19,7 +21,11 @@ const ACCENT = '#F26633'; // the app's orange accent (0.95, 0.40, 0.20)
 const SHEET_BG = '#FCF1EA'; // the warm sheet background the app shows in light mode
 const INK = '#1c1c1e';
 const ROUNDED = 'ui-rounded, "SF Pro Rounded", "DM Sans", system-ui, -apple-system, sans-serif';
-const VERSE = SHOWCASE_VERSES[0];
+
+/** The verse the three screens share: the first showcase verse, in the language of the page. */
+const useVerse = () => useShowcaseVerses()[0];
+/** "Psalm 23" from "Psalm 23:1": the chapter header of the verse picker. A reference written another way stays whole. */
+const chapterOf = (reference: string) => reference.replace(/\s*[:：]\s*\d+(\s*[-–]\s*\d+)?$/, '');
 
 function Phone({ children, tone = 'dark' }: { children: ReactNode; tone?: 'light' | 'dark' }) {
   return (
@@ -44,6 +50,7 @@ const ICON_CX = 39.1;
 const ICON_CY = 107.8;
 
 export function DownloadScreen() {
+  const VERSE = useVerse();
   return (
     <Phone tone="light">
       <HomeScreen verse={VERSE} wallpaper="dawn" />
@@ -87,13 +94,17 @@ function Bar({ w }: { w: string }) {
 }
 
 export function ChooseVerseScreen() {
+  const t = useCopy('home', en).howItWorks.app;
+  const VERSE = useVerse();
+  // The short name of the language's Bible (KJV on English pages).
+  const { bible } = useLangSite();
   const side = pt(24);
   return (
     <Phone>
       <Sheet>
         {/* header */}
         <div className="absolute flex items-start justify-between" style={{ top: pt(66), left: side, right: side }}>
-          <span style={{ fontFamily: ROUNDED, fontSize: pt(24), fontWeight: 700, lineHeight: 1.15 }}>Choose Your Verse</span>
+          <span style={{ fontFamily: ROUNDED, fontSize: pt(24), fontWeight: 700, lineHeight: 1.15 }}>{t.chooseYourVerse}</span>
           <span className="grid place-items-center" style={{ width: pt(32), height: pt(32), borderRadius: '50%', background: 'rgba(0,0,0,0.06)', color: 'rgba(28,28,30,0.6)' }}>
             <X style={{ width: pt(15), height: pt(15) }} strokeWidth={2.6} aria-hidden="true" />
           </span>
@@ -104,22 +115,22 @@ export function ChooseVerseScreen() {
           className="absolute flex"
           style={{ top: pt(118), left: side, right: side, padding: pt(2), borderRadius: pt(9), background: 'rgba(118,118,128,0.12)' }}
         >
-          <Segment label="Explore" active />
-          <Segment label="Search" />
-          <Segment label="Write" />
+          <Segment label={t.explore} active />
+          <Segment label={t.search} />
+          <Segment label={t.write} />
         </div>
 
         {/* chapter header: back chevron, book, version */}
         <div className="absolute flex items-center justify-between" style={{ top: pt(166), left: side, right: side, height: pt(32) }}>
           <span className="flex items-center" style={{ gap: pt(4), color: ACCENT, fontSize: pt(16) }}>
             <ChevronLeft style={{ width: pt(18), height: pt(18) }} strokeWidth={2.4} aria-hidden="true" />
-            <span style={{ color: INK, fontSize: pt(17), fontWeight: 600 }}>Psalm 23</span>
+            <span style={{ color: INK, fontSize: pt(17), fontWeight: 600 }}>{chapterOf(VERSE.reference)}</span>
           </span>
           <span
             className="flex items-center"
             style={{ gap: pt(4), padding: `${pt(6)} ${pt(10)}`, borderRadius: 999, background: 'rgba(242,102,51,0.12)', color: ACCENT, fontSize: pt(13), fontWeight: 600, lineHeight: 1 }}
           >
-            KJV
+            {bible.label}
             <ChevronDown style={{ width: pt(11), height: pt(11) }} strokeWidth={3} aria-hidden="true" />
           </span>
         </div>
@@ -178,7 +189,7 @@ export function ChooseVerseScreen() {
             boxShadow: `0 ${pt(5)} ${pt(10)} rgba(242,102,51,0.3)`,
           }}
         >
-          Continue
+          {t.continue}
           <ArrowRight style={{ width: pt(18), height: pt(18) }} strokeWidth={2.6} aria-hidden="true" />
         </div>
       </Sheet>
@@ -200,6 +211,7 @@ const RING_CSS = `
 
 /** The review sheet's live Lock Screen preview, as a real framed iPhone. */
 function MiniLock() {
+  const VERSE = useVerse();
   return (
     <div className="absolute" style={{ top: pt(206), left: '50%', width: pt(129), transform: 'translateX(-50%)' }}>
       <AppLockScreen verse={VERSE} wallpaper="dawn" />
@@ -208,6 +220,7 @@ function MiniLock() {
 }
 
 function ProgressCard() {
+  const t = useCopy('home', en).howItWorks.app;
   return (
     <div
       className="flex flex-col items-center"
@@ -232,12 +245,13 @@ function ProgressCard() {
           />
         </svg>
       </span>
-      <span style={{ fontSize: pt(15), fontWeight: 500, color: 'rgba(60,60,67,0.6)', whiteSpace: 'nowrap' }}>Updating wallpaper...</span>
+      <span style={{ fontSize: pt(15), fontWeight: 500, color: 'rgba(60,60,67,0.6)', whiteSpace: 'nowrap' }}>{t.updating}</span>
     </div>
   );
 }
 
 function SuccessCard() {
+  const t = useCopy('home', en).howItWorks.app;
   return (
     <div
       className="flex flex-col items-center"
@@ -257,7 +271,7 @@ function SuccessCard() {
       >
         <Check style={{ width: pt(30), height: pt(30) }} strokeWidth={3} aria-hidden="true" />
       </span>
-      <span style={{ fontFamily: ROUNDED, fontSize: pt(19), fontWeight: 700, whiteSpace: 'nowrap' }}>Wallpaper Updated!</span>
+      <span style={{ fontFamily: ROUNDED, fontSize: pt(19), fontWeight: 700, whiteSpace: 'nowrap' }}>{t.updated}</span>
     </div>
   );
 }
@@ -268,6 +282,8 @@ function SuccessCard() {
  * client render, it is the static review screen.
  */
 export function ReviewScreen({ active }: { active: boolean }) {
+  const t = useCopy('home', en).howItWorks.app;
+  const VERSE = useVerse();
   const reduced = usePrefersReducedMotion();
   const visible = usePageVisible();
   const [phase, setPhase] = useState<Phase>('review');
@@ -326,7 +342,7 @@ export function ReviewScreen({ active }: { active: boolean }) {
             boxShadow: `0 ${pt(5)} ${pt(10)} rgba(242,102,51,0.3)`,
           }}
         >
-          Set as Wallpaper
+          {t.setAsWallpaper}
           <span className="grid place-items-center" style={{ width: pt(22), height: pt(22), borderRadius: '50%', background: '#fff', color: ACCENT }}>
             <ArrowRight style={{ width: pt(14), height: pt(14) }} strokeWidth={3} aria-hidden="true" />
           </span>

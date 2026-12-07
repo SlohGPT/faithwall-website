@@ -1,0 +1,142 @@
+{
+  "_note": "Which pages exist in which language, and at which URL. One entry per page: `paths` holds the full path per language code (English at the root, every other language under its prefix from languages.json, ASCII slugs only). A page is live in a language when the language is `live` in languages.json, the page has a path for it, the page is not `held`, and the language is not in the page's `heldLangs`. Held twins are not routed, not prerendered, not in the sitemap and not linked, and the English page then carries no hreflang. `ct` is the page's App Store campaign token (the language code is added as a suffix). `lastmod` is the sitemap date of the translated twins (optional `lastmodByLang` per language). Read by src/i18n/routes.ts and scripts/i18n-lib.mjs. Held now: `random-verse` (`held: \"drop-watch\"`): the drop watch on /random-bible-verse (re-check 2026-12-09, deadline 2026-12-15) allows no change to the English page, not even hreflang in its head. Remove the `held` key only after the watch closes as recovered: that one change routes, prerenders, links and sitemaps the nine twins and adds hreflang to the English page.",
+  "pages": {
+    "home": {
+      "type": "home",
+      "ct": "web-home-hero",
+      "lastmod": "2026-12-07",
+      "paths": {
+        "en": "/",
+        "es": "/es",
+        "pt": "/pt",
+        "fr": "/fr",
+        "de": "/de",
+        "it": "/it",
+        "ru": "/ru",
+        "zh-hans": "/zh-hans",
+        "pl": "/pl",
+        "ko": "/ko"
+      }
+    },
+    "wallpaper-maker": {
+      "type": "maker",
+      "ct": "web-maker",
+      "lastmod": "2026-12-07",
+      "paths": {
+        "en": "/bible-verse-wallpaper-maker",
+        "es": "/es/fondos-de-pantalla-cristianos",
+        "pt": "/pt/papel-de-parede-com-versiculo-biblico",
+        "fr": "/fr/fond-ecran-verset-biblique",
+        "de": "/de/christliche-hintergrundbilder-bibelvers",
+        "it": "/it/sfondi-con-versetti-biblici",
+        "ru": "/ru/hristianskie-oboi-na-telefon",
+        "zh-hans": "/zh-hans/bible-verse-wallpaper-maker",
+        "pl": "/pl/tapety-chrzescijanskie-na-telefon",
+        "ko": "/ko/bible-verse-wallpaper-maker"
+      }
+    },
+    "random-verse": {
+      "type": "generator",
+      "ct": "web-random",
+      "held": "drop-watch",
+      "lastmod": "2026-12-07",
+      "paths": {
+        "en": "/random-bible-verse",
+        "es": "/es/versiculo-de-la-biblia-al-azar",
+        "pt": "/pt/versiculo-aleatorio-da-biblia",
+        "fr": "/fr/verset-biblique-aleatoire",
+        "de": "/de/bibelvers-ziehen",
+        "it": "/it/versetto-della-bibbia-a-caso",
+        "ru": "/ru/sluchainyi-stih-iz-biblii",
+        "zh-hans": "/zh-hans/random-bible-verse",
+        "pl": "/pl/losuj-cytat-z-biblii",
+        "ko": "/ko/random-bible-verse"
+      }
+    },
+    "daily-scripture-lock-screen": {
+      "type": "pillar",
+      "ct": "web-pillar",
+      "lastmod": "2026-12-07",
+      "paths": {
+        "en": "/daily-scripture-lock-screen",
+        "es": "/es/versiculo-del-dia-pantalla-de-bloqueo",
+        "pt": "/pt/versiculo-do-dia-tela-de-bloqueio",
+        "fr": "/fr/verset-du-jour-ecran-verrouille",
+        "de": "/de/bibelvers-des-tages-sperrbildschirm",
+        "it": "/it/versetto-del-giorno-schermata-di-blocco",
+        "ru": "/ru/stih-dnya-iz-biblii-na-ekrane-blokirovki",
+        "zh-hans": "/zh-hans/daily-scripture-lock-screen",
+        "pl": "/pl/slowo-na-dzis-ekran-blokady",
+        "ko": "/ko/daily-scripture-lock-screen"
+      }
+    },
+    "prayer-life-iphone": {
+      "type": "pillar",
+      "ct": "web-pillar",
+      "lastmod": "2026-12-07",
+      "paths": {
+        "en": "/prayer-life-iphone",
+        "es": "/es/vida-de-oracion-iphone",
+        "pt": "/pt/vida-de-oracao-iphone",
+        "fr": "/fr/vie-de-priere-iphone",
+        "de": "/de/gebetsleben-iphone",
+        "it": "/it/vita-di-preghiera-iphone",
+        "ru": "/ru/molitvennaya-zhizn-iphone",
+        "zh-hans": "/zh-hans/prayer-life-iphone",
+        "pl": "/pl/zycie-modlitewne-iphone",
+        "ko": "/ko/prayer-life-iphone"
+      }
+    },
+    "faith-based-productivity": {
+      "type": "pillar",
+      "ct": "web-pillar",
+      "lastmod": "2026-12-07",
+      "paths": {
+        "en": "/faith-based-productivity",
+        "es": "/es/productividad-cristiana",
+        "pt": "/pt/produtividade-crista",
+        "fr": "/fr/productivite-chretienne",
+        "de": "/de/christliche-produktivitaet",
+        "it": "/it/produttivita-cristiana",
+        "ru": "/ru/hristianskaya-produktivnost",
+        "zh-hans": "/zh-hans/faith-based-productivity",
+        "pl": "/pl/chrzescijanska-produktywnosc",
+        "ko": "/ko/faith-based-productivity"
+      }
+    },
+    "bible-study-tools-ios": {
+      "type": "pillar",
+      "ct": "web-pillar",
+      "lastmod": "2026-12-07",
+      "paths": {
+        "en": "/bible-study-tools-ios",
+        "es": "/es/estudio-biblico-iphone",
+        "pt": "/pt/estudo-biblico-iphone",
+        "fr": "/fr/etude-biblique-iphone",
+        "de": "/de/bibelstudium-iphone",
+        "it": "/it/studio-biblico-iphone",
+        "ru": "/ru/izuchenie-biblii-iphone",
+        "zh-hans": "/zh-hans/bible-study-tools-ios",
+        "pl": "/pl/studium-biblii-iphone",
+        "ko": "/ko/bible-study-tools-ios"
+      }
+    },
+    "christian-app-comparisons": {
+      "type": "pillar",
+      "ct": "web-pillar",
+      "lastmod": "2026-12-07",
+      "paths": {
+        "en": "/christian-app-comparisons",
+        "es": "/es/comparativa-apps-cristianas",
+        "pt": "/pt/comparativo-apps-cristaos",
+        "fr": "/fr/comparatif-applications-chretiennes",
+        "de": "/de/christliche-apps-vergleich",
+        "it": "/it/confronto-app-cristiane",
+        "ru": "/ru/sravnenie-hristianskih-prilozhenii",
+        "zh-hans": "/zh-hans/christian-app-comparisons",
+        "pl": "/pl/porownanie-aplikacji-chrzescijanskich",
+        "ko": "/ko/christian-app-comparisons"
+      }
+    }
+  }
+}

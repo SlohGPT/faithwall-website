@@ -8,54 +8,12 @@ import TestimonialsAndFAQ from '../components/TestimonialsAndFAQ';
 import FinalCTA from '../components/FinalCTA';
 import Footer from '../components/Footer';
 import facts from '../data/facts.json';
-import { homeFaq } from '../data/homeFaq';
-
-const HOME_TITLE = 'FaithWall — Daily Bible Verse Lock Screen App for iPhone';
-const HOME_DESC =
-  "FaithWall (Faith Wall) is an iPhone app, free to download, that puts the Bible verses you choose on your lock screen. See how it works and which translations it supports.";
-
-const mobileApplicationSchema = {
-  '@context': 'https://schema.org',
-  '@type': 'MobileApplication',
-  name: facts.brand,
-  alternateName: ['Faith Wall', facts.storeName],
-  operatingSystem: facts.minIOSText,
-  applicationCategory: 'LifestyleApplication',
-  description:
-    'FaithWall is an iOS app that displays daily Bible verses on the iPhone lock screen using wallpapers and widgets. Pick your own verse and see Scripture every time you check your phone. Free to download.',
-  url: 'https://faithwall.app/',
-  downloadUrl: facts.storeUrl,
-  installUrl: facts.storeUrl,
-  offers: {
-    '@type': 'Offer',
-    price: '0',
-    priceCurrency: 'USD',
-    description:
-      'Free to download.',
-  },
-  screenshot: [
-    'https://faithwall.app/assets/slideshow/slide1.webp',
-    'https://faithwall.app/assets/slideshow/slide2.webp',
-    'https://faithwall.app/assets/slideshow/slide3.webp',
-    'https://faithwall.app/assets/slideshow/slide4.webp',
-    'https://faithwall.app/assets/slideshow/slide5.webp',
-  ],
-  author: {
-    '@type': 'Person',
-    name: 'Karol Billik',
-    url: 'https://faithwall.app/about/karol-billik',
-  },
-};
-
-const faqSchema = {
-  '@context': 'https://schema.org',
-  '@type': 'FAQPage',
-  mainEntity: homeFaq.map((item) => ({
-    '@type': 'Question',
-    name: item.q,
-    acceptedAnswer: { '@type': 'Answer', text: item.a },
-  })),
-};
+import en from '../data/i18n/en/home.json';
+import { useHomeFaq } from '../data/homeFaq';
+import { useVerseSerif } from '../data/showcaseVerses';
+import { SITE } from '../i18n/langs';
+import { useCopy, useIsLocalized, useLang, useLangSite, usePagePath } from '../i18n/LangContext';
+import { fill } from '../i18n/format';
 
 // A hairline that fades out at both ends, so neighbouring sections meet softly instead of at a hard edge.
 function Seam() {
@@ -63,27 +21,85 @@ function Seam() {
 }
 
 export default function Home() {
+    const t = useCopy('home', en);
+    const localized = useIsLocalized();
+    const lang = useLang();
+    const site = useLangSite();
+    const pathOf = usePagePath();
+    const faq = useHomeFaq();
+    const verseSerif = useVerseSerif();
+    // English keeps its root URL; a translated home page is canonical at its own path.
+    const url = localized ? `${SITE}${pathOf('home') ?? lang.path}` : 'https://faithwall.app/';
+    const storeUrl = localized ? site.store.url : facts.storeUrl;
+    const inLanguage = localized ? { inLanguage: lang.htmlLang } : {};
+
+    const mobileApplicationSchema = {
+      '@context': 'https://schema.org',
+      '@type': 'MobileApplication',
+      name: facts.brand,
+      alternateName: ['Faith Wall', localized ? site.store.name : facts.storeName],
+      operatingSystem: fill(t.schema.operatingSystem, { minIOS: facts.minIOS }),
+      applicationCategory: 'LifestyleApplication',
+      description: t.schema.appDescription,
+      url,
+      ...inLanguage,
+      downloadUrl: storeUrl,
+      installUrl: storeUrl,
+      offers: {
+        '@type': 'Offer',
+        price: '0',
+        priceCurrency: 'USD',
+        description: t.schema.offerDescription,
+      },
+      screenshot: [
+        'https://faithwall.app/assets/slideshow/slide1.webp',
+        'https://faithwall.app/assets/slideshow/slide2.webp',
+        'https://faithwall.app/assets/slideshow/slide3.webp',
+        'https://faithwall.app/assets/slideshow/slide4.webp',
+        'https://faithwall.app/assets/slideshow/slide5.webp',
+      ],
+      author: {
+        '@type': 'Person',
+        name: 'Karol Billik',
+        url: 'https://faithwall.app/about/karol-billik',
+      },
+    };
+
+    const faqSchema = {
+      '@context': 'https://schema.org',
+      '@type': 'FAQPage',
+      ...inLanguage,
+      mainEntity: faq.map((item) => ({
+        '@type': 'Question',
+        name: item.q,
+        acceptedAnswer: { '@type': 'Answer', text: item.a },
+      })),
+    };
+
     return (
         <div className="min-h-screen">
             <Helmet>
-                <title>{HOME_TITLE}</title>
-                <meta name="description" content={HOME_DESC} />
-                <link rel="canonical" href="https://faithwall.app/" />
+                <title>{t.meta.title}</title>
+                <meta name="description" content={t.meta.description} />
+                <link rel="canonical" href={url} />
                 {/* Lora subset: the Lock Screen verse in the hero phone is only in the first viewport on wide screens, so the
-                    preload is wide-only and low priority; on phones the font loads when the verse is laid out. */}
-                <link rel="preload" as="font" type="font/woff2" href="/fonts/lora-semibold-latin.woff2" crossOrigin="anonymous" media="(min-width: 768px)" {...{ fetchpriority: 'low' }} />
+                    preload is wide-only and low priority; on phones the font loads when the verse is laid out.
+                    Left out where the language's verses are not set in it (see useVerseFont). */}
+                {verseSerif && (
+                    <link rel="preload" as="font" type="font/woff2" href="/fonts/lora-semibold-latin.woff2" crossOrigin="anonymous" media="(min-width: 768px)" {...{ fetchpriority: 'low' }} />
+                )}
                 <meta property="og:type" content="website" />
-                <meta property="og:url" content="https://faithwall.app/" />
-                <meta property="og:title" content={HOME_TITLE} />
-                <meta property="og:description" content={HOME_DESC} />
+                <meta property="og:url" content={url} />
+                <meta property="og:title" content={t.meta.title} />
+                <meta property="og:description" content={t.meta.description} />
                 <meta property="og:image" content="https://faithwall.app/og-card.jpg" />
                 <meta property="og:image:width" content="1200" />
                 <meta property="og:image:height" content="630" />
-                <meta property="og:image:alt" content="FaithWall — Daily Bible Verses on Your iPhone Lock Screen" />
-                <meta name="twitter:title" content={HOME_TITLE} />
-                <meta name="twitter:description" content={HOME_DESC} />
+                <meta property="og:image:alt" content={t.meta.imageAlt} />
+                <meta name="twitter:title" content={t.meta.title} />
+                <meta name="twitter:description" content={t.meta.description} />
                 <meta name="twitter:image" content="https://faithwall.app/og-card.jpg" />
-                <meta name="twitter:image:alt" content="FaithWall — Daily Bible Verses on Your iPhone Lock Screen" />
+                <meta name="twitter:image:alt" content={t.meta.imageAlt} />
                 <script type="application/ld+json">{JSON.stringify(faqSchema)}</script>
                 <script type="application/ld+json">{JSON.stringify(mobileApplicationSchema)}</script>
             </Helmet>

@@ -1,0 +1,68 @@
+{
+  "title": "Vie de prière : construire sa routine avec son iPhone",
+  "intro": "Le téléphone est l’objet qui a le plus de chances d’interrompre ta prière. Il peut aussi être celui qui t’y ramène. Ce guide montre comment utiliser iOS avec discernement (alarmes, rappels, modes Concentration, écran verrouillé) pour soutenir une vie de prière qui tient dans la durée.",
+  "metaTitle": "Vie de prière sur iPhone : rappels, alarmes et verset",
+  "metaDescription": "Une vie de prière régulière avec ton iPhone : alarmes, rappels, mode Concentration et verset sur l’écran verrouillé, pour passer de l’intention au rythme.",
+  "howToName": "Régler son iPhone pour soutenir sa vie de prière",
+  "sections": [
+    {
+      "type": "callout",
+      "icon": "zap",
+      "title": "En bref",
+      "content": "**Construire sa vie de prière avec un iPhone**, c’est se servir des alarmes, des rappels et des modes Concentration d’iOS pour soutenir une prière régulière, pas pour la remplacer. Le minimum : trois alarmes nommées (7 h, midi, 21 h), un mode Concentration « Recueillement », et sur l’écran verrouillé un verset qui t’invite à prier. Le rythme vient avec la répétition, pas avec une app de plus."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Commence par le déclencheur, pas par l’app"
+    },
+    {
+      "type": "paragraph",
+      "text": "La plupart des apps de prière échouent de la même façon : elles te demandent de penser à les ouvrir. Une habitude ne fonctionne pas ainsi. Construis d’abord le déclencheur (un son, un lieu, un moment), puis mets le téléphone à son service."
+    },
+    {
+      "type": "tip",
+      "content": "**Accroche la prière à un geste que tu fais déjà :** la première gorgée de café, le moment où tu t’assieds dans le métro ou la voiture, l’instant où tu poses ton téléphone pour la nuit. Ajoute le rappel de l’iPhone par-dessus ce geste existant, au lieu d’inventer une habitude à partir de rien."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Quatre réglages d’iPhone qui changent la donne"
+    },
+    {
+      "type": "steps",
+      "items": [
+        "**Un verset sur l’écran verrouillé** : choisis dans FaithWall un verset qui t’appelle à la prière ; tu le verras chaque fois que tu prendras ton téléphone.",
+        "**Trois alarmes dans la journée** : 7 h, midi, 21 h, dans l’app Horloge. Donne à chacune le nom d’une prière (« Merci », « Pardon », « Relecture de la journée »). Une minute suffit.",
+        "**Un mode Concentration « Recueillement »** : dans Réglages, Concentration, crée un mode qui coupe tout sauf la famille, et programme-le par exemple de 6 h 30 à 7 h.",
+        "**Un carnet vocal** : quand quelque chose te touche, dis-le dans l’app Dictaphone. C’est plus rapide que d’écrire, et souvent plus sincère."
+      ]
+    },
+    {
+      "type": "verse",
+      "$v": "52:5:17",
+      "reference": "1 Thessaloniciens 5:17",
+      "text": "Priez sans cesse."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Prier tout au long du jour, concrètement, avec un iPhone"
+    },
+    {
+      "type": "paragraph",
+      "text": "Paul ne demandait pas un monologue ininterrompu. Il décrivait une attitude : la conscience continue de la présence de Dieu. L’iPhone peut soutenir cette attitude par de **petites touches répétées** : un verset sur l’écran verrouillé, un rappel dans l’app Rappels qui dit simplement « respire, Il est là », une liste des personnes pour qui tu t’es engagé à prier aujourd’hui."
+    },
+    {
+      "type": "paragraph",
+      "text": "Pour installer ton verset pas à pas, lis le [[daily-scripture-lock-screen|guide du verset sur l’écran verrouillé]]. Et s’il te faut un verset pour démarrer, le [[random-verse|générateur de versets bibliques au hasard]] en propose un à chaque appui."
+    },
+    {
+      "type": "cta",
+      "title": "Un verset qui t’appelle à la prière, sur ton écran verrouillé",
+      "description": "Choisis-le dans FaithWall : il sera là chaque fois que tu prendras ton iPhone.",
+      "buttonText": "Télécharger FaithWall",
+      "buttonUrl": "https://apps.apple.com/fr/app/id6756815070"
+    }
+  ]
+}

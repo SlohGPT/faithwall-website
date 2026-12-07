@@ -5,6 +5,8 @@ import { C, Glow, Phone, Spark, T, n } from '../illustrations/primitives';
 import Live from './Live';
 import SectionIcon from './SectionIcon';
 import StepDiagram, { type DiagramStep } from './StepDiagram';
+import en from '../../data/i18n/en/home.json';
+import { useCopy } from '../../i18n/LangContext';
 
 /**
  * Part B (Karol approved the captures 11-17): visuals for the homepage FAQ. Everything here is decorative and aria-hidden; the
@@ -18,9 +20,6 @@ const ICONS: LucideIcon[] = [BookOpen, ListOrdered, Smartphone, Shuffle];
 export function FaqIcon({ index }: { index: number }) {
   return <SectionIcon icon={ICONS[index] ?? HelpCircle} size="sm" />;
 }
-
-/** The "how does it work" answer is the setup answer: it gets the step diagram. */
-export const isSetupQuestion = (q: string) => /how does .* work/i.test(q);
 
 const sp = { className: 'h-6 w-6', strokeWidth: 1.9, 'aria-hidden': true, focusable: false } as const;
 
@@ -51,14 +50,17 @@ function WallpaperOrWidget() {
   );
 }
 
-// Labels come from the answer: "You pick your own verse ... Then you choose how to show it: a ... wallpaper ... or a ... widget".
-const SETUP: DiagramStep[] = [
-  { label: 'Pick your verse', icon: <Search {...sp} /> },
-  { label: 'Choose how to show it', icon: <SlidersHorizontal {...sp} /> },
-  { label: 'Wallpaper or widget', icon: <WallpaperOrWidget /> },
-];
-
+/**
+ * The step diagram of the setup answer (the FAQ item with `"$visual": "setup"` in home.json).
+ * Labels come from the answer: "You pick your own verse ... Then you choose how to show it: a ... wallpaper ... or a ... widget".
+ */
 export function HomeFaqSetupDiagram() {
+  const t = useCopy('home', en).faq.diagram;
+  const SETUP: DiagramStep[] = [
+    { label: t.pick, icon: <Search {...sp} /> },
+    { label: t.choose, icon: <SlidersHorizontal {...sp} /> },
+    { label: t.wallpaperOrWidget, icon: <WallpaperOrWidget /> },
+  ];
   return (
     <div className="px-5 pb-6">
       <StepDiagram steps={SETUP} className="!my-0" />

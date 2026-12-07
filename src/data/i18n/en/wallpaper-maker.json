@@ -1,0 +1,365 @@
+{
+  "$note": "Text of the Bible verse wallpaper maker (src/pages/WallpaperMaker.tsx, src/components/WallpaperGallery.tsx). Every string is text to translate, except values under keys that start with $ (ids, coordinates, lists of style ids): copy those as they are. Placeholders in {braces} stay as written: {width} {height} (pixels), {text} {reference} {translation} (the visitor's verse), {filename}, {bibleName} and {bibleLabel} (full and short name of this language's Bible from site.json, e.g. King James Version / KJV; they work in verse.source, the faq answers and gallery.source). Where the English says the KJV text is in the public domain, say what is true for this language's Bible. Markup in guide.daily.more: [[page-id|link text]] links to that page in this language (plain text while the page is not published). Verse objects {$v, ref, text}: $v is book:chapter:verse (book 1-66, KJV numbering, Psalms = 19); ref and text are filled by a script from this language's Bible, never typed. quickVerses[0] is the verse the page opens with and the placeholder of the reference field; on translated pages Random verse picks from quickVerses + moreVerses (the English page uses its own list of 100 KJV verses, so moreVerses is not in the English bundle). Keys under background.styles, photo.letteringStyles, size.sizes and size.positions are fixed ids: translate the values only (size.positions values are capitalised by CSS). background.$hiddenStyles and photo.$hiddenLettering: style ids not offered in this language (Chinese and Korean: put \"sunrise\" in photo.$hiddenLettering, their fonts have no italic). background.sample: two letters of the language's script shown in the style buttons. download.filePrefix and download.fileFallback are parts of the saved file's name: lower-case words joined by hyphens. guide.make.diagram and guide.set.diagram are the short labels under the step icons (different words per diagram, as short as the English). guide.daily.more is the translated pages' own closing sentence (the English page shows a longer one with links to English-only pages). gallery.* is not shown on translated pages yet (the ready-made images are English).",
+  "meta": {
+    "title": "Bible Verse Wallpaper Maker — Free iPhone Lock Screen Generator",
+    "description": "Make a Bible verse wallpaper for your iPhone, Android or desktop in seconds. Pick a style, keep the verse clear of the lock-screen clock, and download the image."
+  },
+  "schema": {
+    "name": "Bible Verse Wallpaper Maker",
+    "browserRequirements": "Requires a modern web browser with HTML5 canvas support",
+    "featureList": [
+      "Wallpaper sizes for iPhone, iPhone Pro Max, Android and 4K desktop",
+      "Seven generated styles, no stock photos",
+      "Keeps text clear of the iPhone lock-screen clock and bottom buttons",
+      "Runs in the browser; nothing is uploaded"
+    ],
+    "authorJobTitle": "Founder"
+  },
+  "breadcrumbs": {
+    "home": "Home",
+    "page": "Bible Verse Wallpaper Maker"
+  },
+  "hero": {
+    "eyebrow": "Free Tool",
+    "title": "Bible Verse Wallpaper Maker",
+    "intro": "Type or pick a verse, choose a style and a screen size, and download a wallpaper for your iPhone lock screen, your Android phone or your desktop. On phone sizes the verse stays clear of the clock and the bottom buttons."
+  },
+  "preview": {
+    "canvasLabel": "Wallpaper preview: {text} {reference}",
+    "caption": "Preview at {width}×{height}px, drawn exactly like the download",
+    "captionWithFrame": "Preview at {width}×{height}px, drawn exactly like the download. The frame and lock-screen UI are shown only here",
+    "dragHint": "Drag the preview to move your photo",
+    "guidePhone": "Show clock guide (preview only)",
+    "guideDesktop": "Show menu bar and dock (preview only)",
+    "pillLabel": "Show preview",
+    "pill": "Preview"
+  },
+  "verse": {
+    "heading": "Verse",
+    "textLabel": "Verse text",
+    "textPlaceholder": "Type or paste a verse",
+    "referenceLabel": "Reference",
+    "translationLabel": "Translation",
+    "random": "Random verse",
+    "source": "Random and quick picks use public-domain {bibleLabel} text."
+  },
+  "quickVerses": [
+    {
+      "$v": "43:3:16",
+      "ref": "John 3:16",
+      "text": "For God so loved the world, that he gave his only begotten Son, that whosoever believeth in him should not perish, but have everlasting life."
+    },
+    {
+      "$v": "19:23:1",
+      "ref": "Psalm 23:1",
+      "text": "The LORD is my shepherd; I shall not want."
+    },
+    {
+      "$v": "50:4:13",
+      "ref": "Philippians 4:13",
+      "text": "I can do all things through Christ which strengtheneth me."
+    },
+    {
+      "$v": "23:41:10",
+      "ref": "Isaiah 41:10",
+      "text": "Fear thou not; for I am with thee: be not dismayed; for I am thy God: I will strengthen thee; yea, I will help thee; yea, I will uphold thee with the right hand of my righteousness."
+    },
+    {
+      "$v": "24:29:11",
+      "ref": "Jeremiah 29:11",
+      "text": "For I know the thoughts that I think toward you, saith the LORD, thoughts of peace, and not of evil, to give you an expected end."
+    },
+    {
+      "$v": "6:1:9",
+      "ref": "Joshua 1:9",
+      "text": "Have not I commanded thee? Be strong and of a good courage; be not afraid, neither be thou dismayed: for the LORD thy God is with thee whithersoever thou goest."
+    },
+    {
+      "$v": "19:46:1",
+      "ref": "Psalm 46:1",
+      "text": "God is our refuge and strength, a very present help in trouble."
+    }
+  ],
+  "moreVerses": [
+    {
+      "$v": "20:3:5-6",
+      "ref": "Proverbs 3:5-6",
+      "text": "Trust in the LORD with all thine heart; and lean not unto thine own understanding. In all thy ways acknowledge him, and he shall direct thy paths."
+    },
+    {
+      "$v": "45:8:28",
+      "ref": "Romans 8:28",
+      "text": "And we know that all things work together for good to them that love God, to them who are the called according to his purpose."
+    },
+    {
+      "$v": "40:11:28",
+      "ref": "Matthew 11:28",
+      "text": "Come unto me, all ye that labour and are heavy laden, and I will give you rest."
+    },
+    {
+      "$v": "47:5:17",
+      "ref": "2 Corinthians 5:17",
+      "text": "Therefore if any man be in Christ, he is a new creature: old things are passed away; behold, all things are become new."
+    },
+    {
+      "$v": "19:34:18",
+      "ref": "Psalm 34:18",
+      "text": "The LORD is nigh unto them that are of a broken heart; and saveth such as be of a contrite spirit."
+    },
+    {
+      "$v": "60:5:7",
+      "ref": "1 Peter 5:7",
+      "text": "Casting all your care upon him; for he careth for you."
+    },
+    {
+      "$v": "23:40:31",
+      "ref": "Isaiah 40:31",
+      "text": "But they that wait upon the LORD shall renew their strength; they shall mount up with wings as eagles; they shall run, and not be weary; and they shall walk, and not faint."
+    },
+    {
+      "$v": "40:6:33",
+      "ref": "Matthew 6:33",
+      "text": "But seek ye first the kingdom of God, and his righteousness; and all these things shall be added unto you."
+    },
+    {
+      "$v": "58:11:1",
+      "ref": "Hebrews 11:1",
+      "text": "Now faith is the substance of things hoped for, the evidence of things not seen."
+    },
+    {
+      "$v": "55:1:7",
+      "ref": "2 Timothy 1:7",
+      "text": "For God hath not given us the spirit of fear; but of power, and of love, and of a sound mind."
+    },
+    {
+      "$v": "19:119:105",
+      "ref": "Psalm 119:105",
+      "text": "Thy word is a lamp unto my feet, and a light unto my path."
+    },
+    {
+      "$v": "43:14:27",
+      "ref": "John 14:27",
+      "text": "Peace I leave with you, my peace I give unto you: not as the world giveth, give I unto you. Let not your heart be troubled, neither let it be afraid."
+    },
+    {
+      "$v": "25:3:22-23",
+      "ref": "Lamentations 3:22-23",
+      "text": "It is of the LORD's mercies that we are not consumed, because his compassions fail not. They are new every morning: great is thy faithfulness."
+    }
+  ],
+  "background": {
+    "heading": "Background",
+    "legend": "Background style",
+    "$hiddenStyles": [],
+    "sample": "Aa",
+    "styles": {
+      "black": "Pure black",
+      "dark-gradient": "Dark gradient",
+      "sunrise": "Sunrise",
+      "cream": "Cream paper",
+      "navy-gold": "Navy and gold",
+      "minimal-white": "Minimal white",
+      "bold-sans": "Bold sans"
+    },
+    "yourPhoto": "Your photo"
+  },
+  "photo": {
+    "opening": "Opening photo...",
+    "chooseOther": "Choose a different photo",
+    "choose": "Choose a photo",
+    "formats": "JPG, PNG or WebP from your device",
+    "privacy": "Your photo never leaves your device.",
+    "errors": {
+      "generic": "We could not open that photo. Try a JPG or PNG.",
+      "not-image": "That file is not an image. Choose a JPG or PNG photo.",
+      "too-large": "That photo is very large (over 60 MB). Try a smaller JPG or PNG.",
+      "decode": "We could not open that photo. HEIC and some very large files are not supported in every browser. Try saving it as a JPG or PNG and choose it again."
+    },
+    "zoom": "Zoom",
+    "leftRight": "Left / right",
+    "upDown": "Up / down",
+    "darken": "Darken for readability",
+    "lighten": "Lighten for readability",
+    "blur": "Blur",
+    "textColour": "Text colour",
+    "toneLight": "White",
+    "toneDark": "Dark",
+    "lettering": "Lettering",
+    "$hiddenLettering": [],
+    "letteringStyles": {
+      "black": "Serif",
+      "sunrise": "Italic serif",
+      "dark-gradient": "Sans",
+      "bold-sans": "Bold"
+    },
+    "reset": "Reset adjustments",
+    "remove": "Remove photo"
+  },
+  "size": {
+    "heading": "Size and position",
+    "legend": "Screen size",
+    "sizes": {
+      "iphone": "iPhone",
+      "iphone-pro-max": "iPhone Pro Max",
+      "android": "Android",
+      "desktop-4k": "Desktop / laptop 4K"
+    },
+    "positionLegend": "Verse position",
+    "positions": {
+      "middle": "middle",
+      "lower": "lower"
+    }
+  },
+  "download": {
+    "heading": "Download",
+    "button": "Download PNG",
+    "busy": "Rendering...",
+    "facts": "{width}×{height}px, no watermark, nothing uploaded",
+    "share": "Save or share image",
+    "shareTitle": "Bible verse wallpaper",
+    "filePrefix": "bible-verse-wallpaper",
+    "fileFallback": "verse",
+    "status": {
+      "rendering": "Rendering your wallpaper...",
+      "failed": "Your browser could not create the image. Try a different browser.",
+      "shareCancelled": "Share cancelled. Your image is still ready below.",
+      "shared": "Done. Choose Save Image in the share sheet to put it in Photos.",
+      "downloaded": "Downloaded. Check your Downloads folder or Photos."
+    },
+    "saved": "Saved"
+  },
+  "next": {
+    "heading": "Now set it as your wallpaper",
+    "iphone": {
+      "title": "iPhone",
+      "steps": [
+        "Choose Save Image in the share sheet (or use Download PNG).",
+        "Open Photos, open the image, tap Share, then Use as Wallpaper.",
+        "Or go to Settings, Wallpaper, Add New Wallpaper, Photos and pick it.",
+        "Leave the preview as it is; the image already fits the screen."
+      ]
+    },
+    "android": {
+      "title": "Android",
+      "steps": [
+        "Open the image in Photos or Gallery.",
+        "Tap the three-dot menu and choose Set as wallpaper.",
+        "Pick Lock screen, Home screen or both."
+      ]
+    },
+    "desktop": {
+      "title": "Desktop or laptop",
+      "steps": [
+        "Windows: right-click the file and choose Set as desktop background.",
+        "Mac: System Settings, Wallpaper, Add Photo."
+      ]
+    },
+    "again": "Need the file again?",
+    "downloadFile": "Download {filename}"
+  },
+  "quickAnswer": {
+    "label": "Quick answer:",
+    "text": "this free Bible verse wallpaper maker turns any verse into a phone or desktop image in your browser, with a layout that keeps the text clear of the iPhone lock-screen clock and bottom buttons, and exports it as a PNG with nothing uploaded."
+  },
+  "guide": {
+    "make": {
+      "heading": "How do I make a Bible verse wallpaper for iPhone?",
+      "intro": "Type or paste a verse, add the reference, pick a style and the iPhone size, then save the image. The maker above draws it on a canvas in your browser, keeps the words out of the clock area, and exports a PNG you can set as your lock screen from Photos in a few taps.",
+      "diagram": [
+        "Verse",
+        "Style",
+        "Size",
+        "Save"
+      ],
+      "steps": [
+        "Enter the verse, or tap Random verse or a quick pick. The reference goes on its own line under the text.",
+        "Choose a style. Black, navy and gold, and cream paper are the easiest to read.",
+        "Leave the size on iPhone, and switch the verse between Middle and Lower if you want it higher or lower on the screen.",
+        "Tap Save or share image, then follow the steps that appear for your device."
+      ]
+    },
+    "size": {
+      "heading": "What size should an iPhone lock screen wallpaper be?",
+      "paragraphs": [
+        "Use an image with the same shape as your screen. For recent standard iPhones that is 1179×2556 pixels, and Pro Max and Plus models use 1290×2796. Newer iPhones differ by a few percent, and iOS scales a same-shaped image to fit, so the two iPhone presets here work across models.",
+        "Android phones commonly use 1080×2400, and a 4K desktop or laptop screen is 3840×2160. A larger image never hurts, but a different shape does: iOS and Android crop a wallpaper that does not match the screen's proportions, which is how verses end up cut off at the edges."
+      ]
+    },
+    "zones": {
+      "heading": "Where should I put the text so the clock doesn't cover it?",
+      "paragraphs": [
+        "Keep the verse out of the top third, where the lock-screen date, clock and widgets sit, and out of the bottom ten percent, where the flashlight and camera buttons are. On phone sizes this tool reserves the top 35% and bottom 12%, then centers or lowers the verse in the space between.",
+        "Long verses shrink to fit that space rather than running under the clock, so a short promise gets large type and a full psalm verse gets smaller type. If you want to see the zones, switch on the clock guide in the preview. It is never part of the exported image."
+      ]
+    },
+    "set": {
+      "heading": "How do I set a Bible verse image as my lock screen?",
+      "intro": "On iPhone, save the image to Photos, open it, tap Share, then Use as Wallpaper. You can also go to Settings, Wallpaper, Add New Wallpaper, then Photos. On Android, open the image in your gallery, tap the menu, choose Set as wallpaper, and pick Lock screen.",
+      "diagram": [
+        "Photos",
+        "Share",
+        "Use as Wallpaper"
+      ],
+      "homeScreen": "iOS also lets you choose whether the same image appears on your Home Screen."
+    },
+    "desktop": {
+      "heading": "Can I make a Bible verse wallpaper for desktop, laptop or Android?",
+      "text": "Yes. Choose the Android preset (1080×2400) for most phones, or Desktop / laptop 4K (3840×2160) for a widescreen background. The clock-and-button spacing applies only to phone sizes, so a desktop verse is centered in a wide margin instead. Pure black and bold sans both work well for dark desktops."
+    },
+    "daily": {
+      "heading": "How can I get a new Bible verse every day without remaking the wallpaper?",
+      "paragraphs": [
+        "A wallpaper you make by hand stays the same until you rebuild it. FaithWall, an iPhone app, takes over that chore: you choose a verse in the app, and it reaches your lock screen as a full-screen wallpaper or a lock-screen widget, so you stop opening an editor every time you want a different verse.",
+        "You pick the verse yourself, by book, chapter and verse or by search, in 24 translations. From there it gets onto the lock screen one of two ways: as a full-screen wallpaper that an Apple Shortcut applies, or as a lock-screen widget that starts with the verse you picked and then shows random verses hourly, every 8 hours, or daily. Wallpaper backgrounds include 15 Faith Wallpapers, your own photos, gradients, and plain black or gray."
+      ],
+      "more": "Want to read more first? See the [[daily-scripture-lock-screen|daily Scripture lock screen guide]], or the [[random-verse|random Bible verse generator]] if you need a verse to start with."
+    }
+  },
+  "cta": {
+    "heading": "Put a verse on your lock screen without remaking it",
+    "text": "In FaithWall, an iPhone app, you pick the verse yourself, by book, chapter and verse or by search, in 24 translations. It then reaches your lock screen as a full-screen wallpaper applied by an Apple Shortcut, or as a lock-screen widget that starts with the verse you picked and then shows random verses hourly, every 8 hours, or daily.",
+    "backgrounds": "Wallpaper backgrounds include 15 Faith Wallpapers, your own photos, gradients, and plain black or gray."
+  },
+  "faq": {
+    "heading": "Frequently asked questions",
+    "items": [
+      {
+        "question": "Is this Bible verse wallpaper maker free?",
+        "answer": "Yes. There is no account, no watermark and no limit on how many wallpapers you make. The image is drawn in your browser and nothing you type is uploaded."
+      },
+      {
+        "question": "Does the exported image include the clock guide?",
+        "answer": "No. The faint clock and button guide appears only in the on-screen preview so you can see where the iPhone lock screen will draw over the image. The file you save is just the background and the verse."
+      },
+      {
+        "question": "Which Bible translation can I use?",
+        "answer": "Type or paste any text and label it with any translation. The Random verse button and the quick picks use public-domain {bibleName} text. Many modern translations are copyrighted, so if you plan to post an image publicly, check the publisher’s quotation rules first."
+      },
+      {
+        "question": "Can I use my own photo as the background?",
+        "answer": "Yes. Choose \"Your photo\" under Background, then zoom and drag it into place and use the darken and blur sliders so the verse stays readable. The photo is processed in your browser and never leaves your device. FaithWall, the iPhone app, can also put your chosen verses over your own photos, gradients, plain black or gray, or its 15 Faith Wallpapers."
+      },
+      {
+        "question": "Why is the verse placed low on the iPhone wallpapers?",
+        "answer": "The iPhone lock screen draws the date, the clock and any widgets over roughly the top third of the image, and the flashlight and camera buttons sit at the bottom. On phone sizes the maker keeps the verse between those two zones. Use the Middle or Lower switch to nudge it within that space."
+      },
+      {
+        "question": "What is the difference between this maker and FaithWall?",
+        "answer": "This page makes one image that you set by hand. FaithWall is an iPhone app where you pick a verse (by reference or by search, in 24 translations) and it puts the verse on your lock screen as a wallpaper applied by an Apple Shortcut, or as a lock-screen widget that starts with the verse you picked and then shows random verses."
+      }
+    ]
+  },
+  "gallery": {
+    "heading": "Ready-made Bible verse wallpapers",
+    "intro": "Each one is a full-size image: iPhone wallpapers are 1179 by 2556 and the desktop ones are 4K. To use one on an iPhone, save it to Photos (open the image, touch and hold, then choose Add to Photos), open it in Photos, tap Share, then Use as Wallpaper. The verse sits lower than the middle on purpose, because the lock screen draws the date, clock and widgets over the top third of the picture. Tap Customize to open the same verse and style in the maker above and change anything.",
+    "filterLabel": "Filter wallpapers by theme",
+    "all": "All",
+    "phones": "iPhone lock screen wallpapers",
+    "desktops": "4K desktop and laptop wallpapers",
+    "download": "Download",
+    "customize": "Customize",
+    "source": "Verse text is the {bibleName}, which is in the public domain.",
+    "imageName": "{reference} {translation} Bible verse wallpaper",
+    "imageCaption": "{reference} {translation}: {text}"
+  }
+}

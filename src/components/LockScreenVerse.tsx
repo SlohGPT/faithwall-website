@@ -1,5 +1,9 @@
 import type { CSSProperties } from 'react';
 import { pickLockPalette, lockVerseSize } from '../lib/lockScreenPalettes';
+import en from '../data/i18n/en/ui.json';
+import { useCopy } from '../i18n/LangContext';
+import { useVerseFont } from '../data/showcaseVerses';
+import { splitAt } from '../i18n/format';
 
 /**
  * A verse block drawn as the top of an iPhone lock screen, in the same look as
@@ -9,6 +13,7 @@ import { pickLockPalette, lockVerseSize } from '../lib/lockScreenPalettes';
  * reference and the caption. Geometry lives in src/index.css (.lockfig-*).
  */
 export default function LockScreenVerse({ text, reference }: { text: string; reference: string }) {
+  const [captionBefore, captionAfter] = splitAt(useCopy('ui', en).lockfig.caption, 'reference');
   const pal = pickLockPalette(reference);
   const size = lockVerseSize(text);
 
@@ -40,7 +45,7 @@ export default function LockScreenVerse({ text, reference }: { text: string; ref
           <cite className="lockfig-ref" style={refStyle}>{reference}</cite>
         </div>
       </div>
-      <figcaption className="lockfig-caption">{reference} as a lock screen</figcaption>
+      <figcaption className="lockfig-caption">{captionBefore}{reference}{captionAfter}</figcaption>
     </figure>
   );
 }
@@ -59,7 +64,9 @@ export const APP_VERSE_MIN = 2.0;
 
 /** Verse size in cqw of the screen width: 5.6 (the app's 72 pt) for short verses, stepping down as the text grows, never below 2.0. */
 export function appVerseSize(text: string): number {
-  const n = text.length;
+  // A Chinese or Korean character is about twice as wide as a Latin letter, so it counts twice.
+  let n = text.length;
+  for (let i = 0; i < text.length; i++) if (text.charCodeAt(i) >= 0x2e80) n++;
   if (n <= 80) return APP_VERSE_MAX;
   if (n <= 120) return 4.8;
   if (n <= 180) return 4.2;
@@ -68,8 +75,6 @@ export function appVerseSize(text: string): number {
   if (n <= 500) return 2.5;
   return APP_VERSE_MIN;
 }
-
-const APP_VERSE_FONT = "'FW Verse Serif', 'Gelasio', Georgia, serif";
 
 export function AppLockVerse({
   text,
@@ -84,6 +89,8 @@ export function AppLockVerse({
   color?: string;
 }) {
   const s = size ?? appVerseSize(text);
+  // 'FW Verse Serif' (Latin only) where the language's verses fit it, system serifs otherwise.
+  const fontFamily = useVerseFont();
   return (
     <div
       className="absolute text-center"
@@ -93,7 +100,7 @@ export function AppLockVerse({
         right: '12%',
         bottom: '21%',
         color,
-        fontFamily: APP_VERSE_FONT,
+        fontFamily,
         fontWeight: 600,
         textShadow: `0 0.16cqw ${(0.12 * s).toFixed(3)}cqw rgba(0,0,0,0.8)`,
       }}

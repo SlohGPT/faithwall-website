@@ -1,0 +1,104 @@
+{
+  "meta": {
+    "title": "Bibelvers ziehen: {count} bekannte Verse, {themes} Themen",
+    "description": "Zieh einen zufälligen Bibelvers: {count} bekannte Verse zu {themes} Themen, wortgetreu aus der {bibleLabel}. Kopieren, teilen oder als Hintergrundbild nutzen."
+  },
+  "breadcrumbHome": "Startseite",
+  "breadcrumb": "Bibelvers ziehen",
+  "kicker": "Bibel-Tool",
+  "h1": "Bibelvers ziehen: der Zufallsgenerator",
+  "intro": "Hier kannst du einen Bibelvers ziehen: Bei jedem Tippen zeigt dir der Generator einen zufälligen Bibelvers. Er schöpft aus {count} bekannten Versen zu {themes} Themen wie Frieden, Hoffnung und Kraft, jeder wortgetreu aus der {bibleLabel} zitiert, mit Stellenangabe. Wähle ein Thema oder lass alle Themen an und überlass die Wahl dem Zufall.",
+  "card": {
+    "quote": "„{text}“",
+    "attribution": "{ref} ({bibleLabel})",
+    "shareText": "„{text}“ ({ref}, {bibleLabel})",
+    "newVerse": "Neuer Vers",
+    "copy": "Kopieren",
+    "copied": "Kopiert",
+    "share": "Teilen",
+    "makeWallpaper": "Als Hintergrundbild gestalten",
+    "themesLabel": "Themen",
+    "allThemes": "Alle Themen",
+    "source": "Einer von {count} Versen aus der {bibleLabel}."
+  },
+  "themes": {
+    "comfort": "Trost",
+    "courage": "Mut",
+    "faith": "Glaube",
+    "gratitude": "Dankbarkeit",
+    "guidance": "Führung",
+    "hope": "Hoffnung",
+    "joy": "Freude",
+    "love": "Liebe",
+    "peace": "Frieden",
+    "strength": "Kraft"
+  },
+  "sections": [
+    {
+      "heading": "Bibelvers ziehen: Wie funktioniert das?",
+      "paragraphs": [
+        "Ein Zufallsgenerator für Bibelverse wählt auf Knopfdruck einen Vers aus der Bibel für dich aus, ohne Anmeldung und ohne dass du selbst ein Buch oder Kapitel aussuchen musst. Dieser hier schöpft aus {count} bekannten Versen; jedes Ergebnis ist also ein Vers, der es wert ist, zweimal gelesen zu werden.",
+        "Die Verse sind in {themes} Themen geordnet: Liebe, Frieden, Kraft, Hoffnung, Trost, Glaube, Freude, Dankbarkeit, Mut und Führung. Wähle ein Thema, wenn du ein Wort für einen bestimmten Tag suchst, oder lass alle Themen an, wenn du dich überraschen lassen willst."
+      ]
+    },
+    {
+      "heading": "Kann ich den Generator auch für Bibelzitate nutzen?",
+      "paragraphs": [
+        "Ja. Jedes Ergebnis ist ein vollständiger Vers mit Stellenangabe und dem Namen der Bibel daneben; du kannst ihn also als korrekt belegtes Bibelzitat kopieren oder teilen. Um aus einem Zitat ein Bild für den iPhone-Sperrbildschirm zu machen, öffne es in unserem [[wallpaper-maker|Generator für Bibelvers-Hintergrundbilder]]."
+      ]
+    },
+    {
+      "heading": "Ist die Auswahl wirklich zufällig?",
+      "paragraphs": [
+        "Innerhalb der Liste ja. Jedes Tippen zieht mit gleicher Wahrscheinlichkeit einen Vers des gewählten Themas, über den Zufallszahlengenerator deines Browsers, und derselbe Vers erscheint nie zweimal hintereinander. Die Liste ist von Hand zusammengestellt und umfasst nicht die ganze Bibel; auf ein Geschlechtsregister oder einen Gesetzestext stößt du hier also nicht."
+      ]
+    },
+    {
+      "heading": "Welche Bibel verwendet dieser Generator?",
+      "paragraphs": [
+        "Alle Verse stammen aus der {bibleLabel}, und dieser Name steht neben jeder Stellenangabe. Es ist die Bibel, die die FaithWall-App auf Deutsch verwendet. Die Verse sind wortgetreu zitiert, nichts ist umschrieben."
+      ]
+    },
+    {
+      "heading": "Wie sehe ich jeden Tag einen Bibelvers, ohne eine Seite zu öffnen?",
+      "paragraphs": [
+        "Am einfachsten mit einer App, die Gottes Wort auf deinem iPhone-Sperrbildschirm hält. FaithWall macht das mit einem Vers, den du selbst wählst: als Hintergrundbild, das ein Apple-Kurzbefehl festlegt, oder als Sperrbildschirm-Widget, das diesen Vers zeigt (eine optionale Einstellung, standardmäßig aus, lässt das Widget stattdessen zufällige Verse zeigen).",
+        "Unser [[daily-scripture-lock-screen|Ratgeber zum Bibelvers auf dem Sperrbildschirm]] erklärt die Einrichtung, den Unterschied zwischen Hintergrundbild und Widget und welche Verse auf einem kleinen Bildschirm am besten wirken. Wenn dich hier ein Vers anspricht, macht die Taste darunter ein Hintergrundbild daraus."
+      ]
+    },
+    {
+      "heading": "Wie nutze ich einen zufälligen Vers zum Auswendiglernen oder für die Stille Zeit?",
+      "paragraphs": [
+        "Sieh den Zufallsvers als Ausgangspunkt, nicht als das Ganze. Lies den Vers ein paarmal laut und bleib dann eine Minute bei ihm. Zum Auswendiglernen wählst du das Thema, das zu dem passt, woran du gerade arbeitest, etwa Kraft oder Frieden, und tippst weiter, bis ein Vers dazu passt.",
+        "Kopiere den Vers, notiere dir neben den Worten auch die Stellenangabe und lies dann das Kapitel drumherum in deiner Bibel."
+      ]
+    }
+  ],
+  "faqHeading": "Häufige Fragen",
+  "faq": [
+    {
+      "question": "Woher stammen diese Verse?",
+      "answer": "Aus der {bibleLabel}. Die Liste enthält {count} bekannte Verse zu {themes} Themen, jeder wortgetreu mit Stellenangabe zitiert."
+    },
+    {
+      "question": "Kann ich einen dieser Verse als Sperrbildschirm festlegen?",
+      "answer": "Ja. Die Hintergrundbild-Taste unter jedem Vers öffnet unseren Hintergrundbild-Generator mit diesem Vers. Für einen Vers, der auf deinem Sperrbildschirm bleibt, gibt es FaithWall: In dieser iPhone-App wählst du einen Vers, und sie zeigt ihn als Hintergrundbild, das ein Kurzbefehl festlegt, oder als Sperrbildschirm-Widget mit diesem Vers (eine optionale Einstellung, standardmäßig aus, lässt das Widget stattdessen zufällige Verse zeigen)."
+    },
+    {
+      "question": "Ist das dieselbe Versliste wie in FaithWall?",
+      "answer": "Nein. Diese Seite schöpft aus ihrer eigenen kurzen Liste. In FaithWall wählst du den Vers für dein Hintergrundbild selbst, und um ihn zu finden, kannst du in der App durch die ganze Bibel blättern."
+    },
+    {
+      "question": "Speichert oder verfolgt dieser Generator, was ich tue?",
+      "answer": "Du meldest dich nicht an, um diese Seite zu nutzen, und die Zufallsauswahl passiert in deinem Browser. Welchen Vers du ziehst, wird nirgendwohin gesendet."
+    },
+    {
+      "question": "Was ist der Unterschied zu einem Bibelvers des Tages?",
+      "answer": "Ein Bibelvers des Tages ist ein fester Vers, der nach Zeitplan wechselt, meist alle 24 Stunden; viele kennen das von der Tageslosung der Herrnhuter Brüdergemeine. Wenn du hier einen Bibelvers ziehst, bekommst du bei jedem Tippen einen neuen Vers, ohne Zeitplan und ohne Warten. Das passt für einen kurzen Moment, aber du musst die Seite dafür öffnen, während eine Sperrbildschirm-App dir den Vers vor Augen hält."
+    },
+    {
+      "question": "Ziehe ich den Bibelvers aus der ganzen Bibel?",
+      "answer": "Nein. Diese Seite bleibt bei {count} von Hand ausgewählten Versen; jedes Tippen bringt also einen Vers, den du sofort verwenden kannst. Um ganze Kapitel zu lesen, öffne deine Bibel oder eine Bibel-App."
+    }
+  ]
+}

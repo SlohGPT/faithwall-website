@@ -1,6 +1,8 @@
 import { useEffect, useState, type RefObject } from 'react';
 import { Eye } from 'lucide-react';
 import { useStaticBars } from '../lib/useVisualZoom';
+import en from '../data/i18n/en/ui.json';
+import { useCopy } from '../i18n/LangContext';
 
 interface MiniPreviewProps {
   /** The full preview. The pill only shows while this is off-screen. */
@@ -9,6 +11,9 @@ interface MiniPreviewProps {
   areaRef: RefObject<HTMLElement | null>;
   /** The download section. The pill hides while it is on-screen so it never covers the button. */
   downloadRef: RefObject<HTMLElement | null>;
+  /** The pill's text and its accessible name, when the page has its own wording. Default: ui.json `miniPreview`. */
+  label?: string;
+  ariaLabel?: string;
 }
 
 /**
@@ -17,7 +22,8 @@ interface MiniPreviewProps {
  * than a thumbnail so it never hides the grid of backgrounds on phones. While the sticky install bar
  * is on screen it sits above it (StickyInstallBar publishes --install-bar-h).
  */
-export default function MiniPreview({ previewRef, areaRef, downloadRef }: MiniPreviewProps) {
+export default function MiniPreview({ previewRef, areaRef, downloadRef, label, ariaLabel }: MiniPreviewProps) {
+  const t = useCopy('ui', en).miniPreview;
   const [previewInView, setPreviewInView] = useState(true);
   const [areaInView, setAreaInView] = useState(false);
   const [downloadInView, setDownloadInView] = useState(false);
@@ -52,7 +58,7 @@ export default function MiniPreview({ previewRef, areaRef, downloadRef }: MiniPr
   return (
     <button
       type="button"
-      aria-label="Show preview"
+      aria-label={ariaLabel ?? t.show}
       onClick={scrollBack}
       tabIndex={show ? 0 : -1}
       aria-hidden={show ? undefined : true}
@@ -62,7 +68,7 @@ export default function MiniPreview({ previewRef, areaRef, downloadRef }: MiniPr
       style={{ bottom: 'calc(var(--install-bar-h, env(safe-area-inset-bottom, 0px)) + 12px)' }}
     >
       <Eye className="h-4 w-4" aria-hidden="true" />
-      Preview
+      {label ?? t.label}
     </button>
   );
 }

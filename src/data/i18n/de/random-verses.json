@@ -1,0 +1,605 @@
+{
+  "verses": [
+    {
+      "$v": "43:3:16",
+      "$theme": "love",
+      "ref": "Johannes 3,16",
+      "text": "Denn Gott hat die Welt so geliebt, daß er seinen eingeborenen Sohn gab, damit jeder, der an ihn glaubt, nicht verloren gehe, sondern ewiges Leben habe."
+    },
+    {
+      "$v": "50:4:13",
+      "$theme": "strength",
+      "ref": "Philipper 4,13",
+      "text": "Ich vermag alles durch den, der mich stark macht."
+    },
+    {
+      "$v": "19:23:1",
+      "$theme": "peace",
+      "ref": "Psalm 23,1",
+      "text": "Der HERR ist mein Hirte; mir wird nichts mangeln."
+    },
+    {
+      "$v": "20:3:5-6",
+      "$theme": "guidance",
+      "ref": "Sprüche 3,5-6",
+      "text": "Vertraue auf den HERRN von ganzem Herzen und verlaß dich nicht auf deinen Verstand; erkenne ihn auf allen deinen Wegen, so wird er deine Pfade ebnen."
+    },
+    {
+      "$v": "23:41:10",
+      "$theme": "strength",
+      "ref": "Jesaja 41,10",
+      "text": "fürchte dich nicht; denn ich bin mit dir; sei nicht ängstlich, denn ich bin dein Gott; ich stärke dich, ich helfe dir auch, ich erhalte dich durch die rechte Hand meiner Gerechtigkeit."
+    },
+    {
+      "$v": "24:29:11",
+      "$theme": "hope",
+      "ref": "Jeremia 29,11",
+      "text": "Denn ich weiß, was für Gedanken ich über euch habe, spricht der HERR, Gedanken des Friedens und nicht des Leides, euch eine Zukunft und eine Hoffnung zu geben."
+    },
+    {
+      "$v": "45:8:28",
+      "$theme": "hope",
+      "ref": "Römer 8,28",
+      "text": "Wir wissen aber, daß denen, die Gott lieben, alles zum Besten mitwirkt, denen, die nach dem Vorsatz berufen sind."
+    },
+    {
+      "$v": "6:1:9",
+      "$theme": "courage",
+      "ref": "Josua 1,9",
+      "text": "Habe ich dir nicht geboten, daß du stark und fest sein sollst? Sei unerschrocken und unverzagt; denn der HERR, dein Gott, ist mit dir überall, wohin du gehst."
+    },
+    {
+      "$v": "19:46:1",
+      "$theme": "comfort",
+      "ref": "Psalm 46,2",
+      "text": "Gott ist unsre Zuversicht und Stärke; eine Hilfe, in Nöten kräftig erfunden."
+    },
+    {
+      "$v": "40:11:28",
+      "$theme": "comfort",
+      "ref": "Matthäus 11,28",
+      "text": "Kommet her zu mir alle, die ihr mühselig und beladen seid, so will ich euch erquicken!"
+    },
+    {
+      "$v": "47:5:17",
+      "$theme": "hope",
+      "ref": "2. Korinther 5,17",
+      "text": "Darum, ist jemand in Christus, so ist er eine neue Kreatur; das Alte ist vergangen, siehe, es ist alles neu geworden!"
+    },
+    {
+      "$v": "49:2:10",
+      "$theme": "faith",
+      "ref": "Epheser 2,10",
+      "text": "Denn wir sind sein Werk, erschaffen in Christus Jesus zu guten Werken, welche Gott zuvor bereitet hat, daß wir darin wandeln sollen."
+    },
+    {
+      "$v": "50:4:6-7",
+      "$theme": "peace",
+      "ref": "Philipper 4,6-7",
+      "text": "Sorget um nichts; sondern in allem lasset durch Gebet und Flehen mit Danksagung eure Anliegen vor Gott kundwerden. Und der Friede Gottes, der allen Verstand übersteigt, wird eure Herzen und Sinne bewahren in Christus Jesus!"
+    },
+    {
+      "$v": "19:34:18",
+      "$theme": "comfort",
+      "ref": "Psalm 34,19",
+      "text": "Der HERR ist nahe denen, die zerbrochenen Herzens sind, und hilft denen, deren Geist zerschlagen ist."
+    },
+    {
+      "$v": "20:18:10",
+      "$theme": "strength",
+      "ref": "Sprüche 18,10",
+      "text": "Der Name des HERRN ist ein festes Schloß; der Gerechte läuft dahin und wird beschirmt."
+    },
+    {
+      "$v": "60:5:7",
+      "$theme": "peace",
+      "ref": "1. Petrus 5,7",
+      "text": "Alle eure Sorge werfet auf ihn; denn er sorgt für euch!"
+    },
+    {
+      "$v": "19:55:22",
+      "$theme": "peace",
+      "ref": "Psalm 55,23",
+      "text": "Wirf dein Anliegen auf den HERRN, der wird dich versorgen und wird den Gerechten nicht ewiglich in Unruhe lassen!"
+    },
+    {
+      "$v": "5:31:6",
+      "$theme": "courage",
+      "ref": "5. Mose 31,6",
+      "text": "Seid tapfer und stark, fürchtet euch nicht und lasset euch nicht vor ihnen grauen; denn der HERR, dein Gott, geht selbst mit dir; er wird die Hände nicht von dir abtun, noch dich verlassen!"
+    },
+    {
+      "$v": "19:118:24",
+      "$theme": "gratitude",
+      "ref": "Psalm 118,24",
+      "text": "Dies ist der Tag, den der HERR gemacht; wir wollen froh sein und uns freuen an ihm!"
+    },
+    {
+      "$v": "16:8:10",
+      "$theme": "joy",
+      "ref": "Nehemia 8,10",
+      "text": "Darum sprach er zu ihnen: Gehet hin, esset Fettes und trinket Süßes und sendet Teile davon auch denen, die nichts für sich zubereitet haben; denn dieser Tag ist unserm HERRN heilig; darum bekümmert euch nicht, denn die Freude am HERRN ist eure Stärke!"
+    },
+    {
+      "$v": "45:15:13",
+      "$theme": "hope",
+      "ref": "Römer 15,13",
+      "text": "Der Gott der Hoffnung aber erfülle euch mit aller Freude und mit Frieden im Glauben, daß ihr überströmet an Hoffnung, in der Kraft des heiligen Geistes!"
+    },
+    {
+      "$v": "19:27:1",
+      "$theme": "courage",
+      "ref": "Psalm 27,1",
+      "text": "Der HERR ist mein Licht und mein Heil; vor wem sollte ich mich fürchten? Der HERR ist meines Lebens Kraft, vor wem sollte mir grauen?"
+    },
+    {
+      "$v": "23:40:31",
+      "$theme": "strength",
+      "ref": "Jesaja 40,31",
+      "text": "die aber auf den HERRN harren, kriegen neue Kraft, daß sie auffahren mit Flügeln wie Adler, daß sie laufen und nicht matt werden, daß sie wandeln und nicht müde werden."
+    },
+    {
+      "$v": "40:6:33",
+      "$theme": "faith",
+      "ref": "Matthäus 6,33",
+      "text": "Trachtet aber zuerst nach dem Reiche Gottes und nach seiner Gerechtigkeit, so wird euch solches alles hinzugelegt werden."
+    },
+    {
+      "$v": "48:5:22-23",
+      "$theme": "faith",
+      "ref": "Galater 5,22-23",
+      "text": "Die Frucht des Geistes aber ist Liebe, Freude, Friede, Geduld, Freundlichkeit, Gütigkeit, Treue, Sanftmut, Enthaltsamkeit. Gegen solche Dinge gibt es kein Gesetz."
+    },
+    {
+      "$v": "46:13:4",
+      "$theme": "love",
+      "ref": "1. Korinther 13,4",
+      "text": "Die Liebe ist langmütig und gütig, die Liebe beneidet nicht, sie prahlt nicht, sie bläht sich nicht auf"
+    },
+    {
+      "$v": "19:121:1-2",
+      "$theme": "guidance",
+      "ref": "Psalm 121,1-2",
+      "text": "Ich hebe meine Augen auf zu den Bergen: Woher kommt mir Hilfe? Meine Hilfe kommt von dem HERRN, der Himmel und Erde gemacht hat!"
+    },
+    {
+      "$v": "19:91:1-2",
+      "$theme": "peace",
+      "ref": "Psalm 91,1-2",
+      "text": "Wer unter dem Schirm des Höchsten sitzt und unter dem Schatten des Allmächtigen wohnt, der spricht zum HERRN: Meine Zuflucht und meine Burg, mein Gott, auf den ich traue!"
+    },
+    {
+      "$v": "58:11:1",
+      "$theme": "faith",
+      "ref": "Hebräer 11,1",
+      "text": "Es ist aber der Glaube ein Beharren auf dem, was man hofft, eine Überzeugung von Tatsachen, die man nicht sieht."
+    },
+    {
+      "$v": "55:1:7",
+      "$theme": "courage",
+      "ref": "2. Timotheus 1,7",
+      "text": "denn Gott hat uns nicht einen Geist der Furchtsamkeit gegeben, sondern der Kraft und der Liebe und der Zucht."
+    },
+    {
+      "$v": "19:37:4",
+      "$theme": "joy",
+      "ref": "Psalm 37,4",
+      "text": "und habe deine Lust an dem HERRN, so wird er dir geben, was dein Herz begehrt!"
+    },
+    {
+      "$v": "20:16:3",
+      "$theme": "guidance",
+      "ref": "Sprüche 16,3",
+      "text": "Befiehl dem HERRN deine Werke, so kommen deine Pläne zustande."
+    },
+    {
+      "$v": "51:3:23",
+      "$theme": "guidance",
+      "ref": "Kolosser 3,23",
+      "text": "Was immer ihr tut, das tut von Herzen, als für den Herrn und nicht für Menschen"
+    },
+    {
+      "$v": "52:5:16-18",
+      "$theme": "gratitude",
+      "ref": "1. Thessalonicher 5,16-18",
+      "text": "Seid allezeit fröhlich! Betet ohne Unterlaß! Seid in allem dankbar; denn das ist der Wille Gottes in Christus Jesus für euch."
+    },
+    {
+      "$v": "19:16:11",
+      "$theme": "joy",
+      "ref": "Psalm 16,11",
+      "text": "Du wirst mir den Weg des Lebens zeigen; Fülle von Freuden ist vor deinem Angesicht, liebliches Wesen zu deiner Rechten ewiglich!"
+    },
+    {
+      "$v": "25:3:22-23",
+      "$theme": "hope",
+      "ref": "Klagelieder 3,22-23",
+      "text": "Gnadenbeweise des HERRN sind's, daß wir nicht gänzlich aufgerieben wurden, denn seine Barmherzigkeit ist nicht zu Ende; sie ist alle Morgen neu, und deine Treue ist groß!"
+    },
+    {
+      "$v": "33:6:8",
+      "$theme": "guidance",
+      "ref": "Micha 6,8",
+      "text": "Es ist dir gesagt, Mensch, was gut ist und was der HERR von dir fordert: was anders als Recht tun, Liebe üben und demütig wandeln mit deinem Gott?"
+    },
+    {
+      "$v": "40:5:16",
+      "$theme": "faith",
+      "ref": "Matthäus 5,16",
+      "text": "So soll euer Licht leuchten vor den Leuten, daß sie eure guten Werke sehen und euren Vater im Himmel preisen."
+    },
+    {
+      "$v": "43:14:27",
+      "$theme": "peace",
+      "ref": "Johannes 14,27",
+      "text": "Frieden hinterlasse ich euch, meinen Frieden gebe ich euch. Nicht wie die Welt gibt, gebe ich euch; euer Herz errege sich nicht und verzage nicht!"
+    },
+    {
+      "$v": "19:139:14",
+      "$theme": "gratitude",
+      "ref": "Psalm 139,14",
+      "text": "Ich danke dir, daß du mich wunderbar gemacht hast; wunderbar sind deine Werke, und meine Seele erkennt das wohl!"
+    },
+    {
+      "$v": "45:12:2",
+      "$theme": "faith",
+      "ref": "Römer 12,2",
+      "text": "Und passet euch nicht diesem Weltlauf an, sondern verändert euer Wesen durch die Erneuerung eures Sinnes, um prüfen zu können, was der Wille Gottes sei, der gute und wohlgefällige und vollkommene."
+    },
+    {
+      "$v": "19:34:8",
+      "$theme": "gratitude",
+      "ref": "Psalm 34,9",
+      "text": "Schmecket und sehet, wie freundlich der HERR ist; wohl dem, der auf ihn traut!"
+    },
+    {
+      "$v": "20:31:25",
+      "$theme": "strength",
+      "ref": "Sprüche 31,25",
+      "text": "Kraft und Würde ist ihr Gewand, und sie lacht des künftigen Tages."
+    },
+    {
+      "$v": "19:73:26",
+      "$theme": "strength",
+      "ref": "Psalm 73,26",
+      "text": "Schwinden auch mein Fleisch und mein Herz dahin, so bleibt doch Gott ewiglich meines Herzens Fels und mein Teil."
+    },
+    {
+      "$v": "23:26:3",
+      "$theme": "peace",
+      "ref": "Jesaja 26,3",
+      "text": "Einem festen Herzen bewahrst du den Frieden, den Frieden, weil es auf dich vertraut."
+    },
+    {
+      "$v": "19:30:5",
+      "$theme": "hope",
+      "ref": "Psalm 30,6",
+      "text": "Denn sein Zorn währt einen Augenblick, seine Gnade aber lebenslang; am Abend kehrt das Weinen ein und am Morgen der Jubel!"
+    },
+    {
+      "$v": "43:16:33",
+      "$theme": "courage",
+      "ref": "Johannes 16,33",
+      "text": "Solches habe ich zu euch geredet, auf daß ihr in mir Frieden habet. In der Welt habt ihr Trübsal; aber seid getrost, ich habe die Welt überwunden!"
+    },
+    {
+      "$v": "19:121:7-8",
+      "$theme": "comfort",
+      "ref": "Psalm 121,7-8",
+      "text": "Der HERR behüte dich vor allem Übel, er behüte deine Seele; der HERR behüte deinen Ausgang und Eingang von nun an bis in Ewigkeit!"
+    },
+    {
+      "$v": "59:1:2-3",
+      "$theme": "faith",
+      "ref": "Jakobus 1,2-3",
+      "text": "Meine Brüder, achtet es für lauter Freude, wenn ihr in mancherlei Anfechtungen geratet, da ihr ja wisset, daß die Bewährung eures Glaubens Geduld wirkt."
+    },
+    {
+      "$v": "52:5:17",
+      "$theme": "faith",
+      "ref": "1. Thessalonicher 5,17",
+      "text": "Betet ohne Unterlaß!"
+    },
+    {
+      "$v": "45:5:8",
+      "$theme": "love",
+      "ref": "Römer 5,8",
+      "text": "Gott aber beweist seine Liebe gegen uns damit, daß Christus für uns gestorben ist, als wir noch Sünder waren."
+    },
+    {
+      "$v": "62:4:19",
+      "$theme": "love",
+      "ref": "1. Johannes 4,19",
+      "text": "Wir lieben, weil er uns zuerst geliebt hat."
+    },
+    {
+      "$v": "62:4:8",
+      "$theme": "love",
+      "ref": "1. Johannes 4,8",
+      "text": "Wer nicht liebt, kennt Gott nicht; denn Gott ist Liebe."
+    },
+    {
+      "$v": "43:15:13",
+      "$theme": "love",
+      "ref": "Johannes 15,13",
+      "text": "Größere Liebe hat niemand als die, daß er sein Leben läßt für seine Freunde."
+    },
+    {
+      "$v": "43:13:34",
+      "$theme": "love",
+      "ref": "Johannes 13,34",
+      "text": "Ein neues Gebot gebe ich euch, daß ihr einander liebet; daß, wie ich euch geliebt habe, auch ihr einander liebet."
+    },
+    {
+      "$v": "46:13:13",
+      "$theme": "love",
+      "ref": "1. Korinther 13,13",
+      "text": "Nun aber bleibt Glaube, Hoffnung, Liebe, diese drei; die größte aber von diesen ist die Liebe."
+    },
+    {
+      "$v": "19:28:7",
+      "$theme": "strength",
+      "ref": "Psalm 28,7",
+      "text": "Der HERR ist meine Stärke und mein Schild; auf ihn hat mein Herz vertraut und mir wurde geholfen. Darum frohlockt mein Herz, und mit meinem Liede will ich ihm danken."
+    },
+    {
+      "$v": "2:15:2",
+      "$theme": "strength",
+      "ref": "2. Mose 15,2",
+      "text": "Der HERR ist meine Kraft und mein Psalm, und er ward mir zum Heil! Das ist mein starker Gott, ich will ihn preisen; er ist meines Vaters Gott, ich will ihn erheben."
+    },
+    {
+      "$v": "47:12:9",
+      "$theme": "strength",
+      "ref": "2. Korinther 12,9",
+      "text": "Und er hat zu mir gesagt: Laß dir an meiner Gnade genügen, denn meine Kraft wird in der Schwachheit vollkommen! Darum will ich mich am liebsten vielmehr meiner Schwachheiten rühmen, damit die Kraft Christi bei mir wohne."
+    },
+    {
+      "$v": "35:3:19",
+      "$theme": "strength",
+      "ref": "Habakuk 3,19",
+      "text": "Der HERR, der Herr, ist meine Kraft; er hat meine Füße denen der Hindinnen gleich gemacht und wird mich auf meine Höhen treten lassen!"
+    },
+    {
+      "$v": "34:1:7",
+      "$theme": "strength",
+      "ref": "Nahum 1,7",
+      "text": "Gütig ist der HERR, eine Zuflucht am Tage der Not, und er kennt die, welche auf ihn vertrauen.",
+      "$native": "34:1:7"
+    },
+    {
+      "$v": "4:6:24-26",
+      "$theme": "peace",
+      "ref": "4. Mose 6,24-26",
+      "text": "Der HERR segne dich und behüte dich! Der HERR lasse dir sein Angesicht leuchten und sei dir gnädig! Der HERR erhebe sein Angesicht auf dich und gebe dir Frieden!"
+    },
+    {
+      "$v": "51:3:15",
+      "$theme": "peace",
+      "ref": "Kolosser 3,15",
+      "text": "Und der Friede Christi herrsche in euren Herzen, zu welchem ihr auch berufen seid in einem Leibe. Seid auch dankbar!"
+    },
+    {
+      "$v": "45:5:1",
+      "$theme": "peace",
+      "ref": "Römer 5,1",
+      "text": "Da wir nun durch den Glauben gerechtfertigt sind, so haben wir Frieden mit Gott durch unsren Herrn Jesus Christus"
+    },
+    {
+      "$v": "19:29:11",
+      "$theme": "peace",
+      "ref": "Psalm 29,11",
+      "text": "Der HERR wird seinem Volke Kraft verleihen, der HERR wird sein Volk segnen mit Frieden!"
+    },
+    {
+      "$v": "19:119:105",
+      "$theme": "guidance",
+      "ref": "Psalm 119,105",
+      "text": "Dein Wort ist meines Fußes Leuchte und ein Licht für meinen Pfad."
+    },
+    {
+      "$v": "20:16:9",
+      "$theme": "guidance",
+      "ref": "Sprüche 16,9",
+      "text": "Des Menschen Herz denkt sich einen Weg aus; aber der HERR lenkt seine Schritte."
+    },
+    {
+      "$v": "23:30:21",
+      "$theme": "guidance",
+      "ref": "Jesaja 30,21",
+      "text": "deine Ohren werden hören das Wort, das hinter dir her also spricht: »Dies ist der Weg, denselben geht«, wenn ihr zur Rechten oder zur Linken abbiegen wollt."
+    },
+    {
+      "$v": "59:1:5",
+      "$theme": "guidance",
+      "ref": "Jakobus 1,5",
+      "text": "Wenn aber jemandem unter euch Weisheit mangelt, so erbitte er sie von Gott, der allen gern und ohne Vorwurf gibt, so wird sie ihm gegeben werden."
+    },
+    {
+      "$v": "19:32:8",
+      "$theme": "guidance",
+      "ref": "Psalm 32,8",
+      "text": "Ich will dich unterweisen und dir den Weg zeigen, den du wandeln sollst; ich will dich beraten, mein Auge auf dich richtend."
+    },
+    {
+      "$v": "19:39:7",
+      "$theme": "hope",
+      "ref": "Psalm 39,8",
+      "text": "Und nun, Herr, worauf habe ich gewartet? Meine Hoffnung steht zu dir!"
+    },
+    {
+      "$v": "45:15:4",
+      "$theme": "hope",
+      "ref": "Römer 15,4",
+      "text": "Was aber zuvor geschrieben worden ist, das wurde zu unserer Belehrung geschrieben, damit wir durch die Geduld und durch den Trost der Schrift Hoffnung fassen."
+    },
+    {
+      "$v": "56:2:13",
+      "$theme": "hope",
+      "ref": "Titus 2,13",
+      "text": "in Erwartung der seligen Hoffnung und Erscheinung der Herrlichkeit des großen Gottes und unsres Retters Jesus Christus"
+    },
+    {
+      "$v": "19:71:5",
+      "$theme": "hope",
+      "ref": "Psalm 71,5",
+      "text": "Denn du bist meine Hoffnung, Herr, HERR, mein Gott, meine Zuversicht von meiner Jugend an."
+    },
+    {
+      "$v": "25:3:24",
+      "$theme": "hope",
+      "ref": "Klagelieder 3,24",
+      "text": "Der HERR ist mein Teil, spricht meine Seele; darum will ich auf ihn hoffen."
+    },
+    {
+      "$v": "46:16:13",
+      "$theme": "courage",
+      "ref": "1. Korinther 16,13",
+      "text": "Wachet, stehet fest im Glauben, seid männlich, seid stark!"
+    },
+    {
+      "$v": "19:27:14",
+      "$theme": "courage",
+      "ref": "Psalm 27,14",
+      "text": "Harre des HERRN, sei getrost und unverzagt und harre des HERRN!"
+    },
+    {
+      "$v": "23:41:13",
+      "$theme": "courage",
+      "ref": "Jesaja 41,13",
+      "text": "Denn ich, der HERR, dein Gott, ergreife deine rechte Hand und sage dir: Fürchte dich nicht; ich helfe dir!"
+    },
+    {
+      "$v": "5:3:22",
+      "$theme": "courage",
+      "ref": "5. Mose 3,22",
+      "text": "Fürchtet euch nicht vor ihnen; denn der HERR, euer Gott, streitet für euch!"
+    },
+    {
+      "$v": "6:1:5",
+      "$theme": "courage",
+      "ref": "Josua 1,5",
+      "text": "wie ich mit Mose gewesen bin, also will ich auch mit dir sein; ich will dich nicht loslassen und gar nicht verlassen."
+    },
+    {
+      "$v": "47:1:3-4",
+      "$theme": "comfort",
+      "ref": "2. Korinther 1,3-4",
+      "text": "Gelobt sei der Gott und Vater unsres Herrn Jesus Christus, der Vater der Barmherzigkeit und Gott alles Trostes, der uns tröstet in all unsrer Trübsal, auf daß wir die trösten können, welche in allerlei Trübsal sind, durch den Trost, mit dem wir selbst von Gott getröstet werden."
+    },
+    {
+      "$v": "19:34:17",
+      "$theme": "comfort",
+      "ref": "Psalm 34,18",
+      "text": "Als jene schrieen, hörte der HERR und rettete sie aus aller ihrer Not."
+    },
+    {
+      "$v": "23:43:2",
+      "$theme": "comfort",
+      "ref": "Jesaja 43,2",
+      "text": "Wenn du durchs Wasser gehst, so will ich bei dir sein, und wenn durch Ströme, so sollen sie dich nicht ersäufen. Wenn du durchs Feuer wandelst, sollst du nicht verbrennen, und die Flamme soll dich nicht anzünden."
+    },
+    {
+      "$v": "19:147:3",
+      "$theme": "comfort",
+      "ref": "Psalm 147,3",
+      "text": "Er heilt, die zerbrochenen Herzens sind, und lindert ihre Schmerzen"
+    },
+    {
+      "$v": "40:5:4",
+      "$theme": "comfort",
+      "ref": "Matthäus 5,4",
+      "text": "Selig sind die Trauernden; denn sie sollen getröstet werden!"
+    },
+    {
+      "$v": "58:11:6",
+      "$theme": "faith",
+      "ref": "Hebräer 11,6",
+      "text": "Ohne Glauben aber ist es unmöglich, ihm wohlzugefallen; denn wer zu Gott kommen soll, muß glauben, daß er ist und die, welche ihn suchen, belohnen wird."
+    },
+    {
+      "$v": "41:11:24",
+      "$theme": "faith",
+      "ref": "Markus 11,24",
+      "text": "Darum sage ich euch: Alles, was ihr im Gebet verlangt, glaubet, daß ihr es empfangen habt, so wird es euch zuteil werden!"
+    },
+    {
+      "$v": "47:5:7",
+      "$theme": "faith",
+      "ref": "2. Korinther 5,7",
+      "text": "Denn wir wandeln im Glauben und nicht im Schauen."
+    },
+    {
+      "$v": "45:10:17",
+      "$theme": "faith",
+      "ref": "Römer 10,17",
+      "text": "Demnach kommt der Glaube aus der Predigt, die Predigt aber durch Gottes Wort."
+    },
+    {
+      "$v": "49:2:8",
+      "$theme": "faith",
+      "ref": "Epheser 2,8",
+      "text": "Denn durch die Gnade seid ihr gerettet, vermittels des Glaubens, und das nicht aus euch, Gottes Gabe ist es"
+    },
+    {
+      "$v": "43:15:11",
+      "$theme": "joy",
+      "ref": "Johannes 15,11",
+      "text": "Solches habe ich zu euch geredet, auf daß meine Freude in euch bleibe und eure Freude völlig werde."
+    },
+    {
+      "$v": "35:3:18",
+      "$theme": "joy",
+      "ref": "Habakuk 3,18",
+      "text": "Ich aber will mich im HERRN freuen und frohlocken über den Gott meines Heils!"
+    },
+    {
+      "$v": "19:5:11",
+      "$theme": "joy",
+      "ref": "Psalm 5,12",
+      "text": "Aber laß sich freuen alle, die auf dich vertrauen, ewiglich laß sie jubeln und beschirme sie; und fröhlich sollen sein in dir, die deinen Namen lieben!"
+    },
+    {
+      "$v": "45:12:12",
+      "$theme": "joy",
+      "ref": "Römer 12,12",
+      "text": "Seid fröhlich in Hoffnung, in Trübsal haltet stand, seid beharrlich im Gebet!"
+    },
+    {
+      "$v": "50:4:4",
+      "$theme": "joy",
+      "ref": "Philipper 4,4",
+      "text": "Freuet euch im Herrn allezeit; und abermal sage ich: Freuet euch!"
+    },
+    {
+      "$v": "19:100:4",
+      "$theme": "gratitude",
+      "ref": "Psalm 100,4",
+      "text": "Gehet zu seinen Toren ein mit Danken, zu seinen Vorhöfen mit Loben; danket ihm, preiset seinen Namen!"
+    },
+    {
+      "$v": "51:3:17",
+      "$theme": "gratitude",
+      "ref": "Kolosser 3,17",
+      "text": "Und was immer ihr tut in Wort oder Werk, das tut im Namen des Herrn Jesus und danket Gott und dem Vater durch ihn."
+    },
+    {
+      "$v": "13:16:34",
+      "$theme": "gratitude",
+      "ref": "1. Chronik 16,34",
+      "text": "Danket dem HERRN; denn er ist freundlich, denn seine Gnade währet ewiglich!"
+    },
+    {
+      "$v": "19:92:1",
+      "$theme": "gratitude",
+      "ref": "Psalm 92,2",
+      "text": "Gut ist's, dem HERRN zu danken und zu singen deinem Namen, du Höchster"
+    },
+    {
+      "$v": "49:5:20",
+      "$theme": "gratitude",
+      "ref": "Epheser 5,20",
+      "text": "und saget allezeit Gott, dem Vater, Dank für alles, in dem Namen unsres Herrn Jesus Christus"
+    }
+  ]
+}

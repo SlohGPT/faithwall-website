@@ -1,26 +1,52 @@
-// Single source for the visible home FAQ (TestimonialsAndFAQ) and the FAQPage JSON-LD (Home.tsx).
+import facts from './facts.json';
+import en from './i18n/en/home.json';
+import { useCopy, useIsLocalized, usePagePath } from '../i18n/LangContext';
+import { fill } from '../i18n/format';
+
+/**
+ * Single source for the visible home FAQ (TestimonialsAndFAQ) and the FAQPage JSON-LD (Home.tsx).
+ * The questions live in the language files (src/data/i18n/<lang>/home.json `faq.items`); the facts inside an answer
+ * ({minIOS}, {translations}) come from facts.json.
+ */
 export interface HomeFaqItem {
+  /** Position in the language file, so an item keeps its icon and its answer id when another one is left out. */
+  index: number;
+  id: string;
+  /** 'setup' = the answer gets the step diagram. */
+  visual?: string;
   q: string;
   a: string;
   link?: { to: string; text: string };
 }
 
-export const homeFaq: HomeFaqItem[] = [
-  {
-    q: 'What is FaithWall?',
-    a: 'FaithWall is an iPhone app, free to download, that puts a Bible verse you choose on your lock screen as a wallpaper, or in a lock-screen widget that shows the verse you picked (an optional "Auto-rotate verses" setting, off by default, makes it show random verses instead). It installs on iOS 15.0 or later; the lock-screen widget needs iOS 16 or later.',
-  },
-  {
-    q: 'How does FaithWall work?',
-    a: 'You pick your own verse by book, chapter and verse or by search, in 24 translations. Then you choose how to show it: a full-screen lock-screen wallpaper applied with an Apple Shortcut, or a compact lock-screen widget that shows the verse you picked (an optional "Auto-rotate verses" setting (off by default) makes it show random verses instead, changing every hour, every 8 hours or once a day). FaithWall has a built-in Bible browser (all books and chapters) for finding your verse, but it is built for the lock screen, not for study.',
-  },
-  {
-    q: 'Which iPhones does FaithWall work on?',
-    a: 'FaithWall installs on iPhones running iOS 15.0 or later. The lock-screen widget needs iOS 16 or later, because Apple added lock-screen widgets in iOS 16.',
-  },
-  {
-    q: 'Can I get a random Bible verse without downloading anything?',
-    a: "Yes — try our random Bible verse generator for an instant verse with nothing to download. FaithWall is what you'd set up next if you want a verse you chose on your lock screen.",
-    link: { to: '/random-bible-verse', text: 'Try the random Bible verse generator' },
-  },
-];
+interface FaqCopy {
+  $id: string;
+  /** Page id (routes.json) the item needs: left out, on the page and in the schema, while that page is not published in the language. */
+  $requires?: string;
+  $visual?: string;
+  q: string;
+  a: string;
+  link?: { $page: string; $path: string; text: string };
+}
+
+/** The home FAQ in the language of the page. English pages get every item with its English link. */
+export function useHomeFaq(): HomeFaqItem[] {
+  const copy = useCopy('home', en);
+  const localized = useIsLocalized();
+  const pathOf = usePagePath();
+  const values = { minIOS: facts.minIOS, translations: facts.translationCount };
+  const out: HomeFaqItem[] = [];
+  (copy.faq.items as FaqCopy[]).forEach((item, index) => {
+    if (localized && item.$requires && !pathOf(item.$requires)) return;
+    const to = item.link ? (localized ? pathOf(item.link.$page) : item.link.$path) : null;
+    out.push({
+      index,
+      id: item.$id,
+      visual: item.$visual,
+      q: item.q,
+      a: fill(item.a, values),
+      link: item.link && to ? { to, text: item.link.text } : undefined,
+    });
+  });
+  return out;
+}

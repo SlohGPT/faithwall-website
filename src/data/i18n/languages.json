@@ -1,0 +1,111 @@
+{
+  "_note": "The site's language list: the one place that says which languages the site has. The shared SEO engines (scripts/seo-lang.mjs and the engines that import it) read `defaultLang`, `translations` and, per language, `code`, `path`, `hreflang`, `htmlLang` and `wordSplit`; the site also reads `ogLocale`, `name` (the language's own name, for the switcher) and `status` (`live` or `held`: a held language is not routed, built or linked). `code` is lower-case and is the folder name under src/data/i18n/ and the suffix of App Store campaign tokens. `path` is the URL prefix (empty for the default language). `wordSplit`: `space`, or `segmenter` for languages written without spaces (zh, ja, th). `translations`: how many translated posts the index governor allows per day, per language and over all languages. Site facts per language (App Store storefront, Bible edition) live in site.json next to this file.",
+  "defaultLang": "en",
+  "translations": {
+    "_note": "Pace for translated posts (twins of English posts). The index governor reads these caps; each language also gets its own tier from its own indexing rate.",
+    "maxPerDayPerLanguage": 1,
+    "maxPerDayAllLanguages": 9
+  },
+  "languages": [
+    {
+      "code": "en",
+      "path": "",
+      "hreflang": "en",
+      "htmlLang": "en",
+      "ogLocale": "en_US",
+      "name": "English",
+      "wordSplit": "space",
+      "status": "live"
+    },
+    {
+      "code": "es",
+      "path": "/es",
+      "hreflang": "es",
+      "htmlLang": "es",
+      "ogLocale": "es_ES",
+      "name": "Español",
+      "wordSplit": "space",
+      "status": "live"
+    },
+    {
+      "code": "pt",
+      "path": "/pt",
+      "hreflang": "pt",
+      "htmlLang": "pt-BR",
+      "ogLocale": "pt_BR",
+      "name": "Português",
+      "wordSplit": "space",
+      "status": "live"
+    },
+    {
+      "code": "fr",
+      "path": "/fr",
+      "hreflang": "fr",
+      "htmlLang": "fr",
+      "ogLocale": "fr_FR",
+      "name": "Français",
+      "wordSplit": "space",
+      "status": "live"
+    },
+    {
+      "code": "de",
+      "path": "/de",
+      "hreflang": "de",
+      "htmlLang": "de",
+      "ogLocale": "de_DE",
+      "name": "Deutsch",
+      "wordSplit": "space",
+      "status": "live"
+    },
+    {
+      "code": "it",
+      "path": "/it",
+      "hreflang": "it",
+      "htmlLang": "it",
+      "ogLocale": "it_IT",
+      "name": "Italiano",
+      "wordSplit": "space",
+      "status": "live"
+    },
+    {
+      "code": "ru",
+      "path": "/ru",
+      "hreflang": "ru",
+      "htmlLang": "ru",
+      "ogLocale": "ru_RU",
+      "name": "Русский",
+      "wordSplit": "space",
+      "status": "live"
+    },
+    {
+      "code": "zh-hans",
+      "path": "/zh-hans",
+      "hreflang": "zh-Hans",
+      "htmlLang": "zh-Hans",
+      "ogLocale": "zh_CN",
+      "name": "简体中文",
+      "wordSplit": "segmenter",
+      "status": "live"
+    },
+    {
+      "code": "pl",
+      "path": "/pl",
+      "hreflang": "pl",
+      "htmlLang": "pl",
+      "ogLocale": "pl_PL",
+      "name": "Polski",
+      "wordSplit": "space",
+      "status": "live"
+    },
+    {
+      "code": "ko",
+      "path": "/ko",
+      "hreflang": "ko",
+      "htmlLang": "ko",
+      "ogLocale": "ko_KR",
+      "name": "한국어",
+      "wordSplit": "space",
+      "status": "live"
+    }
+  ]
+}

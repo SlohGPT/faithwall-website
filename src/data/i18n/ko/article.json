@@ -1,0 +1,14 @@
+{
+  "crumbHome": "홈",
+  "pillarKicker": "가이드",
+  "updatedBy": "최종 업데이트: {date} · 글: Karol Billik",
+  "contents": "이 페이지의 내용 ({count})",
+  "tip": "팁",
+  "important": "중요",
+  "swipeToCompare": "옆으로 밀어서 비교하세요",
+  "tableLabel": "표: {columns}",
+  "comparisonTable": "비교표",
+  "download": "다운로드",
+  "stepName": "{n}단계",
+  "moreHeading": "FaithWall 더 보기"
+}

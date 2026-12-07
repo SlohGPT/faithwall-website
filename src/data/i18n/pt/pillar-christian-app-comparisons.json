@@ -1,0 +1,77 @@
+{
+  "title": "Os melhores apps cristãos para iPhone: comparativo honesto",
+  "intro": "A App Store está cheia de apps cristãos. A maioria não é ruim: só foi feita para outra pessoa. Este guia é o comparativo honesto: para quem é cada app, o que ele faz bem, onde fica devendo e como combinar dois ou três em um conjunto que funciona.",
+  "metaTitle": "Melhores apps cristãos para iPhone: comparativo",
+  "metaDescription": "Comparativo de apps cristãos para iPhone: Bíblia, oração, estudo e versículos na tela de bloqueio. Para quem é cada um e como combinar.",
+  "sections": [
+    {
+      "type": "callout",
+      "icon": "zap",
+      "title": "Resposta rápida",
+      "content": "**A melhor combinação de apps cristãos para iPhone** costuma ter três apps, cada um com uma tarefa: o YouVersion para ler a Bíblia e seguir planos de leitura, um app de devocional ou de oração guiada, como o Glorify ou o Hallow, e o FaithWall para manter um versículo na tela de bloqueio. Quase nenhum app faz tudo bem: escolha ferramentas que se completam, não uma que promete tudo."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Como pensar sua combinação de apps cristãos"
+    },
+    {
+      "type": "paragraph",
+      "text": "Um app só não dá conta de tudo. O mais saudável costuma ser ter **dois ou três apps que fazem uma coisa cada**: um app da Bíblia para ler, um para orar com calma e algo que leve as Escrituras, sem barulho, aos momentos em que você pega o celular. Escolha pelo que combina com você, não pela lista de recursos."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "A lista curta, por tipo de uso"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**Leitura:** YouVersion, um app da Bíblia muito popular, com muitas traduções e planos de leitura.",
+        "**Devocional:** Glorify, um app de devocional diário.",
+        "**Estudo:** Olive Tree, para se aprofundar com comentários e recursos, e Logos, de nível acadêmico e com uma grande biblioteca.",
+        "**Oração e meditação:** Hallow, um app católico com orações e meditações guiadas.",
+        "**Escrituras na tela de bloqueio:** FaithWall, um app dedicado a uma coisa só: colocar na tela de bloqueio o versículo que você escolhe."
+      ]
+    },
+    {
+      "type": "highlight",
+      "content": "**A combinação que mais se repete:** YouVersion para ler, um app de devocional ou de oração guiada para orar e FaithWall para o versículo na tela de bloqueio. Três apps, tarefas que se completam, sem um atropelar o outro."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Comparações diretas"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**FaithWall e YouVersion:** um coloca um versículo na tela de bloqueio; o outro serve para ler a Bíblia inteira e seguir planos. Muita gente usa os dois.",
+        "**FaithWall e Hallow:** um deixa um versículo à vista toda vez que você olha para o celular; o outro conduz sessões de oração. Eles se completam, não competem.",
+        "**FaithWall e um app de estudo:** o FaithWall traz uma Bíblia para você encontrar seu versículo, mas não tem anotações, destaques nem comentários. Para isso existem o Olive Tree e o Logos."
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Como montar seu próprio sistema"
+    },
+    {
+      "type": "paragraph",
+      "text": "Comece por uma única necessidade e some depois. O [[bible-study-tools-ios|guia de estudo bíblico no iPhone]] propõe um método de uma semana, e o [[daily-scripture-lock-screen|guia do versículo do dia na tela de bloqueio]] mostra como colocar seu versículo. Se você só quer uma imagem para começar, use o [[wallpaper-maker|criador de papéis de parede com versículos bíblicos]]."
+    },
+    {
+      "type": "verse",
+      "$v": "45:14:5",
+      "reference": "Romanos 14:5",
+      "text": "Cada um mantenha certeza em sua própria mente."
+    },
+    {
+      "type": "cta",
+      "title": "Some o FaithWall aos seus apps",
+      "description": "A peça que costuma faltar: o versículo que você escolheu, na tela de bloqueio toda vez que você olha para o iPhone.",
+      "buttonText": "Baixar o FaithWall",
+      "buttonUrl": "https://apps.apple.com/br/app/id6756815070"
+    }
+  ]
+}

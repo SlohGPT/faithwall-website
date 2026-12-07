@@ -1,0 +1,364 @@
+{
+  "meta": {
+    "title": "Sfondi con versetti biblici: creatore gratuito per iPhone",
+    "description": "Crea sfondi cristiani con un versetto biblico per iPhone, Android o computer. Scegli lo stile, tieni il testo lontano dall’orologio e scarica l’immagine."
+  },
+  "schema": {
+    "name": "Creatore di sfondi con versetti biblici",
+    "browserRequirements": "Richiede un browser moderno compatibile con il canvas HTML5",
+    "featureList": [
+      "Formati di sfondo per iPhone, iPhone Pro Max, Android e desktop 4K",
+      "Sette stili generati, senza foto d’archivio",
+      "Tiene il testo lontano dall’orologio e dai pulsanti in basso della schermata di blocco dell’iPhone",
+      "Funziona nel browser; non viene inviato nulla"
+    ],
+    "authorJobTitle": "Fondatore"
+  },
+  "breadcrumbs": {
+    "home": "Home",
+    "page": "Sfondi con versetti biblici"
+  },
+  "hero": {
+    "eyebrow": "Strumento gratuito",
+    "title": "Sfondi con versetti biblici: crea il tuo",
+    "intro": "Scrivi o scegli un versetto, decidi lo stile e il formato dello schermo e scarica uno sfondo per la schermata di blocco dell’iPhone, per il telefono Android o per il computer. Nei formati per telefono il versetto resta lontano dall’orologio e dai pulsanti in basso."
+  },
+  "preview": {
+    "canvasLabel": "Anteprima dello sfondo: {text} {reference}",
+    "caption": "Anteprima a {width}×{height} px, disegnata esattamente come il file che scarichi",
+    "captionWithFrame": "Anteprima a {width}×{height} px, disegnata esattamente come il file che scarichi. La cornice e gli elementi della schermata di blocco compaiono solo qui",
+    "dragHint": "Trascina l’anteprima per spostare la foto",
+    "guidePhone": "Mostra la guida dell’orologio (solo in anteprima)",
+    "guideDesktop": "Mostra barra dei menu e Dock (solo in anteprima)",
+    "pillLabel": "Mostra anteprima",
+    "pill": "Anteprima"
+  },
+  "verse": {
+    "heading": "Versetto",
+    "textLabel": "Testo del versetto",
+    "textPlaceholder": "Scrivi o incolla un versetto",
+    "referenceLabel": "Riferimento",
+    "translationLabel": "Traduzione",
+    "random": "Versetto a caso",
+    "source": "Il versetto a caso e le scelte rapide usano il testo della {bibleLabel}."
+  },
+  "quickVerses": [
+    {
+      "$v": "43:3:16",
+      "ref": "Giovanni 3:16",
+      "text": "Poiché Iddio ha tanto amato il mondo, che ha dato il suo unigenito Figliuolo, affinché chiunque crede in lui non perisca, ma abbia vita eterna."
+    },
+    {
+      "$v": "19:23:1",
+      "ref": "Salmo 23:1",
+      "text": "L’Eterno è il mio pastore, nulla mi mancherà."
+    },
+    {
+      "$v": "50:4:13",
+      "ref": "Filippesi 4:13",
+      "text": "Io posso ogni cosa in Colui che mi fortifica."
+    },
+    {
+      "$v": "23:41:10",
+      "ref": "Isaia 41:10",
+      "text": "Non temere, perché io son teco; non ti smarrire, perché io sono il tuo Dio; io ti fortifico, io ti soccorro, io ti sostengo con la destra della mia giustizia."
+    },
+    {
+      "$v": "24:29:11",
+      "ref": "Geremia 29:11",
+      "text": "Poiché io so i pensieri che medito per voi, dice l’Eterno: pensieri di pace e non di male, per darvi un avvenire e una speranza."
+    },
+    {
+      "$v": "6:1:9",
+      "ref": "Giosuè 1:9",
+      "text": "Non te l’ho io comandato? Sii forte e fatti animo; non ti spaventare e non ti sgomentare, perché l’Eterno, il tuo Dio, sarà teco dovunque andrai."
+    },
+    {
+      "$v": "19:46:1",
+      "ref": "Salmo 46:1",
+      "text": "Dio è per noi un rifugio ed una forza, un aiuto sempre pronto nelle distrette."
+    }
+  ],
+  "moreVerses": [
+    {
+      "$v": "20:3:5-6",
+      "ref": "Proverbi 3:5-6",
+      "text": "Confidati nell’Eterno con tutto il cuore, e non t’appoggiare sul tuo discernimento. Riconoscilo in tutte le tue vie, ed egli appianerà i tuoi sentieri."
+    },
+    {
+      "$v": "45:8:28",
+      "ref": "Romani 8:28",
+      "text": "Or noi sappiamo che tutte le cose cooperano al bene di quelli che amano Dio, i quali son chiamati secondo il suo proponimento."
+    },
+    {
+      "$v": "40:11:28",
+      "ref": "Matteo 11:28",
+      "text": "Venite a me, voi tutti che siete travagliati ed aggravati, e io vi darò riposo."
+    },
+    {
+      "$v": "47:5:17",
+      "ref": "2 Corinzi 5:17",
+      "text": "Se dunque uno è in Cristo, egli è una nuova creatura; le cose vecchie son passate: ecco, son diventate nuove."
+    },
+    {
+      "$v": "19:34:18",
+      "ref": "Salmo 34:18",
+      "text": "L’Eterno è vicino a quelli che hanno il cuor rotto, e salva quelli che hanno lo spirito contrito."
+    },
+    {
+      "$v": "60:5:7",
+      "ref": "1 Pietro 5:7",
+      "text": "Gettando su lui ogni vostra sollecitudine, perch’Egli ha cura di voi."
+    },
+    {
+      "$v": "23:40:31",
+      "ref": "Isaia 40:31",
+      "text": "Ma quelli che sperano nell’Eterno acquistan nuove forze, s’alzano a volo come aquile; corrono e non si stancano, camminano e non s’affaticano."
+    },
+    {
+      "$v": "40:6:33",
+      "ref": "Matteo 6:33",
+      "text": "Ma cercate prima il regno e la giustizia di Dio, e tutte queste cose vi saranno sopraggiunte."
+    },
+    {
+      "$v": "58:11:1",
+      "ref": "Ebrei 11:1",
+      "text": "Or la fede è certezza di cose che si sperano, dimostrazione di cose che non si vedono."
+    },
+    {
+      "$v": "55:1:7",
+      "ref": "2 Timoteo 1:7",
+      "text": "Poiché Iddio ci ha dato uno spirito non di timidità, ma di forza e d’amore e di correzione."
+    },
+    {
+      "$v": "19:119:105",
+      "ref": "Salmo 119:105",
+      "text": "La tua parola è una lampada al mio piè ed una luce sul mio sentiero."
+    },
+    {
+      "$v": "43:14:27",
+      "ref": "Giovanni 14:27",
+      "text": "Io vi lascio pace; vi do la mia pace. Io non vi do come il mondo dà. Il vostro cuore non sia turbato e non si sgomenti."
+    },
+    {
+      "$v": "25:3:22-23",
+      "ref": "Lamentazioni 3:22-23",
+      "text": "È una grazia dell’Eterno che non siamo stati interamente distrutti; poiché le sue compassioni non sono esaurite; si rinnovano ogni mattina. Grande è la tua fedeltà!"
+    }
+  ],
+  "background": {
+    "heading": "Sfondo",
+    "legend": "Stile dello sfondo",
+    "$hiddenStyles": [],
+    "sample": "Aa",
+    "styles": {
+      "black": "Nero puro",
+      "dark-gradient": "Sfumatura scura",
+      "sunrise": "Alba",
+      "cream": "Carta crema",
+      "navy-gold": "Blu e oro",
+      "minimal-white": "Bianco minimale",
+      "bold-sans": "Grassetto senza grazie"
+    },
+    "yourPhoto": "La tua foto"
+  },
+  "photo": {
+    "opening": "Apertura della foto...",
+    "chooseOther": "Scegli un’altra foto",
+    "choose": "Scegli una foto",
+    "formats": "JPG, PNG o WebP dal tuo dispositivo",
+    "privacy": "La tua foto non lascia mai il tuo dispositivo.",
+    "errors": {
+      "generic": "Non siamo riusciti ad aprire questa foto. Prova con un JPG o un PNG.",
+      "not-image": "Questo file non è un’immagine. Scegli una foto JPG o PNG.",
+      "too-large": "Questa foto è molto grande (oltre 60 MB). Prova con un JPG o un PNG più piccolo.",
+      "decode": "Non siamo riusciti ad aprire questa foto. I file HEIC e alcuni file molto grandi non funzionano in tutti i browser. Salvala come JPG o PNG e sceglila di nuovo."
+    },
+    "zoom": "Zoom",
+    "leftRight": "Sinistra / destra",
+    "upDown": "Su / giù",
+    "darken": "Scurisci per leggere meglio",
+    "lighten": "Schiarisci per leggere meglio",
+    "blur": "Sfocatura",
+    "textColour": "Colore del testo",
+    "toneLight": "Bianco",
+    "toneDark": "Scuro",
+    "lettering": "Carattere",
+    "$hiddenLettering": [],
+    "letteringStyles": {
+      "black": "Con grazie",
+      "sunrise": "Corsivo con grazie",
+      "dark-gradient": "Senza grazie",
+      "bold-sans": "Grassetto"
+    },
+    "reset": "Ripristina le regolazioni",
+    "remove": "Rimuovi la foto"
+  },
+  "size": {
+    "heading": "Formato e posizione",
+    "legend": "Formato dello schermo",
+    "sizes": {
+      "iphone": "iPhone",
+      "iphone-pro-max": "iPhone Pro Max",
+      "android": "Android",
+      "desktop-4k": "Desktop / portatile 4K"
+    },
+    "positionLegend": "Posizione del versetto",
+    "positions": {
+      "middle": "al centro",
+      "lower": "più in basso"
+    }
+  },
+  "download": {
+    "heading": "Scarica",
+    "button": "Scarica PNG",
+    "busy": "Creazione in corso...",
+    "facts": "{width}×{height} px, senza filigrana, non viene inviato nulla",
+    "share": "Salva o condividi l’immagine",
+    "shareTitle": "Sfondo con versetto biblico",
+    "filePrefix": "sfondo-versetto-biblico",
+    "fileFallback": "versetto",
+    "status": {
+      "rendering": "Stiamo creando il tuo sfondo...",
+      "failed": "Il tuo browser non è riuscito a creare l’immagine. Prova con un altro browser.",
+      "shareCancelled": "Condivisione annullata. La tua immagine è ancora pronta qui sotto.",
+      "shared": "Fatto. Scegli Salva immagine nel menu di condivisione per metterla in Foto.",
+      "downloaded": "Scaricata. Controlla la cartella Download o l’app Foto."
+    },
+    "saved": "Salvata"
+  },
+  "next": {
+    "heading": "Ora impostala come sfondo",
+    "iphone": {
+      "title": "iPhone",
+      "steps": [
+        "Scegli Salva immagine nel menu di condivisione (oppure usa Scarica PNG).",
+        "Apri Foto, apri l’immagine, tocca Condividi e poi Usa come sfondo.",
+        "Oppure vai in Impostazioni, Sfondo, Aggiungi nuovo sfondo, Foto e sceglila.",
+        "Lascia l’anteprima così com’è: l’immagine è già della misura giusta per lo schermo."
+      ]
+    },
+    "android": {
+      "title": "Android",
+      "steps": [
+        "Apri l’immagine in Foto o nella Galleria.",
+        "Tocca il menu con i tre puntini e scegli Imposta come sfondo.",
+        "Scegli Schermata di blocco, Schermata Home o entrambe."
+      ]
+    },
+    "desktop": {
+      "title": "Computer fisso o portatile",
+      "steps": [
+        "Windows: fai clic con il tasto destro sul file e scegli Imposta come sfondo del desktop.",
+        "Mac: apri Impostazioni di Sistema, vai in Sfondo e aggiungi la foto."
+      ]
+    },
+    "again": "Ti serve di nuovo il file?",
+    "downloadFile": "Scarica {filename}"
+  },
+  "quickAnswer": {
+    "label": "Risposta rapida:",
+    "text": "questo creatore gratuito di sfondi con versetti biblici trasforma qualsiasi versetto in un’immagine per telefono o computer direttamente nel browser, con un’impaginazione che tiene il testo lontano dall’orologio e dai pulsanti in basso della schermata di blocco dell’iPhone, e la esporta in PNG senza inviare nulla."
+  },
+  "guide": {
+    "make": {
+      "heading": "Come si crea uno sfondo con un versetto biblico per iPhone?",
+      "intro": "Scrivi o incolla un versetto, aggiungi il riferimento, scegli uno stile e il formato iPhone, poi salva l’immagine. Lo strumento qui sopra la disegna su un canvas nel tuo browser, tiene le parole fuori dalla zona dell’orologio ed esporta un PNG che imposti come sfondo della schermata di blocco da Foto, in pochi tocchi.",
+      "diagram": [
+        "Versetto",
+        "Stile",
+        "Formato",
+        "Salva"
+      ],
+      "steps": [
+        "Inserisci il versetto, oppure tocca Versetto a caso o una scelta rapida. Il riferimento va su una riga a parte, sotto il testo.",
+        "Scegli uno stile. Nero puro, blu e oro e carta crema sono i più facili da leggere.",
+        "Lascia il formato su iPhone e sposta il versetto tra Al centro e Più in basso se lo vuoi più in alto o più in basso sullo schermo.",
+        "Tocca Salva o condividi l’immagine, poi segui i passaggi che compaiono per il tuo dispositivo."
+      ]
+    },
+    "size": {
+      "heading": "Che dimensioni deve avere uno sfondo per la schermata di blocco dell’iPhone?",
+      "paragraphs": [
+        "Usa un’immagine con le stesse proporzioni del tuo schermo. Per gli iPhone standard recenti sono 1179×2556 pixel, mentre i modelli Pro Max e Plus usano 1290×2796. Gli iPhone più nuovi si discostano di qualche punto percentuale e iOS adatta un’immagine con le stesse proporzioni, quindi i due formati iPhone di questa pagina vanno bene per tutti i modelli.",
+        "I telefoni Android usano di solito 1080×2400, e lo schermo 4K di un desktop o di un portatile misura 3840×2160. Un’immagine più grande non fa mai danni, proporzioni diverse sì: iOS e Android ritagliano uno sfondo che non corrisponde alle proporzioni dello schermo, ed è così che i versetti finiscono tagliati ai bordi."
+      ]
+    },
+    "zones": {
+      "heading": "Dove metto il testo perché l’orologio non lo copra?",
+      "paragraphs": [
+        "Tieni il versetto fuori dal terzo superiore, dove stanno la data, l’orologio e i widget della schermata di blocco, e fuori dal dieci per cento in basso, dove si trovano i pulsanti della torcia e della fotocamera. Nei formati per telefono questo strumento riserva il 35% in alto e il 12% in basso, poi centra o abbassa il versetto nello spazio che resta.",
+        "I versetti lunghi si rimpiccioliscono per stare in quello spazio invece di finire sotto l’orologio: una promessa breve esce in caratteri grandi, un versetto intero di un salmo in caratteri più piccoli. Se vuoi vedere le zone, attiva la guida dell’orologio nell’anteprima. Non fa mai parte dell’immagine esportata."
+      ]
+    },
+    "set": {
+      "heading": "Come imposto un’immagine con un versetto biblico come schermata di blocco?",
+      "intro": "Su iPhone, salva l’immagine in Foto, aprila, tocca Condividi e poi Usa come sfondo. Puoi anche andare in Impostazioni, Sfondo, Aggiungi nuovo sfondo e poi Foto. Su Android, apri l’immagine nella galleria, tocca il menu, scegli Imposta come sfondo e seleziona Schermata di blocco.",
+      "diagram": [
+        "Foto",
+        "Condividi",
+        "Usa come sfondo"
+      ],
+      "homeScreen": "iOS ti lascia anche scegliere se la stessa immagine deve comparire sulla schermata Home."
+    },
+    "desktop": {
+      "heading": "Posso creare uno sfondo con un versetto biblico per desktop, portatile o Android?",
+      "text": "Sì. Scegli il formato Android (1080×2400) per la maggior parte dei telefoni, oppure Desktop / portatile 4K (3840×2160) per uno sfondo panoramico. Lo spazio per l’orologio e i pulsanti vale solo per i formati da telefono, quindi sul desktop il versetto è centrato con un margine ampio. Nero puro e grassetto senza grazie stanno bene sui desktop scuri."
+    },
+    "daily": {
+      "heading": "Come cambio versetto senza rifare lo sfondo ogni volta?",
+      "paragraphs": [
+        "Uno sfondo fatto a mano resta uguale finché non ne crei un altro. FaithWall, un’app per iPhone, ti toglie questo lavoro: scegli un versetto nell’app e lo ritrovi sulla schermata di blocco come sfondo a tutto schermo o come widget, senza aprire un editor ogni volta che vuoi un versetto diverso.",
+        "Il versetto lo scegli tu, per libro, capitolo e versetto oppure con la ricerca, tra 24 traduzioni. Da lì arriva sulla schermata di blocco in uno di questi due modi: come sfondo a tutto schermo applicato da un comando rapido di Apple, oppure come widget della schermata di blocco che mostra il versetto che hai scelto; se attivi l’impostazione facoltativa «Ruota i versetti automaticamente», il widget passa a mostrare versetti a caso ogni ora, ogni 8 ore o ogni giorno. Per lo sfondo puoi usare i 15 Sfondi di fede, le tue foto, le sfumature o una tinta unita nera o grigia."
+      ],
+      "more": "Vuoi saperne di più, prima? Leggi la [[daily-scripture-lock-screen|guida al versetto del giorno sulla schermata di blocco]], oppure apri il [[random-verse|generatore di versetti biblici casuali]] se ti serve un versetto da cui partire."
+    }
+  },
+  "cta": {
+    "heading": "Metti un versetto sulla schermata di blocco senza rifare l’immagine",
+    "text": "In FaithWall, un’app per iPhone, il versetto lo scegli tu, per libro, capitolo e versetto oppure con la ricerca, tra 24 traduzioni. Arriva sulla tua schermata di blocco come sfondo a tutto schermo applicato da un comando rapido di Apple, oppure come widget della schermata di blocco che mostra quel versetto; con l’impostazione facoltativa «Ruota i versetti automaticamente» il widget mostra versetti a caso ogni ora, ogni 8 ore o ogni giorno.",
+    "backgrounds": "Per lo sfondo puoi usare i 15 Sfondi di fede, le tue foto, le sfumature o una tinta unita nera o grigia."
+  },
+  "faq": {
+    "heading": "Domande frequenti",
+    "items": [
+      {
+        "question": "Questo creatore di sfondi con versetti biblici è gratuito?",
+        "answer": "Sì. Non serve un account, non c’è filigrana e non c’è un limite al numero di sfondi che puoi creare. L’immagine viene disegnata nel tuo browser e niente di ciò che scrivi viene caricato su un server."
+      },
+      {
+        "question": "L’immagine esportata contiene la guida dell’orologio?",
+        "answer": "No. La guida leggera dell’orologio e dei pulsanti compare solo nell’anteprima sullo schermo, per farti vedere dove la schermata di blocco dell’iPhone disegna sopra l’immagine. Il file che salvi contiene solo lo sfondo e il versetto."
+      },
+      {
+        "question": "Quale traduzione della Bibbia posso usare?",
+        "answer": "Scrivi o incolla qualsiasi testo e indica la traduzione che preferisci. Il pulsante Versetto a caso e le scelte rapide usano il testo della {bibleName}. Molte traduzioni moderne sono protette dal diritto d’autore: se pensi di pubblicare un’immagine, controlla prima le regole di citazione dell’editore."
+      },
+      {
+        "question": "Posso usare una mia foto come sfondo?",
+        "answer": "Sì. Scegli «La tua foto» in Sfondo, poi ingrandiscila e trascinala nella posizione giusta e usa i cursori per scurirla e sfocarla, così il versetto resta leggibile. La foto viene elaborata nel tuo browser e non lascia mai il tuo dispositivo. Anche FaithWall, l’app per iPhone, può mettere i versetti che scegli sopra le tue foto, sulle sfumature, su una tinta unita nera o grigia o sui suoi 15 Sfondi di fede."
+      },
+      {
+        "question": "Perché negli sfondi per iPhone il versetto è così in basso?",
+        "answer": "La schermata di blocco dell’iPhone disegna la data, l’orologio e gli eventuali widget più o meno sul terzo superiore dell’immagine, mentre i pulsanti della torcia e della fotocamera stanno in basso. Nei formati per telefono lo strumento tiene il versetto tra queste due zone. Usa il selettore Al centro o Più in basso per spostarlo all’interno di quello spazio."
+      },
+      {
+        "question": "Che differenza c’è tra questo strumento e FaithWall?",
+        "answer": "Questa pagina crea una sola immagine, che poi imposti a mano. FaithWall è un’app per iPhone in cui scegli un versetto (per riferimento o con la ricerca, tra 24 traduzioni) e l’app lo mette sulla tua schermata di blocco come sfondo applicato da un comando rapido di Apple, oppure come widget della schermata di blocco che mostra quel versetto (o versetti a caso, se attivi l’impostazione facoltativa «Ruota i versetti automaticamente»)."
+      }
+    ]
+  },
+  "gallery": {
+    "heading": "Sfondi cristiani con versetti biblici, pronti da usare",
+    "intro": "Ognuno è un’immagine a piena risoluzione: gli sfondi per iPhone misurano 1179 per 2556 e quelli per desktop sono in 4K. Per usarne uno su iPhone, salvalo in Foto (apri l’immagine, tienila premuta e scegli di salvarla in Foto), aprilo in Foto, tocca Condividi e poi Usa come sfondo. Il versetto è volutamente più in basso del centro, perché la schermata di blocco disegna la data, l’orologio e i widget sul terzo superiore dell’immagine. Tocca Personalizza per aprire lo stesso versetto e lo stesso stile nello strumento qui sopra e cambiare quello che vuoi.",
+    "filterLabel": "Filtra gli sfondi per tema",
+    "all": "Tutti",
+    "phones": "Sfondi per la schermata di blocco dell’iPhone",
+    "desktops": "Sfondi 4K per desktop e portatile",
+    "download": "Scarica",
+    "customize": "Personalizza",
+    "source": "Il testo dei versetti è quello della {bibleName}.",
+    "imageName": "Sfondo con {reference} ({translation})",
+    "imageCaption": "{reference} {translation}: {text}"
+  }
+}

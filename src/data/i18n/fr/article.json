@@ -1,0 +1,14 @@
+{
+  "crumbHome": "Accueil",
+  "pillarKicker": "Guide complet",
+  "updatedBy": "Mis à jour le {date} · Par Karol Billik",
+  "contents": "Sur cette page ({count})",
+  "tip": "Astuce",
+  "important": "Important",
+  "swipeToCompare": "Fais glisser pour comparer",
+  "tableLabel": "Tableau : {columns}",
+  "comparisonTable": "Tableau comparatif",
+  "download": "Télécharger",
+  "stepName": "Étape {n}",
+  "moreHeading": "À lire aussi sur FaithWall"
+}

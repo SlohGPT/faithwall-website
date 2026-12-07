@@ -1,0 +1,225 @@
+{
+  "meta": {
+    "title": "FaithWall: versículos bíblicos en tu pantalla de bloqueo",
+    "description": "FaithWall (Faith Wall) es una app para iPhone, de descarga gratuita, que pone en tu pantalla de bloqueo el versículo bíblico que tú eliges. Así funciona.",
+    "imageAlt": "FaithWall: versículos bíblicos en la pantalla de bloqueo de tu iPhone"
+  },
+  "schema": {
+    "appDescription": "FaithWall es una app para iPhone que muestra en la pantalla de bloqueo el versículo bíblico que tú eliges, como fondo de pantalla o como widget. Elige tu versículo y ve la Palabra cada vez que mires el teléfono. Descarga gratuita.",
+    "offerDescription": "Descarga gratuita.",
+    "operatingSystem": "iOS {minIOS} o posterior"
+  },
+  "verses": [
+    {
+      "$v": "19:23:1",
+      "ref": "Salmo 23:1",
+      "text": "Jehová es mi pastor; nada me faltará."
+    },
+    {
+      "$v": "50:4:13",
+      "ref": "Filipenses 4:13",
+      "text": "Todo lo puedo en Cristo que me fortalece."
+    },
+    {
+      "$v": "19:46:1",
+      "ref": "Salmo 46:1",
+      "text": "Dios es nuestro amparo y fortaleza, nuestro pronto auxilio en las tribulaciones."
+    },
+    {
+      "$v": "19:119:105",
+      "ref": "Salmo 119:105",
+      "text": "Lámpara es á mis pies tu palabra, y lumbrera á mi camino."
+    },
+    {
+      "$v": "47:5:7",
+      "ref": "2 Corintios 5:7",
+      "text": "Porque por fe andamos, no por vista"
+    },
+    {
+      "$v": "40:11:28",
+      "ref": "Mateo 11:28",
+      "text": "Venid á mí todos los que estáis trabajados y cargados, que yo os haré descansar."
+    }
+  ],
+  "usedBy": "Ya la usan {users} personas",
+  "getFaithWall": "Descargar FaithWall",
+  "hero": {
+    "title": {
+      "lead": "Versículos bíblicos",
+      "accent": "en tu pantalla de bloqueo"
+    },
+    "sub": "Elige cualquier versículo en {translations} traducciones y FaithWall lo pone como fondo de la pantalla de bloqueo de tu iPhone. Cámbialo cuando quieras.",
+    "listedAs": "En el App Store aparece como {storeName}",
+    "stageLabel": "Ejemplo de FaithWall: la pantalla de bloqueo de un iPhone con un versículo bíblico elegido y un widget en la pantalla de inicio que muestra tu versículo (puede mostrar otros versículos si activas «Rotar versículos automáticamente»)",
+    "labels": {
+      "widget": "Widget",
+      "autoRotateOn": "Rotación automática activada",
+      "lockScreen": "Pantalla de bloqueo",
+      "verseYouPick": "el versículo que eliges",
+      "dayYourVerse": "Día {n} · tu versículo",
+      "dayNextVerse": "Día {n} · otro versículo"
+    },
+    "chips": {
+      "translations": "{translations} traducciones",
+      "appLanguages": "App en {languages} idiomas",
+      "lockOrWidget": "Fondo o widget"
+    }
+  },
+  "stats": {
+    "installed": "Personas han instalado FaithWall",
+    "translations": "Traducciones de la Biblia para elegir",
+    "rating": "Valoración en el App Store de EE. UU."
+  },
+  "features": {
+    "eyebrow": "Funciones",
+    "title": {
+      "lead": "Todo lo que necesitas para",
+      "accent": "crecer en la fe cada día"
+    },
+    "tiles": {
+      "lockScreen": {
+        "title": "El versículo que necesitas, en tu pantalla de bloqueo",
+        "text": "Elige un versículo por libro, capítulo y versículo, o búscalo, en {translations} traducciones. FaithWall lo pone como fondo de pantalla y ahí se queda hasta que elijas otro."
+      },
+      "widget": {
+        "title": "Un widget con tu versículo",
+        "text": "Con iOS 16 o posterior, añade un widget a la pantalla de inicio o a la de bloqueo. Muestra el versículo que elegiste; si activas la rotación, pasa a mostrar versículos al azar cada hora, cada 8 horas o cada día."
+      },
+      "reminders": {
+        "title": "Recordatorios diarios",
+        "text": "Recordatorios diarios que te invitan a volver a Él."
+      },
+      "wallpapers": {
+        "title": "Fondos de fe",
+        "text": "Fondos cinematográficos inspirados en la Escritura. Elige entre los fondos de la app o usa tus propias fotos."
+      },
+      "preview": {
+        "title": "Vista previa en vivo",
+        "text": "Mira cómo queda cualquier fondo antes de ponerlo.",
+        "makerLink": "Prueba el creador de fondos →"
+      }
+    },
+    "art": {
+      "homeScreen": "Pantalla de inicio",
+      "lockScreen": "Pantalla de bloqueo",
+      "notification": {
+        "time": "ahora",
+        "title": "Un momento de paz 🕊️",
+        "body": "Tu versículo te espera. Respira y lee."
+      }
+    },
+    "customiser": {
+      "background": "Fondo",
+      "text": "Texto",
+      "backgrounds": {
+        "faithwall": "FaithWall",
+        "ocean-blue": "Azul océano",
+        "lavender-purple": "Lavanda",
+        "forest-green": "Verde bosque",
+        "midnight-blue": "Azul medianoche",
+        "sunset-orange": "Naranja atardecer"
+      },
+      "textColors": {
+        "white": "Blanco",
+        "gold": "Dorado",
+        "sky": "Celeste"
+      }
+    }
+  },
+  "howItWorks": {
+    "eyebrow": "Cómo funciona",
+    "title": {
+      "lead": "Pon tu versículo una vez.",
+      "accent": "Lo verás cada vez que mires el teléfono."
+    },
+    "steps": [
+      {
+        "title": "Descarga",
+        "description": "Descarga FaithWall desde el App Store (la descarga es gratuita)."
+      },
+      {
+        "title": "Elige tu versículo",
+        "description": "Elige el versículo que quieres ver en tu pantalla de bloqueo."
+      },
+      {
+        "title": "Míralo y ponlo",
+        "description": "Mira cómo queda antes de ponerlo. FaithWall lo aplica con un atajo de Apple y se queda hasta que elijas otro."
+      }
+    ],
+    "app": {
+      "chooseYourVerse": "Elige tu versículo",
+      "explore": "Explorar",
+      "search": "Buscar",
+      "write": "Escribir",
+      "continue": "Continuar",
+      "setAsWallpaper": "Usar como fondo",
+      "updating": "Actualizando fondo...",
+      "updated": "¡Fondo actualizado!"
+    }
+  },
+  "faq": {
+    "eyebrow": "Preguntas",
+    "title": "Las dudas más comunes",
+    "items": [
+      {
+        "$id": "what-is",
+        "q": "¿Qué es FaithWall?",
+        "a": "FaithWall es una app para iPhone, de descarga gratuita, que pone el versículo bíblico que tú eliges en tu pantalla de bloqueo: como fondo de pantalla, o en un widget de la pantalla de bloqueo que muestra ese versículo (el ajuste opcional «Rotar versículos automáticamente», desactivado de forma predeterminada, hace que el widget muestre versículos al azar en su lugar). Se instala en iOS {minIOS} o posterior; el widget de la pantalla de bloqueo requiere iOS 16 o posterior."
+      },
+      {
+        "$id": "how-it-works",
+        "$visual": "setup",
+        "q": "¿Cómo funciona FaithWall?",
+        "a": "El versículo lo eliges tú, por libro, capítulo y versículo o con el buscador, en {translations} traducciones. Luego decides cómo verlo: como fondo a pantalla completa en la pantalla de bloqueo, que se aplica con un atajo de Apple, o como un widget compacto en la pantalla de bloqueo que muestra el versículo elegido (el ajuste opcional «Rotar versículos automáticamente», desactivado de forma predeterminada, hace que muestre versículos al azar, que cambian cada hora, cada 8 horas o una vez al día). FaithWall incluye una Biblia para recorrer todos los libros y capítulos y encontrar tu versículo, pero la app está pensada para la pantalla de bloqueo, no para el estudio bíblico."
+      },
+      {
+        "$id": "which-iphones",
+        "q": "¿En qué iPhone funciona FaithWall?",
+        "a": "FaithWall se instala en cualquier iPhone con iOS {minIOS} o posterior. El widget de la pantalla de bloqueo necesita iOS 16 o posterior, porque Apple incorporó los widgets de la pantalla de bloqueo en iOS 16."
+      },
+      {
+        "$id": "random-verse",
+        "$requires": "random-verse",
+        "q": "¿Puedo ver un versículo bíblico al azar sin descargar nada?",
+        "a": "Sí: prueba nuestro generador de versículos bíblicos al azar y tendrás un versículo al instante, sin descargar nada. FaithWall es el siguiente paso si quieres tener en la pantalla de bloqueo un versículo elegido por ti.",
+        "link": {
+          "$page": "random-verse",
+          "$path": "/random-bible-verse",
+          "text": "Probar el generador de versículos al azar"
+        }
+      }
+    ],
+    "diagram": {
+      "pick": "Elige tu versículo",
+      "choose": "Elige cómo verlo",
+      "wallpaperOrWidget": "Fondo o widget"
+    }
+  },
+  "finalCta": {
+    "title": {
+      "lead": "Empieza cada día",
+      "accent": "con propósito"
+    },
+    "text": "Elige un versículo bíblico y ponlo en tu pantalla de bloqueo, donde lo verás cada vez que tomes el teléfono."
+  },
+  "phone": {
+    "search": "Buscar",
+    "apps": {
+      "calendar": "Calendario",
+      "photos": "Fotos",
+      "weather": "Tiempo",
+      "notes": "Notas",
+      "clock": "Reloj",
+      "maps": "Mapas",
+      "camera": "Cámara",
+      "books": "Libros",
+      "music": "Música",
+      "files": "Archivos",
+      "mail": "Mail",
+      "health": "Salud",
+      "settings": "Ajustes",
+      "messages": "Mensajes",
+      "compass": "Brújula"
+    }
+  }
+}

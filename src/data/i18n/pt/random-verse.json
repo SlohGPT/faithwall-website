@@ -1,0 +1,104 @@
+{
+  "meta": {
+    "title": "Versículo aleatório da Bíblia: {count} versículos, {themes} temas",
+    "description": "Tire um versículo aleatório, como numa caixinha de promessas online: {count} versículos conhecidos em {themes} temas, da {bibleLabel}. Copie ou compartilhe."
+  },
+  "breadcrumbHome": "Início",
+  "breadcrumb": "Versículo aleatório",
+  "kicker": "Gerador de versículos",
+  "h1": "Versículo aleatório da Bíblia",
+  "intro": "Este gerador mostra um versículo aleatório a cada toque no botão, como quem tira um cartão de uma caixinha de promessas. Ele sorteia entre {count} versículos conhecidos em {themes} temas, como paz, esperança e força, cada um citado palavra por palavra da {bibleName}, com a referência. Escolha um tema, ou mantenha todos ativados e deixe o sorteio decidir.",
+  "card": {
+    "quote": "“{text}”",
+    "attribution": "{ref} ({bibleLabel})",
+    "shareText": "“{text}” ({ref}, {bibleLabel})",
+    "newVerse": "Outro versículo",
+    "copy": "Copiar",
+    "copied": "Copiado",
+    "share": "Compartilhar",
+    "makeWallpaper": "Transformar em papel de parede",
+    "themesLabel": "Temas",
+    "allThemes": "Todos os temas",
+    "source": "Um de {count} versículos da {bibleName}."
+  },
+  "themes": {
+    "comfort": "Consolo",
+    "courage": "Coragem",
+    "faith": "Fé",
+    "gratitude": "Gratidão",
+    "guidance": "Direção",
+    "hope": "Esperança",
+    "joy": "Alegria",
+    "love": "Amor",
+    "peace": "Paz",
+    "strength": "Força"
+  },
+  "sections": [
+    {
+      "heading": "O que faz um gerador de versículos aleatórios?",
+      "paragraphs": [
+        "Um gerador de versículos bíblicos aleatórios escolhe um versículo das Escrituras para você com um toque no botão, sem cadastro e sem precisar escolher livro ou capítulo. Este sorteia o versículo de uma lista de {count} versículos conhecidos, então cada resultado vale uma segunda leitura.",
+        "Os versículos estão agrupados em {themes} temas: amor, paz, força, esperança, consolo, fé, alegria, gratidão, coragem e direção. Escolha um tema quando precisar de uma palavra para um dia específico, ou deixe todos os temas ativados para uma surpresa de verdade."
+      ]
+    },
+    {
+      "heading": "Funciona como uma caixinha de promessas online?",
+      "paragraphs": [
+        "De um jeito parecido. Na caixinha de promessas você tira um cartão com um versículo; aqui você toca no botão e recebe um versículo com a referência e o nome da Bíblia ao lado, pronto para copiar ou compartilhar. A diferença é que nem todo versículo desta lista é uma promessa: há também versículos de louvor, de coragem e de direção. Para transformar o versículo em imagem para a tela de bloqueio do iPhone, abra-o no nosso [[wallpaper-maker|criador de papéis de parede com versículos bíblicos]]."
+      ]
+    },
+    {
+      "heading": "É aleatório de verdade?",
+      "paragraphs": [
+        "Dentro da lista, sim. Cada toque sorteia um versículo do tema escolhido com chances iguais, usando o gerador de números aleatórios do seu navegador, e nunca mostra o mesmo versículo duas vezes seguidas. A lista foi escolhida à mão e não é a Bíblia inteira, então aqui você não vai cair em uma genealogia nem em um trecho de leis."
+      ]
+    },
+    {
+      "heading": "Que Bíblia este gerador usa?",
+      "paragraphs": [
+        "Todos os versículos vêm da {bibleName}, e o nome dela aparece ao lado de cada referência. É a Bíblia que o app FaithWall usa neste idioma. Os versículos são citados palavra por palavra, sem paráfrase."
+      ]
+    },
+    {
+      "heading": "Como ver um versículo bíblico todo dia sem abrir uma página?",
+      "paragraphs": [
+        "O jeito mais fácil é um app que mantenha as Escrituras na tela de bloqueio do seu iPhone. O FaithWall faz isso com um versículo que você escolhe, como papel de parede aplicado por um atalho da Apple ou como widget da tela de bloqueio que mostra esse versículo (um ajuste opcional, desativado por padrão, faz o widget mostrar versículos aleatórios no lugar dele).",
+        "Nosso [[daily-scripture-lock-screen|guia do versículo do dia na tela de bloqueio]] explica a configuração, as diferenças entre papel de parede e widget e quais versículos são mais fáceis de ler em uma tela pequena. Se um versículo daqui chamar sua atenção, o botão logo abaixo dele o transforma em uma imagem de papel de parede."
+      ]
+    },
+    {
+      "heading": "Como usar um versículo aleatório para memorizar ou no devocional?",
+      "paragraphs": [
+        "Use o versículo aleatório como ponto de partida, não como o devocional inteiro. Leia em voz alta algumas vezes e medite nele por um minuto. Para memorizar, escolha o tema que combina com o que você está trabalhando, como força ou paz, e toque no botão até um versículo falar com você sobre isso.",
+        "Copie o versículo, anote a referência junto com as palavras e depois leia na sua Bíblia o capítulo em que ele está."
+      ]
+    }
+  ],
+  "faqHeading": "Perguntas frequentes",
+  "faq": [
+    {
+      "question": "De onde vêm estes versículos?",
+      "answer": "Da {bibleName}. A lista tem {count} versículos conhecidos em {themes} temas, cada um citado palavra por palavra, com a referência."
+    },
+    {
+      "question": "Posso colocar um destes versículos na minha tela de bloqueio?",
+      "answer": "Sim. O botão de papel de parede abaixo de cada versículo abre nosso criador de papéis de parede com esse versículo já preenchido. Se você quer um versículo que fique na tela de bloqueio, o FaithWall é um app para iPhone em que você escolhe um versículo e ele aparece como papel de parede aplicado por um atalho ou como widget da tela de bloqueio com esse versículo (um ajuste opcional, desativado por padrão, faz o widget mostrar versículos aleatórios no lugar dele)."
+    },
+    {
+      "question": "É a mesma lista de versículos que o FaithWall usa?",
+      "answer": "Não. Esta página usa uma lista curta própria. No FaithWall, o versículo do papel de parede é você quem escolhe, e o app traz uma Bíblia para você percorrer livros e capítulos até encontrá-lo."
+    },
+    {
+      "question": "Este gerador guarda ou registra alguma coisa?",
+      "answer": "Você não precisa fazer login para usar esta página, e o sorteio acontece no seu navegador. O versículo que saiu para você não é enviado a lugar nenhum."
+    },
+    {
+      "question": "Qual é a diferença para um versículo do dia?",
+      "answer": "Um versículo do dia é um versículo fixo que muda de acordo com um horário, normalmente a cada 24 horas. Este gerador traz um versículo novo a cada toque, sem horário e sem espera. É bom para um momento rápido, mas você precisa abrir esta página para ver; um app de tela de bloqueio deixa à vista o versículo que você escolheu toda vez que você olha para o celular."
+    },
+    {
+      "question": "O versículo aleatório sai da Bíblia inteira?",
+      "answer": "Não. Esta página se limita a {count} versículos escolhidos à mão, para que cada toque traga um versículo que você possa usar na hora. Para ler capítulos inteiros, abra sua Bíblia ou um app da Bíblia."
+    }
+  ]
+}

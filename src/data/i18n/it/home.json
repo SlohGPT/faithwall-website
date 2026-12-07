@@ -1,0 +1,225 @@
+{
+  "meta": {
+    "title": "FaithWall: versetti biblici sulla schermata di blocco",
+    "description": "FaithWall (Faith Wall) è un’app per iPhone, con download gratuito, che mette sulla schermata di blocco il versetto biblico che scegli tu. Ecco come.",
+    "imageAlt": "FaithWall: versetti biblici sulla schermata di blocco del tuo iPhone"
+  },
+  "schema": {
+    "appDescription": "FaithWall è un’app per iPhone che mostra sulla schermata di blocco il versetto biblico che scegli tu, come sfondo o come widget. Scegli il tuo versetto e ritrova la Parola ogni volta che guardi il telefono. Download gratuito.",
+    "offerDescription": "Download gratuito.",
+    "operatingSystem": "iOS {minIOS} o versioni successive"
+  },
+  "verses": [
+    {
+      "$v": "19:23:1",
+      "ref": "Salmo 23:1",
+      "text": "L’Eterno è il mio pastore, nulla mi mancherà."
+    },
+    {
+      "$v": "50:4:13",
+      "ref": "Filippesi 4:13",
+      "text": "Io posso ogni cosa in Colui che mi fortifica."
+    },
+    {
+      "$v": "19:46:1",
+      "ref": "Salmo 46:1",
+      "text": "Dio è per noi un rifugio ed una forza, un aiuto sempre pronto nelle distrette."
+    },
+    {
+      "$v": "19:119:105",
+      "ref": "Salmo 119:105",
+      "text": "La tua parola è una lampada al mio piè ed una luce sul mio sentiero."
+    },
+    {
+      "$v": "47:5:7",
+      "ref": "2 Corinzi 5:7",
+      "text": "Poiché camminiamo per fede e non per visione"
+    },
+    {
+      "$v": "40:11:28",
+      "ref": "Matteo 11:28",
+      "text": "Venite a me, voi tutti che siete travagliati ed aggravati, e io vi darò riposo."
+    }
+  ],
+  "usedBy": "Già scelta da {users} persone",
+  "getFaithWall": "Scarica FaithWall",
+  "hero": {
+    "title": {
+      "lead": "Versetti biblici",
+      "accent": "sulla tua schermata di blocco"
+    },
+    "sub": "Scegli un versetto qualsiasi tra {translations} traduzioni e FaithWall lo imposta come sfondo della schermata di blocco del tuo iPhone. Lo cambi quando vuoi.",
+    "listedAs": "Sull’App Store si chiama {storeName}",
+    "stageLabel": "Esempio di FaithWall: la schermata di blocco di un iPhone con un versetto biblico scelto e un widget sulla schermata Home che mostra il tuo versetto (può mostrare altri versetti se attivi «Ruota i versetti automaticamente»)",
+    "labels": {
+      "widget": "Widget",
+      "autoRotateOn": "Rotazione automatica attiva",
+      "lockScreen": "Schermata di blocco",
+      "verseYouPick": "il versetto che scegli tu",
+      "dayYourVerse": "Giorno {n} · il tuo versetto",
+      "dayNextVerse": "Giorno {n} · un altro versetto"
+    },
+    "chips": {
+      "translations": "{translations} traduzioni",
+      "appLanguages": "App in {languages} lingue",
+      "lockOrWidget": "Sfondo o widget"
+    }
+  },
+  "stats": {
+    "installed": "Persone hanno installato FaithWall",
+    "translations": "Traduzioni della Bibbia tra cui scegliere",
+    "rating": "Valutazione sull’App Store USA"
+  },
+  "features": {
+    "eyebrow": "Funzioni",
+    "title": {
+      "lead": "Tutto quello che ti serve per",
+      "accent": "crescere nella fede ogni giorno"
+    },
+    "tiles": {
+      "lockScreen": {
+        "title": "Il versetto che ti serve, sulla schermata di blocco",
+        "text": "Scegli un versetto per libro, capitolo e versetto, oppure cercalo, tra {translations} traduzioni. FaithWall lo imposta come sfondo e il versetto resta lì finché non ne scegli un altro."
+      },
+      "widget": {
+        "title": "Un widget con il tuo versetto",
+        "text": "Con iOS 16 o versioni successive, aggiungi un widget alla schermata Home o alla schermata di blocco. Mostra il versetto che hai scelto; se attivi la rotazione, passa a mostrare versetti a caso ogni ora, ogni 8 ore o ogni giorno."
+      },
+      "reminders": {
+        "title": "Promemoria quotidiani",
+        "text": "Promemoria quotidiani che ti richiamano a Lui."
+      },
+      "wallpapers": {
+        "title": "Sfondi di fede",
+        "text": "Sfondi dal taglio cinematografico ispirati alla Scrittura. Scegli tra gli sfondi dell’app o usa le tue foto."
+      },
+      "preview": {
+        "title": "Anteprima in tempo reale",
+        "text": "Guarda come appare qualsiasi sfondo prima di impostarlo.",
+        "makerLink": "Prova il creatore di sfondi →"
+      }
+    },
+    "art": {
+      "homeScreen": "Schermata Home",
+      "lockScreen": "Schermata di blocco",
+      "notification": {
+        "time": "ora",
+        "title": "Un momento di pace 🕊️",
+        "body": "Il tuo versetto ti aspetta. Respira e leggi."
+      }
+    },
+    "customiser": {
+      "background": "Sfondo",
+      "text": "Testo",
+      "backgrounds": {
+        "faithwall": "FaithWall",
+        "ocean-blue": "Blu oceano",
+        "lavender-purple": "Lavanda",
+        "forest-green": "Verde bosco",
+        "midnight-blue": "Blu notte",
+        "sunset-orange": "Arancio tramonto"
+      },
+      "textColors": {
+        "white": "Bianco",
+        "gold": "Oro",
+        "sky": "Celeste"
+      }
+    }
+  },
+  "howItWorks": {
+    "eyebrow": "Come funziona",
+    "title": {
+      "lead": "Imposta il tuo versetto una volta.",
+      "accent": "Lo vedi ogni volta che guardi il telefono."
+    },
+    "steps": [
+      {
+        "title": "Scarica",
+        "description": "Scarica FaithWall dall’App Store (il download è gratuito)."
+      },
+      {
+        "title": "Scegli il tuo versetto",
+        "description": "Scegli il versetto che vuoi vedere sulla schermata di blocco."
+      },
+      {
+        "title": "Guarda e imposta",
+        "description": "Guarda come appare prima di impostarlo. FaithWall lo applica con un comando rapido di Apple e il versetto resta lì finché non ne scegli un altro."
+      }
+    ],
+    "app": {
+      "chooseYourVerse": "Scegli il tuo versetto",
+      "explore": "Esplora",
+      "search": "Cerca",
+      "write": "Scrivi",
+      "continue": "Continua",
+      "setAsWallpaper": "Imposta come sfondo",
+      "updating": "Aggiornamento dello sfondo...",
+      "updated": "Sfondo aggiornato!"
+    }
+  },
+  "faq": {
+    "eyebrow": "Domande",
+    "title": "Le domande più comuni",
+    "items": [
+      {
+        "$id": "what-is",
+        "q": "Che cos’è FaithWall?",
+        "a": "FaithWall è un’app per iPhone, con download gratuito, che mette sulla schermata di blocco il versetto biblico che scegli tu: come sfondo, oppure in un widget della schermata di blocco che mostra quel versetto (l’impostazione facoltativa «Ruota i versetti automaticamente», disattivata di default, fa mostrare al widget versetti a caso al suo posto). Si installa su iOS {minIOS} o versioni successive; il widget della schermata di blocco richiede iOS 16 o versioni successive."
+      },
+      {
+        "$id": "how-it-works",
+        "$visual": "setup",
+        "q": "Come funziona FaithWall?",
+        "a": "Il versetto lo scegli tu, per libro, capitolo e versetto oppure con la ricerca, tra {translations} traduzioni. Poi decidi come vederlo: come sfondo a tutto schermo sulla schermata di blocco, applicato con un comando rapido di Apple, oppure come widget compatto sulla schermata di blocco che mostra il versetto scelto (l’impostazione facoltativa «Ruota i versetti automaticamente», disattivata di default, gli fa mostrare versetti a caso, che cambiano ogni ora, ogni 8 ore o una volta al giorno). FaithWall include una Bibbia in cui sfogliare tutti i libri e i capitoli per trovare il tuo versetto, ma l’app è pensata per la schermata di blocco, non per lo studio biblico."
+      },
+      {
+        "$id": "which-iphones",
+        "q": "Su quali iPhone funziona FaithWall?",
+        "a": "FaithWall si installa su qualsiasi iPhone con iOS {minIOS} o versioni successive. Il widget della schermata di blocco richiede iOS 16 o versioni successive, perché Apple ha introdotto i widget della schermata di blocco con iOS 16."
+      },
+      {
+        "$id": "random-verse",
+        "$requires": "random-verse",
+        "q": "Posso vedere un versetto biblico a caso senza scaricare niente?",
+        "a": "Sì: prova il nostro generatore di versetti biblici casuali e hai subito un versetto, senza scaricare niente. FaithWall è il passo successivo, se vuoi tenere sulla schermata di blocco un versetto scelto da te.",
+        "link": {
+          "$page": "random-verse",
+          "$path": "/random-bible-verse",
+          "text": "Prova il generatore di versetti a caso"
+        }
+      }
+    ],
+    "diagram": {
+      "pick": "Scegli il tuo versetto",
+      "choose": "Scegli come vederlo",
+      "wallpaperOrWidget": "Sfondo o widget"
+    }
+  },
+  "finalCta": {
+    "title": {
+      "lead": "Inizia ogni giorno",
+      "accent": "con uno scopo"
+    },
+    "text": "Scegli un versetto biblico e mettilo sulla schermata di blocco, dove lo vedrai ogni volta che prendi in mano il telefono."
+  },
+  "phone": {
+    "search": "Cerca",
+    "apps": {
+      "calendar": "Calendario",
+      "photos": "Foto",
+      "weather": "Meteo",
+      "notes": "Note",
+      "clock": "Orologio",
+      "maps": "Mappe",
+      "camera": "Fotocamera",
+      "books": "Libri",
+      "music": "Musica",
+      "files": "File",
+      "mail": "Mail",
+      "health": "Salute",
+      "settings": "Impostazioni",
+      "messages": "Messaggi",
+      "compass": "Bussola"
+    }
+  }
+}

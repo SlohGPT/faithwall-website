@@ -3,6 +3,7 @@ import { Routes, Route } from 'react-router-dom';
 import Home from './pages/Home';
 import NotFound from './pages/NotFound';
 import ScrollManager from './components/ScrollManager';
+import { LOCAL_LANGS } from './i18n/langs';
 
 // Long legal pages and the author page are about 30 KB gzip together and almost nobody lands on them first:
 // keep them out of the entry chunk every page pays for.
@@ -16,6 +17,8 @@ const Pillar = lazy(() => import('./pages/Pillar'));
 const Compare = lazy(() => import('./pages/Compare'));
 const RandomVerse = lazy(() => import('./pages/RandomVerse'));
 const WallpaperMaker = lazy(() => import('./pages/WallpaperMaker'));
+// Every translated page (src/data/i18n/routes.json) goes through one lazy route component per language prefix.
+const Localized = lazy(() => import('./pages/Localized'));
 
 const blogFallback = <div className="min-h-screen bg-surface" />;
 
@@ -153,6 +156,17 @@ export default function App() {
             </Suspense>
           }
         />
+        {LOCAL_LANGS.map((lang) => (
+          <Route
+            key={lang.code}
+            path={`${lang.path}/*`}
+            element={
+              <Suspense fallback={blogFallback}>
+                <Localized code={lang.code} />
+              </Suspense>
+            }
+          />
+        ))}
         <Route path="*" element={<NotFound />} />
       </Routes>
     </>

@@ -1,0 +1,71 @@
+{
+  "title": "Christliche Apps fürs iPhone: der ehrliche Vergleich",
+  "intro": "Der App Store ist voll von christlichen Apps. Die meisten sind nicht schlecht, sie sind nur für jemand anderen gemacht. Dieser Ratgeber vergleicht ehrlich: für wen jede App gedacht ist, was sie gut kann, wo sie aufhört und wie du zwei oder drei zu einem stimmigen Ganzen verbindest.",
+  "metaTitle": "Christliche Apps fürs iPhone: Vergleich 2026",
+  "metaDescription": "Christliche Apps fürs iPhone im ehrlichen Vergleich: Bibel, Gebet, Bibelstudium und Vers auf dem Sperrbildschirm. Für wen welche App passt.",
+  "sections": [
+    {
+      "type": "callout",
+      "icon": "zap",
+      "title": "Kurz gesagt",
+      "content": "**Die beste Auswahl christlicher Apps fürs iPhone** besteht meist aus drei Apps, die je eine Sache gut machen: YouVersion zum Bibellesen und für Lesepläne, eine App für geführtes Gebet wie Hallow und FaithWall für einen Bibelvers auf dem Sperrbildschirm. Eine einzige App kann selten alles gut: Wähle Werkzeuge, die sich ergänzen, statt einer Alleskönner-App."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "So stellst du deine christlichen Apps zusammen"
+    },
+    {
+      "type": "paragraph",
+      "text": "Keine App kann alles gut. Die besten Zusammenstellungen bestehen meist aus **zwei oder drei Apps, die je eine Sache gut machen**: eine Bibel-App zum Lesen, eine App, die beim Beten hilft, und ein Werkzeug, das die Schrift unaufdringlich in die Momente bringt, in denen du zum Handy greifst. Wähle nach deinem Bedarf, nicht nach der Länge der Funktionsliste."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Die Auswahl nach Einsatzzweck"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**Lesen:** YouVersion, um die Bibel in vielen Übersetzungen zu lesen und Leseplänen zu folgen.",
+        "**Vertieftes Studium:** Olive Tree mit seiner Bibliothek an Studienwerken, Logos für wissenschaftlicheres Arbeiten.",
+        "**Geführtes Gebet:** Hallow, eine katholische App für Gebet und Meditation zum Hören.",
+        "**Vers auf dem Sperrbildschirm:** FaithWall, genau dafür gemacht: der Vers, den du wählst, als Hintergrundbild oder im Widget."
+      ]
+    },
+    {
+      "type": "highlight",
+      "content": "**Eine Kombination, die gut funktioniert:** YouVersion zum Lesen, eine App für geführtes Gebet zum Beten und FaithWall für den Vers auf dem Sperrbildschirm. Drei Apps, drei Aufgaben, keine Überschneidung."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "FaithWall und die anderen: wer macht was"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**FaithWall und YouVersion:** ein Vers auf dem Sperrbildschirm auf der einen Seite, die ganze Bibel zum Lesen auf der anderen. Beide ergänzen sich, und viele nutzen beide.",
+        "**FaithWall und Hallow:** ein Vers vor Augen bei jedem Blick aufs Handy auf der einen Seite, geführte Gebetszeiten auf der anderen.",
+        "**FaithWall und die Studien-Apps:** In FaithWall kannst du durch die Bibel blättern, um deinen Vers zu finden, fürs Studium ist die App aber nicht gemacht; Olive Tree und Logos sind es."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Zum Weiterlesen: Der [[bible-study-tools-ios|Ratgeber zum Bibelstudium auf dem iPhone]] beschreibt eine Methode für eine Woche, und der [[daily-scripture-lock-screen|Ratgeber zum Bibelvers auf dem Sperrbildschirm]] erklärt die Einrichtung Schritt für Schritt. Zum Ausprobieren ohne Installation läuft der [[wallpaper-maker|Generator für Bibelvers-Hintergrundbilder]] direkt in deinem Browser."
+    },
+    {
+      "type": "verse",
+      "$v": "45:14:5",
+      "reference": "Römer 14,5",
+      "text": "ein jeglicher sei seiner Meinung gewiß!"
+    },
+    {
+      "type": "cta",
+      "title": "Nimm FaithWall in deine Auswahl auf",
+      "description": "Der Baustein, der in vielen christlichen App-Sammlungen fehlt: ein Vers, den du selbst wählst, auf deinem Sperrbildschirm.",
+      "buttonText": "FaithWall laden",
+      "buttonUrl": "https://apps.apple.com/de/app/id6756815070"
+    }
+  ]
+}

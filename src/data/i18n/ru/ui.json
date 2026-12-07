@@ -1,0 +1,92 @@
+{
+  "nav": {
+    "guides": "Руководства",
+    "compare": "Сравнение",
+    "freeTools": "Инструменты",
+    "blog": "Блог",
+    "features": "Возможности",
+    "howItWorks": "Как это работает",
+    "faq": "Вопросы",
+    "getApp": "Скачать",
+    "toggleMenu": "Открыть или закрыть меню",
+    "breadcrumb": "Хлебные крошки"
+  },
+  "links": {
+    "daily-scripture-lock-screen": "Стих на экране блокировки",
+    "prayer-life-iphone": "Молитвенная жизнь",
+    "bible-study-tools-ios": "Изучение Библии",
+    "faith-based-productivity": "Христианская продуктивность",
+    "christian-app-comparisons": "Сравнение приложений",
+    "wallpaper-maker": "Конструктор обоев",
+    "random-verse": "Случайный стих из Библии"
+  },
+  "footer": {
+    "tagline": "Писание на экране блокировки — каждый день перед глазами.",
+    "downloadLink": "Скачать FaithWall в App Store",
+    "columnLabel": "Нижнее меню: {title}",
+    "about": "О приложении",
+    "features": "Возможности",
+    "download": "Скачать",
+    "faq": "Вопросы и ответы",
+    "socials": "Соцсети",
+    "guides": "Руководства",
+    "tools": "Инструменты",
+    "compare": "Сравнение",
+    "company": "Компания",
+    "aboutKarol": "О Кароле",
+    "privacy": "Политика конфиденциальности",
+    "terms": "Условия использования",
+    "eula": "Лицензионное соглашение",
+    "contact": "Контакты",
+    "popularPosts": "Популярные статьи",
+    "allPosts": "Все статьи",
+    "trademark": "Apple, логотип Apple, iPhone и App Store являются товарными знаками Apple Inc., зарегистрированными в США и других странах и регионах.",
+    "copyright": "© 2026 FaithWall. Сделано с любовью к Господу.",
+    "builtBy": "Разработка:",
+    "agencyLabel": "цифровое агентство karchi.",
+    "language": "Язык",
+    "socialModal": {
+      "title": "Растём вместе",
+      "body": "Приложение совсем новое, и свои страницы в соцсетях мы ещё не запустили. Загляните чуть позже!",
+      "close": "Понятно"
+    }
+  },
+  "appStore": {
+    "badgeAlt": "Загрузите в App Store",
+    "getOnAppStore": "Скачать FaithWall в App Store",
+    "rating": "{rating} в App Store ({storefront})"
+  },
+  "install": {
+    "cardLabel": "Установите FaithWall на iPhone",
+    "pitch": "Выберите стих из Библии — FaithWall поместит его на экран блокировки.",
+    "requirements": "iPhone · iOS {minIOS} или новее · Бесплатная загрузка",
+    "madeForIphone": "FaithWall создан для iPhone."
+  },
+  "handoff": {
+    "qrAlt": "QR-код: скачать FaithWall в App Store",
+    "scan": "Наведите камеру iPhone на код",
+    "copyThisLink": "Скопируйте ссылку:",
+    "copy": "Скопировать ссылку",
+    "copied": "Скопировано",
+    "copiedStatus": "Ссылка скопирована",
+    "onComputer": "Вы за компьютером? Отсканируйте код камерой iPhone"
+  },
+  "stickyBar": {
+    "label": "Установить FaithWall",
+    "dismiss": "Закрыть баннер установки",
+    "line": "Стих из Библии на экране блокировки"
+  },
+  "miniPreview": {
+    "show": "Показать предпросмотр",
+    "label": "Предпросмотр"
+  },
+  "lockfig": {
+    "caption": "{reference} на экране блокировки"
+  },
+  "notFound": {
+    "title": "Страница не найдена | FaithWall",
+    "description": "Такой страницы нет. Вернитесь на главную FaithWall — приложения, которое помещает выбранный вами стих из Библии на экран блокировки iPhone.",
+    "text": "Такой страницы не существует. Давайте вернёмся к чему-нибудь важному.",
+    "back": "На главную"
+  }
+}

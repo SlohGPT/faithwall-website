@@ -1,0 +1,233 @@
+# 74 — Languages: the shared layer and wave 1 (2026-12-07)
+
+Session: the FaithWall language-layer session, started by the SEO hub session after Karol's 12-07 go on languages
+for all six sites. Worktree `laughing-lamport-805274`, branch `claude/languages-layer-f0b254`. Hand-over for the
+hub and the sister sites: [`docs/languages-handover.md`](../languages-handover.md).
+
+## What was asked
+
+Build the multi-language layer for faithwall.app as the canonical copy (the sister sites port it by sha256) and
+launch wave 1 in nine languages: es, pt, fr, de, it, ru, zh-Hans, pl, ko.
+
+1. URLs `/<lang>/<localized-slug>`, English stays at the root, `<html lang>` per page, hreflang for every twin
+   plus `x-default` = English, in the head and in the sitemap, always two-way.
+2. Text in per-language data files. The language list in one data file, not in engine code.
+3. App Store links with a language suffix on the `ct` token (30 characters at most), room for an optional `ppid`.
+4. Engines 1.1.x with tests and new sha256 values: duplicate check and keyword engine per language, index
+   governor with a budget per language, page checks for hreflang, `lang` and English left in a translated body.
+   Fold in the governor's `--now` fix.
+5. The no-price rule in every wave-1 language.
+6. Launch order: free tools, home page, guide pages (pillars). Top posts later.
+7. Verses from the Bible the app ships in each language. Localize from what people search, do not translate word
+   for word. A second, independent read of each language before shipping.
+
+Hard limits: no change at all to the live English `/random-bible-verse` while its drop watch is open (re-check
+12-09, deadline 12-15), so its nine twins and its hreflang are built but held. English page bodies stay
+untouched (control-group hold until p72). No scheduled-task prompt edits. Karol: "use Fable only".
+
+## What was found
+
+- **Three things change English pages without anyone noticing.** A new element around English markup shifts
+  React's `useId` values. JSX text that is split around a placeholder gets `<!-- -->` markers. And the site CSS is
+  inlined in every page, so one new CSS class anywhere changes every page, the watched one included. The layer
+  therefore uses only classes the English pages already had (inline `style` where needed), and the English pages
+  were compared byte for byte with the last main build after every step.
+- **Translated pages would have been orphans.** Nothing on the English site linked to them, so the link graph
+  could not reach them. English pages that have live twins now show the language links in the footer. That is the
+  one visible change on English pages (home, wallpaper maker, five guide pages), next to hreflang in the head.
+  Pages without twins, the blog posts and the watched generator page are byte-identical.
+- **The English guide pages still hold older lines** that break today's product facts ("daily-rotating widget",
+  Focus modes that switch the wallpaper, "prayer widget", "60 seconds"). English bodies were not touched. The
+  translated guide pages were written from the product facts instead. Listed as an open point for the English
+  sweep (p78).
+- **Four Bibles have one name, not two.** For Russian, Chinese, Korean and nearly Portuguese the long name and
+  the short label of the Bible are the same, so a sentence with both would print the name twice. The file check
+  lets a translation keep either placeholder.
+- **A lettering font can lack a script.** One lettering style of the wallpaper maker has no Chinese or Korean
+  glyphs. A language file can hide styles (`$hidden…` lists), zh-Hans and ko hide that one, and the maker draws
+  every script with a font that has it.
+- **The keyword engine's daily cap is hard (15 requests).** Nine more autocomplete markets would cut the US
+  market from 15 to 6 a day. Not done: the per-country wording for this launch came from a one-off autocomplete
+  read per country and from the App Store listing in each language. The market list is in the hand-over as an
+  open decision.
+- **The governor's `--now` wrote the real state file.** Fixed in 1.1.0: `--now` without `--gsc-dir` is a preview
+  and writes nothing. Checked: a preview run left both private files untouched.
+
+## What was decided, and why
+
+- **One data folder is the contract** (`src/data/i18n/`): `languages.json`, `routes.json`, `site.json`,
+  `ppid.json`, `bible-books.json`, `price-words.json`, `untranslated-allow.json`, and one folder of text files per
+  language. No engine and no component holds a language list. Why: the sister sites copy the engines unchanged
+  and write only their own data.
+- **A page is held by one line of data.** `routes.json` → `random-verse` → `"held": "drop-watch"`. A held page
+  is not routed, not prerendered, not in the sitemap and not linked (links to it render as plain text), and its
+  English page gets no hreflang and no language links. Removing the line is the whole release.
+- **Nothing that exists in a language is ever removed** (standing rule, Karol 12-07, relayed by the hub: "Don't
+  remove any translations from now on from any apps. Keep everything like it is."). It holds for the sites too: a
+  live translated page or language is never deleted, unrouted or switched off. A weak page is fixed or set to
+  `noindex`; a credit gap is fixed by adding the credit. Written into `SEO-STRATEGY.md` (Languages block) and the
+  hand-over (port steps, prompt changes).
+- **Slugs are ASCII.** Latin-script languages get localized slugs built from the phrase people search, Russian is
+  transliterated, Chinese and Korean keep the English slugs. Why: safe in every tool that touches a URL; revisit
+  when a language has search data.
+- **A typo in a Bible's data is fixed by a listed correction**, never by hand (`bible-fixes.json`: where, from,
+  to, why). The verse script applies it and stops if the Bible data no longer has the typo. Three today.
+- **Numbers follow the language.** "1.000+" and "4,6" in German, "1000+" in Spanish, Polish and Russian. One
+  helper without `Intl`, so the server and every browser print the same text. English is untouched.
+- **Tokens: base token plus `-<code>`.** No new base tokens. The longest is 24 characters. The facts lint fails a
+  translated page without the suffix and an English page with one. The desktop QR hand-off keeps `web-handoff`.
+- **Verses are never typed.** A verse object holds `$v` (book:chapter:verse) and a script fills `ref` and `text`
+  from the app's Bible for that language, with that Bible's own numbering. A check compares every verse word for
+  word before the build. English keeps the KJV.
+- **Bible rights wording per language.** "Public domain" is said only for the Spanish RV1909, the French Darby,
+  the Russian Synodal and the Chinese Union Version. Portuguese carries the Bíblia Livre's Creative Commons credit
+  line. German, Italian, Polish and Korean make no rights claim. Spanish is labelled RV1909, never RVR.
+- **The translated generator is its own, smaller page.** It draws from the same 100 verses in 10 themes as the
+  English "By topic" list, in the language's Bible. It has no whole-Bible and no chapter mode, and its text says
+  so. Why: the English page must not be touched, and a full Bible per language is a larger build.
+- **No-price rule for translations, two shapes.** In files that mirror English key by key, a "free" or price
+  word may stand only where the English string has one of the same kind. In guide pages (written per country) no
+  such word at all, unless the sentence is about another app. Verses are exempt (German "preisen").
+- **The governor gives each language its own budget.** A translated twin never counts against new English posts.
+  Caps in `languages.json`: one translated post per language per day, nine over all languages.
+- **Guide pages are localized, not mirrored.** Each language has its own section list, written from the product
+  facts and the country's search wording. They are checked by shape, not key by key.
+
+## What was built
+
+**Data contract** (`src/data/i18n/`): `languages.json`, `routes.json`, `site.json` (storefront, Bible and number
+format per language), `ppid.json` (empty), `bible-books.json`, `bible-fixes.json`, `price-words.json`,
+`untranslated-allow.json`, the English template text in `en/` (ui, article, home, wallpaper-maker, random-verse,
+random-verses) and one folder per language with the same files plus five guide pages.
+
+**Runtime** (`src/i18n/`, `src/pages/Localized.tsx`, `LanguageSwitcher.tsx`): language from the URL, text bundles
+loaded per language and file, twins and hreflang, App Store link per storefront with the language token, inline
+markup, placeholders, numbers written the way the language writes them ("1.000+", "4,6").
+
+**Build scripts:** `check-i18n.mjs` (runs first in the build), `i18n-verses.mjs` (fill and check verses from each
+language's Bible; applies the listed corrections of `bible-fixes.json`), `i18n-lib.mjs`, and language support in
+`prerender.mjs`, `generate-sitemap.mjs` and `lint-facts.mjs`.
+
+**Shared engines** (sha256, first 12 characters): `seo-lang.mjs` 1.0.0 `50a497113189` (new), `index-governor.mjs`
+1.1.0 `76b94ecd6495`, `dedupe-check.mjs` 1.1.0 `d62ff3d04bfc`, `page-checks.mjs` 1.1.0 `f4f58ef959ea`,
+`keyword-research.mjs` 1.3.0 `996ed0e0a7ee`, `lint-i18n.mjs` 1.0.0 `4b9fcebc9770` (new). `link-graph.mjs` 1.1.0
+is unchanged. 140 engine tests, 108 keyword self-test cases.
+
+**Campaign tokens.** No new base token. On a translated page every token gets `-<code>`:
+`web-home-hero-<code>`, `web-site-<code>`, `web-pillar-<code>`, `web-maker-<code>`, `web-random-<code>` (held),
+`web-smart-banner-<code>`, and for later translated posts `web-blog-body-`, `web-blog-mid-`, `web-blog-end-`,
+`web-blog-sticky-`, `web-cmp-<code>`. Codes: es, pt, fr, de, it, ru, zh-hans, pl, ko. Longest: 24 characters.
+
+**Pages.** 63 translated pages go live: home page, wallpaper maker and five guide pages in nine languages. The
+nine generator pages are written, read a second time and held. Slugs (Chinese and Korean keep the English ones):
+
+| Page | es | pt | fr | de | it | ru | pl |
+|---|---|---|---|---|---|---|---|
+| `wallpaper-maker` | `fondos-de-pantalla-cristianos` | `papel-de-parede-com-versiculo-biblico` | `fond-ecran-verset-biblique` | `christliche-hintergrundbilder-bibelvers` | `sfondi-con-versetti-biblici` | `hristianskie-oboi-na-telefon` | `tapety-chrzescijanskie-na-telefon` |
+| `random-verse` (held) | `versiculo-de-la-biblia-al-azar` | `versiculo-aleatorio-da-biblia` | `verset-biblique-aleatoire` | `bibelvers-ziehen` | `versetto-della-bibbia-a-caso` | `sluchainyi-stih-iz-biblii` | `losuj-cytat-z-biblii` |
+| `daily-scripture-lock-screen` | `versiculo-del-dia-pantalla-de-bloqueo` | `versiculo-do-dia-tela-de-bloqueio` | `verset-du-jour-ecran-verrouille` | `bibelvers-des-tages-sperrbildschirm` | `versetto-del-giorno-schermata-di-blocco` | `stih-dnya-iz-biblii-na-ekrane-blokirovki` | `slowo-na-dzis-ekran-blokady` |
+| `prayer-life-iphone` | `vida-de-oracion-iphone` | `vida-de-oracao-iphone` | `vie-de-priere-iphone` | `gebetsleben-iphone` | `vita-di-preghiera-iphone` | `molitvennaya-zhizn-iphone` | `zycie-modlitewne-iphone` |
+| `faith-based-productivity` | `productividad-cristiana` | `produtividade-crista` | `productivite-chretienne` | `christliche-produktivitaet` | `produttivita-cristiana` | `hristianskaya-produktivnost` | `chrzescijanska-produktywnosc` |
+| `bible-study-tools-ios` | `estudio-biblico-iphone` | `estudo-biblico-iphone` | `etude-biblique-iphone` | `bibelstudium-iphone` | `studio-biblico-iphone` | `izuchenie-biblii-iphone` | `studium-biblii-iphone` |
+| `christian-app-comparisons` | `comparativa-apps-cristianas` | `comparativo-apps-cristaos` | `comparatif-applications-chretiennes` | `christliche-apps-vergleich` | `confronto-app-cristiane` | `sravnenie-hristianskih-prilozhenii` | `porownanie-aplikacji-chrzescijanskich` |
+
+**Bibles** (the ones the app ships): es Reina-Valera 1909, pt Bíblia Livre (with its credit line), fr Darby, de
+Schlachter 1951, it Riveduta 1927, ru Synodal, zh-hans Chinese Union Version, pl Uwspółcześniona Biblia Gdańska,
+ko Korean Revised Version. English keeps the KJV.
+
+## Search words used
+
+The SEO hub read Google autocomplete and Keyword Planner per country on 12-07 (private folder; only words here).
+Titles, H1s, slugs and one FAQ per tool were built on them instead of translating the English wording:
+
+- **Generator:** es "versículo de la Biblia al azar", pt "versículo aleatório" (with "caixinha de promessas" as
+  a comparison), fr "verset biblique aléatoire", de "Bibelvers ziehen", it "versetto della Bibbia a caso",
+  ru "случайный стих из Библии", zh-hans "圣经金句", pl "losuj cytat z Biblii", ko "말씀 뽑기".
+- **Daily guide:** es "versículo del día", pt "versículo do dia", fr "verset du jour", de "Bibelvers des Tages",
+  it "versetto del giorno", ru "стих дня из Библии", zh-hans "每日经文", pl "słowo na dziś", ko "오늘의 말씀". The
+  phrase names the topic only: each guide says in its first paragraph that the user chooses the verse.
+- **Wallpaper maker:** es "fondos de pantalla cristianos", pt "papel de parede com versículo", fr "fond d'écran
+  verset biblique", de "christliche Hintergrundbilder", it "sfondi con versetti biblici", ru "христианские обои",
+  zh-hans "圣经经文壁纸", pl "tapety chrześcijańskie na telefon", ko "성경 구절 배경화면".
+- Left out: price words, other brands (the German "Tageslosung" is named once as something else people know),
+  year-stamped phrases, and widget phrases (searched too little everywhere).
+
+## The second read (quality gate)
+
+Three fresh reviewers, three languages each. A reviewer got the translated files and the product facts, not the
+English source. It back-translated the home page and the two tool pages line by line, marked each line as
+wrong, unnatural or fine, fixed what was plainly wrong or unnatural, and left choices for a decision. Its notes
+stayed outside the repo.
+
+- **No wrong product claim in any language.** Every page says the user picks the verse, the wallpaper stays
+  until it is changed, and the widget's auto-rotation is optional and off by default.
+- **Fixed by the reviewers** (wording that read translated, wrong register, Apple menu names, search words):
+  Spanish 30 lines, Portuguese 21, Italian 31, Russian 21, Chinese 14, Korean 30. French, German and Polish:
+  see the last part of this entry.
+- **Decided after the read:**
+  - Kept, because the English page says the same: the home page tile "daily reminders", the Home Screen widget
+    mention, the web tools' "no sign-up, nothing is sent" lines, "1000+" written with a plus.
+  - The wallpaper pack's name in each language is the app's own (its `Localizable.strings`), also where a
+    reviewer found it odd (French "Fonds de foi", German "Glaubens-Hintergründe"). A wording point for the app.
+  - Search words added where a reviewer found a phrase people type missing from the visible page: Portuguese
+    "papéis de parede cristãos" and Italian "sfondi cristiani" in the gallery heading, Italian "frasi della
+    Bibbia" in one generator heading and "blocco schermo" once in the daily guide, Korean "아이폰" in the first
+    sentence of the maker and the daily guide, 추천 / 推荐 in the Korean and Chinese comparison title tags.
+  - Portuguese "Miquéias" became "Miqueias" (today's spelling) in `bible-books.json`.
+  - The Korean Bible keeps the app's name 개역성경.
+- **Slips in the Bibles' digitized text.** The reviewers found typos next to parts the site showed, and the
+  first draft had avoided several by showing only a part of the verse. Decision: correct them through the
+  listed corrections (`bible-fixes.json`, now 44 entries with a reason each) and show the whole verse again.
+  Portuguese 8 verses, Italian 3, Korean 2. Chinese: in the 24 verses the site shows, 著 became 着, the
+  box-drawing line became a dash and the corner quotation marks became “ ” and ‘ ’; a quotation mark that
+  opens or closes outside the shown verse is not shown. `i18n-verses.mjs` now replaces every occurrence of a
+  listed slip in its verse. The app's own data is unchanged (never edited from here): list for the app's owner
+  in the hand-over, open point 13.
+- **Verses in plain list lines.** The lock-screen guide lists eight short verses per language as plain lines.
+  The verse check does not read those, so a one-off script compared all 72 with the Bibles: 0 differ after the
+  two Chinese lines got the same 着 correction (hand-over, open point 19).
+- **French, German, Polish** (the third reviewer, done last): 145 lines fixed (French 48, German 51, Polish
+  46). The typical finds: an iPhone menu item quoted with the wrong words (French « Utiliser en fond d’écran »,
+  Polish "Tryb skupienia" and "Własny"), a word-for-word verb for setting a wallpaper (German "anwenden", Polish
+  "stosuje"), FaithWall with two genders in French. Decided after the read:
+  - The reviewer asked whether the "daily reminders" tile is a false claim. Checked in the app's code
+    (read-only): the app schedules daily reminders, and the sample notification on the tile is the app's own
+    text in each language (its `Localizable.strings`). The tile stays.
+  - The example name of a Focus mode in French became « Recueillement » ("Temps calme" is first of all the nap
+    time at nursery school). The French gallery heading now says "fonds d’écran chrétiens".
+  - German and Polish quote the Safari menu item as iOS 16 and later show it („In Fotos sichern“, „Zachowaj w
+    Zdjęciach”), like the French and Russian pages. The English page still says "Add to Photos" (body on hold).
+  - Left as they are: three typed dots instead of the ellipsis sign (all languages together or none), the
+    sentence about "a minute someone wants to sell you" (the author's image), Polish "odniesienie" for a Bible
+    reference, the German mention of the Herrnhuter "Tageslosung" (one mention, as something else people know).
+- **Verse notes that are not faults** (all languages): a shown part can start with a small letter or end
+  without a full stop, because it is cut from a longer sentence of that Bible; Titus 2:13, Romans 12:12 and
+  Ephesians 5:20 are sentence parts in most editions; a range of two verses can show a capital after a
+  semicolon (Polish Galatians 5:22-23) because the edition starts every verse with a capital. The same list of
+  100 verses is used in every language, as on the English page.
+
+## How it was verified (before the merge)
+
+One script ran every step on the finished branch and printed each step's own exit code (no gate was piped
+into `tail`). All steps passed:
+
+- **Build:** `npm run build` exit 0, 127 routes plus the 404 page (64 before). Build time on this Mac: 8.3 s,
+  8.7 s and 11.5 s in three runs, against 4.5 s for the English-only site. A second build leaves the tree clean
+  (the sitemap is stable).
+- **English pages untouched:** all 65 English HTML files compared byte for byte with the build of main: 65
+  identical, counting hreflang lines in the head as the only allowed difference. `/random-bible-verse` is fully
+  identical: no hreflang, no language links.
+- **Language files:** `check-i18n` 9 languages, 99 files, 0 warnings. Verses: 1188 checked against the nine
+  Bibles, 0 differ. No-price rule (`lint-i18n`): 0 hits.
+- **Gates:** `npm run gates` exit 0. Duplicate check 0 FAIL. Page checks 127 pages, 0 FAIL (hreflang complete
+  and two-way, `html lang` right, no English left in a translated body); 28 WARN, all the old quick-answer
+  notes on unchanged English posts.
+- **Facts:** `npm run lint:facts` 0 FAIL, `--all` 0 FAIL, `--dist` 0 FAIL (tokens with the language suffix,
+  one app node per language home page).
+- **Link graph:** exit 0, 0 orphans. New WARN: "no BreadcrumbList" on the nine language home pages (hand-over,
+  open point 9).
+- **Engines:** `npm run test:engines` 140 tests pass, keyword engine self-test 108 of 108, `kw:check` 0 fail.
+- **Typecheck:** 5 errors, all the known ones in `src/entry-server.tsx` (the baseline).
+- **Phone width:** all 63 translated pages opened at 375 px in headless Chrome over CDP: no sideways scroll,
+  no console error, the right `lang` on each page. Titles and meta descriptions: none over length.
+- **Sitemap:** 127 URLs, 770 `xhtml:link` lines; the generator's row is unchanged.

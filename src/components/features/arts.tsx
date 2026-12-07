@@ -1,5 +1,7 @@
 import { useEffect, useState, type CSSProperties } from 'react';
-import { SHOWCASE_VERSES, type ShowcaseVerse } from '../../data/showcaseVerses';
+import en from '../../data/i18n/en/home.json';
+import { useShowcaseVerses, type ShowcaseVerse } from '../../data/showcaseVerses';
+import { useCopy } from '../../i18n/LangContext';
 import DeviceMockup from '../DeviceMockup';
 import AppLockScreen from '../showcase/AppLockScreen';
 import FaithWallWidget from '../showcase/FaithWallWidget';
@@ -16,11 +18,12 @@ const LOCKS: { wallpaper: WallpaperVariant; verse: number; className: string }[]
 ];
 
 export function LockScreensArt() {
+  const verses = useShowcaseVerses();
   return (
     <div aria-hidden="true" className="absolute inset-0 flex items-start justify-center px-[2%] sm:gap-[3%]">
       {LOCKS.map((l) => (
         <div key={l.wallpaper} className={`w-[35%] max-w-[240px] sm:w-[30%] ${l.className}`}>
-          <AppLockScreen verse={SHOWCASE_VERSES[l.verse]} wallpaper={l.wallpaper} />
+          <AppLockScreen verse={verses[l.verse]} wallpaper={l.wallpaper} />
         </div>
       ))}
     </div>
@@ -51,7 +54,7 @@ function SmallWidgetHome({ verse }: { verse: ShowcaseVerse }) {
           </span>
         </div>
         {TILES.slice(0, 8).map((t) => (
-          <AppTile key={t.label} tile={t} />
+          <AppTile key={t.id} tile={t} />
         ))}
       </div>
       <SearchPill />
@@ -61,6 +64,8 @@ function SmallWidgetHome({ verse }: { verse: ShowcaseVerse }) {
 }
 
 export function WidgetsArt() {
+  const t = useCopy('home', en).features.art;
+  const verses = useShowcaseVerses();
   const reduced = usePrefersReducedMotion();
   const visible = usePageVisible();
   const { ref, inView } = useInView<HTMLDivElement>();
@@ -69,15 +74,15 @@ export function WidgetsArt() {
 
   useEffect(() => {
     if (!running) return;
-    const id = setInterval(() => setIndex((i) => (i + 1) % SHOWCASE_VERSES.length), WIDGET_LOOP_MS);
+    const id = setInterval(() => setIndex((i) => (i + 1) % verses.length), WIDGET_LOOP_MS);
     return () => clearInterval(id);
-  }, [running]);
+  }, [running, verses.length]);
 
   useEffect(() => {
     if (reduced) setIndex(0);
   }, [reduced]);
 
-  const verse = SHOWCASE_VERSES[index];
+  const verse = verses[index];
   const date = useLockDate();
   const caption = 'mb-2 block text-center text-[11px] leading-none text-white/60 [text-shadow:0_1px_4px_rgba(0,0,0,0.5)]';
 
@@ -86,14 +91,14 @@ export function WidgetsArt() {
       <div className="flex w-full max-w-[420px] items-start justify-center gap-[3%]">
         {/* Home Screen: small widget, app name under it */}
         <div className="w-[48%]">
-          <span className={caption}>Home Screen</span>
+          <span className={caption}>{t.homeScreen}</span>
           <DeviceMockup device="iphone" width={1290} height={2796} showUi uiTone="light" dateLabel="" variant="showcase" ui="home">
             <SmallWidgetHome verse={verse} />
           </DeviceMockup>
         </div>
         {/* Lock Screen: the clock, the accessory-rectangular widget under it */}
         <div className="w-[48%]">
-          <span className={caption}>Lock Screen</span>
+          <span className={caption}>{t.lockScreen}</span>
           <DeviceMockup device="iphone" width={1290} height={2796} showUi uiTone="light" dateLabel={date} variant="showcase">
             <Wallpaper variant="dawn" />
             <div className="absolute inset-0" style={{ background: 'rgba(0,0,0,0.14)' }} />
@@ -110,6 +115,7 @@ export function WidgetsArt() {
 /* T3: a real framed iPhone Lock Screen with one notification under the clock, cropped by the tile's bottom edge.
    The title and body are the app's own reminder copy. */
 export function ReminderArt() {
+  const t = useCopy('home', en).features.art.notification;
   const date = useLockDate();
   return (
     <div aria-hidden="true" className="absolute inset-0 flex justify-center px-4 pt-4 sm:px-6">
@@ -145,10 +151,10 @@ export function ReminderArt() {
             <div className="min-w-0 flex-1" style={{ lineHeight: 1.25 }}>
               <div className="flex items-baseline justify-between" style={{ gap: '2cqw', fontSize: '3.2cqw', color: 'rgba(255,255,255,0.6)' }}>
                 <span style={{ fontWeight: 600 }}>FaithWall</span>
-                <span>now</span>
+                <span>{t.time}</span>
               </div>
-              <p style={{ margin: 0, marginTop: '0.6cqw', fontSize: '4cqw', fontWeight: 600 }}>Quick moment of peace 🕊️</p>
-              <p style={{ margin: 0, fontSize: '4cqw', color: 'rgba(255,255,255,0.88)' }}>Your daily verse is ready. Breathe and read.</p>
+              <p style={{ margin: 0, marginTop: '0.6cqw', fontSize: '4cqw', fontWeight: 600 }}>{t.title}</p>
+              <p style={{ margin: 0, fontSize: '4cqw', color: 'rgba(255,255,255,0.88)' }}>{t.body}</p>
             </div>
           </div>
         </DeviceMockup>
@@ -165,11 +171,12 @@ const FAN: { scene: WallpaperVariant; verse: number; style: CSSProperties }[] = 
 ];
 
 export function WallpapersArt() {
+  const verses = useShowcaseVerses();
   return (
     <div aria-hidden="true" className="absolute inset-0">
       {FAN.map((c) => (
         <div key={c.scene} className="absolute w-[34%] max-w-[150px]" style={c.style}>
-          <AppLockScreen verse={SHOWCASE_VERSES[c.verse]} wallpaper={c.scene} />
+          <AppLockScreen verse={verses[c.verse]} wallpaper={c.scene} />
         </div>
       ))}
     </div>

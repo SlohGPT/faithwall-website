@@ -1,0 +1,92 @@
+{
+  "nav": {
+    "guides": "指南",
+    "compare": "对比",
+    "freeTools": "免费工具",
+    "blog": "博客",
+    "features": "功能",
+    "howItWorks": "使用方法",
+    "faq": "常见问题",
+    "getApp": "下载应用",
+    "toggleMenu": "打开或关闭菜单",
+    "breadcrumb": "面包屑导航"
+  },
+  "links": {
+    "daily-scripture-lock-screen": "锁屏经文指南",
+    "prayer-life-iphone": "祷告生活指南",
+    "bible-study-tools-ios": "查经工具",
+    "faith-based-productivity": "基督徒效率指南",
+    "christian-app-comparisons": "应用对比",
+    "wallpaper-maker": "经文壁纸制作",
+    "random-verse": "圣经金句"
+  },
+  "footer": {
+    "tagline": "把经文放在锁屏上，每天抬眼就能看见。",
+    "downloadLink": "在App Store下载FaithWall",
+    "columnLabel": "页脚：{title}",
+    "about": "关于",
+    "features": "功能",
+    "download": "下载",
+    "faq": "常见问题",
+    "socials": "社交媒体",
+    "guides": "指南",
+    "tools": "工具",
+    "compare": "对比",
+    "company": "公司",
+    "aboutKarol": "关于Karol",
+    "privacy": "隐私政策",
+    "terms": "使用条款",
+    "eula": "最终用户许可协议",
+    "contact": "联系我们",
+    "popularPosts": "热门文章",
+    "allPosts": "全部文章",
+    "trademark": "Apple、Apple标志、iPhone和App Store是Apple Inc.在美国及其他国家和地区注册的商标。",
+    "copyright": "© 2026 FaithWall。怀着对主的爱用心制作。",
+    "builtBy": "网站制作：",
+    "agencyLabel": "karchi. 数字创意机构",
+    "language": "语言",
+    "socialModal": {
+      "title": "一同成长",
+      "body": "我们是一款新应用，社交媒体账号还没有开通。过段时间再来看看吧！",
+      "close": "知道了"
+    }
+  },
+  "appStore": {
+    "badgeAlt": "在App Store下载",
+    "getOnAppStore": "在App Store获取FaithWall",
+    "rating": "App Store评分{rating}（{storefront}）"
+  },
+  "install": {
+    "cardLabel": "在iPhone上安装FaithWall",
+    "pitch": "选一节圣经经文，FaithWall把它放到你的锁屏上。",
+    "requirements": "iPhone · iOS {minIOS}或更高版本 · 免费下载",
+    "madeForIphone": "FaithWall专为iPhone打造。"
+  },
+  "handoff": {
+    "qrAlt": "二维码：在App Store下载FaithWall",
+    "scan": "用iPhone相机扫一扫",
+    "copyThisLink": "复制这个链接：",
+    "copy": "复制链接",
+    "copied": "已复制",
+    "copiedStatus": "链接已复制",
+    "onComputer": "正在用电脑？用iPhone扫码即可"
+  },
+  "stickyBar": {
+    "label": "安装FaithWall",
+    "dismiss": "关闭安装横幅",
+    "line": "把圣经经文放上锁屏"
+  },
+  "miniPreview": {
+    "show": "显示预览",
+    "label": "预览"
+  },
+  "lockfig": {
+    "caption": "{reference}的锁屏效果"
+  },
+  "notFound": {
+    "title": "页面未找到 | FaithWall",
+    "description": "你要找的页面不存在。回到FaithWall，把你选的圣经经文放上iPhone锁屏。",
+    "text": "这个页面不存在。带你回到更有意义的地方吧。",
+    "back": "返回首页"
+  }
+}

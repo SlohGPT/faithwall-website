@@ -5,6 +5,7 @@
 import { readFileSync, writeFileSync } from 'fs';
 import { dirname, join } from 'path';
 import { fileURLToPath } from 'url';
+import { localizedRoutes, pageIdOfDefaultPath, sitemapAlternates } from './i18n-lib.mjs';
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const root = join(__dirname, '..');
@@ -68,8 +69,11 @@ function dateOnly(value) {
   return /^\d{4}-\d{2}-\d{2}$/.test(d) ? d : '';
 }
 
-function urlBlock(loc, lastmod, changefreq, priority) {
+// hreflang in the sitemap: every URL of a page with live language twins lists all twins + x-default
+// (src/data/i18n/routes.json). A page whose twins are held gets none, exactly like its HTML head.
+function urlBlock(loc, lastmod, changefreq, priority, pageId = pageIdOfDefaultPath(loc)) {
   if (!lastmod) warnings.push(loc);
+  const alternates = pageId ? sitemapAlternates(pageId) : '';
   const images = (IMAGES[loc] || [])
     .map((src) => `
     <image:image>
@@ -79,9 +83,12 @@ function urlBlock(loc, lastmod, changefreq, priority) {
   return `  <url>
     <loc>${SITE}${loc}</loc>
 ${lastmod ? `    <lastmod>${lastmod}</lastmod>\n` : ''}    <changefreq>${changefreq}</changefreq>
-    <priority>${priority}</priority>${images}
+    <priority>${priority}</priority>${alternates}${images}
   </url>`;
 }
+
+const localized = localizedRoutes();
+const LOCAL_PRIORITY = { home: '0.8', maker: '0.7', generator: '0.7', pillar: '0.6' };
 
 // /blog changes when a post is published or edited: use the newest published post date.
 const newestPostDate = posts
@@ -107,10 +114,12 @@ const blocks = [
     const lastmod = dateOnly(p.dateModified) || dateOnly(p.datePublished);
     return urlBlock(`/blog/${p.slug}`, lastmod, 'monthly', '0.7');
   }),
+  // Translated pages (live ones only), after all English URLs.
+  ...localized.map((r) => urlBlock(r.path, dateOnly(r.lastmod), 'monthly', LOCAL_PRIORITY[r.type] ?? '0.6', r.id)),
 ];
 
 const xml = `<?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"${localized.length > 0 ? ' xmlns:xhtml="http://www.w3.org/1999/xhtml"' : ''}>
 ${blocks.join('\n')}
 </urlset>
 `;
@@ -118,4 +127,4 @@ ${blocks.join('\n')}
 const out = join(root, 'public/sitemap.xml');
 writeFileSync(out, xml);
 for (const loc of warnings) console.warn(`WARNING: no known date for ${loc}; written without <lastmod>`);
-console.log(`Sitemap written: ${out} (${STATIC_ROUTES.length} static + ${PILLARS.length} pillars + ${posts.length} posts)`);
+console.log(`Sitemap written: ${out} (${STATIC_ROUTES.length} static + ${PILLARS.length} pillars + ${posts.length} posts + ${localized.length} translated)`);

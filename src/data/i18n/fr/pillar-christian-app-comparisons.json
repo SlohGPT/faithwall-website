@@ -1,0 +1,71 @@
+{
+  "title": "Applications chrétiennes pour iPhone : le comparatif honnête",
+  "intro": "L’App Store regorge d’applications chrétiennes. La plupart ne sont pas mauvaises : elles sont simplement faites pour quelqu’un d’autre. Ce guide compare honnêtement : à qui s’adresse chaque app, ce qu’elle fait bien, où elle s’arrête, et comment en combiner deux ou trois pour un ensemble solide.",
+  "metaTitle": "Applications chrétiennes iPhone : comparatif 2026",
+  "metaDescription": "Comparatif des applications chrétiennes sur iPhone : Bible, prière, étude et verset sur l’écran verrouillé. À qui sert chaque app, comment les combiner.",
+  "sections": [
+    {
+      "type": "callout",
+      "icon": "zap",
+      "title": "En bref",
+      "content": "**La meilleure sélection d’applications chrétiennes sur iPhone** se compose en général de trois apps qui font chacune une seule chose : YouVersion pour lire la Bible et suivre des plans de lecture, une app de prière guidée comme Hallow, et FaithWall pour garder un verset sur l’écran verrouillé. Une seule app fait rarement tout bien : choisis des outils complémentaires plutôt qu’un tout-en-un."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Comment composer sa sélection d’apps chrétiennes"
+    },
+    {
+      "type": "paragraph",
+      "text": "Une app ne peut pas tout bien faire. Les combinaisons les plus saines réunissent en général **deux ou trois apps qui font chacune une seule chose** : une app de Bible pour lire, une app qui aide à prier, et un outil qui glisse discrètement l’Écriture dans les moments où tu prends ton téléphone. Choisis selon ton besoin, pas selon la longueur de la liste de fonctions."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "La sélection, usage par usage"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**Lecture :** YouVersion, pour lire la Bible dans de nombreuses traductions et suivre des plans de lecture.",
+        "**Étude approfondie :** Olive Tree pour sa bibliothèque d’ouvrages d’étude, Logos pour un travail plus érudit.",
+        "**Prière guidée :** Hallow, une app catholique de prière et de méditation audio.",
+        "**Verset sur l’écran verrouillé :** FaithWall, faite pour cet usage : le verset que tu choisis, en fond d’écran ou dans un widget."
+      ]
+    },
+    {
+      "type": "highlight",
+      "content": "**Une combinaison qui fonctionne bien :** YouVersion pour la lecture, une app de prière guidée pour prier, et FaithWall pour le verset sur l’écran verrouillé. Trois apps, trois rôles, aucun doublon."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "FaithWall face aux autres : qui fait quoi"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**FaithWall et YouVersion :** un verset sur l’écran verrouillé d’un côté, la lecture complète de la Bible de l’autre. Les deux se complètent, et beaucoup utilisent les deux.",
+        "**FaithWall et Hallow :** un verset sous tes yeux à chaque regard sur ton téléphone d’un côté, des séances de prière guidée de l’autre.",
+        "**FaithWall et les apps d’étude :** FaithWall permet de parcourir la Bible pour trouver ton verset, mais elle n’est pas faite pour l’étude ; Olive Tree ou Logos, si."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Pour aller plus loin : le [[bible-study-tools-ios|guide de l’étude biblique sur iPhone]] détaille une méthode sur une semaine, et le [[daily-scripture-lock-screen|guide du verset sur l’écran verrouillé]] explique l’installation pas à pas. Pour essayer sans rien installer, le [[wallpaper-maker|créateur de fonds d’écran avec verset biblique]] fonctionne dans ton navigateur."
+    },
+    {
+      "type": "verse",
+      "$v": "45:14:5",
+      "reference": "Romains 14:5",
+      "text": "que chacun soit pleinement persuadé dans son propre esprit."
+    },
+    {
+      "type": "cta",
+      "title": "Ajoute FaithWall à ta sélection",
+      "description": "La pièce qui manque à beaucoup de sélections d’apps chrétiennes : un verset choisi par toi, sur ton écran verrouillé.",
+      "buttonText": "Télécharger FaithWall",
+      "buttonUrl": "https://apps.apple.com/fr/app/id6756815070"
+    }
+  ]
+}

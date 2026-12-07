@@ -1,0 +1,78 @@
+{
+  "title": "Produttività cristiana: imposta l’iPhone per una vita centrata",
+  "intro": "Quasi tutti i consigli di produttività vogliono farti produrre di più. La produttività cristiana cerca qualcosa di più profondo: essere fedeli in ciò che Dio ti ha messo tra le mani. Questa guida spiega come configurare l’iPhone per quel tipo di vita: concentrata, con un ritmo, con la preghiera e un po’ controcorrente.",
+  "metaTitle": "Produttività cristiana: imposta il tuo iPhone (2026)",
+  "metaDescription": "Produttività cristiana su iPhone: una full immersion per il tempo con Dio, tre ritmi semplici e un versetto sulla schermata di blocco per il lavoro.",
+  "howToName": "Creare una full immersion per il tempo con Dio su iPhone",
+  "sections": [
+    {
+      "type": "callout",
+      "icon": "zap",
+      "title": "Risposta rapida",
+      "content": "**Produttività cristiana** significa organizzare tempo, attenzione e strumenti secondo priorità eterne, non secondo metriche di rendimento. Su iPhone il minimo è questo: una full immersion per il tuo tempo con Dio (per esempio dalle 6:00 alle 7:00), una lista semplice con tre ritmi (quotidiano, settimanale e stagionale) e un versetto sulla schermata di blocco per le ore di lavoro. Poco ogni giorno, mantenuto per anni."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "La trappola dei soliti sistemi di produttività"
+    },
+    {
+      "type": "paragraph",
+      "text": "Ogni minuto che risparmi è un minuto che qualcuno vuole contenderti. L’iPhone, così come esce dalla scatola, è progettato per catturare la tua attenzione, e molte app di produttività seguono la stessa logica: più serie da non interrompere, più dopamina, più numeri che salgono. Un sistema fondato sulla fede fa un’altra domanda: **che cosa sto coltivando, e per Chi?**"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Tre ritmi di cui vale la pena prendersi cura"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**Quotidiano:** Scrittura, preghiera, un gesto d’amore.",
+        "**Settimanale:** riposo, culto o Messa con la tua comunità, tempo all’aria aperta.",
+        "**Stagionale:** confessione, una revisione della tua generosità, riposo nel Vangelo."
+      ]
+    },
+    {
+      "type": "tip",
+      "content": "Per questo usa qualcosa di semplice, come una lista di tre voci in Promemoria, con il suo widget, e non un pannello con 50 abitudini. Se non si legge con un’occhiata alla schermata Home, il sistema ha già perso."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Una full immersion per il tuo tempo con Dio"
+    },
+    {
+      "type": "steps",
+      "items": [
+        "Apri Impostazioni e tocca Full immersion.",
+        "Tocca + e scegli Personalizzata. Dalle un nome, per esempio **Tempo con Dio**, e un colore tenue.",
+        "Tra le notifiche consentite lascia solo tuo marito o tua moglie, i tuoi figli e i contatti di emergenza.",
+        "Programma un orario: tutti i giorni dalle 6:00 alle 7:00 (o l’ora che funziona per te).",
+        "Salva. Per un’ora al giorno il tuo telefono diventa un altro telefono."
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Un versetto per le ore di lavoro"
+    },
+    {
+      "type": "paragraph",
+      "text": "Durante la giornata di lavoro lascia che sia un versetto a dare il tono. Sceglilo in FaithWall e resterà sulla tua schermata di blocco finché non ne scegli un altro; Colossesi 3:23 è un buon punto di partenza. La [[daily-scripture-lock-screen|guida al versetto del giorno sulla schermata di blocco]] spiega come impostarlo, e la [[prayer-life-iphone|guida alla vita di preghiera con l’iPhone]] come aggiungere alla giornata le sveglie per la preghiera. Se preferisci un’immagine fatta da te, il [[wallpaper-maker|creatore di sfondi con versetti biblici]] la prepara nel browser."
+    },
+    {
+      "type": "verse",
+      "$v": "51:3:23",
+      "reference": "Colossesi 3:23",
+      "text": "Qualunque cosa facciate, operate di buon animo, come per il Signore e non per gli uomini"
+    },
+    {
+      "type": "cta",
+      "title": "Un versetto per le tue ore di lavoro",
+      "description": "Scegli in FaithWall il versetto che vuoi ricordare e ritrovalo ogni volta che prendi in mano l’iPhone.",
+      "buttonText": "Scarica FaithWall",
+      "buttonUrl": "https://apps.apple.com/it/app/id6756815070"
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "$note": "Text of the translated random verse page (src/pages/LocalRandomVerse.tsx). The English page /random-bible-verse does not read this file: it has its own text and draws from the whole KJV. A translated page draws from the verse list in random-verses.json, so this text never promises the whole Bible or whole chapters. Placeholders: {count} = verses in the list, {themes} = number of themes, {bibleName} and {bibleLabel} = the language's Bible (site.json), {text} and {ref} = the verse shown. Write the title, the H1, the headings and the questions the way people in the country search for this tool; keep the number and order of sections and questions.",
+  "meta": {
+    "title": "Random Bible Verse Generator: {count} Verses, {themes} Themes",
+    "description": "Get a random Bible verse in one tap: {count} well-known verses in {themes} themes, word for word from the {bibleName}. Copy it, share it or make it your lock-screen wallpaper."
+  },
+  "breadcrumbHome": "Home",
+  "breadcrumb": "Random Bible Verse",
+  "kicker": "Bible Tool",
+  "h1": "Random Bible Verse Generator",
+  "intro": "This random Bible verse generator shows one verse each time you tap. It draws from {count} well-known verses in {themes} themes, such as peace, hope and strength, each quoted word for word from the {bibleName} with its reference. Pick a theme, or leave all themes on and let the draw decide.",
+  "card": {
+    "quote": "“{text}”",
+    "attribution": "{ref} ({bibleLabel})",
+    "shareText": "“{text}” ({ref}, {bibleLabel})",
+    "newVerse": "New verse",
+    "copy": "Copy",
+    "copied": "Copied",
+    "share": "Share",
+    "makeWallpaper": "Make it a lock-screen wallpaper",
+    "themesLabel": "Themes",
+    "allThemes": "All themes",
+    "source": "One of {count} verses from the {bibleName}."
+  },
+  "themes": {
+    "comfort": "Comfort",
+    "courage": "Courage",
+    "faith": "Faith",
+    "gratitude": "Gratitude",
+    "guidance": "Guidance",
+    "hope": "Hope",
+    "joy": "Joy",
+    "love": "Love",
+    "peace": "Peace",
+    "strength": "Strength"
+  },
+  "sections": [
+    {
+      "heading": "What does a random Bible verse generator do?",
+      "paragraphs": [
+        "A random Bible verse generator picks one Scripture verse for you at the tap of a button, with no sign-up and no choosing a book or chapter yourself. This one draws from {count} well-known verses, so every result is a verse worth reading twice.",
+        "The verses are grouped into {themes} themes: love, peace, strength, hope, comfort, faith, joy, gratitude, courage and guidance. Choose a theme when you need a word for a certain day, or keep all themes on for a real surprise."
+      ]
+    },
+    {
+      "heading": "Can I use it as a Bible quote generator?",
+      "paragraphs": [
+        "Yes. Every result is a complete verse with its reference and the name of the Bible next to it, so you can copy or share it as a correctly cited Bible quote. To turn a quote into an iPhone lock-screen image, open it in our [[wallpaper-maker|Bible verse wallpaper maker]]."
+      ]
+    },
+    {
+      "heading": "Is the pick truly random?",
+      "paragraphs": [
+        "Within the list, yes. Each tap draws one verse of the chosen theme with equal odds, using your browser's random number generator, and it never shows the same verse twice in a row. The list is hand-picked and is not the whole Bible, so you will not land on a genealogy or a law passage here."
+      ]
+    },
+    {
+      "heading": "Which Bible does this generator use?",
+      "paragraphs": [
+        "Every verse here comes from the {bibleName}, and its short name, {bibleLabel}, stands next to each reference. It is the Bible the FaithWall app uses in this language. The verses are quoted word for word, and nothing is paraphrased."
+      ]
+    },
+    {
+      "heading": "How can I see a Bible verse every day without opening a page?",
+      "paragraphs": [
+        "The easiest way is an app that keeps Scripture on your iPhone lock screen. FaithWall does this with a verse you pick yourself, shown as a wallpaper applied through an iOS Shortcut or as a lock-screen widget that shows that verse (an optional setting, off by default, makes the widget show random verses instead).",
+        "Our [[daily-scripture-lock-screen|daily Scripture lock screen guide]] walks through the setup, wallpaper versus widget, and which verses work best on a small screen. If a verse here catches your eye, the button under it turns it into a wallpaper image."
+      ]
+    },
+    {
+      "heading": "How do I use a random verse for memorization or devotion?",
+      "paragraphs": [
+        "Treat the random pick as a starting point, not the whole practice. Read the verse aloud a few times, then sit with it for a minute. For memorization, choose the theme that matches what you are working on, such as strength or peace, and tap until a verse speaks to it.",
+        "Copy the verse, note the reference as well as the words, and then read the chapter around it in your Bible."
+      ]
+    }
+  ],
+  "faqHeading": "Frequently asked questions",
+  "faq": [
+    {
+      "question": "Where do these verses come from?",
+      "answer": "From the {bibleName} ({bibleLabel}). The list holds {count} well-known verses in {themes} themes, each quoted word for word with its reference."
+    },
+    {
+      "question": "Can I set one of these verses as my lock screen?",
+      "answer": "Yes. The wallpaper button under any verse opens our wallpaper maker with that verse filled in. For a verse that stays on your lock screen, FaithWall is an iPhone app where you pick a verse and it shows it as a Shortcut-applied wallpaper or a lock-screen widget that shows that verse (an optional setting, off by default, makes the widget show random verses instead)."
+    },
+    {
+      "question": "Is this the same verse list FaithWall uses?",
+      "answer": "No. This page draws from its own short list. In FaithWall you pick the verse for your wallpaper yourself, and the app has a built-in Bible browser for finding it."
+    },
+    {
+      "question": "Does this generator track or store anything?",
+      "answer": "You do not sign in to use this page, and the random pick happens in your browser. Nothing about which verse you land on is sent anywhere."
+    },
+    {
+      "question": "What is the difference between this and a verse of the day?",
+      "answer": "A verse of the day is one fixed verse that changes on a schedule, usually every 24 hours. This generator gives you a new verse every time you tap, with no schedule and no waiting. That suits a quick moment, but it will not show up on its own the way a lock-screen app does."
+    },
+    {
+      "question": "Does it draw from the whole Bible?",
+      "answer": "No. This page keeps to {count} hand-picked verses, so every tap gives a verse you can use right away. To read whole chapters, open your Bible or a Bible app."
+    }
+  ]
+}

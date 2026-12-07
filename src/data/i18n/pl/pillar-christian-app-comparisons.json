@@ -1,0 +1,71 @@
+{
+  "title": "Aplikacje chrześcijańskie na iPhone’a: uczciwe porównanie",
+  "intro": "App Store jest pełen aplikacji chrześcijańskich. Większość nie jest zła, po prostu powstała dla kogoś innego. Ten poradnik porównuje je uczciwie: dla kogo jest każda aplikacja, co robi dobrze, gdzie się kończy i jak połączyć dwie lub trzy w spójną całość.",
+  "metaTitle": "Aplikacje chrześcijańskie na iPhone’a: porównanie",
+  "metaDescription": "Porównanie aplikacji chrześcijańskich na iPhone’a: Biblia, modlitwa, studium Biblii i werset na ekranie blokady. Dla kogo jest która aplikacja.",
+  "sections": [
+    {
+      "type": "callout",
+      "icon": "zap",
+      "title": "W skrócie",
+      "content": "**Najlepszy zestaw aplikacji chrześcijańskich na iPhone’a** to zwykle trzy aplikacje, z których każda dobrze robi jedną rzecz: YouVersion do czytania Biblii i planów czytania, aplikacja do prowadzonej modlitwy, taka jak Hallow, oraz FaithWall do wersetu biblijnego na ekranie blokady. Jedna aplikacja rzadko robi wszystko dobrze: wybieraj narzędzia, które się uzupełniają, zamiast jednej aplikacji do wszystkiego."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Jak skompletować swoje aplikacje chrześcijańskie"
+    },
+    {
+      "type": "paragraph",
+      "text": "Żadna aplikacja nie robi wszystkiego dobrze. Najlepsze zestawy składają się zwykle z **dwóch lub trzech aplikacji, z których każda dobrze robi jedną rzecz**: aplikacji z Biblią do czytania, aplikacji, która pomaga w modlitwie, i narzędzia, które dyskretnie wnosi Pismo w chwile, gdy sięgasz po telefon. Wybieraj według swoich potrzeb, a nie według długości listy funkcji."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Wybór według zastosowania"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**Czytanie:** YouVersion, do czytania Biblii w wielu przekładach i korzystania z planów czytania.",
+        "**Pogłębione studium:** Olive Tree z biblioteką opracowań do studium, Logos do pracy bardziej naukowej.",
+        "**Prowadzona modlitwa:** Hallow, katolicka aplikacja z modlitwą i medytacją do słuchania.",
+        "**Werset na ekranie blokady:** FaithWall, stworzony właśnie do tego: werset, który wybierasz, jako tapeta albo w widżecie."
+      ]
+    },
+    {
+      "type": "highlight",
+      "content": "**Połączenie, które dobrze działa:** YouVersion do czytania, aplikacja do prowadzonej modlitwy do modlenia się i FaithWall do wersetu na ekranie blokady. Trzy aplikacje, trzy zadania, bez dublowania."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "FaithWall a inne aplikacje: kto co robi"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**FaithWall i YouVersion:** z jednej strony werset na ekranie blokady, z drugiej cała Biblia do czytania. Uzupełniają się i wiele osób korzysta z obu.",
+        "**FaithWall i Hallow:** z jednej strony werset przed oczami przy każdym spojrzeniu na telefon, z drugiej prowadzone chwile modlitwy.",
+        "**FaithWall i aplikacje do studium:** FaithWall ma przeglądarkę Biblii, która pomaga znaleźć werset, ale nie powstał do studium; Olive Tree i Logos tak."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Do dalszej lektury: [[bible-study-tools-ios|poradnik o studium Biblii na iPhonie]] opisuje metodę na jeden tydzień, a [[daily-scripture-lock-screen|poradnik o wersecie biblijnym na ekranie blokady]] wyjaśnia konfigurację krok po kroku. Jeśli chcesz coś wypróbować bez instalowania, [[wallpaper-maker|kreator tapet z wersetem biblijnym]] działa wprost w przeglądarce."
+    },
+    {
+      "type": "verse",
+      "$v": "45:14:5",
+      "reference": "Rzymian 14:5",
+      "text": "Każdy niech będzie dobrze upewniony w swoim zamyśle."
+    },
+    {
+      "type": "cta",
+      "title": "Dodaj FaithWall do swojego zestawu",
+      "description": "Element, którego brakuje w wielu zestawach aplikacji chrześcijańskich: werset, który wybierasz samodzielnie, na ekranie blokady.",
+      "buttonText": "Pobierz FaithWall",
+      "buttonUrl": "https://apps.apple.com/pl/app/id6756815070"
+    }
+  ]
+}

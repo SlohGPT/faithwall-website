@@ -10,7 +10,10 @@ import LockScreenVerse from './LockScreenVerse';
 import StatBlock from './StatBlock';
 import PostContents from './PostContents';
 import PostIllustration from './illustrations';
-import { appStoreUrl } from '../lib/appStore';
+import { useAppStoreUrl, useCopy, useIsLocalized, usePagePath } from '../i18n/LangContext';
+import { fill, localLinks } from '../i18n/format';
+import enArticle from '../data/i18n/en/article.json';
+import enUi from '../data/i18n/en/ui.json';
 import { isConversionHeld } from '../data/conversionHold';
 import { useIsAndroid } from '../hooks/useIsAndroid';
 import facts from '../data/facts.json';
@@ -41,13 +44,13 @@ function allText(node: React.ReactNode): string {
 }
 
 /** "Table: A / B / C" from the header row, so the scroll region has a name that says what it holds. */
-function tableLabel(children: React.ReactNode): string {
+function tableLabel(children: React.ReactNode, t: { tableLabel: string; comparisonTable: string }): string {
   const head = Children.toArray(children)[0];
   const tr = isValidElement(head) ? Children.toArray((head.props as { children?: React.ReactNode }).children)[0] : null;
   const cells = isValidElement(tr)
     ? Children.toArray((tr.props as { children?: React.ReactNode }).children).map((c) => allText(c).trim()).filter(Boolean)
     : [];
-  return cells.length ? `Table: ${cells.slice(0, 5).join(' / ')}` : 'Comparison table';
+  return cells.length ? fill(t.tableLabel, { columns: cells.slice(0, 5).join(' / ') }) : t.comparisonTable;
 }
 
 /** First plain text inside a React-markdown cell, through <strong>/<em> wrappers. */
@@ -66,18 +69,25 @@ function firstText(node: React.ReactNode): string {
   return '';
 }
 
-/** Tag any App Store link in content with the page type's campaign token (no-op while the token is empty). */
-function tagAppStoreHref(href: string, campaign: string): string {
-  return href.includes(`id${facts.appId}`) ? appStoreUrl(campaign) : href;
+/**
+ * Tag any App Store link in content with the page type's campaign token (no-op while the token is empty).
+ * `store` is useAppStoreUrl(): on a translated page it also swaps in the language's storefront and token suffix.
+ */
+function tagAppStoreHref(href: string, campaign: string, store: (campaign?: string) => string): string {
+  return href.includes(`id${facts.appId}`) ? store(campaign) : href;
 }
 
 function Markdown({ text, campaign }: { text: string; campaign: string }) {
+  const t = useCopy('article', enArticle);
+  const store = useAppStoreUrl();
+  const localized = useIsLocalized();
+  const pathOf = usePagePath();
   return (
     <ReactMarkdown
       remarkPlugins={[remarkGfm]}
       components={{
         a: ({ href: rawHref = '', children }) => {
-          const href = tagAppStoreHref(rawHref, campaign);
+          const href = tagAppStoreHref(rawHref, campaign, store);
           const isInternal = href.startsWith('/') || href.startsWith('https://faithwall.app');
           const internalPath = isInternal
             ? href.replace(/^https:\/\/faithwall\.app/, '')
@@ -101,10 +111,10 @@ function Markdown({ text, campaign }: { text: string; campaign: string }) {
         // fade and a "Swipe to compare" hint (CSS, under 640 px); the first column stays put while the rest scrolls.
         table: ({ children }) => (
           <div className="post-table">
-            <div className="post-table-scroll" role="region" aria-label={tableLabel(children)} tabIndex={0}>
+            <div className="post-table-scroll" role="region" aria-label={tableLabel(children, t)} tabIndex={0}>
               <table className="post-table-el">{children}</table>
             </div>
-            <div className="post-table-hint" aria-hidden="true">Swipe to compare</div>
+            <div className="post-table-hint" aria-hidden="true">{t.swipeToCompare}</div>
           </div>
         ),
         thead: ({ children }) => <thead>{children}</thead>,
@@ -122,7 +132,7 @@ function Markdown({ text, campaign }: { text: string; campaign: string }) {
         },
       }}
     >
-      {text}
+      {localized ? localLinks(text, pathOf) : text}
     </ReactMarkdown>
   );
 }
@@ -219,7 +229,10 @@ function midCardIndex(sections: BlogSection[], h2Indexes: number[], illustration
 
 /** The post's own closing block on pages that are not held back: title and description, install line, requirements, rating, badge, QR on desktop. */
 function EndCta({ section, campaign }: { section: Extract<BlogSection, { type: 'cta' }>; campaign: string }) {
-  const href = tagAppStoreHref(section.buttonUrl, campaign);
+  const ui = useCopy('ui', enUi);
+  const store = useAppStoreUrl();
+  const localized = useIsLocalized();
+  const href = tagAppStoreHref(section.buttonUrl, campaign, store);
   const isAndroid = useIsAndroid();
   return (
     <div
@@ -230,10 +243,11 @@ function EndCta({ section, campaign }: { section: Extract<BlogSection, { type: '
       <h3 className="text-2xl md:text-3xl font-black text-white mb-3">{section.title}</h3>
       <p className="text-white/80 mb-4 max-w-[32rem] mx-auto">{section.description}</p>
       <div className="mb-6 space-y-1 text-[15px] leading-snug text-white/70">
-        <p>{facts.installLine}</p>
-        <p>{`iPhone · ${facts.minIOSText}`}</p>
+        {/* Translated pages say both in one line, the same line as the install cards (ui.json install.requirements). */}
+        <p>{localized ? fill(ui.install.requirements, { minIOS: facts.minIOS }) : facts.installLine}</p>
+        {!localized && <p>{`iPhone · ${facts.minIOSText}`}</p>}
         <RatingLine className="justify-center" />
-        {isAndroid && <p>FaithWall is made for iPhone.</p>}
+        {isAndroid && <p>{ui.install.madeForIphone}</p>}
       </div>
       <div className="flex justify-center">
         <AppStoreButton size="xl" href={href} theme="light" />
@@ -255,9 +269,13 @@ interface Props {
 }
 
 export default function BlogRenderer({ sections, slug, title, pageType, inlineContents = false }: Props) {
-  const h2 = headingIds(sections);
+  const t = useCopy('article', enArticle);
+  const store = useAppStoreUrl();
+  // Translated pages are new pages: they are not in the comparison group and get plain-letter heading ids.
+  const localized = useIsLocalized();
+  const h2 = headingIds(sections, localized);
   const h2Indexes = [...h2.keys()];
-  const contents = inlineContents ? contentsItems(sections) : [];
+  const contents = inlineContents ? contentsItems(sections, localized) : [];
   // The illustration sits before the second H2, or before the first when the page has fewer than three.
   const illustrationAt = h2Indexes.length >= 3 ? h2Indexes[1] : h2Indexes[0];
 
@@ -266,7 +284,7 @@ export default function BlogRenderer({ sections, slug, title, pageType, inlineCo
   const endCampaign = isPost ? 'web-blog-end' : 'web-pillar';
   const midCampaign = isPost ? 'web-blog-mid' : 'web-pillar';
   // Held pages (src/data/conversionHold.ts) keep today's closing block and get no mid-article card.
-  const held = isConversionHeld(pageType, slug);
+  const held = !localized && isConversionHeld(pageType, slug);
   const midAt = held ? -1 : midCardIndex(sections, h2Indexes, illustrationAt);
   // Verses and stats draw as a phone or a chart only with enough reading text around them; the rest render quiet.
   const bigFlex = bigFlexIndexes(
@@ -313,7 +331,7 @@ export default function BlogRenderer({ sections, slug, title, pageType, inlineCo
 
             case 'tip':
               return (
-                <Callout icon={Lightbulb} tone="text-brand-light" label="Tip">
+                <Callout icon={Lightbulb} tone="text-brand-light" label={t.tip}>
                   <Markdown campaign={campaign} text={section.content} />
                 </Callout>
               );
@@ -327,7 +345,7 @@ export default function BlogRenderer({ sections, slug, title, pageType, inlineCo
 
             case 'important':
               return (
-                <Callout icon={AlertCircle} tone="text-yellow-400/90" label="Important">
+                <Callout icon={AlertCircle} tone="text-yellow-400/90" label={t.important}>
                   <Markdown campaign={campaign} text={section.content} />
                 </Callout>
               );
@@ -451,7 +469,7 @@ export default function BlogRenderer({ sections, slug, title, pageType, inlineCo
                         <>
                           {section.caption ? ' · ' : ''}
                           <a href={section.href} className="text-brand hover:underline">
-                            {section.linkText ?? 'Download'}
+                            {section.linkText ?? t.download}
                           </a>
                         </>
                       )}
@@ -468,7 +486,7 @@ export default function BlogRenderer({ sections, slug, title, pageType, inlineCo
                   <p className="text-white/80 mb-4 max-w-[32rem] mx-auto">{section.description}</p>
                   <p className="mb-6 text-[15px] leading-snug text-white/70">{facts.installLine}</p>
                   <div className="flex justify-center">
-                    <AppStoreButton size="cta" href={tagAppStoreHref(section.buttonUrl, endCampaign)} theme="light" />
+                    <AppStoreButton size="cta" href={tagAppStoreHref(section.buttonUrl, endCampaign, store)} theme="light" />
                   </div>
                 </div>
               );

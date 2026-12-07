@@ -1,0 +1,604 @@
+{
+  "verses": [
+    {
+      "$v": "43:3:16",
+      "$theme": "love",
+      "ref": "Giovanni 3:16",
+      "text": "Poiché Iddio ha tanto amato il mondo, che ha dato il suo unigenito Figliuolo, affinché chiunque crede in lui non perisca, ma abbia vita eterna."
+    },
+    {
+      "$v": "50:4:13",
+      "$theme": "strength",
+      "ref": "Filippesi 4:13",
+      "text": "Io posso ogni cosa in Colui che mi fortifica."
+    },
+    {
+      "$v": "19:23:1",
+      "$theme": "peace",
+      "ref": "Salmo 23:1",
+      "text": "L’Eterno è il mio pastore, nulla mi mancherà."
+    },
+    {
+      "$v": "20:3:5-6",
+      "$theme": "guidance",
+      "ref": "Proverbi 3:5-6",
+      "text": "Confidati nell’Eterno con tutto il cuore, e non t’appoggiare sul tuo discernimento. Riconoscilo in tutte le tue vie, ed egli appianerà i tuoi sentieri."
+    },
+    {
+      "$v": "23:41:10",
+      "$theme": "strength",
+      "ref": "Isaia 41:10",
+      "text": "Non temere, perché io son teco; non ti smarrire, perché io sono il tuo Dio; io ti fortifico, io ti soccorro, io ti sostengo con la destra della mia giustizia."
+    },
+    {
+      "$v": "24:29:11",
+      "$theme": "hope",
+      "ref": "Geremia 29:11",
+      "text": "Poiché io so i pensieri che medito per voi, dice l’Eterno: pensieri di pace e non di male, per darvi un avvenire e una speranza."
+    },
+    {
+      "$v": "45:8:28",
+      "$theme": "hope",
+      "ref": "Romani 8:28",
+      "text": "Or noi sappiamo che tutte le cose cooperano al bene di quelli che amano Dio, i quali son chiamati secondo il suo proponimento."
+    },
+    {
+      "$v": "6:1:9",
+      "$theme": "courage",
+      "ref": "Giosuè 1:9",
+      "text": "Non te l’ho io comandato? Sii forte e fatti animo; non ti spaventare e non ti sgomentare, perché l’Eterno, il tuo Dio, sarà teco dovunque andrai."
+    },
+    {
+      "$v": "19:46:1",
+      "$theme": "comfort",
+      "ref": "Salmo 46:1",
+      "text": "Dio è per noi un rifugio ed una forza, un aiuto sempre pronto nelle distrette."
+    },
+    {
+      "$v": "40:11:28",
+      "$theme": "comfort",
+      "ref": "Matteo 11:28",
+      "text": "Venite a me, voi tutti che siete travagliati ed aggravati, e io vi darò riposo."
+    },
+    {
+      "$v": "47:5:17",
+      "$theme": "hope",
+      "ref": "2 Corinzi 5:17",
+      "text": "Se dunque uno è in Cristo, egli è una nuova creatura; le cose vecchie son passate: ecco, son diventate nuove."
+    },
+    {
+      "$v": "49:2:10",
+      "$theme": "faith",
+      "ref": "Efesini 2:10",
+      "text": "Perché noi siamo fattura di lui, essendo stati creati in Cristo Gesù per le buone opere, le quali Iddio ha innanzi preparate affinché le pratichiamo."
+    },
+    {
+      "$v": "50:4:6-7",
+      "$theme": "peace",
+      "ref": "Filippesi 4:6-7",
+      "text": "Non siate con ansietà solleciti di cosa alcuna; ma in ogni cosa siano le vostre richieste rese note a Dio in preghiera e supplicazione con azioni di grazie. E la pace di Dio che sopravanza ogni intelligenza, guarderà i vostri cuori e i vostri pensieri in Cristo Gesù."
+    },
+    {
+      "$v": "19:34:18",
+      "$theme": "comfort",
+      "ref": "Salmo 34:18",
+      "text": "L’Eterno è vicino a quelli che hanno il cuor rotto, e salva quelli che hanno lo spirito contrito."
+    },
+    {
+      "$v": "20:18:10",
+      "$theme": "strength",
+      "ref": "Proverbi 18:10",
+      "text": "Il nome dell’Eterno è una forte torre; il giusto vi corre, e vi trova un alto rifugio."
+    },
+    {
+      "$v": "60:5:7",
+      "$theme": "peace",
+      "ref": "1 Pietro 5:7",
+      "text": "Gettando su lui ogni vostra sollecitudine, perch’Egli ha cura di voi."
+    },
+    {
+      "$v": "19:55:22",
+      "$theme": "peace",
+      "ref": "Salmo 55:22",
+      "text": "Getta sull’Eterno il tuo peso, ed egli ti sosterrà; egli non permetterà mai che il giusto sia smosso."
+    },
+    {
+      "$v": "5:31:6",
+      "$theme": "courage",
+      "ref": "Deuteronomio 31:6",
+      "text": "Siate forti, fatevi animo, non temete e non vi spaventate di loro, perché l’Eterno, il tuo Dio, è quegli che cammina teco; egli non ti lascerà e non ti abbandonerà."
+    },
+    {
+      "$v": "19:118:24",
+      "$theme": "gratitude",
+      "ref": "Salmo 118:24",
+      "text": "Questo è il giorno che l’Eterno ha fatto; festeggiamo e rallegriamoci in esso."
+    },
+    {
+      "$v": "16:8:10",
+      "$theme": "joy",
+      "ref": "Neemia 8:10",
+      "text": "Poi Nehemia disse loro: \"Andate, mangiate vivande grasse e bevete vini dolci, e mandate delle porzioni a quelli che nulla hanno di preparato per loro; perché questo giorno è consacrato al Signor nostro; non v’attristate; perché il gaudio dell’Eterno è la vostra forza\"."
+    },
+    {
+      "$v": "45:15:13",
+      "$theme": "hope",
+      "ref": "Romani 15:13",
+      "text": "Or l’Iddio della speranza vi riempia d’ogni allegrezza e d’ogni pace nel vostro credere, onde abbondiate nella speranza, mediante la potenza dello Spirito Santo."
+    },
+    {
+      "$v": "19:27:1",
+      "$theme": "courage",
+      "ref": "Salmo 27:1",
+      "text": "L’Eterno è la mia luce e la mia salvezza; di chi temerò? L’Eterno è il baluardo della mia vita; di chi avrò paura?"
+    },
+    {
+      "$v": "23:40:31",
+      "$theme": "strength",
+      "ref": "Isaia 40:31",
+      "text": "Ma quelli che sperano nell’Eterno acquistan nuove forze, s’alzano a volo come aquile; corrono e non si stancano, camminano e non s’affaticano."
+    },
+    {
+      "$v": "40:6:33",
+      "$theme": "faith",
+      "ref": "Matteo 6:33",
+      "text": "Ma cercate prima il regno e la giustizia di Dio, e tutte queste cose vi saranno sopraggiunte."
+    },
+    {
+      "$v": "48:5:22-23",
+      "$theme": "faith",
+      "ref": "Galati 5:22-23",
+      "text": "Il frutto dello Spirito, invece, è amore, allegrezza, pace, longanimità, benignità, bontà, fedeltà, dolcezza, temperanza; contro tali cose non c’è legge."
+    },
+    {
+      "$v": "46:13:4",
+      "$theme": "love",
+      "ref": "1 Corinzi 13:4",
+      "text": "La carità è paziente, è benigna; la carità non invidia; la carità non si vanta, non si gonfia"
+    },
+    {
+      "$v": "19:121:1-2",
+      "$theme": "guidance",
+      "ref": "Salmo 121:1-2",
+      "text": "Io alzo gli occhi ai monti… Donde mi verrà l’aiuto? Il mio aiuto vien dall’Eterno che ha fatto il cielo e la terra."
+    },
+    {
+      "$v": "19:91:1-2",
+      "$theme": "peace",
+      "ref": "Salmo 91:1-2",
+      "text": "Chi dimora nel ritiro dell’Altissimo alberga all’ombra dell’Onnipotente. Io dico all’Eterno: Tu sei il mio rifugio e la mia fortezza, il mio Dio, in cui confido!"
+    },
+    {
+      "$v": "58:11:1",
+      "$theme": "faith",
+      "ref": "Ebrei 11:1",
+      "text": "Or la fede è certezza di cose che si sperano, dimostrazione di cose che non si vedono."
+    },
+    {
+      "$v": "55:1:7",
+      "$theme": "courage",
+      "ref": "2 Timoteo 1:7",
+      "text": "Poiché Iddio ci ha dato uno spirito non di timidità, ma di forza e d’amore e di correzione."
+    },
+    {
+      "$v": "19:37:4",
+      "$theme": "joy",
+      "ref": "Salmo 37:4",
+      "text": "Prendi il tuo diletto nell’Eterno, ed egli ti darà quel che il tuo cuore domanda."
+    },
+    {
+      "$v": "20:16:3",
+      "$theme": "guidance",
+      "ref": "Proverbi 16:3",
+      "text": "Rimetti le cose tue nell’Eterno, e i tuoi disegni avran buona riuscita."
+    },
+    {
+      "$v": "51:3:23",
+      "$theme": "guidance",
+      "ref": "Colossesi 3:23",
+      "text": "Qualunque cosa facciate, operate di buon animo, come per il Signore e non per gli uomini"
+    },
+    {
+      "$v": "52:5:16-18",
+      "$theme": "gratitude",
+      "ref": "1 Tessalonicesi 5:16-18",
+      "text": "Siate sempre allegri; non cessate mai di pregare; in ogni cosa rendete grazie, poiché tale è la volontà di Dio in Cristo Gesù verso di voi."
+    },
+    {
+      "$v": "19:16:11",
+      "$theme": "joy",
+      "ref": "Salmo 16:11",
+      "text": "Tu mi mostrerai il sentiero della vita; vi son gioie a sazietà nella tua presenza; vi son diletti alla tua destra in eterno."
+    },
+    {
+      "$v": "25:3:22-23",
+      "$theme": "hope",
+      "ref": "Lamentazioni 3:22-23",
+      "text": "È una grazia dell’Eterno che non siamo stati interamente distrutti; poiché le sue compassioni non sono esaurite; si rinnovano ogni mattina. Grande è la tua fedeltà!"
+    },
+    {
+      "$v": "33:6:8",
+      "$theme": "guidance",
+      "ref": "Michea 6:8",
+      "text": "O uomo, egli t’ha fatto conoscere ciò ch’è bene; e che altro richiede da te l’Eterno, se non che tu pratichi ciò ch’è giusto, che tu ami la misericordia, e cammini umilmente col tuo Dio?"
+    },
+    {
+      "$v": "40:5:16",
+      "$theme": "faith",
+      "ref": "Matteo 5:16",
+      "text": "Così risplenda la vostra luce nel cospetto degli uomini, affinché veggano le vostre buone opere e glorifichino il Padre vostro che è ne’ cieli."
+    },
+    {
+      "$v": "43:14:27",
+      "$theme": "peace",
+      "ref": "Giovanni 14:27",
+      "text": "Io vi lascio pace; vi do la mia pace. Io non vi do come il mondo dà. Il vostro cuore non sia turbato e non si sgomenti."
+    },
+    {
+      "$v": "19:139:14",
+      "$theme": "gratitude",
+      "ref": "Salmo 139:14",
+      "text": "Io ti celebrerò, perché sono stato fatto in modo maraviglioso, stupendo. Maravigliose sono le tue opere, e l’anima mia lo sa molto bene."
+    },
+    {
+      "$v": "45:12:2",
+      "$theme": "faith",
+      "ref": "Romani 12:2",
+      "text": "E non vi conformate a questo secolo, ma siate trasformati mediante il rinnovamento della vostra mente, affinché conosciate per esperienza qual sia la volontà di Dio, la buona, accettevole e perfetta volontà."
+    },
+    {
+      "$v": "19:34:8",
+      "$theme": "gratitude",
+      "ref": "Salmo 34:8",
+      "text": "Gustate e vedete quanto l’Eterno è buono! Beato l’uomo che confida in lui."
+    },
+    {
+      "$v": "20:31:25",
+      "$theme": "strength",
+      "ref": "Proverbi 31:25",
+      "text": "Forza e dignità sono il suo manto, ed ella si ride dell’avvenire."
+    },
+    {
+      "$v": "19:73:26",
+      "$theme": "strength",
+      "ref": "Salmo 73:26",
+      "text": "La mia carne e il mio cuore posson venir meno, ma Dio è la ròcca del mio cuore e la mia parte in eterno."
+    },
+    {
+      "$v": "23:26:3",
+      "$theme": "peace",
+      "ref": "Isaia 26:3",
+      "text": "A colui ch’è fermo nei suoi sentimenti tu conservi la pace, la pace, perché in te confida."
+    },
+    {
+      "$v": "19:30:5",
+      "$theme": "hope",
+      "ref": "Salmo 30:5",
+      "text": "Poiché l’ira sua è sol per un momento, ma la sua benevolenza è per tutta una vita. La sera alberga da noi il pianto; ma la mattina viene il giubilo."
+    },
+    {
+      "$v": "43:16:33",
+      "$theme": "courage",
+      "ref": "Giovanni 16:33",
+      "text": "V’ho dette queste cose, affinché abbiate pace in me. Nel mondo avrete tribolazione; ma fatevi animo, io ho vinto il mondo."
+    },
+    {
+      "$v": "19:121:7-8",
+      "$theme": "comfort",
+      "ref": "Salmo 121:7-8",
+      "text": "L’Eterno ti proteggerà da ogni male, egli proteggerà l’anima tua. L’Eterno proteggerà il tuo uscire e il tuo entrare da ora in eterno."
+    },
+    {
+      "$v": "59:1:2-3",
+      "$theme": "faith",
+      "ref": "Giacomo 1:2-3",
+      "text": "Fratelli miei, considerate come argomento di completa allegrezza le prove svariate in cui venite a trovarvi, sapendo che la prova della vostra fede produce costanza."
+    },
+    {
+      "$v": "52:5:17",
+      "$theme": "faith",
+      "ref": "1 Tessalonicesi 5:17",
+      "text": "Non cessate mai di pregare"
+    },
+    {
+      "$v": "45:5:8",
+      "$theme": "love",
+      "ref": "Romani 5:8",
+      "text": "Ma Iddio mostra la grandezza del proprio amore per noi, in quanto che, mentre eravamo ancora peccatori, Cristo è morto per noi."
+    },
+    {
+      "$v": "62:4:19",
+      "$theme": "love",
+      "ref": "1 Giovanni 4:19",
+      "text": "Noi amiamo perché Egli ci ha amati il primo."
+    },
+    {
+      "$v": "62:4:8",
+      "$theme": "love",
+      "ref": "1 Giovanni 4:8",
+      "text": "Chi non ama non ha conosciuto Iddio; perché Dio è amore."
+    },
+    {
+      "$v": "43:15:13",
+      "$theme": "love",
+      "ref": "Giovanni 15:13",
+      "text": "Nessuno ha amore più grande che quello di dar la sua vita per i suoi amici."
+    },
+    {
+      "$v": "43:13:34",
+      "$theme": "love",
+      "ref": "Giovanni 13:34",
+      "text": "Io vi do un nuovo comandamento: che vi amiate gli uni gli altri. Com’io v’ho amati, anche voi amatevi gli uni gli altri."
+    },
+    {
+      "$v": "46:13:13",
+      "$theme": "love",
+      "ref": "1 Corinzi 13:13",
+      "text": "Or dunque queste tre cose durano: fede, speranza, carità; ma la più grande di esse è la carità."
+    },
+    {
+      "$v": "19:28:7",
+      "$theme": "strength",
+      "ref": "Salmo 28:7",
+      "text": "L’Eterno è la mia forza ed il mio scudo; in lui s’è confidato il mio cuore, e sono stato soccorso; perciò il mio cuore festeggia, ed io lo celebrerò col mio cantico."
+    },
+    {
+      "$v": "2:15:2",
+      "$theme": "strength",
+      "ref": "Esodo 15:2",
+      "text": "L’Eterno è la mia forza e l’oggetto del mio cantico; egli è stato la mia salvezza. Questo è il mio Dio, io lo glorificherò; è l’Iddio di mio padre, io lo esalterò."
+    },
+    {
+      "$v": "47:12:9",
+      "$theme": "strength",
+      "ref": "2 Corinzi 12:9",
+      "text": "Ed egli mi ha detto: La mia grazia ti basta, perché la mia potenza si dimostra perfetta nella debolezza. Perciò molto volentieri mi glorierò piuttosto delle mie debolezze, onde la potenza di Cristo riposi su me."
+    },
+    {
+      "$v": "35:3:19",
+      "$theme": "strength",
+      "ref": "Abacuc 3:19",
+      "text": "L’Eterno, il Signore, è la mia forza; egli renderà i miei piedi come quelli delle cerve, e mi farà camminare sui miei alti luoghi."
+    },
+    {
+      "$v": "34:1:7",
+      "$theme": "strength",
+      "ref": "Nahum 1:7",
+      "text": "L’Eterno è buono; è una fortezza nel giorno della distretta, ed egli conosce quelli che si rifugiano in lui."
+    },
+    {
+      "$v": "4:6:24-26",
+      "$theme": "peace",
+      "ref": "Numeri 6:24-26",
+      "text": "L’Eterno ti benedica e ti guardi! L’Eterno faccia risplendere il suo volto su te e ti sia propizio! L’Eterno volga verso te il suo volto, e ti dia la pace!"
+    },
+    {
+      "$v": "51:3:15",
+      "$theme": "peace",
+      "ref": "Colossesi 3:15",
+      "text": "E la pace di Cristo, alla quale siete stati chiamati per essere un sol corpo, regni nei vostri cuori; e siate riconoscenti."
+    },
+    {
+      "$v": "45:5:1",
+      "$theme": "peace",
+      "ref": "Romani 5:1",
+      "text": "Giustificati dunque per fede, abbiam pace con Dio per mezzo di Gesù Cristo, nostro Signore"
+    },
+    {
+      "$v": "19:29:11",
+      "$theme": "peace",
+      "ref": "Salmo 29:11",
+      "text": "L’Eterno darà forza al suo popolo; l’Eterno benedirà il suo popolo dandogli pace."
+    },
+    {
+      "$v": "19:119:105",
+      "$theme": "guidance",
+      "ref": "Salmo 119:105",
+      "text": "La tua parola è una lampada al mio piè ed una luce sul mio sentiero."
+    },
+    {
+      "$v": "20:16:9",
+      "$theme": "guidance",
+      "ref": "Proverbi 16:9",
+      "text": "Il cuor dell’uomo medita la sua via, ma l’Eterno dirige i suoi passi."
+    },
+    {
+      "$v": "23:30:21",
+      "$theme": "guidance",
+      "ref": "Isaia 30:21",
+      "text": "E quando andrete a destra o quando andrete a sinistra, le tue orecchie udranno dietro a te una voce che dirà: \"Questa è la via; camminate per essa!\""
+    },
+    {
+      "$v": "59:1:5",
+      "$theme": "guidance",
+      "ref": "Giacomo 1:5",
+      "text": "Che se alcuno di voi manca di sapienza, la chiegga a Dio che dona a tutti liberalmente senza rinfacciare, e gli sarà donata."
+    },
+    {
+      "$v": "19:32:8",
+      "$theme": "guidance",
+      "ref": "Salmo 32:8",
+      "text": "Io t’ammaestrerò e t’insegnerò la via per la quale devi camminare; io ti consiglierò e avrò gli occhi su te."
+    },
+    {
+      "$v": "19:39:7",
+      "$theme": "hope",
+      "ref": "Salmo 39:7",
+      "text": "E ora, o Signore, che aspetto? La mia speranza è in te."
+    },
+    {
+      "$v": "45:15:4",
+      "$theme": "hope",
+      "ref": "Romani 15:4",
+      "text": "Perché tutto quello che fu scritto per l’addietro, fu scritto per nostro ammaestramento, affinché mediante la pazienza e mediante la consolazione delle Scritture noi riteniamo la speranza."
+    },
+    {
+      "$v": "56:2:13",
+      "$theme": "hope",
+      "ref": "Tito 2:13",
+      "text": "Aspettando la beata speranza e l’apparizione della gloria del nostro grande Iddio e Salvatore, Cristo Gesù"
+    },
+    {
+      "$v": "19:71:5",
+      "$theme": "hope",
+      "ref": "Salmo 71:5",
+      "text": "Poiché tu sei la mia speranza, o Signore, o Eterno, la mia fiducia fin dalla mia fanciullezza."
+    },
+    {
+      "$v": "25:3:24",
+      "$theme": "hope",
+      "ref": "Lamentazioni 3:24",
+      "text": "\"L’Eterno è la mia parte\", dice l’anima mia, \"perciò spererò in lui\"."
+    },
+    {
+      "$v": "46:16:13",
+      "$theme": "courage",
+      "ref": "1 Corinzi 16:13",
+      "text": "Vegliate, state fermi nella fede, portatevi virilmente, fortificatevi."
+    },
+    {
+      "$v": "19:27:14",
+      "$theme": "courage",
+      "ref": "Salmo 27:14",
+      "text": "Spera nell’Eterno! Sii forte, il tuo cuore si rinfranchi, sì, spera nell’Eterno!"
+    },
+    {
+      "$v": "23:41:13",
+      "$theme": "courage",
+      "ref": "Isaia 41:13",
+      "text": "Perché io, l’Eterno, il tuo Dio, son quegli che ti prendo per la mia man destra e ti dico: \"Non temere, io t’aiuto!\""
+    },
+    {
+      "$v": "5:3:22",
+      "$theme": "courage",
+      "ref": "Deuteronomio 3:22",
+      "text": "Non li temete, poiché l’Eterno, il vostro Dio, è quegli che combatte per voi."
+    },
+    {
+      "$v": "6:1:5",
+      "$theme": "courage",
+      "ref": "Giosuè 1:5",
+      "text": "Come sono stato con Mosè, così sarò teco; io non ti lascerò e non ti abbandonerò."
+    },
+    {
+      "$v": "47:1:3-4",
+      "$theme": "comfort",
+      "ref": "2 Corinzi 1:3-4",
+      "text": "Benedetto sia Iddio, il Padre del nostro Signore Gesù Cristo, il Padre delle misericordie e l’Iddio d’ogni consolazione, il quale ci consola in ogni nostra afflizione, affinché, mediante la consolazione onde noi stessi siam da Dio consolati, possiam consolare quelli che si trovano in qualunque afflizione."
+    },
+    {
+      "$v": "19:34:17",
+      "$theme": "comfort",
+      "ref": "Salmo 34:17",
+      "text": "I giusti gridano e l’Eterno li esaudisce e li libera da tutte le loro distrette."
+    },
+    {
+      "$v": "23:43:2",
+      "$theme": "comfort",
+      "ref": "Isaia 43:2",
+      "text": "Quando passerai per delle acque, io sarò teco; quando traverserai de’ fiumi, non ti sommergeranno; quando camminerai nel fuoco, non ne sarai arso, e la fiamma non ti consumerà."
+    },
+    {
+      "$v": "19:147:3",
+      "$theme": "comfort",
+      "ref": "Salmo 147:3",
+      "text": "Egli guarisce chi ha il cuor rotto, e fascia le loro piaghe."
+    },
+    {
+      "$v": "40:5:4",
+      "$theme": "comfort",
+      "ref": "Matteo 5:4",
+      "text": "Beati quelli che fanno cordoglio, perché essi saranno consolati."
+    },
+    {
+      "$v": "58:11:6",
+      "$theme": "faith",
+      "ref": "Ebrei 11:6",
+      "text": "Or senza fede è impossibile piacergli; poiché chi s’accosta a Dio deve credere ch’Egli è, e che è il rimuneratore di quelli che lo cercano."
+    },
+    {
+      "$v": "41:11:24",
+      "$theme": "faith",
+      "ref": "Marco 11:24",
+      "text": "Perciò vi dico: Tutte le cose che voi domanderete pregando, crediate che le avete ricevute, e voi le otterrete."
+    },
+    {
+      "$v": "47:5:7",
+      "$theme": "faith",
+      "ref": "2 Corinzi 5:7",
+      "text": "Poiché camminiamo per fede e non per visione"
+    },
+    {
+      "$v": "45:10:17",
+      "$theme": "faith",
+      "ref": "Romani 10:17",
+      "text": "Così la fede vien dall’udire e l’udire si ha per mezzo della parola di Cristo."
+    },
+    {
+      "$v": "49:2:8",
+      "$theme": "faith",
+      "ref": "Efesini 2:8",
+      "text": "Poiché gli è per grazia che voi siete stati salvati, mediante la fede; e ciò non vien da voi; è il dono di Dio."
+    },
+    {
+      "$v": "43:15:11",
+      "$theme": "joy",
+      "ref": "Giovanni 15:11",
+      "text": "Queste cose vi ho detto, affinché la mia allegrezza dimori in voi, e la vostra allegrezza sia resa completa."
+    },
+    {
+      "$v": "35:3:18",
+      "$theme": "joy",
+      "ref": "Abacuc 3:18",
+      "text": "Ma io mi rallegrerò nell’Eterno, esulterò nell’Iddio della mia salvezza."
+    },
+    {
+      "$v": "19:5:11",
+      "$theme": "joy",
+      "ref": "Salmo 5:11",
+      "text": "E si rallegreranno tutti quelli che in te confidano; manderanno in perpetuo grida di gioia. Tu stenderai su loro la tua protezione, e quelli che amano il tuo nome festeggeranno in te"
+    },
+    {
+      "$v": "45:12:12",
+      "$theme": "joy",
+      "ref": "Romani 12:12",
+      "text": "Siate allegri nella speranza, pazienti nell’afflizione, perseveranti nella preghiera"
+    },
+    {
+      "$v": "50:4:4",
+      "$theme": "joy",
+      "ref": "Filippesi 4:4",
+      "text": "Rallegratevi del continuo nel Signore. Da capo dico: Rallegratevi."
+    },
+    {
+      "$v": "19:100:4",
+      "$theme": "gratitude",
+      "ref": "Salmo 100:4",
+      "text": "Entrate nelle sue porte con ringraziamento, e nei suoi cortili con lode; celebratelo, benedite il suo nome."
+    },
+    {
+      "$v": "51:3:17",
+      "$theme": "gratitude",
+      "ref": "Colossesi 3:17",
+      "text": "E qualunque cosa facciate, in parola o in opera, fate ogni cosa nel nome del Signor Gesù, rendendo grazie a Dio Padre per mezzo di lui."
+    },
+    {
+      "$v": "13:16:34",
+      "$theme": "gratitude",
+      "ref": "1 Cronache 16:34",
+      "text": "Celebrate l’Eterno, perch’egli è buono, perché la sua benignità dura in perpetuo."
+    },
+    {
+      "$v": "19:92:1",
+      "$theme": "gratitude",
+      "ref": "Salmo 92:1",
+      "text": "Buona cosa è celebrare l’Eterno, e salmeggiare al tuo nome, o Altissimo"
+    },
+    {
+      "$v": "49:5:20",
+      "$theme": "gratitude",
+      "ref": "Efesini 5:20",
+      "text": "Rendendo del continuo grazie d’ogni cosa a Dio e Padre, nel nome del Signor nostro Gesù Cristo"
+    }
+  ]
+}

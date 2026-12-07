@@ -1,0 +1,31 @@
+{
+  "_note": "Allow-list of the `untranslated` check in scripts/page-checks.mjs. A translated page must not carry English text; names that stay English everywhere go here. `phrases` are removed from a text (any case, whole words) before it is judged, on every translated page. `pages` holds exact phrases for one page only, keyed by its path, for example \"/es/some-path\": [\"exact phrase\"]. Keep both short: a quote in English belongs in the page with lang=\"en\" on its element, not here.",
+  "phrases": [
+    "FaithWall",
+    "Lock Screen Bible Verse",
+    "Bible Verse Lock Screen",
+    "Bible Verse écran verrouillé",
+    "Bible Verse Sperrbildschirm",
+    "App Store",
+    "Apple",
+    "Apple Watch",
+    "iPhone",
+    "iPad",
+    "iOS",
+    "Android",
+    "Google Play",
+    "King James Version",
+    "KJV",
+    "Reina-Valera",
+    "RV1909",
+    "Bíblia Livre",
+    "BLIVRE",
+    "Bible Darby",
+    "Schlachter",
+    "Riveduta",
+    "UBG",
+    "Creative Commons",
+    "CC BY"
+  ],
+  "pages": {}
+}

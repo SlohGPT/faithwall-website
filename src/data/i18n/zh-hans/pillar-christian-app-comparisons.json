@@ -1,0 +1,72 @@
+{
+  "title": "iPhone上最好的基督徒应用：一份坦诚的对比",
+  "intro": "App Store里有很多基督徒应用。大多数都不差，只是为别的人设计的。这里是一份坦诚的对比：每款应用适合谁，擅长什么，哪里不足，以及怎样用两三款应用搭出一套可靠的组合。",
+  "metaTitle": "iPhone基督徒应用推荐与对比（2026）",
+  "metaDescription": "2026年iPhone基督徒应用的坦诚对比：读经、祷告、查经，以及锁屏上的圣经经文。",
+  "sections": [
+    {
+      "type": "callout",
+      "icon": "zap",
+      "title": "简要回答",
+      "content": "**2026年iPhone上最好的基督徒应用组合**通常是两三款应用，各有各的任务：读经和读经计划用YouVersion，深入研读用Olive Tree或Logos这样的应用，锁屏上的经文用FaithWall。很少有一款应用能把所有事都做得一样好，所以要选能互相补充的。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "怎样挑选一套基督徒应用"
+    },
+    {
+      "type": "paragraph",
+      "text": "没有一款应用能把所有事都做好。最好用的组合通常是**两三款应用，各有各的任务**：一款读经应用，一款祷告或查经应用，再加上一个在你拿起手机时把经文轻轻带到眼前的工具。选适合你自己的，而不是功能清单最长的。不同地区的App Store上架的应用不尽相同，以你所在地区能下载到的为准。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "按用途列出的简短清单"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**读经和读经计划：**YouVersion，提供包括中文在内的多种语言的圣经，并有读经计划。",
+        "**深入研读：**Olive Tree可以对照阅读并查阅参考资料；Logos有庞大的资料库，适合认真的神学研读。",
+        "**祷告：**Hallow是一款天主教应用，提供有人带领的祷告和默想。安装前先确认它是否提供你需要的语言。",
+        "**每日灵修：**Glorify，提供每天的简短读经、祷告和敬拜音乐。",
+        "**锁屏上的经文：**FaithWall，一款只做一件事的应用：把你选的经文显示在iPhone锁屏上。"
+      ]
+    },
+    {
+      "type": "highlight",
+      "content": "**最常见的搭配：**读经用YouVersion，祷告或查经用另一款应用，锁屏上的经文用FaithWall。三款应用，三种不同的任务，互不重叠。"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "FaithWall和其他应用有什么不同"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**FaithWall和YouVersion：**一个是锁屏上的经文，一个是完整的读经应用。打开YouVersion是为了读经；FaithWall是为了让你选的经文在锁屏上迎接你。很多人两个都用。",
+        "**FaithWall和Hallow：**一个是你一天看到很多次的一节经文，一个是有人带领的祷告。这是两种不同的任务，互不妨碍。",
+        "**FaithWall和查经应用：**FaithWall内置了圣经，包含全部书卷和章节，但它是用来找到放上锁屏的经文，而不是用来查经的。要看注释和词典，请用Olive Tree或Logos。"
+      ]
+    },
+    {
+      "type": "verse",
+      "$v": "45:14:5",
+      "reference": "罗马书 14:5",
+      "text": "只是各人心里要意见坚定。"
+    },
+    {
+      "type": "paragraph",
+      "text": "从哪里开始？如果你最看重的是经文常在眼前，读[[daily-scripture-lock-screen|锁屏每日经文指南]]。如果是读经和查经，读[[bible-study-tools-ios|iPhone查经工具指南]]。不装任何应用也能做经文壁纸，用[[wallpaper-maker|圣经经文壁纸制作工具]]就行。"
+    },
+    {
+      "type": "cta",
+      "title": "把FaithWall加进你的组合",
+      "description": "大多数组合缺的正是这一样：锁屏上的一节经文，每天都在眼前。",
+      "buttonText": "下载FaithWall",
+      "buttonUrl": "https://apps.apple.com/cn/app/id6756815070"
+    }
+  ]
+}

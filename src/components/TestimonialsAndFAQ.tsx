@@ -1,14 +1,18 @@
 import { useState } from 'react';
 import { Link } from 'react-router-dom';
-import { homeFaq } from '../data/homeFaq';
+import { useHomeFaq } from '../data/homeFaq';
+import en from '../data/i18n/en/home.json';
+import { useCopy } from '../i18n/LangContext';
 import CrossPattern from './ui/CrossPattern';
 import GlowDisc from './ui/GlowDisc';
 import GlassCard from './ui/GlassCard';
 import Reveal from './ui/Reveal';
 import SectionHeading from './ui/SectionHeading';
-import { FaqHeaderVisual, FaqIcon, HomeFaqSetupDiagram, isSetupQuestion } from './visual-pages/HomeFaqVisuals';
+import { FaqHeaderVisual, FaqIcon, HomeFaqSetupDiagram } from './visual-pages/HomeFaqVisuals';
 
 export default function TestimonialsAndFAQ() {
+    const t = useCopy('home', en).faq;
+    const homeFaq = useHomeFaq();
     const [openIndex, setOpenIndex] = useState<number | null>(0);
 
     return (
@@ -21,10 +25,12 @@ export default function TestimonialsAndFAQ() {
             <div className="container-main relative">
                 <div id="faq" className="mx-auto max-w-3xl">
                     <FaqHeaderVisual />
-                    <SectionHeading eyebrow="FAQ" title="Common questions" align="center" className="mb-12" />
+                    <SectionHeading eyebrow={t.eyebrow} title={t.title} align="center" className="mb-12" />
 
                     <div className="space-y-3">
-                        {homeFaq.map((faq, index) => {
+                        {homeFaq.map((faq) => {
+                            // The item's position in the language file: its icon and ids stay put when another item is left out.
+                            const index = faq.index;
                             const open = openIndex === index;
                             return (
                                 <Reveal key={index} delay={Math.min(index, 3) * 0.06} y={12}>
@@ -78,7 +84,7 @@ export default function TestimonialsAndFAQ() {
                                                         </>
                                                     )}
                                                 </p>
-                                                {isSetupQuestion(faq.q) && <HomeFaqSetupDiagram />}
+                                                {faq.visual === 'setup' && <HomeFaqSetupDiagram />}
                                             </div>
                                         </div>
                                     </GlassCard>
