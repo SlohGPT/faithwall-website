@@ -11,6 +11,7 @@
 import { mkdirSync, writeFileSync, readFileSync } from 'fs';
 import { join, dirname } from 'path';
 import { fileURLToPath, pathToFileURL } from 'url';
+import { DEFAULT_LANG, headAlternates, langOfPath, localizedRoutes, pageIdOfPath } from './i18n-lib.mjs';
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const root = join(__dirname, '..');
@@ -40,7 +41,24 @@ const routes = [
   ...PILLARS,
   ...COMPARISONS,
   ...posts.map((p) => `/blog/${p.slug}`),
+  // Translated pages that are live (src/data/i18n/routes.json). Held twins are not rendered.
+  ...localizedRoutes().map((r) => r.path),
 ];
+
+// The template (index.html) is English. A translated page gets its own <html lang>, og:locale and Smart App
+// Banner campaign token (language suffix). English routes return the template untouched.
+function templateFor(template, route) {
+  const lang = langOfPath(route);
+  if (lang.code === DEFAULT_LANG.code) return template;
+  const out = template
+    .replace('<html lang="en">', `<html lang="${lang.htmlLang}">`)
+    .replace('<meta property="og:locale" content="en_US" />', `<meta property="og:locale" content="${lang.ogLocale}" />`)
+    .replace('ct=web-smart-banner&amp;', `ct=web-smart-banner-${lang.code}&amp;`);
+  for (const needle of [`<html lang="${lang.htmlLang}">`, `content="${lang.ogLocale}"`, `ct=web-smart-banner-${lang.code}&amp;`]) {
+    if (!out.includes(needle)) throw new Error(`template has no place for ${needle} (index.html changed?)`);
+  }
+  return out;
+}
 
 function helmetToString(helmet) {
   if (!helmet) return '';
@@ -102,12 +120,22 @@ async function prerender() {
     try {
       const { html: appHtml, helmet } = await render(route);
       const { hoisted, rest: helmetTags } = hoistImagePreloads(helmetToString(helmet));
+      // Every route in the list is a real page. If one renders the 404 page (a translated page whose text file
+      // is missing, a route without a component), fail the build instead of shipping a noindex page.
+      if (/<meta\b[^>]*\bname="robots"[^>]*\bnoindex/i.test(helmetTags)) {
+        throw new Error('rendered a noindex page (the route has no content)');
+      }
 
       // React 18.3.1's stream writer can flush its whole 2048-byte buffer when a
       // multi-byte char (e.g. an em dash) doesn't fit, emitting 1-2 unused zero
       // bytes. Real content never contains NUL, so strip them.
-      const finalHtml = injectEarly(template, hoisted)
-        .replace('</head>', `${helmetTags}\n</head>`)
+      // hreflang: every live language twin + x-default, straight from routes.json. A page without live twins
+      // (not translated, or held) gets nothing, so its head stays as it was. Written here, not through Helmet,
+      // so English pages do not have to ship the route table to the browser.
+      const pageId = pageIdOfPath(route);
+      const alternates = pageId ? headAlternates(pageId) : '';
+      const finalHtml = injectEarly(templateFor(template, route), hoisted)
+        .replace('</head>', `${helmetTags}${alternates ? `\n${alternates}` : ''}\n</head>`)
         .replace('<div id="root"></div>', `<div id="root">${appHtml}</div>`)
         .replace(/\0/g, '');
 
