@@ -11,8 +11,8 @@
  *     carry a free word or a price word only where its English string carries one of the same kind. The English
  *     text is the reviewed place list, so "free to download" can only appear at the download points it has.
  *  2. Guide pages (pillar-<id>.json, written per country): a sentence with a free or price word fails, unless it
- *     names another app and not ours (a fact about that app), or it is the page's closing install card
- *     (section type "cta"), where a free word is allowed and a price word is not.
+ *     names another app and not ours (a fact about that app). The closing card (section type "cta") is no
+ *     exception: the site prints the "free to download" line under it from ui.json, so its text carries none.
  *
  * Bible verses ({"$v": ...} objects and "verse" sections) are never checked: Scripture is quoted as it is.
  * No site names in this file: the language list, the word lists and the exceptions are data, so the same script
@@ -109,22 +109,22 @@ export function lintI18n(root, opts = {}) {
 
       if (!name.startsWith('pillar-')) continue;
       // 2. guide pages
-      const check = (text, where, downloadPoint) => {
+      const check = (text, where) => {
         if (typeof text !== 'string') return;
         for (const s of sentences(text)) {
           if (others.test(s) && !brand.test(s)) continue;
           const p = price(s);
           if (p) add('i18n-price-word', name, where, s, p);
           const f = free(s);
-          if (f && !downloadPoint) add('i18n-free-word', name, where, s, f);
+          if (f) add('i18n-free-word', name, where, s, f);
         }
       };
-      for (const k of ['title', 'intro', 'metaTitle', 'metaDescription', 'howToName']) check(data[k], k, false);
+      for (const k of ['title', 'intro', 'metaTitle', 'metaDescription', 'howToName']) check(data[k], k);
       (Array.isArray(data.sections) ? data.sections : []).forEach((sec, i) => {
         if (!sec || sec.type === 'verse') return;
         for (const [k, v] of Object.entries(sec)) {
           if (k === 'type' || k === 'buttonUrl' || k.startsWith('$')) continue;
-          for (const text of Array.isArray(v) ? v : [v]) check(text, `sections[${i}].${k}`, sec.type === 'cta');
+          for (const text of Array.isArray(v) ? v : [v]) check(text, `sections[${i}].${k}`);
         }
       });
     }

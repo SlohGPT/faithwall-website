@@ -83,13 +83,13 @@ test('words inside other words and Bible verses are left alone', () => {
   assert.deepEqual(ids(price), ['i18n-price-word de/home.json a']);
 });
 
-test('guide pages: another app may be free, ours may not, the closing card may say free to download', () => {
+test('guide pages: another app may be free, ours may not, the closing card text carries no free word', () => {
   const pillar = (sections) => ({ title: 'T', intro: 'I', metaTitle: 'M', metaDescription: 'D', sections });
   const ok = run({
     'es/pillar-x.json': pillar([
       { type: 'list', items: ['**Lectura:** YouVersion (gratis), Olive Tree (más profundo).'] },
       { type: 'verse', $v: '40:10:8', reference: 'Mateo 10:8', text: 'de gracia recibisteis, dad de gracia.' },
-      { type: 'cta', title: 'Tu versículo en la pantalla', description: 'Descarga gratuita en el App Store.', buttonText: 'Descargar', buttonUrl: 'https://apps.apple.com/es/app/id1' },
+      { type: 'cta', title: 'Tu versículo en la pantalla', description: 'El versículo que eliges, cada vez que miras el iPhone.', buttonText: 'Descargar', buttonUrl: 'https://apps.apple.com/es/app/id1' },
     ]),
   });
   assert.deepEqual(ok, []);
@@ -97,13 +97,15 @@ test('guide pages: another app may be free, ours may not, the closing card may s
     'es/pillar-x.json': pillar([
       { type: 'paragraph', text: 'FaithWall es gratis y YouVersion también.' },
       { type: 'paragraph', text: 'Es una app gratuita. Elige un versículo.' },
-      { type: 'cta', title: 'T', description: 'Prueba gratuita de la suscripción.', buttonText: 'B', buttonUrl: 'u' },
+      { type: 'cta', title: 'T', description: 'Con la suscripción ves más versículos.', buttonText: 'B', buttonUrl: 'u' },
+      { type: 'cta', title: 'T', description: 'Descarga gratuita en el App Store.', buttonText: 'B', buttonUrl: 'u' },
     ]),
   });
   assert.deepEqual(ids(bad), [
     'i18n-free-word es/pillar-x.json sections[0].text',
     'i18n-free-word es/pillar-x.json sections[1].text',
     'i18n-price-word es/pillar-x.json sections[2].description',
+    'i18n-free-word es/pillar-x.json sections[3].description',
   ]);
 });
 
