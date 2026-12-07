@@ -263,7 +263,7 @@
   "guide": {
     "make": {
       "heading": "Jak zrobić tapetę z wersetem biblijnym na iPhone’a?",
-      "intro": "Wpisz lub wklej werset, dodaj odniesienie, wybierz styl i rozmiar iPhone’a, a potem zachowaj obraz. Kreator powyżej rysuje go na elemencie canvas w twojej przeglądarce, trzyma słowa poza obszarem zegara i eksportuje plik PNG, który w Zdjęciach ustawisz jako ekran blokady kilkoma stuknięciami.",
+      "intro": "Wpisz lub wklej werset, dodaj odniesienie, wybierz styl i rozmiar iPhone’a, a potem zachowaj obraz. Kreator powyżej rysuje go bezpośrednio w twojej przeglądarce, trzyma tekst poza obszarem zegara i eksportuje plik PNG, który w Zdjęciach ustawisz jako tapetę ekranu blokady kilkoma stuknięciami.",
       "diagram": [
         "Werset",
         "Styl",
@@ -271,9 +271,9 @@
         "Zachowaj"
       ],
       "steps": [
-        "Wpisz werset albo stuknij „Losowy werset” lub jeden z wersetów szybkiego wyboru. Odniesienie stoi w osobnym wierszu pod tekstem.",
-        "Wybierz styl. Najlepiej czyta się Czystą czerń, Granat i złoto oraz Kremowy papier.",
-        "Zostaw rozmiar iPhone i przełączaj między „Środek” a „Niżej”, jeśli werset ma stać wyżej albo niżej.",
+        "Wpisz werset albo stuknij „Losowy werset” lub jeden z wersetów szybkiego wyboru. Odniesienie znajduje się w osobnym wierszu pod tekstem.",
+        "Wybierz styl. Najczytelniejsze są Czysta czerń, Granat i złoto oraz Kremowy papier.",
+        "Zostaw rozmiar iPhone i przełączaj między „Środek” a „Niżej”, jeśli werset ma być wyżej albo niżej.",
         "Stuknij „Zachowaj lub udostępnij obraz” i wykonaj kroki, które pojawią się dla twojego urządzenia."
       ]
     },
@@ -287,12 +287,12 @@
     "zones": {
       "heading": "Gdzie umieścić tekst, żeby zegar go nie zasłaniał?",
       "paragraphs": [
-        "Trzymaj werset poza górną jedną trzecią obrazu, gdzie na ekranie blokady są data, zegar i widżety, oraz poza dolnymi dziesięcioma procentami, gdzie leżą przyciski latarki i aparatu. W rozmiarach na telefon to narzędzie rezerwuje górne 35% i dolne 12%, a werset ustawia pośrodku albo niżej w przestrzeni między nimi.",
+        "Trzymaj werset poza górną jedną trzecią obrazu, gdzie na ekranie blokady są data, zegar i widżety, oraz poza dolnymi dziesięcioma procentami, gdzie znajdują się przyciski latarki i aparatu. W rozmiarach na telefon to narzędzie rezerwuje górne 35% i dolne 12%, a werset ustawia pośrodku albo niżej w przestrzeni między nimi.",
         "Długie wersety są składane mniejszą czcionką, żeby zmieściły się w tej przestrzeni, zamiast wchodzić pod zegar: krótka obietnica dostaje duże litery, cały werset psalmu mniejsze. Jeśli chcesz zobaczyć te strefy, włącz w podglądzie linię zegara. Nigdy nie jest ona częścią eksportowanego obrazu."
       ]
     },
     "set": {
-      "heading": "Jak ustawić obraz z wersetem biblijnym jako ekran blokady?",
+      "heading": "Jak ustawić obraz z wersetem biblijnym jako tapetę ekranu blokady?",
       "intro": "Na iPhonie zachowaj obraz w Zdjęciach, otwórz go, stuknij Udostępnij, a potem „Użyj jako tapety”. Możesz też przejść przez Ustawienia, Tapeta, Dodaj nową tapetę i Zdjęcia. Na Androidzie otwórz obraz w galerii, stuknij menu, wybierz „Ustaw jako tapetę”, a potem ekran blokady.",
       "diagram": [
         "Zdjęcia",
@@ -303,20 +303,20 @@
     },
     "desktop": {
       "heading": "Czy mogę zrobić tapetę z wersetem biblijnym na komputer, laptop albo Androida?",
-      "text": "Tak. Wybierz ustawienie Android (1080×2400) dla większości telefonów albo Komputer / laptop 4K (3840×2160) dla tapety w poziomie. Odstęp na zegar i przyciski dotyczy tylko rozmiarów na telefon; na komputerze werset stoi więc pośrodku z szerokim marginesem. Czysta czerń i Gruby bezszeryfowy dobrze pasują do ciemnych pulpitów."
+      "text": "Tak. Wybierz ustawienie Android (1080×2400) dla większości telefonów albo Komputer / laptop 4K (3840×2160) dla tapety w poziomie. Odstęp na zegar i przyciski dotyczy tylko rozmiarów na telefon; na komputerze werset jest więc pośrodku, z szerokim marginesem. Czysta czerń i Gruby bezszeryfowy dobrze pasują do ciemnych pulpitów."
     },
     "daily": {
       "heading": "Jak mieć codziennie nowy werset biblijny bez robienia tapety od nowa?",
       "paragraphs": [
         "Tapeta zrobiona ręcznie pozostaje taka sama, dopóki nie zrobisz jej od nowa. FaithWall, aplikacja na iPhone’a, zdejmuje z ciebie tę pracę: wybierasz werset w aplikacji, a on trafia na ekran blokady jako pełnoekranowa tapeta albo widżet ekranu blokady. Nie musisz więc otwierać edytora za każdym razem, gdy chcesz innego wersetu.",
-        "Werset wybierasz samodzielnie: według księgi, rozdziału i wersetu albo przez wyszukiwanie, w 24 przekładach. Na ekran blokady trafia jedną z dwóch dróg: jako pełnoekranowa tapeta, którą stosuje skrót Apple i która zostaje, dopóki nie wybierzesz innego wersetu, albo jako widżet ekranu blokady, który pokazuje twój werset. Opcjonalne ustawienie widżetu „Automatycznie zmieniaj wersety”, domyślnie wyłączone, sprawia, że widżet pokazuje zamiast niego losowe wersety: co godzinę, co 8 godzin lub raz dziennie. Jako tła masz do wyboru 15 Tapet wiary, własne zdjęcia, gradienty oraz prostą czerń lub szarość."
+        "Werset wybierasz samodzielnie: według księgi, rozdziału i wersetu albo przez wyszukiwanie, w 24 przekładach. Na ekran blokady trafia jedną z dwóch dróg: jako pełnoekranowa tapeta, którą ustawia skrót Apple i która zostaje, dopóki nie wybierzesz innego wersetu, albo jako widżet ekranu blokady, który pokazuje twój werset. Opcjonalne ustawienie widżetu „Automatycznie zmieniaj wersety”, domyślnie wyłączone, sprawia, że widżet pokazuje zamiast niego losowe wersety: co godzinę, co 8 godzin lub raz dziennie. Jako tła masz do wyboru 15 Tapet wiary, własne zdjęcia, gradienty oraz prostą czerń lub szarość."
       ],
       "more": "Chcesz najpierw poczytać więcej? Zajrzyj do [[daily-scripture-lock-screen|poradnika o wersecie biblijnym na ekranie blokady]] albo skorzystaj z [[random-verse|generatora wersetów biblijnych]], jeśli potrzebujesz wersetu na początek."
     }
   },
   "cta": {
     "heading": "Werset na ekranie blokady bez robienia tapety od nowa",
-    "text": "W FaithWall, aplikacji na iPhone’a, wybierasz werset samodzielnie: według księgi, rozdziału i wersetu albo przez wyszukiwanie, w 24 przekładach. Trafia on potem na ekran blokady jako pełnoekranowa tapeta, którą stosuje skrót Apple, albo jako widżet ekranu blokady, który pokazuje ten werset (opcjonalne ustawienie, domyślnie wyłączone, sprawia, że widżet pokazuje zamiast niego losowe wersety: co godzinę, co 8 godzin lub raz dziennie).",
+    "text": "W FaithWall, aplikacji na iPhone’a, wybierasz werset samodzielnie: według księgi, rozdziału i wersetu albo przez wyszukiwanie, w 24 przekładach. Trafia on potem na ekran blokady jako pełnoekranowa tapeta, którą ustawia skrót Apple, albo jako widżet ekranu blokady, który pokazuje ten werset (opcjonalne ustawienie, domyślnie wyłączone, sprawia, że widżet pokazuje zamiast niego losowe wersety: co godzinę, co 8 godzin lub raz dziennie).",
     "backgrounds": "Jako tła masz do wyboru 15 Tapet wiary, własne zdjęcia, gradienty oraz prostą czerń lub szarość."
   },
   "faq": {
@@ -339,18 +339,18 @@
         "answer": "Tak. W sekcji Tło wybierz „Twoje zdjęcie”, powiększ je i przeciągnij we właściwe miejsce, a suwakami przyciemnienia i rozmycia zadbaj o czytelność wersetu. Zdjęcie jest przetwarzane w twojej przeglądarce i nie jest nigdzie wysyłane. FaithWall, aplikacja na iPhone’a, także potrafi umieścić wybrane przez ciebie wersety na własnych zdjęciach, gradientach, prostej czerni lub szarości albo na jednej z 15 Tapet wiary."
       },
       {
-        "question": "Dlaczego na tapetach na iPhone’a werset stoi tak nisko?",
+        "question": "Dlaczego na tapetach na iPhone’a werset jest tak nisko?",
         "answer": "Ekran blokady iPhone’a nakłada datę, zegar i ewentualne widżety na mniej więcej górną jedną trzecią obrazu, a na dole są przyciski latarki i aparatu. W rozmiarach na telefon kreator trzyma werset między tymi dwiema strefami. Opcjami „Środek” i „Niżej” przesuwasz go w obrębie tej przestrzeni."
       },
       {
         "question": "Czym ten kreator różni się od FaithWall?",
-        "answer": "Ta strona tworzy obraz, który ustawiasz ręcznie. FaithWall to aplikacja na iPhone’a: wybierasz werset (według odniesienia albo przez wyszukiwanie, w 24 przekładach), a aplikacja umieszcza go na ekranie blokady jako tapetę, którą stosuje skrót Apple, albo jako widżet ekranu blokady, który pokazuje ten werset (opcjonalne ustawienie, domyślnie wyłączone, sprawia, że widżet pokazuje zamiast niego losowe wersety)."
+        "answer": "Ta strona tworzy obraz, który ustawiasz ręcznie. FaithWall to aplikacja na iPhone’a: wybierasz werset (według odniesienia albo przez wyszukiwanie, w 24 przekładach), a aplikacja umieszcza go na ekranie blokady jako tapetę, którą ustawia skrót Apple, albo jako widżet ekranu blokady, który pokazuje ten werset (opcjonalne ustawienie, domyślnie wyłączone, sprawia, że widżet pokazuje zamiast niego losowe wersety)."
       }
     ]
   },
   "gallery": {
     "heading": "Gotowe tapety z wersetami biblijnymi",
-    "intro": "Każdy obraz ma pełny rozmiar: tapety na iPhone’a mają 1179 na 2556 pikseli, a te na komputer są w 4K. Aby użyć którejś na iPhonie, zachowaj ją w Zdjęciach (otwórz obraz, przytrzymaj go i wybierz „Dodaj do Zdjęć”), otwórz w Zdjęciach, stuknij Udostępnij, a potem „Użyj jako tapety”. Werset celowo stoi poniżej środka, bo ekran blokady nakłada datę, zegar i widżety na górną jedną trzecią obrazu. Stuknij Dostosuj, aby otworzyć ten sam werset i styl w kreatorze powyżej i zmienić wszystko.",
+    "intro": "Każdy obraz jest w pełnym rozmiarze: tapety na iPhone’a mają 1179 na 2556 pikseli, a te na komputer są w 4K. Aby użyć którejś na iPhonie, zachowaj ją w Zdjęciach (otwórz obraz, przytrzymaj go i wybierz „Zachowaj w Zdjęciach”), otwórz w Zdjęciach, stuknij Udostępnij, a potem „Użyj jako tapety”. Werset jest celowo umieszczony poniżej środka, bo ekran blokady nakłada datę, zegar i widżety na górną jedną trzecią obrazu. Stuknij Dostosuj, aby otworzyć ten sam werset i styl w kreatorze powyżej i zmienić, co chcesz.",
     "filterLabel": "Filtruj tapety według tematu",
     "all": "Wszystkie",
     "phones": "Tapety na ekran blokady iPhone’a",

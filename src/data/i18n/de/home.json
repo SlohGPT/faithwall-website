@@ -48,7 +48,7 @@
       "lead": "Dein Bibelvers",
       "accent": "auf dem Sperrbildschirm"
     },
-    "sub": "Wähle einen beliebigen Vers aus {translations} Übersetzungen, und FaithWall macht ihn zum Hintergrundbild deines iPhone-Sperrbildschirms. Ändere ihn, wann immer du willst.",
+    "sub": "Wähle einen beliebigen Vers aus {translations} Übersetzungen, und FaithWall macht ihn zum Hintergrundbild deines iPhone-Sperrbildschirms. Wechsle ihn, wann immer du willst.",
     "listedAs": "Im App Store unter dem Namen {storeName}",
     "stageLabel": "FaithWall-Beispiel: ein iPhone-Sperrbildschirm mit einem gewählten Bibelvers und ein Home-Bildschirm-Widget, das deinen Vers zeigt (es kann andere Verse zeigen, wenn du „Verse automatisch wechseln“ einschaltest)",
     "labels": {
@@ -91,7 +91,7 @@
       },
       "wallpapers": {
         "title": "Glaubens-Hintergründe",
-        "text": "Filmreife, von der Bibel inspirierte Hintergründe. Wähle aus kuratierten Hintergrundbildern oder nimm deine eigenen Fotos."
+        "text": "Von der Bibel inspirierte Hintergründe im Kino-Look. Nimm eines der handverlesenen Hintergrundbilder oder deine eigenen Fotos."
       },
       "preview": {
         "title": "Live-Vorschau",
@@ -134,7 +134,7 @@
     },
     "steps": [
       {
-        "title": "Laden",
+        "title": "App laden",
         "description": "Lade FaithWall im App Store (kostenloser Download)."
       },
       {
@@ -143,7 +143,7 @@
       },
       {
         "title": "Vorschau ansehen und festlegen",
-        "description": "Sieh dir die Live-Vorschau an, bevor du ihn festlegst. FaithWall wendet ihn mit einem Apple-Kurzbefehl an, und er bleibt, bis du einen anderen wählst."
+        "description": "Sieh dir die Live-Vorschau an, bevor du das Hintergrundbild festlegst. FaithWall legt es mit einem Apple-Kurzbefehl fest, und es bleibt, bis du einen anderen Vers wählst."
       }
     ],
     "app": {
@@ -170,7 +170,7 @@
         "$id": "how-it-works",
         "$visual": "setup",
         "q": "Wie funktioniert FaithWall?",
-        "a": "Du wählst deinen Vers selbst, nach Buch, Kapitel und Vers oder über die Suche, in {translations} Übersetzungen. Dann entscheidest du, wie er erscheint: als bildschirmfüllendes Hintergrundbild für den Sperrbildschirm, das ein Apple-Kurzbefehl anwendet, oder in einem kompakten Sperrbildschirm-Widget, das den gewählten Vers zeigt (die optionale Einstellung „Verse automatisch wechseln“, standardmäßig aus, lässt es stattdessen zufällige Verse zeigen, stündlich, alle 8 Stunden oder einmal täglich). FaithWall hat einen eingebauten Bibel-Browser (alle Bücher und Kapitel), damit du deinen Vers findest, ist aber für den Sperrbildschirm gebaut, nicht fürs Bibelstudium."
+        "a": "Du wählst deinen Vers selbst, nach Buch, Kapitel und Vers oder über die Suche, in {translations} Übersetzungen. Dann entscheidest du, wie er erscheint: als bildschirmfüllendes Hintergrundbild für den Sperrbildschirm, das ein Apple-Kurzbefehl festlegt, oder in einem kompakten Sperrbildschirm-Widget, das den gewählten Vers zeigt (die optionale Einstellung „Verse automatisch wechseln“, standardmäßig aus, lässt es stattdessen zufällige Verse zeigen, stündlich, alle 8 Stunden oder einmal täglich). In FaithWall kannst du durch die ganze Bibel blättern (alle Bücher und Kapitel), um deinen Vers zu finden; gebaut ist die App aber für den Sperrbildschirm, nicht fürs Bibelstudium."
       },
       {
         "$id": "which-iphones",
@@ -180,7 +180,7 @@
       {
         "$id": "random-verse",
         "$requires": "random-verse",
-        "q": "Bekomme ich einen zufälligen Bibelvers, ohne etwas zu laden?",
+        "q": "Bekomme ich einen zufälligen Bibelvers, ohne etwas herunterzuladen?",
         "a": "Ja: Unser Bibelvers-Generator zeigt dir sofort einen zufälligen Vers, ganz ohne Download. FaithWall ist der nächste Schritt, wenn du einen selbst gewählten Vers auf deinem Sperrbildschirm haben möchtest.",
         "link": {
           "$page": "random-verse",

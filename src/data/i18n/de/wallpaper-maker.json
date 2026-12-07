@@ -21,7 +21,7 @@
   "hero": {
     "eyebrow": "Kostenloses Tool",
     "title": "Christliche Hintergrundbilder mit Bibelvers erstellen",
-    "intro": "Mach aus deinem Bibelvers ein christliches Hintergrundbild: Tippe oder wähle einen Vers, such dir einen Stil und eine Bildschirmgröße aus und lade das Bild für deinen iPhone-Sperrbildschirm, dein Android-Handy oder deinen Desktop herunter. Bei Handy-Größen bleibt der Vers frei von der Uhr und den unteren Tasten."
+    "intro": "Mach aus deinem Bibelvers ein christliches Hintergrundbild: Tippe einen Vers ein oder wähle einen aus, such dir einen Stil und eine Bildschirmgröße aus und lade das Bild für deinen iPhone-Sperrbildschirm, dein Android-Handy oder deinen Desktop herunter. Bei Handy-Größen bleibt der Vers frei von der Uhr und den unteren Tasten."
   },
   "preview": {
     "canvasLabel": "Hintergrundbild-Vorschau: {text} {reference}",
@@ -205,8 +205,8 @@
     },
     "positionLegend": "Position des Verses",
     "positions": {
-      "middle": "mitte",
-      "lower": "tiefer"
+      "middle": "Mitte",
+      "lower": "Tiefer"
     }
   },
   "download": {
@@ -263,7 +263,7 @@
   "guide": {
     "make": {
       "heading": "Wie erstelle ich ein Bibelvers-Hintergrundbild fürs iPhone?",
-      "intro": "Tippe einen Vers ein oder füge ihn ein, ergänze die Stellenangabe, wähle einen Stil und die iPhone-Größe und sichere das Bild. Der Generator oben zeichnet es auf einem Canvas in deinem Browser, hält die Worte aus dem Bereich der Uhr heraus und exportiert ein PNG, das du in Fotos mit wenigen Fingertipps als Sperrbildschirm festlegst.",
+      "intro": "Tippe einen Vers ein oder füge ihn ein, ergänze die Stellenangabe, wähle einen Stil und die iPhone-Größe und sichere das Bild. Der Generator oben zeichnet es direkt in deinem Browser, hält den Text aus dem Bereich der Uhr heraus und exportiert ein PNG, das du in Fotos mit wenigen Fingertipps als Sperrbildschirm festlegst.",
       "diagram": [
         "Vers",
         "Stil",
@@ -306,17 +306,17 @@
       "text": "Ja. Wähle die Android-Vorgabe (1080×2400) für die meisten Handys oder Desktop / Laptop 4K (3840×2160) für einen Hintergrund im Breitformat. Der Abstand für Uhr und Tasten gilt nur für Handy-Größen; am Desktop steht der Vers daher mittig mit breitem Rand. Reines Schwarz und Serifenlos fett passen beide gut zu dunklen Desktops."
     },
     "daily": {
-      "heading": "Wie bekomme ich jeden Tag einen neuen Bibelvers, ohne das Hintergrundbild neu zu bauen?",
+      "heading": "Wie bekomme ich jeden Tag einen neuen Bibelvers, ohne das Hintergrundbild jedes Mal neu zu erstellen?",
       "paragraphs": [
-        "Ein Hintergrundbild, das du von Hand erstellst, bleibt gleich, bis du es neu baust. FaithWall, eine iPhone-App, nimmt dir diese Arbeit ab: Du wählst in der App einen Vers, und er kommt als bildschirmfüllendes Hintergrundbild oder als Sperrbildschirm-Widget auf deinen Sperrbildschirm. So musst du nicht jedes Mal einen Editor öffnen, wenn du einen anderen Vers möchtest.",
-        "Den Vers wählst du selbst, nach Buch, Kapitel und Vers oder über die Suche, in 24 Übersetzungen. Auf den Sperrbildschirm kommt er auf einem von zwei Wegen: als bildschirmfüllendes Hintergrundbild, das ein Apple-Kurzbefehl anwendet und das bleibt, bis du einen anderen Vers wählst, oder als Sperrbildschirm-Widget, das deinen Vers zeigt. Die optionale Widget-Einstellung „Verse automatisch wechseln“, standardmäßig aus, lässt das Widget stattdessen zufällige Verse zeigen, stündlich, alle 8 Stunden oder täglich. Als Hintergründe gibt es 15 Glaubens-Hintergründe, deine eigenen Fotos, Verläufe sowie schlichtes Schwarz oder Grau."
+        "Ein Hintergrundbild, das du von Hand erstellst, bleibt gleich, bis du ein neues machst. FaithWall, eine iPhone-App, nimmt dir diese Arbeit ab: Du wählst in der App einen Vers, und er kommt als bildschirmfüllendes Hintergrundbild oder als Sperrbildschirm-Widget auf deinen Sperrbildschirm. So musst du nicht jedes Mal einen Editor öffnen, wenn du einen anderen Vers möchtest.",
+        "Den Vers wählst du selbst, nach Buch, Kapitel und Vers oder über die Suche, in 24 Übersetzungen. Auf den Sperrbildschirm kommt er auf einem von zwei Wegen: als bildschirmfüllendes Hintergrundbild, das ein Apple-Kurzbefehl festlegt und das bleibt, bis du einen anderen Vers wählst, oder als Sperrbildschirm-Widget, das deinen Vers zeigt. Die optionale Widget-Einstellung „Verse automatisch wechseln“, standardmäßig aus, lässt das Widget stattdessen zufällige Verse zeigen, stündlich, alle 8 Stunden oder täglich. Als Hintergründe gibt es 15 Glaubens-Hintergründe, deine eigenen Fotos, Verläufe sowie schlichtes Schwarz oder Grau."
       ],
       "more": "Erst noch mehr lesen? Schau in den [[daily-scripture-lock-screen|Ratgeber zum Bibelvers auf dem Sperrbildschirm]] oder nutze den [[random-verse|Bibelvers-Generator]], wenn du einen Vers für den Anfang brauchst."
     }
   },
   "cta": {
-    "heading": "Ein Vers auf deinem Sperrbildschirm, ohne ihn neu zu bauen",
-    "text": "In FaithWall, einer iPhone-App, wählst du den Vers selbst, nach Buch, Kapitel und Vers oder über die Suche, in 24 Übersetzungen. Er kommt dann als bildschirmfüllendes Hintergrundbild, das ein Apple-Kurzbefehl anwendet, auf deinen Sperrbildschirm oder als Sperrbildschirm-Widget, das diesen Vers zeigt (eine optionale Einstellung, standardmäßig aus, lässt es stattdessen zufällige Verse zeigen, stündlich, alle 8 Stunden oder täglich).",
+    "heading": "Ein Vers auf deinem Sperrbildschirm, ohne jedes Mal ein neues Bild zu erstellen",
+    "text": "In FaithWall, einer iPhone-App, wählst du den Vers selbst, nach Buch, Kapitel und Vers oder über die Suche, in 24 Übersetzungen. Er kommt dann als bildschirmfüllendes Hintergrundbild, das ein Apple-Kurzbefehl festlegt, auf deinen Sperrbildschirm oder als Sperrbildschirm-Widget, das diesen Vers zeigt (eine optionale Einstellung, standardmäßig aus, lässt es stattdessen zufällige Verse zeigen, stündlich, alle 8 Stunden oder täglich).",
     "backgrounds": "Als Hintergründe gibt es 15 Glaubens-Hintergründe, deine eigenen Fotos, Verläufe sowie schlichtes Schwarz oder Grau."
   },
   "faq": {
@@ -324,7 +324,7 @@
     "items": [
       {
         "question": "Ist dieser Generator für Bibelvers-Hintergrundbilder kostenlos?",
-        "answer": "Ja. Ohne Anmeldung, ohne Wasserzeichen und ohne Limit, wie viele Hintergrundbilder du erstellst. Das Bild wird in deinem Browser gezeichnet, und nichts von dem, was du eintippst, wird hochgeladen."
+        "answer": "Ja. Ohne Anmeldung, ohne Wasserzeichen, und du kannst so viele Hintergrundbilder erstellen, wie du willst. Das Bild wird in deinem Browser gezeichnet, und nichts von dem, was du eintippst, wird hochgeladen."
       },
       {
         "question": "Enthält das exportierte Bild die Uhr-Hilfslinie?",
@@ -344,13 +344,13 @@
       },
       {
         "question": "Was ist der Unterschied zwischen diesem Generator und FaithWall?",
-        "answer": "Diese Seite erstellt ein Bild, das du von Hand festlegst. FaithWall ist eine iPhone-App: Du wählst einen Vers (per Stellenangabe oder Suche, in 24 Übersetzungen), und die App bringt ihn auf deinen Sperrbildschirm, als Hintergrundbild, das ein Apple-Kurzbefehl anwendet, oder als Sperrbildschirm-Widget, das diesen Vers zeigt (eine optionale Einstellung, standardmäßig aus, lässt es stattdessen zufällige Verse zeigen)."
+        "answer": "Diese Seite erstellt ein Bild, das du von Hand festlegst. FaithWall ist eine iPhone-App: Du wählst einen Vers (per Stellenangabe oder Suche, in 24 Übersetzungen), und die App bringt ihn auf deinen Sperrbildschirm, als Hintergrundbild, das ein Apple-Kurzbefehl festlegt, oder als Sperrbildschirm-Widget, das diesen Vers zeigt (eine optionale Einstellung, standardmäßig aus, lässt es stattdessen zufällige Verse zeigen)."
       }
     ]
   },
   "gallery": {
     "heading": "Fertige Bibelvers-Hintergrundbilder",
-    "intro": "Jedes Bild hat volle Größe: iPhone-Hintergrundbilder haben 1179 mal 2556 Pixel, die für den Desktop sind in 4K. Um eines auf dem iPhone zu nutzen, sichere es in Fotos (Bild öffnen, gedrückt halten, dann „Zu Fotos hinzufügen“ wählen), öffne es in Fotos, tippe auf Teilen und dann auf „Als Hintergrundbild verwenden“. Der Vers steht absichtlich tiefer als die Mitte, weil der Sperrbildschirm Datum, Uhr und Widgets über das obere Drittel des Bildes legt. Tippe auf Anpassen, um denselben Vers und Stil oben im Generator zu öffnen und alles zu ändern.",
+    "intro": "Jedes Bild liegt in voller Größe vor: iPhone-Hintergrundbilder haben 1179 mal 2556 Pixel, die für den Desktop sind in 4K. Um eines auf dem iPhone zu nutzen, sichere es in Fotos (Bild öffnen, gedrückt halten, dann „In Fotos sichern“ wählen), öffne es in Fotos, tippe auf Teilen und dann auf „Als Hintergrundbild verwenden“. Der Vers steht absichtlich tiefer als die Mitte, weil der Sperrbildschirm Datum, Uhr und Widgets über das obere Drittel des Bildes legt. Tippe auf Anpassen, um denselben Vers und Stil oben im Generator zu öffnen und nach Belieben zu ändern.",
     "filterLabel": "Hintergrundbilder nach Thema filtern",
     "all": "Alle",
     "phones": "Hintergrundbilder für den iPhone-Sperrbildschirm",

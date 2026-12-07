@@ -17,7 +17,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Une app ne peut pas tout bien faire. Les configurations les plus saines réunissent en général **deux ou trois apps qui font chacune une seule chose** : une app de Bible pour lire, une app qui aide à prier, et un outil qui glisse discrètement l’Écriture dans les moments où tu prends ton téléphone. Choisis selon ton besoin, pas selon la longueur de la liste de fonctions."
+      "text": "Une app ne peut pas tout bien faire. Les combinaisons les plus saines réunissent en général **deux ou trois apps qui font chacune une seule chose** : une app de Bible pour lire, une app qui aide à prier, et un outil qui glisse discrètement l’Écriture dans les moments où tu prends ton téléphone. Choisis selon ton besoin, pas selon la longueur de la liste de fonctions."
     },
     {
       "type": "heading",
@@ -47,7 +47,7 @@
       "items": [
         "**FaithWall et YouVersion :** un verset sur l’écran verrouillé d’un côté, la lecture complète de la Bible de l’autre. Les deux se complètent, et beaucoup utilisent les deux.",
         "**FaithWall et Hallow :** un verset sous tes yeux à chaque regard sur ton téléphone d’un côté, des séances de prière guidée de l’autre.",
-        "**FaithWall et les apps d’étude :** FaithWall a un navigateur biblique pour trouver ton verset, mais elle n’est pas faite pour l’étude ; Olive Tree ou Logos, si."
+        "**FaithWall et les apps d’étude :** FaithWall permet de parcourir la Bible pour trouver ton verset, mais elle n’est pas faite pour l’étude ; Olive Tree ou Logos, si."
       ]
     },
     {
@@ -63,7 +63,7 @@
     {
       "type": "cta",
       "title": "Ajoute FaithWall à ta sélection",
-      "description": "La pièce qui manque à beaucoup de configurations chrétiennes : un verset choisi par toi, sur ton écran verrouillé.",
+      "description": "La pièce qui manque à beaucoup de sélections d’apps chrétiennes : un verset choisi par toi, sur ton écran verrouillé.",
       "buttonText": "Télécharger FaithWall",
       "buttonUrl": "https://apps.apple.com/fr/app/id6756815070"
     }

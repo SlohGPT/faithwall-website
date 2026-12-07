@@ -9,7 +9,7 @@
       "type": "callout",
       "icon": "zap",
       "title": "W skrócie",
-      "content": "**Werset biblijny na ekranie blokady** oznacza, że ustawiasz ekran blokady iPhone’a (jako tapetę albo z widżetem) tak, by przy każdym spojrzeniu widzieć werset biblijny. **FaithWall to aplikacja na iPhone’a stworzona właśnie do tego**: werset wybierasz samodzielnie, a aplikacja stosuje go jako tapetę za pomocą skrótu Apple albo pokazuje w widżecie ekranu blokady. Tapeta zostaje, dopóki nie wybierzesz innego wersetu; widżet może pokazywać losowe wersety, jeśli włączysz opcjonalne ustawienie „Automatycznie zmieniaj wersety”."
+      "content": "**Werset biblijny na ekranie blokady** oznacza, że ustawiasz ekran blokady iPhone’a (jako tapetę albo z widżetem) tak, by przy każdym spojrzeniu widzieć werset biblijny. **FaithWall to aplikacja na iPhone’a stworzona właśnie do tego**: werset wybierasz samodzielnie, a aplikacja ustawia go jako tapetę za pomocą skrótu Apple albo pokazuje w widżecie ekranu blokady. Tapeta zostaje, dopóki nie wybierzesz innego wersetu; widżet może pokazywać losowe wersety, jeśli włączysz opcjonalne ustawienie „Automatycznie zmieniaj wersety”."
     },
     {
       "type": "heading",
@@ -18,7 +18,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Werset na ekranie blokady działa, bo opiera się na **projektowaniu otoczenia**: nawyk, który chcesz zbudować, kładziesz na drodze, którą i tak chodzisz, zamiast liczyć na siłę woli albo na przypomnienie, które w końcu odruchowo zamkniesz. Na telefon patrzysz tak czy inaczej. Pytanie tylko, czy najpierw zobaczysz stos powiadomień, czy werset, który ustawia cię na nowo."
+      "text": "Werset na ekranie blokady działa, bo opiera się na **projektowaniu otoczenia**: nawyk, który chcesz zbudować, kładziesz na drodze, którą i tak chodzisz, zamiast liczyć na siłę woli albo na przypomnienie, które w końcu odruchowo zamkniesz. Na telefon patrzysz tak czy inaczej. Pytanie tylko, czy najpierw zobaczysz stos powiadomień, czy werset, który przywraca ci właściwy kierunek."
     },
     {
       "type": "paragraph",
@@ -31,7 +31,7 @@
     },
     {
       "type": "tip",
-      "content": "**Tapeta** pasuje do wersetu-kotwicy, z którym chcesz pożyć dłużej: wypełnia cały ekran blokady i zostaje, dopóki nie wybierzesz innego wersetu. **Widżet** jest dyskretniejszy: pokazuje wybrany przez ciebie werset, a jeśli włączysz „Automatycznie zmieniaj wersety” (domyślnie wyłączone), pokazuje zamiast niego losowe wersety biblijne: co godzinę, co 8 godzin lub raz dziennie. To dwa warianty do wyboru w aplikacji, a nie połączenie."
+      "content": "**Tapeta** pasuje do wersetu-kotwicy, z którym chcesz pożyć dłużej: wypełnia cały ekran blokady i zostaje, dopóki nie wybierzesz innego wersetu. **Widżet** jest dyskretniejszy: pokazuje wybrany przez ciebie werset, a jeśli włączysz „Automatycznie zmieniaj wersety” (domyślnie wyłączone), pokazuje zamiast niego losowe wersety biblijne: co godzinę, co 8 godzin lub raz dziennie. W aplikacji wybierasz jeden z tych dwóch wariantów, nie oba naraz."
     },
     {
       "type": "heading",
@@ -48,7 +48,7 @@
         "Pobierz FaithWall z App Store (iPhone, iOS 15.0 lub nowszy).",
         "Otwórz aplikację i wybierz werset: przez wyszukiwanie albo według księgi, rozdziału i wersetu, w 24 przekładach.",
         "Wybierz wariant: pełnoekranowa tapeta albo widżet ekranu blokady (od iOS 16).",
-        "Przy tapecie FaithWall uruchamia skrót Apple, który ją stosuje; iOS pokazuje wtedy na chwilę aplikację Skróty i jest to normalne.",
+        "Przy tapecie FaithWall uruchamia skrót Apple, który ją ustawia; iOS pokazuje wtedy na chwilę aplikację Skróty i jest to normalne.",
         "Przy widżecie przytrzymaj ekran blokady, stuknij Dostosuj i dodaj widżet FaithWall.",
         "Masz ochotę na inny werset? Otwórz aplikację i wybierz nowy: zastąpi poprzedni."
       ]
@@ -127,7 +127,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Wolisz zaprojektować obraz samodzielnie? Nasz [[wallpaper-maker|kreator tapet z wersetem biblijnym]] rysuje werset w twojej przeglądarce, w rozmiarze dopasowanym do iPhone’a, a obraz ustawiasz potem w Zdjęciach."
+      "text": "Wolisz zaprojektować obraz samodzielnie? Nasz [[wallpaper-maker|kreator tapet z wersetem biblijnym]] rysuje werset w twojej przeglądarce, w rozmiarze dopasowanym do iPhone’a, a obraz ustawiasz potem jako tapetę w aplikacji Zdjęcia."
     },
     {
       "type": "heading",
@@ -141,7 +141,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Pobierz FaithWall, wybierz werset i zdecyduj: tapeta albo widżet. Przy tapecie aplikacja uruchamia skrót Apple, który ją stosuje: bez zrzutu ekranu i bez przycinania obrazu. Poszczególne kroki znajdziesz wyżej."
+      "text": "Pobierz FaithWall, wybierz werset i zdecyduj: tapeta albo widżet. Przy tapecie aplikacja uruchamia skrót Apple, który ją ustawia: bez zrzutu ekranu i bez przycinania obrazu. Poszczególne kroki znajdziesz wyżej."
     },
     {
       "type": "heading",
@@ -177,7 +177,7 @@
     },
     {
       "type": "paragraph",
-      "text": "FaithWall powstał dokładnie w tym celu: tapeta stosowana skrótem albo widżet, który pokazuje twój werset. Do ciągłego czytania Biblii, studium Biblii czy prowadzonej modlitwy lepiej nadają się inne aplikacje: w wyborze pomoże nasze [[christian-app-comparisons|porównanie aplikacji chrześcijańskich]], a [[prayer-life-iphone|poradnik o życiu modlitewnym z iPhone’em]] pokazuje, jak telefon może przypominać ci o modlitwie."
+      "text": "FaithWall powstał dokładnie w tym celu: tapeta ustawiana skrótem albo widżet, który pokazuje twój werset. Do ciągłego czytania Biblii, studium Biblii czy prowadzonej modlitwy lepiej nadają się inne aplikacje: w wyborze pomoże nasze [[christian-app-comparisons|porównanie aplikacji chrześcijańskich]], a [[prayer-life-iphone|poradnik o życiu modlitewnym z iPhone’em]] pokazuje, jak telefon może przypominać ci o modlitwie."
     },
     {
       "type": "cta",

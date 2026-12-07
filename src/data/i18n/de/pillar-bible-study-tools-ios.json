@@ -22,12 +22,12 @@
         "**Eine Haupt-App zum Lesen**: deine Übersetzung, deine Notizen, deine Markierungen an einem Ort.",
         "**Eine App zum Auswendiglernen**: Durch verteilte Wiederholung wandern Verse vom Auge ins Herz.",
         "**Ein Kommentar**: Wenn ein Vers sperrig ist, sollte der Zusammenhang zwei Fingertipps entfernt sein.",
-        "**Eine Fläche, die dich nicht vergessen lässt**: ein Vers auf dem Sperrbildschirm, ein Widget, eine tägliche Erinnerung."
+        "**Etwas, das dich nicht vergessen lässt**: ein Vers auf dem Sperrbildschirm, ein Widget, eine tägliche Erinnerung."
       ]
     },
     {
       "type": "tip",
-      "content": "Nimm dir nicht **mehr Lesen** vor. Nimm dir **langsameres Lesen** vor. Ein Vers, zehn Minuten, dreimal pro Woche: Das bringt mehr als ein Kapitel am Tag, von dem nichts hängen bleibt."
+      "content": "Nimm dir nicht vor, **mehr zu lesen**. Nimm dir vor, **langsamer zu lesen**. Ein Vers, zehn Minuten, dreimal pro Woche: Das bringt mehr als ein Kapitel am Tag, von dem nichts hängen bleibt."
     },
     {
       "type": "heading",
@@ -38,7 +38,7 @@
       "type": "steps",
       "items": [
         "Sonntag: Wähle einen Vers und bring ihn mit FaithWall auf deinen Sperrbildschirm. Dort bleibt er, bis du einen anderen wählst.",
-        "Montag: Lies den Abschnitt drumherum in deiner Bibel-App. Markiere.",
+        "Montag: Lies den Abschnitt drumherum in deiner Bibel-App. Markiere, was dir auffällt.",
         "Dienstag: Lies das ganze Kapitel. Notiere den Zusammenhang.",
         "Mittwoch: Lies einen Kommentar zu diesem Vers. Schreib einen Satz auf.",
         "Donnerstag: Bete den Vers. Mach daraus eine Anrede an Gott, eine Bitte, einen Dank.",
@@ -47,7 +47,7 @@
     },
     {
       "type": "paragraph",
-      "text": "FaithWall hat einen eingebauten Bibel-Browser (alle Bücher und Kapitel, 24 Übersetzungen), damit du deinen Vers findest, ist aber für den Sperrbildschirm gebaut, nicht fürs Studium: Für alles andere bleibst du bei deiner Bibel-App. Bei der Auswahl hilft der [[christian-app-comparisons|Vergleich christlicher Apps]], bei der Einrichtung des Wochenverses der [[daily-scripture-lock-screen|Ratgeber zum Bibelvers auf dem Sperrbildschirm]]. Und für ein selbst gestaltetes Bild gibt es den [[wallpaper-maker|Generator für Bibelvers-Hintergrundbilder]]."
+      "text": "In FaithWall kannst du durch die ganze Bibel blättern (alle Bücher und Kapitel, 24 Übersetzungen), um deinen Vers zu finden; gebaut ist die App aber für den Sperrbildschirm, nicht fürs Studium: Für alles andere bleibst du bei deiner Bibel-App. Bei der Auswahl hilft der [[christian-app-comparisons|Vergleich christlicher Apps]], bei der Einrichtung des Wochenverses der [[daily-scripture-lock-screen|Ratgeber zum Bibelvers auf dem Sperrbildschirm]]. Und für ein selbst gestaltetes Bild gibt es den [[wallpaper-maker|Generator für Bibelvers-Hintergrundbilder]]."
     },
     {
       "type": "verse",

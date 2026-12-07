@@ -50,27 +50,27 @@
     {
       "heading": "Le tirage est-il vraiment aléatoire ?",
       "paragraphs": [
-        "Dans la liste, oui. Chaque appui tire un verset du thème choisi avec des chances égales, grâce au générateur de nombres aléatoires de ton navigateur, et le même verset ne sort jamais deux fois de suite. La liste est choisie à la main et ne couvre pas toute la Bible : tu ne tomberas donc pas ici sur une généalogie ou un passage de loi."
+        "Dans la liste, oui. Chaque appui tire un verset du thème choisi avec des chances égales, grâce au générateur de nombres aléatoires de ton navigateur, et le même verset ne sort jamais deux fois de suite. La liste est composée à la main et ne couvre pas toute la Bible : tu ne tomberas donc pas ici sur une généalogie ou un passage de loi."
       ]
     },
     {
       "heading": "Quelle Bible ce générateur utilise-t-il ?",
       "paragraphs": [
-        "Tous les versets viennent de la {bibleName} ; son nom abrégé, {bibleLabel}, figure à côté de chaque référence. C’est la Bible que l’app FaithWall utilise dans cette langue. Les versets sont cités mot pour mot, sans aucune paraphrase."
+        "Tous les versets viennent de la {bibleName} ; son nom abrégé, {bibleLabel}, figure à côté de chaque référence. C’est la Bible que l’app FaithWall utilise en français. Les versets sont cités mot pour mot, sans aucune paraphrase."
       ]
     },
     {
       "heading": "Comment voir un verset biblique chaque jour sans ouvrir une page ?",
       "paragraphs": [
-        "Le plus simple est une app qui garde la Parole sur l’écran verrouillé de ton iPhone. FaithWall le fait avec un verset que tu choisis toi-même, affiché en fond d’écran appliqué par un raccourci iOS ou dans un widget d’écran verrouillé qui montre ce verset (un réglage facultatif, désactivé par défaut, lui fait afficher des versets au hasard à la place).",
+        "Le plus simple est une app qui garde la Parole sur l’écran verrouillé de ton iPhone. FaithWall le fait avec un verset que tu choisis toi-même, affiché en fond d’écran appliqué par un raccourci Apple ou dans un widget d’écran verrouillé qui montre ce verset (un réglage facultatif, désactivé par défaut, lui fait afficher des versets au hasard à la place).",
         "Notre [[daily-scripture-lock-screen|guide du verset sur l’écran verrouillé]] détaille l’installation, le choix entre fond d’écran et widget, et les versets qui passent le mieux sur un petit écran. Si un verset te parle ici, le bouton placé dessous le transforme en image de fond d’écran."
       ]
     },
     {
       "heading": "Comment utiliser un verset au hasard pour mémoriser ou méditer ?",
       "paragraphs": [
-        "Vois le tirage comme un point de départ, pas comme toute la démarche. Lis le verset à voix haute plusieurs fois, puis reste une minute avec lui. Pour mémoriser, choisis le thème qui correspond à ce que tu travailles, comme la force ou la paix, et relance jusqu’à ce qu’un verset y réponde.",
-        "Copie le verset, note la référence en plus des mots, puis lis le chapitre qui l’entoure dans ta Bible."
+        "Vois le tirage comme un point de départ, pas comme une fin en soi. Lis le verset à voix haute plusieurs fois, puis prends une minute pour le méditer. Pour mémoriser, choisis le thème qui correspond à ce que tu veux travailler en ce moment, comme la force ou la paix, et relance jusqu’à ce qu’un verset y réponde.",
+        "Copie le verset, note la référence avec le texte, puis lis le chapitre qui l’entoure dans ta Bible."
       ]
     }
   ],
@@ -86,15 +86,15 @@
     },
     {
       "question": "Est-ce la même liste de versets que dans FaithWall ?",
-      "answer": "Non. Cette page puise dans sa propre liste, courte. Dans FaithWall, tu choisis toi-même le verset de ton fond d’écran, et l’app intègre un navigateur biblique pour le trouver."
+      "answer": "Non. Cette page puise dans sa propre liste, courte. Dans FaithWall, tu choisis toi-même le verset de ton fond d’écran, et tu peux parcourir toute la Bible dans l’app pour le trouver."
     },
     {
-      "question": "Ce générateur suit-il ou enregistre-t-il quelque chose ?",
+      "question": "Ce générateur enregistre-t-il ou suit-il ce que je fais ?",
       "answer": "Tu n’as pas à te connecter pour utiliser cette page, et le tirage se fait dans ton navigateur. Rien de ce qui concerne le verset sur lequel tu tombes n’est envoyé où que ce soit."
     },
     {
       "question": "Quelle différence avec un verset du jour ?",
-      "answer": "Un verset du jour est un verset fixe qui change à heure fixe, en général toutes les 24 heures. Ce générateur te donne un nouveau verset à chaque appui, sans horaire et sans attente. C’est idéal pour un court instant, mais tu dois ouvrir la page pour le voir, alors qu’une app d’écran verrouillé le garde sous tes yeux."
+      "answer": "Un verset du jour est un verset imposé, qui change à heure fixe, en général toutes les 24 heures. Ce générateur te donne un nouveau verset à chaque appui, sans horaire et sans attente. C’est idéal pour un court instant, mais tu dois ouvrir la page pour le voir, alors qu’une app pour l’écran verrouillé le garde sous tes yeux."
     },
     {
       "question": "Le verset aléatoire est-il tiré de toute la Bible ?",

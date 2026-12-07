@@ -233,7 +233,7 @@
       "title": "iPhone",
       "steps": [
         "Choisis « Enregistrer l’image » dans la feuille de partage (ou utilise « Télécharger en PNG »).",
-        "Ouvre Photos, ouvre l’image, touche Partager, puis « Utiliser comme fond d’écran ».",
+        "Ouvre Photos, ouvre l’image, touche Partager, puis « Utiliser en fond d’écran ».",
         "Ou va dans Réglages, Fond d’écran, Ajouter un fond d’écran, Photos, et sélectionne-la.",
         "Laisse l’aperçu tel quel : l’image est déjà à la taille de l’écran."
       ]
@@ -253,7 +253,7 @@
         "Mac : Réglages Système, Fond d’écran, Ajouter une photo."
       ]
     },
-    "again": "Besoin du fichier à nouveau ?",
+    "again": "Besoin de retélécharger le fichier ?",
     "downloadFile": "Télécharger {filename}"
   },
   "quickAnswer": {
@@ -263,7 +263,7 @@
   "guide": {
     "make": {
       "heading": "Comment créer un fond d’écran avec un verset biblique pour iPhone ?",
-      "intro": "Écris ou colle un verset, ajoute la référence, choisis un style et la taille iPhone, puis enregistre l’image. Le créateur ci-dessus la dessine sur un canvas dans ton navigateur, garde les mots hors de la zone de l’horloge et exporte un PNG que tu peux définir comme écran verrouillé depuis Photos en quelques gestes.",
+      "intro": "Écris ou colle un verset, ajoute la référence, choisis un style et la taille iPhone, puis enregistre l’image. Le créateur ci-dessus la dessine directement dans ton navigateur, garde le texte hors de la zone de l’horloge et exporte un PNG que tu peux mettre sur ton écran verrouillé depuis Photos en quelques gestes.",
       "diagram": [
         "Verset",
         "Style",
@@ -273,15 +273,15 @@
       "steps": [
         "Saisis le verset, ou touche « Verset au hasard » ou l’une des suggestions. La référence se place sur sa propre ligne, sous le texte.",
         "Choisis un style. Noir pur, Bleu marine et or et Papier crème sont les plus lisibles.",
-        "Laisse la taille sur iPhone, et passe de « Milieu » à « Bas » si tu veux le verset plus haut ou plus bas sur l’écran.",
+        "Laisse la taille sur iPhone, et choisis « Milieu » ou « Bas » pour placer le verset plus haut ou plus bas sur l’écran.",
         "Touche « Enregistrer ou partager l’image », puis suis les étapes qui s’affichent pour ton appareil."
       ]
     },
     "size": {
       "heading": "Quelle taille doit faire un fond d’écran pour l’écran verrouillé de l’iPhone ?",
       "paragraphs": [
-        "Utilise une image de la même forme que ton écran. Pour les iPhone standard récents, c’est 1179×2556 pixels ; les modèles Pro Max et Plus utilisent 1290×2796. Les iPhone plus récents diffèrent de quelques pour cent, et iOS adapte à l’écran une image de même forme : les deux préréglages iPhone proposés ici conviennent donc à tous les modèles.",
-        "Les téléphones Android utilisent le plus souvent 1080×2400, et un écran d’ordinateur 4K fait 3840×2160. Une image plus grande ne gêne jamais ; une forme différente, si : iOS et Android rognent un fond d’écran qui n’a pas les proportions de l’écran, et c’est ainsi que des versets se retrouvent coupés sur les bords."
+        "Utilise une image aux mêmes proportions que ton écran. Pour les iPhone standard récents, c’est 1179×2556 pixels ; les modèles Pro Max et Plus utilisent 1290×2796. Les iPhone plus récents diffèrent de quelques pour cent, et iOS adapte à l’écran une image de mêmes proportions : les deux préréglages iPhone proposés ici conviennent donc à tous les modèles.",
+        "Les téléphones Android utilisent le plus souvent 1080×2400, et un écran d’ordinateur 4K fait 3840×2160. Une image plus grande ne gêne jamais ; des proportions différentes, si : iOS et Android rognent un fond d’écran qui n’a pas les proportions de l’écran, et c’est ainsi que des versets se retrouvent coupés sur les bords."
       ]
     },
     "zones": {
@@ -292,8 +292,8 @@
       ]
     },
     "set": {
-      "heading": "Comment mettre une image de verset biblique en écran verrouillé ?",
-      "intro": "Sur iPhone, enregistre l’image dans Photos, ouvre-la, touche Partager, puis « Utiliser comme fond d’écran ». Tu peux aussi passer par Réglages, Fond d’écran, Ajouter un fond d’écran, puis Photos. Sur Android, ouvre l’image dans ta galerie, touche le menu, choisis « Définir comme fond d’écran », puis Écran de verrouillage.",
+      "heading": "Comment mettre une image de verset biblique sur l’écran verrouillé ?",
+      "intro": "Sur iPhone, enregistre l’image dans Photos, ouvre-la, touche Partager, puis « Utiliser en fond d’écran ». Tu peux aussi passer par Réglages, Fond d’écran, Ajouter un fond d’écran, puis Photos. Sur Android, ouvre l’image dans ta galerie, touche le menu, choisis « Définir comme fond d’écran », puis Écran de verrouillage.",
       "diagram": [
         "Photos",
         "Partager",
@@ -315,7 +315,7 @@
     }
   },
   "cta": {
-    "heading": "Mets un verset sur ton écran verrouillé sans le refaire à la main",
+    "heading": "Mets un verset sur ton écran verrouillé sans refaire l’image à la main",
     "text": "Dans FaithWall, une app iPhone, tu choisis toi-même le verset, par livre, chapitre et verset ou par recherche, dans 24 traductions. Il arrive ensuite sur ton écran verrouillé en fond d’écran plein écran appliqué par un raccourci Apple, ou dans un widget d’écran verrouillé qui affiche ce verset (un réglage facultatif, désactivé par défaut, lui fait afficher à la place des versets au hasard, chaque heure, toutes les 8 heures ou chaque jour).",
     "backgrounds": "Côté fonds d’écran : 15 Fonds de foi, tes propres photos, des dégradés, et du noir ou du gris unis."
   },
@@ -349,8 +349,8 @@
     ]
   },
   "gallery": {
-    "heading": "Fonds d’écran avec verset biblique prêts à l’emploi",
-    "intro": "Chaque image est en taille réelle : les fonds d’écran iPhone font 1179 sur 2556 et ceux pour ordinateur sont en 4K. Pour en utiliser un sur iPhone, enregistre-le dans Photos (ouvre l’image, touche-la longuement, puis choisis « Enregistrer dans Photos »), ouvre-le dans Photos, touche Partager, puis « Utiliser comme fond d’écran ». Le verset est volontairement placé plus bas que le milieu, car l’écran verrouillé affiche la date, l’horloge et les widgets sur le tiers supérieur de l’image. Touche Personnaliser pour ouvrir le même verset et le même style dans le créateur ci-dessus et tout modifier.",
+    "heading": "Fonds d’écran chrétiens prêts à l’emploi, avec verset biblique",
+    "intro": "Chaque image est en taille réelle : les fonds d’écran iPhone font 1179 sur 2556 et ceux pour ordinateur sont en 4K. Pour en utiliser un sur iPhone, enregistre-le dans Photos (ouvre l’image, touche-la longuement, puis choisis « Enregistrer dans Photos »), ouvre-le dans Photos, touche Partager, puis « Utiliser en fond d’écran ». Le verset est volontairement placé plus bas que le milieu, car l’écran verrouillé affiche la date, l’horloge et les widgets sur le tiers supérieur de l’image. Touche Personnaliser pour ouvrir le même verset et le même style dans le créateur ci-dessus et tout modifier.",
     "filterLabel": "Filtrer les fonds d’écran par thème",
     "all": "Tous",
     "phones": "Fonds d’écran pour l’écran verrouillé de l’iPhone",

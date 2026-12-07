@@ -1,6 +1,6 @@
 {
   "title": "Bibelvers des Tages auf dem iPhone-Sperrbildschirm: der Ratgeber",
-  "intro": "Dein Bibelvers des Tages kann dort stehen, wo du am Tag wahrscheinlich am häufigsten hinschaust: auf dem Sperrbildschirm deines iPhones. Welcher Vers das ist, wählst du selbst. In den USA greifen Menschen im Schnitt 186-mal täglich zum Handy (Reviews.org, Bericht zu Handygewohnheiten 2026). Dieser Ratgeber zeigt, wie du Gottes Wort auf genau diese Fläche bringst, als Hintergrundbild oder als Widget, vor Augen bei jedem Griff zum Handy.",
+  "intro": "Dein Bibelvers des Tages kann dort stehen, wo du am Tag wahrscheinlich am häufigsten hinschaust: auf dem Sperrbildschirm deines iPhones. Welcher Vers das ist, wählst du selbst. In den USA greifen Menschen im Schnitt 186-mal täglich zum Handy (Reviews.org, Bericht zu Handygewohnheiten 2026). Dieser Ratgeber zeigt, wie du Gottes Wort auf genau diesen Bildschirm bringst, als Hintergrundbild oder als Widget, vor Augen bei jedem Griff zum Handy.",
   "metaTitle": "Bibelvers des Tages auf dem iPhone-Sperrbildschirm",
   "metaDescription": "Dein Bibelvers des Tages auf dem iPhone-Sperrbildschirm: Du wählst den Vers selbst, als Hintergrundbild oder Widget. Einrichtung Schritt für Schritt.",
   "howToName": "Einen Bibelvers auf den iPhone-Sperrbildschirm bringen",
@@ -9,7 +9,7 @@
       "type": "callout",
       "icon": "zap",
       "title": "Kurz gesagt",
-      "content": "Ein **Bibelvers auf dem Sperrbildschirm** heißt: Du richtest den Sperrbildschirm deines iPhones so ein (als Hintergrundbild oder mit einem Widget), dass du bei jedem Blick einen Bibelvers siehst. **FaithWall ist eine iPhone-App, die genau dafür gebaut ist**: Du wählst deinen Vers selbst, und die App wendet ihn per Apple-Kurzbefehl als Hintergrundbild an oder zeigt ihn in einem Sperrbildschirm-Widget. Das Hintergrundbild bleibt, bis du einen anderen Vers wählst; das Widget kann zufällige Verse zeigen, wenn du die optionale Einstellung „Verse automatisch wechseln“ einschaltest."
+      "content": "Ein **Bibelvers auf dem Sperrbildschirm** heißt: Du richtest den Sperrbildschirm deines iPhones so ein (als Hintergrundbild oder mit einem Widget), dass du bei jedem Blick einen Bibelvers siehst. **FaithWall ist eine iPhone-App, die genau dafür gebaut ist**: Du wählst deinen Vers selbst, und die App legt ihn per Apple-Kurzbefehl als Hintergrundbild fest oder zeigt ihn in einem Sperrbildschirm-Widget. Das Hintergrundbild bleibt, bis du einen anderen Vers wählst; das Widget kann zufällige Verse zeigen, wenn du die optionale Einstellung „Verse automatisch wechseln“ einschaltest."
     },
     {
       "type": "heading",
@@ -31,7 +31,7 @@
     },
     {
       "type": "tip",
-      "content": "Das **Hintergrundbild** passt zu einem Ankervers, mit dem du eine Weile leben willst: Es füllt den ganzen Sperrbildschirm und bleibt, bis du einen anderen Vers wählst. Das **Widget** ist dezenter: Es zeigt den Vers, den du gewählt hast, und wenn du „Verse automatisch wechseln“ einschaltest (standardmäßig aus), zeigt es stattdessen zufällige Bibelverse, stündlich, alle 8 Stunden oder täglich. Das sind zwei Varianten zur Wahl in der App, keine Kombination."
+      "content": "Das **Hintergrundbild** passt zu einem Ankervers, mit dem du eine Weile leben willst: Es füllt den ganzen Sperrbildschirm und bleibt, bis du einen anderen Vers wählst. Das **Widget** ist dezenter: Es zeigt den Vers, den du gewählt hast, und wenn du „Verse automatisch wechseln“ einschaltest (standardmäßig aus), zeigt es stattdessen zufällige Bibelverse, stündlich, alle 8 Stunden oder täglich. In der App wählst du eine der beiden Varianten, nicht beide zugleich."
     },
     {
       "type": "heading",
@@ -48,7 +48,7 @@
         "Lade FaithWall im App Store (iPhone, iOS 15.0 oder neuer).",
         "Öffne die App und wähle deinen Vers: über die Suche oder nach Buch, Kapitel und Vers, in 24 Übersetzungen.",
         "Wähle deine Variante: bildschirmfüllendes Hintergrundbild oder Sperrbildschirm-Widget (ab iOS 16).",
-        "Beim Hintergrundbild startet FaithWall den Apple-Kurzbefehl, der es anwendet; iOS zeigt dabei kurz die Kurzbefehle-App, das ist normal.",
+        "Beim Hintergrundbild startet FaithWall den Apple-Kurzbefehl, der es festlegt; iOS zeigt dabei kurz die Kurzbefehle-App, das ist normal.",
         "Beim Widget hältst du den Sperrbildschirm gedrückt, tippst auf Anpassen und fügst das FaithWall-Widget hinzu.",
         "Lust auf einen anderen Vers? Öffne die App und wähle einen neuen: Er ersetzt den bisherigen."
       ]
@@ -127,7 +127,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Du möchtest dein Bild lieber selbst gestalten? Unser [[wallpaper-maker|Generator für Bibelvers-Hintergrundbilder]] zeichnet den Vers in deinem Browser, in der passenden Größe fürs iPhone, und du legst das Bild danach in Fotos fest."
+      "text": "Du möchtest dein Bild lieber selbst gestalten? Unser [[wallpaper-maker|Generator für Bibelvers-Hintergrundbilder]] zeichnet den Vers in deinem Browser, in der passenden Größe fürs iPhone, und du legst das Bild danach über Fotos als Hintergrundbild fest."
     },
     {
       "type": "heading",
@@ -141,7 +141,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Lade FaithWall, wähle einen Vers und entscheide dich für Hintergrundbild oder Widget. Beim Hintergrundbild startet die App einen Apple-Kurzbefehl, der es anwendet: kein Screenshot, kein Bild zum Zuschneiden. Die einzelnen Schritte stehen weiter oben."
+      "text": "Lade FaithWall, wähle einen Vers und entscheide dich für Hintergrundbild oder Widget. Beim Hintergrundbild startet die App einen Apple-Kurzbefehl, der es festlegt: kein Screenshot, kein Bild zum Zuschneiden. Die einzelnen Schritte stehen weiter oben."
     },
     {
       "type": "heading",
@@ -177,7 +177,7 @@
     },
     {
       "type": "paragraph",
-      "text": "FaithWall ist genau für diesen Zweck gemacht: ein Hintergrundbild, das per Kurzbefehl angewendet wird, oder ein Widget, das deinen Vers zeigt. Für fortlaufendes Bibellesen, Bibelstudium oder geführtes Gebet sind andere Apps besser geeignet: Unser [[christian-app-comparisons|Vergleich christlicher Apps]] hilft dir bei der Auswahl, und der [[prayer-life-iphone|Ratgeber zum Gebetsleben mit dem iPhone]] zeigt, wie dich dein Handy ans Beten erinnern kann."
+      "text": "FaithWall ist genau für diesen Zweck gemacht: ein Hintergrundbild, das per Kurzbefehl festgelegt wird, oder ein Widget, das deinen Vers zeigt. Für fortlaufendes Bibellesen, Bibelstudium oder geführtes Gebet sind andere Apps besser geeignet: Unser [[christian-app-comparisons|Vergleich christlicher Apps]] hilft dir bei der Auswahl, und der [[prayer-life-iphone|Ratgeber zum Gebetsleben mit dem iPhone]] zeigt, wie dich dein Handy ans Beten erinnern kann."
     },
     {
       "type": "cta",

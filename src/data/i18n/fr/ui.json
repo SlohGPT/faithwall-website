@@ -1,7 +1,7 @@
 {
   "nav": {
     "guides": "Guides",
-    "compare": "Comparer",
+    "compare": "Comparatifs",
     "freeTools": "Outils gratuits",
     "blog": "Blog",
     "features": "Fonctionnalités",
@@ -31,7 +31,7 @@
     "socials": "Réseaux sociaux",
     "guides": "Guides",
     "tools": "Outils",
-    "compare": "Comparer",
+    "compare": "Comparatifs",
     "company": "Entreprise",
     "aboutKarol": "À propos de Karol",
     "privacy": "Politique de confidentialité",
@@ -60,16 +60,16 @@
     "cardLabel": "Obtenir FaithWall sur iPhone",
     "pitch": "Choisis un verset biblique et FaithWall le met sur ton écran verrouillé.",
     "requirements": "iPhone · iOS {minIOS} ou version ultérieure · Téléchargement gratuit",
-    "madeForIphone": "FaithWall est conçu pour l’iPhone."
+    "madeForIphone": "FaithWall est conçue pour l’iPhone."
   },
   "handoff": {
-    "qrAlt": "Code QR : télécharger FaithWall sur l’App Store",
+    "qrAlt": "QR code : télécharger FaithWall sur l’App Store",
     "scan": "Scanne avec l’appareil photo de ton iPhone",
     "copyThisLink": "Copie ce lien :",
     "copy": "Copier le lien",
     "copied": "Copié",
     "copiedStatus": "Lien copié",
-    "onComputer": "Sur ordinateur ? Scanne un code avec ton iPhone"
+    "onComputer": "Sur ordinateur ? Scanne le QR code avec ton iPhone"
   },
   "stickyBar": {
     "label": "Installer FaithWall",

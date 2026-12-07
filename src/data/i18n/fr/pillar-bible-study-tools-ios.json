@@ -22,7 +22,7 @@
         "**Une app de lecture principale** : ta traduction, tes notes, tes passages surlignés, au même endroit.",
         "**Une app de mémorisation** : les versets passent des yeux au cœur par la répétition espacée.",
         "**Un commentaire** : quand un verset te résiste, le contexte doit être à deux gestes.",
-        "**Une surface qui t’empêche d’oublier** : un verset sur l’écran verrouillé, un widget, un rappel quotidien."
+        "**Un endroit qui t’empêche d’oublier** : un verset sur l’écran verrouillé, un widget, un rappel quotidien."
       ]
     },
     {
@@ -47,7 +47,7 @@
     },
     {
       "type": "paragraph",
-      "text": "FaithWall intègre un navigateur biblique (tous les livres et chapitres, 24 traductions) pour trouver ton verset, mais l’app est pensée pour l’écran verrouillé, pas pour l’étude : garde ton app de lecture pour le reste. Pour choisir tes outils, vois le [[christian-app-comparisons|comparatif des applications chrétiennes]] ; pour installer le verset de la semaine, le [[daily-scripture-lock-screen|guide du verset sur l’écran verrouillé]]. Et si tu veux une image faite maison, le [[wallpaper-maker|créateur de fonds d’écran avec verset biblique]] est là pour ça."
+      "text": "FaithWall permet de parcourir toute la Bible (tous les livres et chapitres, 24 traductions) pour trouver ton verset, mais l’app est pensée pour l’écran verrouillé, pas pour l’étude : garde ton app de lecture pour le reste. Pour choisir tes outils, vois le [[christian-app-comparisons|comparatif des applications chrétiennes]] ; pour installer le verset de la semaine, le [[daily-scripture-lock-screen|guide du verset sur l’écran verrouillé]]. Et si tu veux une image faite maison, le [[wallpaper-maker|créateur de fonds d’écran avec verset biblique]] est là pour ça."
     },
     {
       "type": "verse",
