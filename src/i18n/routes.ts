@@ -35,6 +35,11 @@ export function isLive(id: string, code: string): boolean {
   return getLang(code)?.status === 'live';
 }
 
+/** True when the page's language twins are held back in routes.json (its English page must not change). */
+export function isHeld(id: string): boolean {
+  return Boolean(PAGES[id]?.held);
+}
+
 /** Path of a page in a language, or null when it is not published there (held, or not translated). */
 export function pagePath(id: string, code: string): string | null {
   return isLive(id, code) ? PAGES[id].paths[code] : null;
