@@ -15,7 +15,9 @@ import {
   Settings,
 } from 'lucide-react';
 import DeviceMockup from '../DeviceMockup';
+import en from '../../data/i18n/en/home.json';
 import type { ShowcaseVerse } from '../../data/showcaseVerses';
+import { useCopy } from '../../i18n/LangContext';
 import FaithWallWidget from './FaithWallWidget';
 import Wallpaper, { type WallpaperVariant } from './Wallpaper';
 import { SYSTEM_FONT } from './utils';
@@ -27,7 +29,9 @@ import { SYSTEM_FONT } from './utils';
  * `HomeScreenPhone` wraps it in a DeviceMockup with the status bar.
  */
 
-type Tile = { label: string; background: string; glyph: ReactNode };
+// `id` names the tile; its label under the icon is in home.json `phone.apps` (the FaithWall tile shows the brand name).
+type AppId = keyof typeof en.phone.apps;
+type Tile = { id: AppId | 'faithwall' | 'phone' | 'browser'; background: string; glyph: ReactNode };
 
 const GLYPH = '7.8cqw';
 const g = (extra?: CSSProperties): CSSProperties => ({ width: GLYPH, height: GLYPH, ...extra });
@@ -91,33 +95,33 @@ function ClockGlyph() {
 
 // iOS-style tiles (glyph colours and gradients as the brief), brand-free.
 const TILES: Tile[] = [
-  { label: 'Calendar', background: WHITE, glyph: <Calendar style={g()} color="#FF3B30" strokeWidth={1.9} aria-hidden="true" /> },
-  { label: 'Photos', background: WHITE, glyph: <PhotosGlyph /> },
-  { label: 'Weather', background: grad('#1F8BFF', '#69BCFF'), glyph: <WeatherGlyph /> },
+  { id: 'calendar', background: WHITE, glyph: <Calendar style={g()} color="#FF3B30" strokeWidth={1.9} aria-hidden="true" /> },
+  { id: 'photos', background: WHITE, glyph: <PhotosGlyph /> },
+  { id: 'weather', background: grad('#1F8BFF', '#69BCFF'), glyph: <WeatherGlyph /> },
   {
-    label: 'Notes',
+    id: 'notes',
     background: `linear-gradient(180deg, #FFD60A 0, #FFD60A 27%, #fff 27%, #fff 100%)`,
     glyph: null,
   },
-  { label: 'Clock', background: '#000', glyph: <ClockGlyph /> },
-  { label: 'FaithWall', background: '#000', glyph: null }, // replaced by the real app icon
-  { label: 'Maps', background: grad('#C2F2B0', '#8CDB82'), glyph: <Navigation style={g()} color="#0A84FF" fill="#0A84FF" strokeWidth={1.6} aria-hidden="true" /> },
-  { label: 'Camera', background: grad('#E5E5EA', '#AEAEB2'), glyph: <Camera style={g()} color="#2c2c2e" strokeWidth={1.8} aria-hidden="true" /> },
-  { label: 'Books', background: grad('#FFB340', '#FF9500'), glyph: <BookOpen style={g()} color="#fff" strokeWidth={1.9} aria-hidden="true" /> },
-  { label: 'Music', background: grad('#FF5E7A', '#FA233B'), glyph: <Music style={g()} color="#fff" strokeWidth={2} aria-hidden="true" /> },
-  { label: 'Files', background: WHITE, glyph: <Folder style={g()} color="#1E88F5" fill="#1E88F5" strokeWidth={1.6} aria-hidden="true" /> },
-  { label: 'Mail', background: grad('#5AC8FA', '#1E7CF2'), glyph: <Mail style={g()} color="#fff" strokeWidth={1.9} aria-hidden="true" /> },
-  { label: 'Health', background: WHITE, glyph: <Heart style={g()} color="#FF2D55" fill="#FF2D55" strokeWidth={1.6} aria-hidden="true" /> },
-  { label: 'Settings', background: grad('#B4B4B9', '#6E6E73'), glyph: <Settings style={g()} color="#2c2c2e" strokeWidth={1.9} aria-hidden="true" /> },
-  { label: 'Messages', background: GREEN, glyph: <MessageCircle style={g()} color="#fff" fill="#fff" strokeWidth={1.6} aria-hidden="true" /> },
-  { label: 'Compass', background: '#000', glyph: <Compass style={g()} color="#fff" strokeWidth={1.8} aria-hidden="true" /> },
+  { id: 'clock', background: '#000', glyph: <ClockGlyph /> },
+  { id: 'faithwall', background: '#000', glyph: null }, // replaced by the real app icon
+  { id: 'maps', background: grad('#C2F2B0', '#8CDB82'), glyph: <Navigation style={g()} color="#0A84FF" fill="#0A84FF" strokeWidth={1.6} aria-hidden="true" /> },
+  { id: 'camera', background: grad('#E5E5EA', '#AEAEB2'), glyph: <Camera style={g()} color="#2c2c2e" strokeWidth={1.8} aria-hidden="true" /> },
+  { id: 'books', background: grad('#FFB340', '#FF9500'), glyph: <BookOpen style={g()} color="#fff" strokeWidth={1.9} aria-hidden="true" /> },
+  { id: 'music', background: grad('#FF5E7A', '#FA233B'), glyph: <Music style={g()} color="#fff" strokeWidth={2} aria-hidden="true" /> },
+  { id: 'files', background: WHITE, glyph: <Folder style={g()} color="#1E88F5" fill="#1E88F5" strokeWidth={1.6} aria-hidden="true" /> },
+  { id: 'mail', background: grad('#5AC8FA', '#1E7CF2'), glyph: <Mail style={g()} color="#fff" strokeWidth={1.9} aria-hidden="true" /> },
+  { id: 'health', background: WHITE, glyph: <Heart style={g()} color="#FF2D55" fill="#FF2D55" strokeWidth={1.6} aria-hidden="true" /> },
+  { id: 'settings', background: grad('#B4B4B9', '#6E6E73'), glyph: <Settings style={g()} color="#2c2c2e" strokeWidth={1.9} aria-hidden="true" /> },
+  { id: 'messages', background: GREEN, glyph: <MessageCircle style={g()} color="#fff" fill="#fff" strokeWidth={1.6} aria-hidden="true" /> },
+  { id: 'compass', background: '#000', glyph: <Compass style={g()} color="#fff" strokeWidth={1.8} aria-hidden="true" /> },
 ];
 
 const DOCK: Tile[] = [
-  { label: 'Phone', background: GREEN, glyph: <Phone style={g()} color="#fff" fill="#fff" strokeWidth={1.6} aria-hidden="true" /> },
-  { label: 'Browser', background: WHITE, glyph: <Compass style={g()} color="#0A84FF" strokeWidth={1.9} aria-hidden="true" /> },
-  { label: 'Messages', background: GREEN, glyph: <MessageCircle style={g()} color="#fff" fill="#fff" strokeWidth={1.6} aria-hidden="true" /> },
-  { label: 'Music', background: grad('#FF5E7A', '#FA233B'), glyph: <Music style={g()} color="#fff" strokeWidth={2} aria-hidden="true" /> },
+  { id: 'phone', background: GREEN, glyph: <Phone style={g()} color="#fff" fill="#fff" strokeWidth={1.6} aria-hidden="true" /> },
+  { id: 'browser', background: WHITE, glyph: <Compass style={g()} color="#0A84FF" strokeWidth={1.9} aria-hidden="true" /> },
+  { id: 'messages', background: GREEN, glyph: <MessageCircle style={g()} color="#fff" fill="#fff" strokeWidth={1.6} aria-hidden="true" /> },
+  { id: 'music', background: grad('#FF5E7A', '#FA233B'), glyph: <Music style={g()} color="#fff" strokeWidth={2} aria-hidden="true" /> },
 ];
 
 const TILE = '15.4cqw'; // 60 pt on a 390 pt screen
@@ -125,7 +129,8 @@ const TILE_RADIUS = '22.5%';
 const LABEL_STYLE: CSSProperties = { fontSize: '2.9cqw', lineHeight: 1, color: '#fff', textShadow: '0 0.2cqw 0.9cqw rgba(0,0,0,0.55)', whiteSpace: 'nowrap' };
 
 export function AppTile({ tile, label = true }: { tile: Tile; label?: boolean }) {
-  const real = tile.label === 'FaithWall';
+  const apps = useCopy('home', en).phone.apps;
+  const real = tile.id === 'faithwall';
   return (
     <div className="flex flex-col items-center" style={{ gap: '1.5cqw' }}>
       <span
@@ -144,7 +149,7 @@ export function AppTile({ tile, label = true }: { tile: Tile; label?: boolean })
           tile.glyph
         )}
       </span>
-      {label && <span style={LABEL_STYLE}>{tile.label}</span>}
+      {label && <span style={LABEL_STYLE}>{real ? 'FaithWall' : apps[tile.id as AppId]}</span>}
     </div>
   );
 }
@@ -153,6 +158,7 @@ export { TILES };
 
 /** The iOS 16+ "Search" pill that replaces the page dots, just above the dock. */
 export function SearchPill({ bottom = '31.5cqw' }: { bottom?: string }) {
+  const t = useCopy('home', en).phone;
   return (
     <div className="absolute inset-x-0 flex justify-center" style={{ bottom }} aria-hidden="true">
       <span
@@ -172,7 +178,7 @@ export function SearchPill({ bottom = '31.5cqw' }: { bottom?: string }) {
         }}
       >
         <Search style={{ width: '3.3cqw', height: '3.3cqw' }} strokeWidth={2.4} aria-hidden="true" />
-        Search
+        {t.search}
       </span>
     </div>
   );
@@ -197,7 +203,7 @@ export function Dock() {
       aria-hidden="true"
     >
       {DOCK.map((t) => (
-        <AppTile key={t.label} tile={t} label={false} />
+        <AppTile key={t.id} tile={t} label={false} />
       ))}
     </div>
   );
@@ -233,7 +239,7 @@ export function HomeScreen({
         aria-hidden="true"
       >
         {TILES.map((t) => (
-          <AppTile key={t.label} tile={t} />
+          <AppTile key={t.id} tile={t} />
         ))}
       </div>
 

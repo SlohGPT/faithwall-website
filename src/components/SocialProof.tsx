@@ -1,6 +1,8 @@
 import { useRef, useEffect, useState } from 'react';
 import { armOnApproach, belowTheFold, neverHide } from '../lib/revealObserver';
 import facts from '../data/facts.json';
+import en from '../data/i18n/en/home.json';
+import { useCopy } from '../i18n/LangContext';
 import GlassCard from './ui/GlassCard';
 import Reveal from './ui/Reveal';
 import GlowDisc from './ui/GlowDisc';
@@ -11,10 +13,10 @@ import GlowDisc from './ui/GlowDisc';
 // translationCount = translations in the verse picker, and the rating is the US
 // App Store value, shown only while facts.rating.show is true
 // (scripts/check-facts.mjs keeps it current). No survey percentages without a source.
-const stats: { value: number; label: string; suffix?: string; decimals?: number }[] = [
-  { value: facts.userFloor, label: 'People have installed FaithWall', suffix: '+' },
-  { value: facts.translationCount, label: 'Bible translations to pick from' },
-  ...(facts.rating.show ? [{ value: Number(facts.rating.value), label: 'US App Store rating', decimals: 1 }] : []),
+const STATS: { id: keyof typeof en.stats; value: number; suffix?: string; decimals?: number }[] = [
+  { id: 'installed', value: facts.userFloor, suffix: '+' },
+  { id: 'translations', value: facts.translationCount },
+  ...(facts.rating.show ? [{ id: 'rating' as const, value: Number(facts.rating.value), decimals: 1 }] : []),
 ];
 
 const DURATION_MS = 1000;
@@ -79,6 +81,8 @@ function Counter({ value, suffix = '', decimals = 0, className = '' }: { value: 
 }
 
 export default function SocialProof() {
+  const t = useCopy('home', en).stats;
+  const stats = STATS.map((stat) => ({ ...stat, label: t[stat.id] }));
   return (
     <section className="relative bg-surface py-16 sm:py-20">
       <div className="container-main">

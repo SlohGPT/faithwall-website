@@ -2,35 +2,22 @@ import { useEffect, useState } from 'react';
 import { Link, useLocation } from 'react-router-dom';
 import { X } from 'lucide-react';
 import AppStoreButton from './AppStoreButton';
-import { appStoreUrl } from '../lib/appStore';
-import { COMPARE_LINKS, GUIDE_LINKS, POPULAR_POSTS, TOOL_LINKS, type SiteLink } from '../lib/siteLinks';
+import LanguageSwitcher from './LanguageSwitcher';
+import { useSiteNav } from './Navigation';
+import { POPULAR_POSTS, type SiteLink } from '../lib/siteLinks';
+import en from '../data/i18n/en/ui.json';
+import { useAppStoreUrl, useCopy } from '../i18n/LangContext';
+import { fill } from './ui/fill';
 
-const footerLinks = {
-  about: [
-    { name: 'Features', href: '/#features' },
-    { name: 'Download', href: appStoreUrl('web-site') },
-    { name: 'FAQ', href: '/#faq' },
-  ],
-  company: [
-    { name: 'About Karol', href: '/about/karol-billik' },
-    { name: 'Privacy Policy', href: '/privacy-policy' },
-    { name: 'Terms of Use', href: '/terms-of-use' },
-    { name: 'EULA', href: '/eula' },
-    { name: 'Contact', href: 'mailto:hello@faithwall.app' },
-  ],
-  socials: [
-    { name: 'Instagram', href: '#' },
-    { name: 'TikTok', href: '#' },
-    { name: 'X', href: '#' },
-  ],
-};
+const SOCIALS = ['Instagram', 'TikTok', 'X'];
 
 const FOOTER_LINK = 'inline-block py-1 text-white/65 hover:text-white transition-colors text-sm';
 const FOOTER_TITLE = 'font-semibold text-white mb-3';
 
 function FooterColumn({ title, links }: { title: string; links: SiteLink[] }) {
+  const t = useCopy('ui', en).footer;
   return (
-    <nav aria-label={`Footer: ${title}`}>
+    <nav aria-label={fill(t.columnLabel, { title })}>
       <p className={FOOTER_TITLE}>{title}</p>
       <ul className="space-y-1.5">
         {links.map((link) => (
@@ -64,17 +51,34 @@ function useModalTransition(open: boolean, exitMs = 200) {
 }
 
 export default function Footer() {
+  const t = useCopy('ui', en).footer;
+  const nav = useSiteNav();
+  const storeUrl = useAppStoreUrl()('web-site');
+  const about = [
+    { name: t.features, href: `${nav.home}#features` },
+    { name: t.download, href: storeUrl },
+    { name: t.faq, href: `${nav.home}#faq` },
+  ];
+  // Legal pages exist in English only: a translated page links them as English pages, with a full page load.
+  // The author page stays an English-only link.
+  const company = [
+    ...(nav.localized ? [] : [{ name: t.aboutKarol, href: '/about/karol-billik' }]),
+    { name: t.privacy, href: '/privacy-policy' },
+    { name: t.terms, href: '/terms-of-use' },
+    { name: t.eula, href: '/eula' },
+    { name: t.contact, href: 'mailto:hello@faithwall.app' },
+  ];
   const [showModal, setShowModal] = useState(false);
   // Apple allows one App Store badge per layout. On the home page FinalCTA already
   // shows it, so the footer falls back to a text link there.
   const { pathname } = useLocation();
-  const isHome = (pathname.replace(/\/+$/, '') || '/') === '/';
+  const isHome = (pathname.replace(/\/+$/, '') || '/') === nav.home;
   const { mounted: modalMounted, entered: modalEntered } = useModalTransition(showModal);
 
   return (
     <footer data-site-footer className="bg-surface border-t border-surface-border relative">
       <div className="container-main py-16">
-        <div className="grid grid-cols-2 gap-x-8 gap-y-10 lg:grid-cols-[1.1fr_1fr_1fr_1fr_1.35fr] lg:gap-x-10 mb-16">
+        <div className={`grid grid-cols-2 gap-x-8 gap-y-10 ${nav.localized ? 'lg:grid-cols-[1.1fr_1fr_1fr_1fr]' : 'lg:grid-cols-[1.1fr_1fr_1fr_1fr_1.35fr]'} lg:gap-x-10 mb-16`}>
           <div className="col-span-2 lg:col-span-1">
             <div className="flex items-center gap-2.5 mb-4">
               <img
@@ -91,30 +95,30 @@ export default function Footer() {
               </span>
             </div>
             <p className="text-white/65 text-sm leading-relaxed max-w-xs">
-              Daily scripture and inspiration on your lock screen.
+              {t.tagline}
             </p>
 
             <div className="mt-6">
               {isHome ? (
                 <a
-                  href={appStoreUrl('web-site')}
+                  href={storeUrl}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="text-white/70 hover:text-white transition-colors text-sm underline underline-offset-4"
                 >
-                  Download FaithWall on the App Store
+                  {t.downloadLink}
                 </a>
               ) : (
-                <AppStoreButton href={appStoreUrl('web-site')} />
+                <AppStoreButton href={storeUrl} />
               )}
             </div>
           </div>
 
           <div className="space-y-8">
-            <nav aria-label="Footer: About">
-              <p className={FOOTER_TITLE}>About</p>
+            <nav aria-label={fill(t.columnLabel, { title: t.about })}>
+              <p className={FOOTER_TITLE}>{t.about}</p>
               <ul className="space-y-1.5">
-                {footerLinks.about.map((link) => (
+                {about.map((link) => (
                   <li key={link.name}>
                     {link.href.startsWith('/') ? (
                       <Link to={link.href} className={FOOTER_LINK}>
@@ -129,16 +133,16 @@ export default function Footer() {
                 ))}
               </ul>
             </nav>
-            <div role="group" aria-label="Footer: Socials">
-              <p className={FOOTER_TITLE}>Socials</p>
+            <div role="group" aria-label={fill(t.columnLabel, { title: t.socials })}>
+              <p className={FOOTER_TITLE}>{t.socials}</p>
               <ul className="space-y-1.5">
-                {footerLinks.socials.map((link) => (
-                  <li key={link.name}>
+                {SOCIALS.map((name) => (
+                  <li key={name}>
                     <button
                       onClick={() => setShowModal(true)}
                       className={`${FOOTER_LINK} text-left`}
                     >
-                      {link.name}
+                      {name}
                     </button>
                   </li>
                 ))}
@@ -147,21 +151,27 @@ export default function Footer() {
           </div>
 
           <div className="space-y-8">
-            <FooterColumn title="Guides" links={GUIDE_LINKS} />
-            <FooterColumn title="Tools" links={TOOL_LINKS} />
+            {nav.guides.length > 0 && <FooterColumn title={t.guides} links={nav.guides} />}
+            {nav.tools.length > 0 && <FooterColumn title={t.tools} links={nav.tools} />}
           </div>
 
           <div className="space-y-8">
-            <FooterColumn title="Compare" links={COMPARE_LINKS} />
-            <nav aria-label="Footer: Company">
-              <p className={FOOTER_TITLE}>Company</p>
+            {nav.compare.length > 0 && <FooterColumn title={t.compare} links={nav.compare} />}
+            <nav aria-label={fill(t.columnLabel, { title: t.company })}>
+              <p className={FOOTER_TITLE}>{t.company}</p>
               <ul className="space-y-1.5">
-                {footerLinks.company.map((link) => (
+                {company.map((link) => (
                   <li key={link.name}>
                     {link.href.startsWith('/') ? (
-                      <Link to={link.href} className={FOOTER_LINK}>
-                        {link.name}
-                      </Link>
+                      nav.localized ? (
+                        <a href={link.href} hrefLang="en" className={FOOTER_LINK}>
+                          {link.name}
+                        </a>
+                      ) : (
+                        <Link to={link.href} className={FOOTER_LINK}>
+                          {link.name}
+                        </Link>
+                      )
                     ) : (
                       <a href={link.href} className={FOOTER_LINK}>
                         {link.name}
@@ -173,14 +183,16 @@ export default function Footer() {
             </nav>
           </div>
 
-          <div className="col-span-2 lg:col-span-1">
-            <FooterColumn title="Popular posts" links={POPULAR_POSTS} />
-            <p className="mt-1.5">
-              <Link to="/blog" className={`${FOOTER_LINK} font-semibold`}>
-                All posts
-              </Link>
-            </p>
-          </div>
+          {!nav.localized && (
+            <div className="col-span-2 lg:col-span-1">
+              <FooterColumn title={t.popularPosts} links={POPULAR_POSTS} />
+              <p className="mt-1.5">
+                <Link to="/blog" className={`${FOOTER_LINK} font-semibold`}>
+                  {t.allPosts}
+                </Link>
+              </p>
+            </div>
+          )}
         </div>
 
         <div className="w-full overflow-hidden flex items-center justify-center">
@@ -189,22 +201,24 @@ export default function Footer() {
           </div>
         </div>
 
+        {nav.localized && <LanguageSwitcher className="mt-8" />}
+
         <p className="mt-8 text-center md:text-left text-white/65 text-xs leading-relaxed">
-          Apple, the Apple logo, iPhone and App Store are trademarks of Apple Inc., registered in the U.S. and other countries and regions.
+          {t.trademark}
         </p>
 
         <div className="pt-6 border-t border-surface-border mt-6 flex flex-col md:flex-row md:justify-between md:items-center gap-3">
           <p className="text-white/65 text-sm text-center md:text-left">
-            &copy; 2026 FaithWall. Made with love for the Lord.
+            {t.copyright}
           </p>
           <div className="flex items-center justify-center md:justify-end gap-1.5">
-            <span className="text-white/65 text-[15px] tracking-wide">Built by</span>
+            <span className="text-white/65 text-[15px] tracking-wide">{t.builtBy}</span>
             <a
               href="https://www.karchi.xyz/"
               target="_blank"
               rel="noopener noreferrer"
               className="text-white/65 hover:text-white transition-colors duration-300 text-[20px] font-black tracking-tight leading-none"
-              aria-label="karchi. digital agency"
+              aria-label={t.agencyLabel}
             >
               karchi.
             </a>
@@ -234,17 +248,17 @@ export default function Footer() {
               </div>
 
               <h3 className="text-xl font-bold text-white mb-3">
-                Growing Together
+                {t.socialModal.title}
               </h3>
               <p className="text-white/70 leading-relaxed mb-6">
-                We're a new app and haven't launched our social channels just yet. Check back soon!
+                {t.socialModal.body}
               </p>
 
               <button
                 onClick={() => setShowModal(false)}
                 className="w-full py-3 bg-brand hover:bg-brand-light text-white font-bold rounded-xl transition-colors"
               >
-                Got it
+                {t.socialModal.close}
               </button>
             </div>
           </div>
