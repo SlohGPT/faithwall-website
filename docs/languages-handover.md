@@ -13,6 +13,10 @@ numbers here, and sha256 values are shortened to 12 characters.
   not routed, not in the sitemap and not linked, because of the drop watch on the English `/random-bible-verse`
   (section 7).
 - Top posts are not translated yet (section 9).
+- Live since 2026-12-07 21:13 CET, merge commit `bda2d62`. Checked on the live site: 127 pages, hreflang two-way
+  on all 70 pages that have twins, sitemap 127 URLs with 770 alternates, `/random-bible-verse` unchanged.
+- Build: 127 pages plus the 404 page (64 before). `npm run build` takes 8 to 12 seconds on the Mac (4.5 s
+  before); the Vercel deployment took 22 seconds, the same half minute as before. All pages are static files.
 
 ## 2. How the layer works
 

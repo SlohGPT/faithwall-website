@@ -231,3 +231,66 @@ into `tail`). All steps passed:
 - **Phone width:** all 63 translated pages opened at 375 px in headless Chrome over CDP: no sideways scroll,
   no console error, the right `lang` on each page. Titles and meta descriptions: none over length.
 - **Sitemap:** 127 URLs, 770 `xhtml:link` lines; the generator's row is unchanged.
+
+## Merge and live checks
+
+- **Merged** to main with `--no-ff` at 21:12 CET on 2026-12-07 (outside the 07:30-11:00 window; the main
+  checkout was clean and at origin/main): merge commit `bda2d62`. Pushed as SlohGPT with the one-off credential
+  helper. **Vercel:** status `success` on the sha 22 seconds after the deployment started (the same half minute
+  as an English-only deploy; the 63 extra pages do not show in the deploy time).
+- **Live page checks** (`page-checks --live`): 127 pages, 0 FAIL; `hreflang` and `html-lang` 0 FAIL, 0 WARN.
+- **hreflang two-way, checked a second way:** a script fetched all 70 live pages that have twins (7 English,
+  63 translated), read the 11 alternates of each (nine languages, `en`, `x-default`) and followed every one
+  back: 0 missing return links, 0 alternates that are not live pages, 70 canonicals right.
+- **`/random-bible-verse` (drop watch):** live page has 0 hreflang lines and 0 language links. Compared with
+  the build of main from before the merge: the same HTML, apart from three things that differ between this Mac
+  and the live site on every deploy (asset file names, the `-webkit-` prefix lines the autoprefixer on Vercel
+  adds, Cloudflare's e-mail rewrite in the footer). The nine held twins answer 404; none is in the sitemap.
+- **Sitemap live:** 127 URLs, 770 alternates.
+- **One page per language fetched and read:** Spanish, German and Chinese home pages, Portuguese, Italian and
+  Polish wallpaper makers, French and Korean daily guides, Russian prayer guide. Each has its language in
+  `<html lang>` and `og:locale`, its own title and H1, App Store links to its storefront with the language
+  suffix on the token (`web-home-hero-es`, `web-maker-pt`, `web-pillar-fr` …) and the Smart App Banner token
+  of its language.
+- **English pages hydrate as before** (home, generator, maker, a guide, the blog index opened at phone width:
+  no console error, no language links on the generator).
+- **IndexNow** `--all`: 200 OK.
+- **Annotation row** written for `bda2d62` (template change: hreflang and footer language links on seven
+  English pages; 63 new URLs).
+
+## Commits (branch `claude/languages-layer-f0b254`, all in merge `bda2d62`)
+
+- `94796f9` docs: journal 74 and the languages hand-over (before the merge); SEO-STRATEGY languages block
+- `5a834c1` i18n: second read of fr, de, pl
+- `d5c1fef` i18n: second read of es, pt, it, ru, zh-hans, ko; listed corrections for slips in the Bibles' text
+- `9eac870` lint-facts: moved text is not a new claim, English fact rules leave translated files to their own rule
+- `66f9ecf` i18n: wave-1 text in nine languages (before the second read), slugs from the phrases people search
+- `feff8aa` i18n: numbers follow the language, listed corrections for typos in a Bible's data
+- `04c460e` engines: languages (seo-lang 1.0.0, governor 1.1.0, dedupe 1.1.0, page-checks 1.1.0, keyword engine 1.3.0)
+- `88687e4` i18n: English pages with published twins link to them in the footer (pages without twins unchanged)
+- `aa5070c` wip(i18n): a language whose Bible has one name may keep either name placeholder
+- `7f327df` wip(i18n): guide pages carry no free word in the closing card text either
+- `200ecc3` wip(i18n): no-price rule in nine languages, lint-facts knows language tokens and one app node per language home, build starts with the language file check
+- `68293d2` wip(i18n): translated random verse page (held), its verse list in nine languages, language file check
+- `de5e9d9` wip(i18n): English pages byte-identical again (no new CSS classes, maker text pieces as before)
+- `b996894` merge(i18n): wallpaper maker reads its text from the language files
+- `1443d81` i18n(maker): wallpaper maker reads its text from a language file and draws every script
+- `8831ecf` wip(i18n): one placeholder helper, guide pages reuse the shared install line, showcase check leaves the entry chunk
+- `88d63cb` merge(i18n): home page and shared chrome read their text from the language files
+- `804586f` wip(i18n): verse tool (fills verses from each language's Bible, native numbering) and book names
+- `d5f1e1b` i18n(home): home page and shared chrome read their text from en/ui.json and en/home.json
+- `3318c14` wip(i18n): guide pages render from language files (article strings, LocalPillar)
+- `d68ca7e` wip(i18n): language routing core (languages, routes, context, hreflang at prerender)
+
+## Still open
+
+The full list with reasons is in `docs/languages-handover.md`, section 9. The ones that need someone:
+
+1. **Generator twins.** Built, translated, reviewed, held. Release only when the drop watch on
+   `/random-bible-verse` closes as recovered (re-check 2026-12-09, deadline 2026-12-15): hand-over section 7.
+2. **Scheduled task prompts** need the changes of hand-over section 6 (not edited here, as agreed).
+3. **Top posts** are not translated. Pick them per language folder from Search Console once the folders have data.
+4. **For the app's owner:** the slips in the Bibles' data (hand-over 9.13) and the pack names a reviewer found
+   odd in French and German. The app repo was not touched.
+5. **For the sister sites:** port steps in hand-over section 5, engine sha256 values in section 3.
+6. **One look on a device per language** at Apple's menu names (hand-over 9.14).
