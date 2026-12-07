@@ -386,3 +386,69 @@ the same lines):
   item, 4b).
 - **Seen, not changed:** the refresh's Google-change watch (step 4) still says to ignore `hreflang` news. The
   site uses hreflang now, so that word should come out of the ignore list.
+
+### Unit 3: wave 2, the first translated post (commit `cae48f4`, live 2026-12-07 22:24 CET)
+
+**Asked (the hub, about 22:00):** "Then wave 2 by your own ranking from hand-over section 9 and the per-language
+briefs (more pages and guides in the nine languages). The generator twins stay held until the drop watch closes."
+
+**Decided.** The five guides and the two tools are translated; the generator is held. What is left on the
+English site are the posts, so wave 2 starts with posts. The first one is the New Year verses post: it is in
+season now, and eight of the nine briefs carry a New Year phrase (Italian does not, so Italian has no version).
+The governor allows one translated post per language per day, so one post in eight languages is the whole pace
+for 12-07.
+
+**Built.**
+
+- A page type `post` in `routes.json` (fields `guide` and `paths` under `/<lang>/blog/`). It reuses the guide
+  template (`LocalPillar` with `kind="post"`, `PillarPageView` with a `post` prop): own breadcrumb home > guide >
+  post in the page and the schema, the guide's name as kicker, no header figure, blog tokens
+  (`web-blog-mid-<code>`, `web-blog-end-<code>`, `web-blog-sticky-<code>`). No new CSS class and no CSS change
+  (drop watch). `check-i18n` and `lint-i18n` (now 1.0.1, sha256 `3c2b2cdbdde1`) read `post-*.json`; the sitemap
+  gives posts priority 0.6.
+- `post-new-year-bible-verses-lock-screen.json` in es, pt, fr, de, ru, zh-hans, pl, ko. Each is written for the
+  language, not translated line by line: a quick answer, twelve verses in three groups from the language's own
+  Bible (verse sections filled by `i18n-verses.mjs`, with the Bible's own psalm numbers), the note on reading
+  Jeremiah 29:11 in its chapter, the four steps in the wording of the language's guide, and one paragraph on a
+  local New Year custom (for example the German Jahreslosung, the Korean New Year's Eve service, the Brazilian
+  "culto da virada").
+- `ui.json` in all ten languages: the link name of the post. Each language's daily-scripture guide now lists
+  its post under "More from FaithWall".
+- `bible-fixes.json`: three listed corrections in the Bible data that the post quotes (Portuguese Psalm 90:12, a
+  split word; Chinese Psalm 90:12 and Philippians 3:14, the traditional 著 for 着).
+- The English post got hreflang lines and the first footer row. Its body is untouched (annotation row written).
+
+**Second read.** Three fresh readers (es/pt/fr, de/pl/ru, zh-hans/ko), without the English source. All eight:
+"publish after fixes". 55 text fixes applied, among them:
+
+- "Psalm 65:11 crowns the year" became "in Psalm 65:11 God crowns the year" in six languages.
+- French: the narrow no-break space before `: ; ! ?` was missing in 14 places (a fault in my build script).
+- German and French said the Bible "counts some psalms one verse differently than other Bibles". Wrong for those
+  readers: their common Bibles count the same way. Removed. Polish got the opposite: one line for readers of the
+  Biblia Tysiąclecia, which counts two of the psalms one verse later.
+- German "Versprechen" and Polish "obietnica" for a New Year plan read as translated; now "Vorsatz" and
+  "zobowiązanie".
+- Spanish named "vosotros" as an old form (it is everyday Spanish in Spain); now "presto" and "he aquí".
+- Chinese and Korean: 16 wording fixes (reference spacing, a calque, "short" used too often).
+- **One product claim checked and cut down.** All eight texts said the app places the verse "below the clock,
+  in your style" (taken from the live English post). "Below the clock" is backed by the app code
+  (`WallpaperRenderer.swift`: the verse starts right below the clock). "In your style" is in no recorded fact,
+  so it is out of all eight. "Open the Bible by book and chapter" became the guides' own wording (find the verse
+  by book, chapter and verse). "One of the translations in the app" is backed by `site.json`.
+
+**Checked before the merge.** Build: 135 routes, 0 failed. `check-i18n` 9 languages, 107 files, 0 warnings.
+Verses: 1284 checked, 0 need attention. `lint-i18n` 0 hits. Gates: `page-checks` 135 pages, 8 new posts, 0 FAIL
+(28 WARN, the same 28 as before); dedupe gate 8 candidates, 0 FAIL. `lint-facts` 0 FAIL (also on `dist`). Link
+graph: 0 orphans. Engine tests pass. Typecheck: the known 5 in `entry-server.tsx`. Compare with the build before
+this unit: 118 pages identical, 8 new, 9 changed (the English post and the eight language guides: exactly the
+expected ones), `/random-bible-verse` identical.
+
+**Checked live** (Vercel status `success` on `cae48f4`): the nine URLs answer 200 with their own `<html lang>`,
+a self canonical and ten hreflang lines each (en, eight languages, x-default), two-way; the sitemap has 135 URLs
+and lists all nine; the Spanish guide links its post; `page-checks --live`: 135 pages, 0 FAIL;
+`/random-bible-verse` is the same as before the deploy (only the script file name and Cloudflare's e-mail
+rewrite differ) and has no hreflang.
+
+**Open after this unit** (hand-over section 9, points 3 and 21 to 26): the next posts (Christmas verses first),
+the English date in the lock-screen figure on translated pages (CSS, waits for the drop watch), no Italian New
+Year post, no cover image and no blog index per language.

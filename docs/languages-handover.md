@@ -12,7 +12,10 @@ numbers here, and sha256 values are shortened to 12 characters.
 - **Held:** the random Bible verse generator in the nine languages. It is built, translated and reviewed, but
   not routed, not in the sitemap and not linked, because of the drop watch on the English `/random-bible-verse`
   (section 7).
-- Top posts are not translated yet (section 9).
+- **Wave 2, first translated post (2026-12-07, commit `cae48f4`):** the New Year verses post
+  (`/blog/new-year-bible-verses-lock-screen`) in eight languages under `/<lang>/blog/…`: es, pt, fr, de, ru,
+  zh-hans, pl, ko. No Italian version: the Italian brief shows no New Year phrase. The site now builds 135 pages.
+  How to add the next post: section 2, "A translated post". What is next: section 9, point 3.
 - Live since 2026-12-07 21:13 CET, merge commit `bda2d62`. Checked on the live site: 127 pages, hreflang two-way
   on all 70 pages that have twins, sitemap 127 URLs with 770 alternates, `/random-bible-verse` unchanged.
 - Build: 127 pages plus the 404 page (64 before). `npm run build` takes 8 to 12 seconds on the Mac (4.5 s
@@ -61,6 +64,27 @@ Build:
 - English pages that have live twins also show the language links in the footer (`LanguageSwitcher.tsx`). That
   is what makes the translated pages reachable from the English site for the link graph.
 
+**A translated post** (page type `post`, since `cae48f4`). It reuses the guide template, so no new CSS:
+
+1. `routes.json`: an entry with the English post's slug as id, `"type": "post"`, `"guide": "<pillar id>"` (the
+   guide the post belongs to), `"ct": "web-blog-body"`, `lastmod`, and `paths` with the English URL plus one path
+   per language under `/<lang>/blog/`. Leave a language out when its brief shows no demand for the topic.
+2. `src/data/i18n/<code>/post-<id>.json`: the guide file format (`title`, `intro`, `metaTitle`,
+   `metaDescription`, `howToName` when it has steps, `sections`). First section: a `callout` with the quick
+   answer (60 words at most; `dedupe-check` reads it). Verses only as verse sections with `$v`, then
+   `node scripts/i18n-verses.mjs fill`. Links to other pages as `[[page-id|text]]`. No price words (`lint-i18n`
+   reads `post-*.json` too).
+3. `ui.json` in all ten languages: `links.<id>` = the short name used in link lists and breadcrumbs.
+4. What the template does by itself: breadcrumb home > guide > post (visible and in the schema), the guide's
+   name as the kicker, no header figure, tokens `web-blog-mid-<code>` and `web-blog-end-<code>`, the sticky bar
+   `web-blog-sticky-<code>`; the language's guide lists the post under "More from FaithWall"; a post page lists
+   the guides and only the posts of its own guide. The English post gets the hreflang lines and the footer
+   language row, nothing else (write an `annotations.csv` row for it).
+5. `check-i18n` fails a post with no `guide`, a path outside `/<lang>/blog/`, a missing file or a missing
+   `ui.links` name.
+6. Every text gets a second read by a fresh reader who does not see the English source. Check each product
+   claim against `facts.json`, `site.json` or the app code before it goes in, not after.
+
 App Store links: on a translated page the link goes to that language's storefront with the page's campaign token
 plus the language code. No new base tokens. New tokens that now exist, for each language code
 (`es`, `pt`, `fr`, `de`, `it`, `ru`, `zh-hans`, `pl`, `ko`):
@@ -84,7 +108,7 @@ values). `scripts/seo-lang.mjs` must sit next to the engines that import it.
 | Duplicate check | `scripts/dedupe-check.mjs` | 1.1.0 | `d62ff3d04bfc` | A post is compared only with posts of its own language, never with its hreflang twins. |
 | Page checks | `scripts/page-checks.mjs` | 1.1.0 | `f4f58ef959ea` | New checks: `html-lang`, `hreflang` (complete, two-way, `x-default` = English), `untranslated` (English left on a translated page). |
 | Keyword research | `scripts/keyword-research.mjs` | 1.3.0 | `996ed0e0a7ee` | Clusters only inside one language. Markets and seeds take `lang`. New flag `--lang <code>`. |
-| No-price rule for translations | `scripts/lint-i18n.mjs` | 1.0.0 | `4b9fcebc9770` | New. Reads `price-words.json`. The site's facts lint calls it. |
+| No-price rule for translations | `scripts/lint-i18n.mjs` | 1.0.1 | `3c2b2cdbdde1` | New. Reads `price-words.json`. The site's facts lint calls it. 1.0.1 (`cae48f4`) also reads `post-*.json`. |
 | Link graph | `scripts/link-graph.mjs` | 1.1.0 | `9772194f53db` | Not changed. |
 
 - Tests: `npm run test:engines` (140 tests). The keyword engine also has `node scripts/keyword-research.mjs check --self-test` (108 cases).
@@ -208,11 +232,13 @@ The watch on the English `/random-bible-verse` (state file `~/.claude/seo-drop-w
 1. **Release the nine generator twins** after the drop watch closes as recovered. Steps in section 7.
 2. **The translated generator has no whole-Bible and no chapter mode.** It needs each language's Bible as a
    site data file (the English page loads the KJV that way). Decide after the first read-out per language.
-3. **Top posts are not translated.** A translated post needs: the body in `src/data/i18n/<code>/`, a route in
-   `routes.json`, the `data-quick-answer` block, a brief at `src/data/briefs/<code>/<slug>.json`, and the tokens
-   `web-blog-*-<code>`. The governor gives each language its own budget (caps in `languages.json`: one translated
-   post per language per day, nine over all languages). Pick the posts from Search Console per language folder,
-   not from the English ranking.
+3. **One post is translated (New Year verses, eight languages); the other top posts are not.** The page type
+   and the recipe exist (section 2, "A translated post"). The governor gives each language its own budget (caps
+   in `languages.json`: one translated post per language per day, nine over all languages), so the next post can
+   go out from 2026-12-08. Ranking for the next ones, from the per-language briefs: the Christmas verses post
+   (in season until 12-25), then encouraging verses, then the posts each language's Search Console folder shows
+   first. Compare pages (`vs-*`) last; legal pages are not translated. The autopilot's translation batch (task
+   prompt, since 2026-12-07) is the normal way these go out.
 4. **The desktop QR hand-off keeps `web-handoff` in every language.** A token per language there needs a
    decision first: the QR image is built from the base token.
 5. **Chinese and Korean slugs are English.** Revisit when those two folders have search data. A slug change
@@ -270,6 +296,23 @@ The watch on the English `/random-bible-verse` (state file `~/.claude/seo-drop-w
 20. **Search words that are still thin on a page** (second read, a keyword choice, not a fault): Spanish text
     says "computadora" (Latin America) and never "ordenador" (Spain); Korean pages write "iPhone" and say
     "아이폰" only twice; Chinese and Korean comparison guides now say 推荐 / 추천 in the title tag only.
+21. **The lock-screen verse figure shows an English date on translated pages** ("Tuesday, March 10"). The text
+    sits in the site CSS (`.lockfig-date::before` in `src/index.css`), and the CSS is inlined in every page, the
+    watched `/random-bible-verse` too. Fix after the drop watch closes: move the date into the markup and
+    translate it.
+22. **No Italian New Year post.** The Italian brief has no New Year phrase. Add it when the Italian folder shows
+    the demand; `ui.json` already holds the Italian link name.
+23. **Translated posts have no cover image of their own.** They use the site card as `og:image` and show no
+    cover. The cover engine makes English covers only (and v2 waits for Karol's OK).
+24. **There is no blog index per language** (`/<lang>/blog`). A post is reached from its guide, from the other
+    posts of that guide, from hreflang and from the sitemap. Build the index when a language has about five
+    posts.
+25. **"Below the clock" in the translated post** rests on the app code (`WallpaperRenderer.swift`, the verse
+    starts right below the clock), not on `facts.json`. The English post also says "in your style"; the
+    translations leave that out because no recorded fact backs it.
+26. **Psalm numbers differ by Bible.** The post names the psalm as the language's own Bible counts it (fr, de:
+    Psalm 65:12 and 51:12; ru: 64:12, 89:12, 50:12, 36:5, 31:8). The Polish text adds one line for readers of the
+    Biblia Tysiąclecia, which counts two of the psalms one verse later.
 
 ## 10. Search words used (words only; the numbers stay in the hub's private folder)
 
