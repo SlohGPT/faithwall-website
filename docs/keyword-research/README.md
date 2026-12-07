@@ -1,6 +1,6 @@
 # Keyword research
 
-The site's keyword system. The same script runs on FaithWall, QuranWall and NoteWall, and each site keeps its own seeds and cluster map. Started 2026-11-16 (engine 1.0.0; 1.1.0 on 2026-11-16; 1.2.0 on 2026-11-17).
+The site's keyword system. The same script runs on FaithWall, QuranWall and NoteWall, and each site keeps its own seeds and cluster map. Started 2026-11-16 (engine 1.0.0; 1.1.0 on 2026-11-16; 1.2.0 on 2026-11-17; 1.3.0 on 2026-12-07: languages, see `docs/seo-engines/README.md`, section Languages. The engine now needs `scripts/seo-lang.mjs` next to it).
 
 ## Why we built our own
 
