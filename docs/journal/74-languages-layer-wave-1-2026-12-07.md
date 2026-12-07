@@ -452,3 +452,65 @@ rewrite differ) and has no hreflang.
 **Open after this unit** (hand-over section 9, points 3 and 21 to 26): the next posts (Christmas verses first),
 the English date in the lock-screen figure on translated pages (CSS, waits for the drop watch), no Italian New
 Year post, no cover image and no blog index per language.
+
+### Fix round "fully localized" (2026-12-07, about 23:30 CET, commit `c831688`)
+
+**Asked.** The hub, with Karol's words: "Make sure everything will be in that language, really working, like
+everything must be there if we're trying to localize." The hub saw two things live: every language page used
+the English badge artwork, and the German page had the button word "Download". Its checklist and audit script
+are in the shared notes folder (`fully-localized-standard-2026-12-07.md`, `nw-english-leftovers-audit.py`).
+Rules: English pages must not change at all, nothing is removed, one merge, one pass.
+
+**Found.** The audit, run on the 71 built language pages (held pages skipped), listed three real leftovers, all
+German: the navigation button "Download", the footer column "Tools", the maker step heading "Download". Alt
+texts and aria-labels were already translated. Language pages use only the white badge, so no black localized
+badge is needed.
+
+**Built.**
+
+- Apple's own localized "Download on the App Store" badge (white) for each of the nine languages, in
+  `public/badges/app-store/<lang>.svg`. Each file is byte for byte what Apple's badge service
+  (`tools.applemediaservices.com`) serves for the locale (es-es, pt-br, fr-fr, de-de, it-it, ru-ru, zh-cn, pl-pl,
+  ko-kr), checked by sha256. No badge is redrawn or edited.
+- `site.json`: `store.badge` per language (`src`, `width`, `height` = the file's viewBox). `site.json` is loaded
+  only with translated pages, so English pages carry no new data.
+- `AppStoreButton.tsx` and `StickyInstallBar.tsx` read `store.badge`. The badges differ in width, so each
+  button keeps its height and takes the width from the viewBox:
+
+  | Language | viewBox width (height 40) | Width at 44 / 48 / 56 px |
+  |---|---|---|
+  | es, pt, de, it, ru, pl | 119.66 (same as English) | 132 / 144 / 168 |
+  | fr | 126.52 | 139 / 152 / 177 |
+  | zh-hans | 108.85 | 120 / 131 / 152 |
+  | ko | 129.70 | 143 / 156 / 182 |
+
+- German: `ui.json` "Download" became "Laden" (the word on Apple's German badge), "Tools" became "Werkzeuge";
+  `wallpaper-maker.json` step heading "Download" became "Herunterladen".
+- No CSS change and no new class (the site CSS is inlined in every page, the watched page too).
+
+**Stays English on purpose** (the audit lists them; none is a fault):
+
+- Names: FaithWall, karchi., TikTok, Instagram, Android, iPhone, iOS, App Store.
+- The language row in the footer: each language's own name (English, Español, Deutsch, …).
+- Apple app names in the home page's phone mockup (Mail in seven languages; "Health" in German).
+- Words that are the language's own words: Widget; French Guides, Contact, Photos, Notes, Messages, Style,
+  Important; Italian Home; German Text, Gold; Polish Psalm.
+- Legal pages (privacy, terms, support): not translated, by decision.
+- `og:image` (the site card) and the English date inside the lock-screen figure (open point 21: it sits in the
+  CSS and waits for the drop watch).
+
+**Checked before the merge.** Build: 135 routes, 0 failed. Every check clean (`check-i18n`, verses, `lint-i18n`,
+gates 0 FAIL, `lint-facts`, link graph 0 orphans, engine tests, typecheck: the known 5). Compare with the build
+before: 64 pages identical (all English pages, `/random-bible-verse` included), 71 changed (all language
+pages). Every change in those 71 was classified by script: 180 badge images, 17 German words, nothing else.
+
+**Checked live** (Vercel status `success` on `c831688`): the nine badge files answer 200 as `image/svg+xml`
+with the same bytes as the repo; each language home page shows its own badge; the English home page still shows
+`/badges/app-store-white.svg`; `/de` says "Laden" and "Werkzeuge", the German maker says "Herunterladen";
+`/random-bible-verse` is the same as before the deploy and has no hreflang; the hub's
+`lang-live-check.py`: 135 sitemap URLs, 71 language pages, 0 fails, "0 of 71 language pages still show English".
+Annotation row written.
+
+**Not checked.** The sticky install bar on a phone was not looked at with the wider French and Korean badges
+(7 and 10 px wider than the English one). Its text column shrinks and truncates by its classes, so the badge
+has the room; a look on a 375 px screen is still owed.
