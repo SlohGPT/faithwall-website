@@ -7,7 +7,7 @@
   "breadcrumb": "Versículo aleatório",
   "kicker": "Gerador de versículos",
   "h1": "Versículo aleatório da Bíblia",
-  "intro": "Este gerador mostra um versículo aleatório a cada toque no botão, como quem tira um cartão de uma caixinha de promessas. Ele sorteia entre {count} versículos conhecidos em {themes} temas, como paz, esperança e força, cada um citado palavra por palavra da {bibleName}, com a referência. Escolha um tema, ou deixe todos ativados e deixe o sorteio decidir.",
+  "intro": "Este gerador mostra um versículo aleatório a cada toque no botão, como quem tira um cartão de uma caixinha de promessas. Ele sorteia entre {count} versículos conhecidos em {themes} temas, como paz, esperança e força, cada um citado palavra por palavra da {bibleName}, com a referência. Escolha um tema, ou mantenha todos ativados e deixe o sorteio decidir.",
   "card": {
     "quote": "“{text}”",
     "attribution": "{ref} ({bibleLabel})",
@@ -62,14 +62,14 @@
     {
       "heading": "Como ver um versículo bíblico todo dia sem abrir uma página?",
       "paragraphs": [
-        "O jeito mais fácil é um app que mantenha as Escrituras na tela de bloqueio do seu iPhone. O FaithWall faz isso com um versículo que você escolhe, como papel de parede aplicado por um atalho do iOS ou como widget da tela de bloqueio que mostra esse versículo (um ajuste opcional, desativado por padrão, faz o widget mostrar versículos aleatórios no lugar dele).",
+        "O jeito mais fácil é um app que mantenha as Escrituras na tela de bloqueio do seu iPhone. O FaithWall faz isso com um versículo que você escolhe, como papel de parede aplicado por um atalho da Apple ou como widget da tela de bloqueio que mostra esse versículo (um ajuste opcional, desativado por padrão, faz o widget mostrar versículos aleatórios no lugar dele).",
         "Nosso [[daily-scripture-lock-screen|guia do versículo do dia na tela de bloqueio]] explica a configuração, as diferenças entre papel de parede e widget e quais versículos são mais fáceis de ler em uma tela pequena. Se um versículo daqui chamar sua atenção, o botão logo abaixo dele o transforma em uma imagem de papel de parede."
       ]
     },
     {
       "heading": "Como usar um versículo aleatório para memorizar ou no devocional?",
       "paragraphs": [
-        "Use o versículo aleatório como ponto de partida, não como a prática inteira. Leia em voz alta algumas vezes e fique com ele por um minuto. Para memorizar, escolha o tema que combina com o que você está trabalhando, como força ou paz, e toque até um versículo falar com você sobre isso.",
+        "Use o versículo aleatório como ponto de partida, não como o devocional inteiro. Leia em voz alta algumas vezes e medite nele por um minuto. Para memorizar, escolha o tema que combina com o que você está trabalhando, como força ou paz, e toque no botão até um versículo falar com você sobre isso.",
         "Copie o versículo, anote a referência junto com as palavras e depois leia na sua Bíblia o capítulo em que ele está."
       ]
     }
@@ -90,7 +90,7 @@
     },
     {
       "question": "Este gerador guarda ou registra alguma coisa?",
-      "answer": "Você não faz login para usar esta página, e o sorteio acontece no seu navegador. O versículo que saiu para você não é enviado a lugar nenhum."
+      "answer": "Você não precisa fazer login para usar esta página, e o sorteio acontece no seu navegador. O versículo que saiu para você não é enviado a lugar nenhum."
     },
     {
       "question": "Qual é a diferença para um versículo do dia?",

@@ -171,7 +171,7 @@
     "errors": {
       "generic": "No pudimos abrir esa foto. Prueba con un JPG o PNG.",
       "not-image": "Ese archivo no es una imagen. Elige una foto JPG o PNG.",
-      "too-large": "Esa foto es muy grande (más de 60 MB). Prueba con un JPG o PNG más pequeño.",
+      "too-large": "Esa foto es demasiado grande (más de 60 MB). Prueba con un JPG o PNG más pequeño.",
       "decode": "No pudimos abrir esa foto. HEIC y algunos archivos muy grandes no funcionan en todos los navegadores. Guárdala como JPG o PNG y vuelve a elegirla."
     },
     "zoom": "Zoom",
@@ -221,7 +221,7 @@
     "status": {
       "rendering": "Generando tu fondo de pantalla...",
       "failed": "Tu navegador no pudo crear la imagen. Prueba con otro navegador.",
-      "shareCancelled": "Cancelaste el envío. Tu imagen sigue lista aquí abajo.",
+      "shareCancelled": "No se compartió nada. Tu imagen sigue lista aquí abajo.",
       "shared": "Listo. Elige Guardar imagen en el menú de compartir para dejarla en Fotos.",
       "downloaded": "Descargada. Revisa tu carpeta Descargas o Fotos."
     },
@@ -234,7 +234,7 @@
       "steps": [
         "Elige Guardar imagen en el menú de compartir (o usa Descargar PNG).",
         "Abre Fotos, abre la imagen, toca Compartir y luego Usar como fondo de pantalla.",
-        "O ve a Ajustes, Fondo de pantalla, añade un fondo nuevo, toca Fotos y elígela.",
+        "O ve a Ajustes (Configuración en los iPhone de Latinoamérica), Fondo de pantalla, añade un fondo nuevo, toca Fotos y elígela.",
         "Deja la vista previa como está: la imagen ya encaja en la pantalla."
       ]
     },
@@ -250,7 +250,7 @@
       "title": "Computadora de escritorio o portátil",
       "steps": [
         "Windows: haz clic derecho en el archivo y elige Establecer como fondo de escritorio.",
-        "Mac: abre Ajustes del Sistema, entra en Fondo de pantalla y añade la foto."
+        "Mac: abre Ajustes del Sistema (o Configuración del Sistema), entra en Fondo de pantalla y añade la foto."
       ]
     },
     "again": "¿Necesitas el archivo otra vez?",
@@ -263,7 +263,7 @@
   "guide": {
     "make": {
       "heading": "¿Cómo hago un fondo de pantalla con un versículo bíblico para iPhone?",
-      "intro": "Escribe o pega un versículo, añade la referencia, elige un estilo y el tamaño iPhone, y guarda la imagen. El creador de arriba la dibuja en un lienzo dentro de tu navegador, mantiene las palabras fuera de la zona del reloj y exporta un PNG que puedes poner como pantalla de bloqueo desde Fotos en unos pocos toques.",
+      "intro": "Escribe o pega un versículo, añade la referencia, elige un estilo y el tamaño iPhone, y guarda la imagen. El creador de arriba la dibuja en un lienzo dentro de tu navegador, mantiene las palabras fuera de la zona del reloj y exporta un PNG que puedes poner de fondo en la pantalla de bloqueo desde Fotos con unos pocos toques.",
       "diagram": [
         "Versículo",
         "Estilo",
@@ -332,7 +332,7 @@
       },
       {
         "question": "¿Qué traducción de la Biblia puedo usar?",
-        "answer": "Escribe o pega cualquier texto y ponle la traducción que quieras. El botón Versículo al azar y las selecciones rápidas usan el texto de la {bibleName}, que es de dominio público. Muchas traducciones modernas tienen derechos de autor, así que, si piensas publicar una imagen, revisa antes las normas de cita de la editorial."
+        "answer": "Escribe o pega cualquier texto e indica la traducción que quieras. El botón Versículo al azar y las selecciones rápidas usan el texto de la {bibleName}, que es de dominio público. Muchas traducciones modernas tienen derechos de autor, así que, si piensas publicar una imagen, revisa antes las normas de cita de la editorial."
       },
       {
         "question": "¿Puedo usar mi propia foto como fondo?",

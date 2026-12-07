@@ -69,7 +69,7 @@
     "copy": "Copia link",
     "copied": "Copiato",
     "copiedStatus": "Link copiato",
-    "onComputer": "Sei al computer? Inquadra un codice con l’iPhone"
+    "onComputer": "Sei al computer? Inquadra un codice QR con l’iPhone"
   },
   "stickyBar": {
     "label": "Installa FaithWall",
@@ -81,12 +81,12 @@
     "label": "Anteprima"
   },
   "lockfig": {
-    "caption": "{reference} come schermata di blocco"
+    "caption": "{reference} sulla schermata di blocco"
   },
   "notFound": {
     "title": "Pagina non trovata | FaithWall",
     "description": "La pagina che cerchi non esiste. Torna a FaithWall e metti la Parola di Dio sulla tua schermata di blocco.",
-    "text": "Questa pagina non esiste. Torniamo a qualcosa che ne valga la pena.",
+    "text": "Questa pagina non esiste. Torniamo a qualcosa che valga la pena.",
     "back": "Torna alla home"
   }
 }

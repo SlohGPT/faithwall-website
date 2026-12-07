@@ -73,7 +73,7 @@
   "features": {
     "eyebrow": "Recursos",
     "title": {
-      "lead": "Tudo o que você precisa para",
+      "lead": "Tudo de que você precisa para",
       "accent": "crescer na fé a cada dia"
     },
     "tiles": {
@@ -95,7 +95,7 @@
       },
       "preview": {
         "title": "Pré-visualização ao vivo",
-        "text": "Veja qualquer papel de parede ao vivo antes de aplicar.",
+        "text": "Veja como fica qualquer papel de parede antes de aplicar.",
         "makerLink": "Experimente o criador de papéis de parede →"
       }
     },
@@ -143,7 +143,7 @@
       },
       {
         "title": "Veja e aplique",
-        "description": "Veja ao vivo antes de aplicar. O FaithWall aplica o papel de parede com um atalho da Apple, e ele fica até você escolher outro."
+        "description": "Veja como fica antes de aplicar. O FaithWall aplica o papel de parede com um atalho da Apple, e ele fica até você escolher outro."
       }
     ],
     "app": {
@@ -154,7 +154,7 @@
       "continue": "Continuar",
       "setAsWallpaper": "Usar como papel de parede",
       "updating": "Atualizando papel de parede...",
-      "updated": "Papel de Parede Atualizado!"
+      "updated": "Papel de parede atualizado!"
     }
   },
   "faq": {

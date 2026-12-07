@@ -98,12 +98,12 @@
     {
       "$v": "47:5:17",
       "ref": "2 Coríntios 5:17",
-      "text": "Portanto, se alguém está em Cristo, uma nova criatura é"
+      "text": "Portanto, se alguém está em Cristo, uma nova criatura é; as coisas velhas já passaram, eis que tudo se fez novo."
     },
     {
       "$v": "19:34:18",
       "ref": "Salmo 34:18",
-      "text": "O SENHOR está perto daqueles que estão com o coração partido"
+      "text": "O SENHOR está perto daqueles que estão com o coração partido, e salva os aflitos de espírito."
     },
     {
       "$v": "60:5:7",
@@ -138,7 +138,7 @@
     {
       "$v": "43:14:27",
       "ref": "João 14:27",
-      "text": "A paz vos deixo, minha paz vos dou"
+      "text": "A paz vos deixo, minha paz vos dou; vou dá-la a vós, não como o mundo a dá. Não se perturbe vosso coração, nem se atemorize."
     },
     {
       "$v": "25:3:22-23",
@@ -213,7 +213,7 @@
     "heading": "Baixar",
     "button": "Baixar PNG",
     "busy": "Gerando...",
-    "facts": "{width}×{height} px, sem marca-d'água, nada é enviado",
+    "facts": "{width}×{height} px, sem marca-d’água, nada é enviado",
     "share": "Salvar ou compartilhar imagem",
     "shareTitle": "Papel de parede com versículo bíblico",
     "filePrefix": "papel-de-parede-versiculo-biblico",
@@ -263,7 +263,7 @@
   "guide": {
     "make": {
       "heading": "Como faço um papel de parede com versículo bíblico para iPhone?",
-      "intro": "Digite ou cole um versículo, adicione a referência, escolha um estilo e o tamanho iPhone e salve a imagem. O criador acima desenha tudo em um canvas dentro do navegador, mantém as palavras fora da área do relógio e exporta um PNG que você define como tela de bloqueio pelo app Fotos em poucos toques.",
+      "intro": "Digite ou cole um versículo, adicione a referência, escolha um estilo e o tamanho iPhone e salve a imagem. O criador acima desenha tudo em um canvas dentro do navegador, mantém as palavras fora da área do relógio e exporta um PNG que você define como papel de parede da tela de bloqueio pelo app Fotos em poucos toques.",
       "diagram": [
         "Versículo",
         "Estilo",
@@ -280,7 +280,7 @@
     "size": {
       "heading": "Que tamanho deve ter um papel de parede para a tela de bloqueio do iPhone?",
       "paragraphs": [
-        "Use uma imagem com o mesmo formato da sua tela. Nos iPhones padrão recentes são 1179×2556 pixels, e os modelos Pro Max e Plus usam 1290×2796. Os iPhones mais novos variam alguns por cento, e o iOS ajusta uma imagem do mesmo formato para encaixar, então os dois tamanhos de iPhone desta página servem para todos os modelos.",
+        "Use uma imagem com o mesmo formato da sua tela. Nos iPhones padrão recentes são 1179×2556 pixels, e os modelos Pro Max e Plus usam 1290×2796. Os iPhones mais novos variam em poucos por cento, e o iOS ajusta uma imagem do mesmo formato para encaixar, então os dois tamanhos de iPhone desta página servem para todos os modelos.",
         "Celulares Android costumam usar 1080×2400, e uma tela 4K de desktop ou notebook tem 3840×2160. Uma imagem maior nunca atrapalha, mas um formato diferente, sim: o iOS e o Android cortam o papel de parede que não bate com a proporção da tela, e é por isso que alguns versículos saem cortados nas bordas."
       ]
     },
@@ -324,7 +324,7 @@
     "items": [
       {
         "question": "Este criador de papéis de parede com versículos bíblicos é gratuito?",
-        "answer": "Sim. Não é preciso criar conta, não há marca-d'água e você pode fazer quantos papéis de parede quiser. A imagem é desenhada no seu navegador, e nada do que você digita é enviado a um servidor."
+        "answer": "Sim. Não é preciso criar conta, não há marca-d’água e você pode fazer quantos papéis de parede quiser. A imagem é desenhada no seu navegador, e nada do que você digita é enviado a um servidor."
       },
       {
         "question": "A imagem exportada inclui a guia do relógio?",
@@ -344,12 +344,12 @@
       },
       {
         "question": "Qual é a diferença entre este criador e o FaithWall?",
-        "answer": "Esta página faz uma imagem que você define à mão. O FaithWall é um app para iPhone em que você escolhe um versículo (pela referência ou pela busca, em 24 traduções) e o app o coloca na sua tela de bloqueio como papel de parede aplicado com um atalho da Apple, ou como widget da tela de bloqueio que mostra esse versículo (ou versículos aleatórios, se você ativar o ajuste opcional “Rotacionar versículos automaticamente”)."
+        "answer": "Esta página faz uma imagem que você mesmo coloca como papel de parede. O FaithWall é um app para iPhone em que você escolhe um versículo (pela referência ou pela busca, em 24 traduções) e o app o coloca na sua tela de bloqueio como papel de parede aplicado com um atalho da Apple, ou como widget da tela de bloqueio que mostra esse versículo (ou versículos aleatórios, se você ativar o ajuste opcional “Rotacionar versículos automaticamente”)."
       }
     ]
   },
   "gallery": {
-    "heading": "Papéis de parede com versículos bíblicos prontos para usar",
+    "heading": "Papéis de parede cristãos com versículos bíblicos, prontos para usar",
     "intro": "Cada um é uma imagem em tamanho real: os papéis de parede para iPhone têm 1179 por 2556 e os de desktop são 4K. Para usar um deles no iPhone, salve-o no Fotos (abra a imagem, mantenha o dedo sobre ela e escolha salvar no Fotos), abra-o no Fotos, toque em Compartilhar e depois em Usar como Imagem de Fundo. O versículo fica de propósito abaixo do centro, porque a tela de bloqueio desenha a data, o relógio e os widgets sobre o terço superior da imagem. Toque em Personalizar para abrir o mesmo versículo e estilo no criador acima e mudar o que quiser.",
     "filterLabel": "Filtrar papéis de parede por tema",
     "all": "Todos",

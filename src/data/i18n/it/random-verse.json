@@ -19,7 +19,7 @@
     "makeWallpaper": "Fanne uno sfondo per la schermata di blocco",
     "themesLabel": "Temi",
     "allThemes": "Tutti i temi",
-    "source": "Uno di {count} versetti dalla {bibleName}."
+    "source": "Uno dei {count} versetti tratti dalla {bibleName}."
   },
   "themes": {
     "comfort": "Conforto",
@@ -42,7 +42,7 @@
       ]
     },
     {
-      "heading": "Va bene anche come generatore di citazioni bibliche?",
+      "heading": "Va bene anche come generatore di frasi e citazioni della Bibbia?",
       "paragraphs": [
         "Sì. Ogni risultato riporta il versetto con il riferimento e il nome della Bibbia accanto, così puoi copiarlo o condividerlo come una citazione biblica completa di fonte. Per trasformare una citazione in un’immagine per la schermata di blocco dell’iPhone, aprila nel nostro [[wallpaper-maker|creatore di sfondi con versetti biblici]]."
       ]
@@ -50,7 +50,7 @@
     {
       "heading": "È davvero casuale?",
       "paragraphs": [
-        "All’interno dell’elenco, sì. Ogni tocco estrae un versetto dal tema scelto con la stessa probabilità, usando il generatore di numeri casuali del tuo browser, e non mostra mai lo stesso versetto due volte di fila. L’elenco è scelto a mano e non è la Bibbia intera, quindi qui non ti capiterà una genealogia né un passo di leggi."
+        "All’interno dell’elenco, sì. Ogni tocco estrae un versetto dal tema scelto con la stessa probabilità, usando il generatore di numeri casuali del tuo browser, e non mostra mai lo stesso versetto due volte di fila. L’elenco è scelto a mano e non è la Bibbia intera, quindi qui non ti capiterà una genealogia né un elenco di leggi."
       ]
     },
     {
@@ -62,14 +62,14 @@
     {
       "heading": "Come faccio a vedere un versetto biblico ogni giorno senza aprire una pagina?",
       "paragraphs": [
-        "Il modo più semplice è un’app che tenga la Scrittura sulla schermata di blocco dell’iPhone. FaithWall lo fa con un versetto scelto da te, come sfondo applicato da un comando rapido di iOS oppure come widget della schermata di blocco che mostra quel versetto (un’impostazione facoltativa, disattivata di default, fa mostrare al widget versetti a caso al suo posto).",
+        "Il modo più semplice è un’app che tenga la Scrittura sulla schermata di blocco dell’iPhone. FaithWall lo fa con un versetto scelto da te, come sfondo applicato da un comando rapido di Apple oppure come widget della schermata di blocco che mostra quel versetto (un’impostazione facoltativa, disattivata di default, fa mostrare al widget versetti a caso al suo posto).",
         "La nostra [[daily-scripture-lock-screen|guida al versetto del giorno sulla schermata di blocco]] spiega la configurazione, le differenze tra sfondo e widget e quali versetti si leggono meglio su uno schermo piccolo. Se un versetto qui ti colpisce, il pulsante che trovi sotto lo trasforma in un’immagine di sfondo."
       ]
     },
     {
       "heading": "Come uso un versetto a caso per memorizzare o per il mio momento di preghiera?",
       "paragraphs": [
-        "Usa il versetto a caso come punto di partenza, non come l’intera pratica. Leggilo ad alta voce qualche volta e restaci sopra per un minuto. Per memorizzare, scegli il tema che corrisponde a ciò su cui stai lavorando, come forza o pace, e tocca finché un versetto non ti parla proprio di quello.",
+        "Usa il versetto a caso come punto di partenza, non come tutto il tuo momento di preghiera. Leggilo ad alta voce qualche volta e meditalo per un minuto. Per memorizzare, scegli il tema che corrisponde a ciò su cui stai lavorando, come forza o pace, e tocca il pulsante finché un versetto non ti parla proprio di quello.",
         "Copia il versetto, annota il riferimento insieme alle parole, poi leggi nella tua Bibbia il capitolo in cui si trova."
       ]
     }
@@ -90,11 +90,11 @@
     },
     {
       "question": "Questo generatore salva o registra qualcosa?",
-      "answer": "Per usare questa pagina non devi accedere, e l’estrazione avviene nel tuo browser. Il versetto che ti è uscito non viene inviato da nessuna parte."
+      "answer": "Per usare questa pagina non serve accedere, e l’estrazione avviene nel tuo browser. Il versetto che ti è uscito non viene inviato da nessuna parte."
     },
     {
       "question": "Che differenza c’è rispetto a un versetto del giorno?",
-      "answer": "Un versetto del giorno è un versetto fisso che cambia secondo un orario, di solito ogni 24 ore. Questo generatore ti dà un versetto nuovo a ogni tocco, senza orari e senza attese. Va bene per un momento veloce, ma per vederlo devi aprire questa pagina; un’app per la schermata di blocco tiene in vista il versetto che hai scelto ogni volta che guardi il telefono."
+      "answer": "Un versetto del giorno è un versetto già stabilito che cambia a scadenza fissa, di solito ogni 24 ore. Questo generatore ti dà un versetto nuovo a ogni tocco, senza orari e senza attese. Va bene quando hai solo un momento, ma per vederlo devi aprire questa pagina; un’app per la schermata di blocco tiene in vista il versetto che hai scelto ogni volta che guardi il telefono."
     },
     {
       "question": "Il versetto a caso viene pescato da tutta la Bibbia?",

@@ -87,7 +87,7 @@
       },
       "reminders": {
         "title": "Recordatorios diarios",
-        "text": "Recordatorios diarios que te llaman de vuelta a Él."
+        "text": "Recordatorios diarios que te invitan a volver a Él."
       },
       "wallpapers": {
         "title": "Fondos de fe",
@@ -95,7 +95,7 @@
       },
       "preview": {
         "title": "Vista previa en vivo",
-        "text": "Mira cualquier fondo en vivo antes de ponerlo.",
+        "text": "Mira cómo queda cualquier fondo antes de ponerlo.",
         "makerLink": "Prueba el creador de fondos →"
       }
     },
@@ -143,7 +143,7 @@
       },
       {
         "title": "Míralo y ponlo",
-        "description": "Míralo en vivo antes de ponerlo. FaithWall lo aplica con un atajo de Apple y se queda hasta que elijas otro."
+        "description": "Mira cómo queda antes de ponerlo. FaithWall lo aplica con un atajo de Apple y se queda hasta que elijas otro."
       }
     ],
     "app": {
@@ -170,7 +170,7 @@
         "$id": "how-it-works",
         "$visual": "setup",
         "q": "¿Cómo funciona FaithWall?",
-        "a": "El versículo lo eliges tú, por libro, capítulo y versículo o con el buscador, en {translations} traducciones. Luego decides cómo verlo: como fondo a pantalla completa en la pantalla de bloqueo, que se aplica con un atajo de Apple, o como un widget compacto en la pantalla de bloqueo que muestra el versículo elegido (el ajuste opcional «Rotar versículos automáticamente», desactivado de forma predeterminada, hace que muestre versículos al azar, que cambian cada hora, cada 8 horas o una vez al día). FaithWall incluye una Biblia para recorrer todos los libros y capítulos y encontrar tu versículo, pero está pensada para la pantalla de bloqueo, no para el estudio."
+        "a": "El versículo lo eliges tú, por libro, capítulo y versículo o con el buscador, en {translations} traducciones. Luego decides cómo verlo: como fondo a pantalla completa en la pantalla de bloqueo, que se aplica con un atajo de Apple, o como un widget compacto en la pantalla de bloqueo que muestra el versículo elegido (el ajuste opcional «Rotar versículos automáticamente», desactivado de forma predeterminada, hace que muestre versículos al azar, que cambian cada hora, cada 8 horas o una vez al día). FaithWall incluye una Biblia para recorrer todos los libros y capítulos y encontrar tu versículo, pero la app está pensada para la pantalla de bloqueo, no para el estudio bíblico."
       },
       {
         "$id": "which-iphones",
@@ -207,7 +207,7 @@
     "apps": {
       "calendar": "Calendario",
       "photos": "Fotos",
-      "weather": "Clima",
+      "weather": "Tiempo",
       "notes": "Notas",
       "clock": "Reloj",
       "maps": "Mapas",

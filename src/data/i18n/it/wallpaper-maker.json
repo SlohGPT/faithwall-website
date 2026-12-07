@@ -10,7 +10,7 @@
       "Formati di sfondo per iPhone, iPhone Pro Max, Android e desktop 4K",
       "Sette stili generati, senza foto d’archivio",
       "Tiene il testo lontano dall’orologio e dai pulsanti in basso della schermata di blocco dell’iPhone",
-      "Funziona nel browser; non viene caricato nulla"
+      "Funziona nel browser; non viene inviato nulla"
     ],
     "authorJobTitle": "Fondatore"
   },
@@ -21,7 +21,7 @@
   "hero": {
     "eyebrow": "Strumento gratuito",
     "title": "Sfondi con versetti biblici: crea il tuo",
-    "intro": "Scrivi o scegli un versetto, decidi uno stile e un formato di schermo e scarica uno sfondo per la schermata di blocco dell’iPhone, per il telefono Android o per il computer. Nei formati per telefono il versetto resta lontano dall’orologio e dai pulsanti in basso."
+    "intro": "Scrivi o scegli un versetto, decidi lo stile e il formato dello schermo e scarica uno sfondo per la schermata di blocco dell’iPhone, per il telefono Android o per il computer. Nei formati per telefono il versetto resta lontano dall’orologio e dai pulsanti in basso."
   },
   "preview": {
     "canvasLabel": "Anteprima dello sfondo: {text} {reference}",
@@ -143,7 +143,7 @@
     {
       "$v": "25:3:22-23",
       "ref": "Lamentazioni 3:22-23",
-      "text": "Le sue compassioni non sono esaurite; si rinnovano ogni mattina. Grande è la tua fedeltà!"
+      "text": "È una grazia dell’Eterno che non siamo stati interamente distrutti; poiché le sue compassioni non sono esaurite; si rinnovano ogni mattina. Grande è la tua fedeltà!"
     }
   ],
   "background": {
@@ -213,7 +213,7 @@
     "heading": "Scarica",
     "button": "Scarica PNG",
     "busy": "Creazione in corso...",
-    "facts": "{width}×{height} px, senza filigrana, non viene caricato nulla",
+    "facts": "{width}×{height} px, senza filigrana, non viene inviato nulla",
     "share": "Salva o condividi l’immagine",
     "shareTitle": "Sfondo con versetto biblico",
     "filePrefix": "sfondo-versetto-biblico",
@@ -258,12 +258,12 @@
   },
   "quickAnswer": {
     "label": "Risposta rapida:",
-    "text": "questo creatore gratuito di sfondi con versetti biblici trasforma qualsiasi versetto in un’immagine per telefono o computer direttamente nel browser, con un’impaginazione che tiene il testo lontano dall’orologio e dai pulsanti in basso della schermata di blocco dell’iPhone, e la esporta in PNG senza caricare nulla."
+    "text": "questo creatore gratuito di sfondi con versetti biblici trasforma qualsiasi versetto in un’immagine per telefono o computer direttamente nel browser, con un’impaginazione che tiene il testo lontano dall’orologio e dai pulsanti in basso della schermata di blocco dell’iPhone, e la esporta in PNG senza inviare nulla."
   },
   "guide": {
     "make": {
       "heading": "Come si crea uno sfondo con un versetto biblico per iPhone?",
-      "intro": "Scrivi o incolla un versetto, aggiungi il riferimento, scegli uno stile e il formato iPhone, poi salva l’immagine. Il creatore qui sopra la disegna su un canvas nel tuo browser, tiene le parole fuori dalla zona dell’orologio ed esporta un PNG che imposti come schermata di blocco da Foto in pochi tocchi.",
+      "intro": "Scrivi o incolla un versetto, aggiungi il riferimento, scegli uno stile e il formato iPhone, poi salva l’immagine. Lo strumento qui sopra la disegna su un canvas nel tuo browser, tiene le parole fuori dalla zona dell’orologio ed esporta un PNG che imposti come sfondo della schermata di blocco da Foto, in pochi tocchi.",
       "diagram": [
         "Versetto",
         "Stile",
@@ -340,17 +340,17 @@
       },
       {
         "question": "Perché negli sfondi per iPhone il versetto è così in basso?",
-        "answer": "La schermata di blocco dell’iPhone disegna la data, l’orologio e gli eventuali widget più o meno sul terzo superiore dell’immagine, mentre i pulsanti della torcia e della fotocamera stanno in basso. Nei formati per telefono il creatore tiene il versetto tra queste due zone. Usa il selettore Al centro o Più in basso per spostarlo all’interno di quello spazio."
+        "answer": "La schermata di blocco dell’iPhone disegna la data, l’orologio e gli eventuali widget più o meno sul terzo superiore dell’immagine, mentre i pulsanti della torcia e della fotocamera stanno in basso. Nei formati per telefono lo strumento tiene il versetto tra queste due zone. Usa il selettore Al centro o Più in basso per spostarlo all’interno di quello spazio."
       },
       {
-        "question": "Che differenza c’è tra questo creatore e FaithWall?",
+        "question": "Che differenza c’è tra questo strumento e FaithWall?",
         "answer": "Questa pagina crea una sola immagine, che poi imposti a mano. FaithWall è un’app per iPhone in cui scegli un versetto (per riferimento o con la ricerca, tra 24 traduzioni) e l’app lo mette sulla tua schermata di blocco come sfondo applicato da un comando rapido di Apple, oppure come widget della schermata di blocco che mostra quel versetto (o versetti a caso, se attivi l’impostazione facoltativa «Ruota i versetti automaticamente»)."
       }
     ]
   },
   "gallery": {
-    "heading": "Sfondi con versetti biblici pronti da usare",
-    "intro": "Ognuno è un’immagine a grandezza piena: gli sfondi per iPhone misurano 1179 per 2556 e quelli per desktop sono in 4K. Per usarne uno su iPhone, salvalo in Foto (apri l’immagine, tienila premuta e scegli di salvarla in Foto), aprilo in Foto, tocca Condividi e poi Usa come sfondo. Il versetto è volutamente più in basso del centro, perché la schermata di blocco disegna la data, l’orologio e i widget sul terzo superiore dell’immagine. Tocca Personalizza per aprire lo stesso versetto e lo stesso stile nel creatore qui sopra e cambiare quello che vuoi.",
+    "heading": "Sfondi cristiani con versetti biblici, pronti da usare",
+    "intro": "Ognuno è un’immagine a piena risoluzione: gli sfondi per iPhone misurano 1179 per 2556 e quelli per desktop sono in 4K. Per usarne uno su iPhone, salvalo in Foto (apri l’immagine, tienila premuta e scegli di salvarla in Foto), aprilo in Foto, tocca Condividi e poi Usa come sfondo. Il versetto è volutamente più in basso del centro, perché la schermata di blocco disegna la data, l’orologio e i widget sul terzo superiore dell’immagine. Tocca Personalizza per aprire lo stesso versetto e lo stesso stile nello strumento qui sopra e cambiare quello che vuoi.",
     "filterLabel": "Filtra gli sfondi per tema",
     "all": "Tutti",
     "phones": "Sfondi per la schermata di blocco dell’iPhone",

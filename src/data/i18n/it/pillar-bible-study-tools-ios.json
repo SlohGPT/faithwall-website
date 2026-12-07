@@ -1,6 +1,6 @@
 {
   "title": "Studio biblico su iPhone: gli strumenti che funzionano davvero",
-  "intro": "Il telefono è spesso il posto dove lo studio biblico muore: vince la distrazione, e il versetto letto alle 7:00 alle 7:05 è già sparito. Ma pochi strumenti di iOS ribaltano la situazione. Usato bene, l’iPhone è un ottimo kit per lo studio della Bibbia.",
+  "intro": "Il telefono è spesso il posto dove lo studio biblico muore: vince la distrazione, e il versetto letto alle 7:00, alle 7:05 è già sparito. Ma bastano pochi strumenti di iOS per ribaltare la situazione. Usato bene, l’iPhone è un ottimo kit per lo studio della Bibbia.",
   "metaTitle": "Studio biblico su iPhone: app e metodo (2026)",
   "metaDescription": "Organizza il tuo studio biblico su iPhone: un’app di lettura, un sistema per memorizzare, un commentario e un versetto sulla schermata di blocco.",
   "howToName": "Studiare un versetto biblico per una settimana con l’iPhone",
@@ -22,7 +22,7 @@
         "**Un’app principale di lettura:** la tua traduzione (CEI, Nuova Riveduta, Nuova Diodati o quella che leggi in chiesa), i tuoi appunti e le tue evidenziazioni in un solo posto.",
         "**Un sistema di memorizzazione:** con la ripetizione dilazionata i versetti passano dagli occhi al cuore.",
         "**Un commentario:** quando un versetto lascia dei dubbi, il contesto deve essere a due tocchi di distanza.",
-        "**Una superficie che non ti lascia dimenticare:** un versetto sulla schermata di blocco o in un widget."
+        "**Un posto che non ti lascia dimenticare:** un versetto sulla schermata di blocco o in un widget."
       ]
     },
     {
@@ -37,12 +37,12 @@
     {
       "type": "steps",
       "items": [
-        "Domenica: scegli un versetto e mettilo sulla schermata di blocco con FaithWall. Resta lì tutta la settimana, finché non ne scegli un altro.",
+        "Domenica: scegli un versetto e mettilo sulla schermata di blocco con FaithWall. Resterà lì tutta la settimana, finché non ne scegli un altro.",
         "Lunedì: leggi nella tua app della Bibbia il paragrafo che lo contiene. Evidenzialo.",
         "Martedì: leggi il capitolo intero. Prendi nota del contesto.",
         "Mercoledì: leggi un commentario sul versetto. Scrivi una frase.",
-        "Giovedì: prega il versetto: trasformalo in lode, richiesta e ringraziamento.",
-        "Venerdì: condividilo o insegnalo: mandalo a un amico, con una frase su che cosa ha significato per te."
+        "Giovedì: prega il versetto. Trasformalo in lode, richiesta e ringraziamento.",
+        "Venerdì: condividilo o insegnalo. Mandalo a un amico, con una frase su che cosa ha significato per te."
       ]
     },
     {
@@ -52,7 +52,7 @@
     },
     {
       "type": "paragraph",
-      "text": "FaithWall ha una sua Bibbia in cui sfogliare libri e capitoli e trovare il tuo versetto tra 24 traduzioni, ma è pensata per la schermata di blocco, non per lo studio: per leggere, evidenziare e confrontare usa la tua app di lettura. Nel [[christian-app-comparisons|confronto tra app cristiane]] spieghiamo a che cosa serve ciascuna e, se vuoi preparare tu l’immagine del versetto, prova il [[wallpaper-maker|creatore di sfondi con versetti biblici]]."
+      "text": "FaithWall ha una sua Bibbia in cui sfogliare libri e capitoli e trovare il tuo versetto tra 24 traduzioni, ma l’app è pensata per la schermata di blocco, non per lo studio: per leggere, evidenziare e confrontare usa la tua app di lettura. Nel [[christian-app-comparisons|confronto tra app cristiane]] spieghiamo a che cosa serve ciascuna e, se vuoi preparare tu l’immagine del versetto, prova il [[wallpaper-maker|creatore di sfondi con versetti biblici]]."
     },
     {
       "type": "verse",

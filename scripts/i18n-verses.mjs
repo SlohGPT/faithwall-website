@@ -163,7 +163,7 @@ const FIXES = existsSync(join(I18N, 'bible-fixes.json')) ? readJson(join(I18N, '
 function fixed(id, b, c, v, text) {
   for (const f of FIXES.filter((x) => x.bible === id && x.at === `${b}:${c}:${v}`)) {
     if (!text.includes(f.from)) throw new Error(`bible-fixes.json: "${f.from}" is not in ${id} ${f.at}; delete the fix`);
-    text = text.replace(f.from, f.to);
+    text = text.split(f.from).join(f.to); // every occurrence in that verse
   }
   return text;
 }

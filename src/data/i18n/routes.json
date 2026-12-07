@@ -4,7 +4,7 @@
     "home": {
       "type": "home",
       "ct": "web-home-hero",
-      "lastmod": "2026-12-08",
+      "lastmod": "2026-12-07",
       "paths": {
         "en": "/",
         "es": "/es",
@@ -21,7 +21,7 @@
     "wallpaper-maker": {
       "type": "maker",
       "ct": "web-maker",
-      "lastmod": "2026-12-08",
+      "lastmod": "2026-12-07",
       "paths": {
         "en": "/bible-verse-wallpaper-maker",
         "es": "/es/fondos-de-pantalla-cristianos",
@@ -39,7 +39,7 @@
       "type": "generator",
       "ct": "web-random",
       "held": "drop-watch",
-      "lastmod": "2026-12-08",
+      "lastmod": "2026-12-07",
       "paths": {
         "en": "/random-bible-verse",
         "es": "/es/versiculo-de-la-biblia-al-azar",
@@ -56,7 +56,7 @@
     "daily-scripture-lock-screen": {
       "type": "pillar",
       "ct": "web-pillar",
-      "lastmod": "2026-12-08",
+      "lastmod": "2026-12-07",
       "paths": {
         "en": "/daily-scripture-lock-screen",
         "es": "/es/versiculo-del-dia-pantalla-de-bloqueo",
@@ -73,7 +73,7 @@
     "prayer-life-iphone": {
       "type": "pillar",
       "ct": "web-pillar",
-      "lastmod": "2026-12-08",
+      "lastmod": "2026-12-07",
       "paths": {
         "en": "/prayer-life-iphone",
         "es": "/es/vida-de-oracion-iphone",
@@ -90,7 +90,7 @@
     "faith-based-productivity": {
       "type": "pillar",
       "ct": "web-pillar",
-      "lastmod": "2026-12-08",
+      "lastmod": "2026-12-07",
       "paths": {
         "en": "/faith-based-productivity",
         "es": "/es/productividad-cristiana",
@@ -107,7 +107,7 @@
     "bible-study-tools-ios": {
       "type": "pillar",
       "ct": "web-pillar",
-      "lastmod": "2026-12-08",
+      "lastmod": "2026-12-07",
       "paths": {
         "en": "/bible-study-tools-ios",
         "es": "/es/estudio-biblico-iphone",
@@ -124,7 +124,7 @@
     "christian-app-comparisons": {
       "type": "pillar",
       "ct": "web-pillar",
-      "lastmod": "2026-12-08",
+      "lastmod": "2026-12-07",
       "paths": {
         "en": "/christian-app-comparisons",
         "es": "/es/comparativa-apps-cristianas",

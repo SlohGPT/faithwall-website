@@ -69,7 +69,7 @@
     "copy": "Copiar link",
     "copied": "Copiado",
     "copiedStatus": "Link copiado",
-    "onComputer": "Está no computador? Escaneie um código com o iPhone"
+    "onComputer": "Está no computador? Escaneie um código QR com o iPhone"
   },
   "stickyBar": {
     "label": "Instalar o FaithWall",
@@ -81,7 +81,7 @@
     "label": "Pré-visualização"
   },
   "lockfig": {
-    "caption": "{reference} como tela de bloqueio"
+    "caption": "{reference} na tela de bloqueio"
   },
   "notFound": {
     "title": "Página não encontrada | FaithWall",

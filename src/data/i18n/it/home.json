@@ -79,7 +79,7 @@
     "tiles": {
       "lockScreen": {
         "title": "Il versetto che ti serve, sulla schermata di blocco",
-        "text": "Scegli un versetto per libro, capitolo e versetto, oppure cercalo, tra {translations} traduzioni. FaithWall lo imposta come sfondo e resta lì finché non ne scegli un altro."
+        "text": "Scegli un versetto per libro, capitolo e versetto, oppure cercalo, tra {translations} traduzioni. FaithWall lo imposta come sfondo e il versetto resta lì finché non ne scegli un altro."
       },
       "widget": {
         "title": "Un widget con il tuo versetto",
@@ -91,11 +91,11 @@
       },
       "wallpapers": {
         "title": "Sfondi di fede",
-        "text": "Sfondi cinematografici ispirati alla Scrittura. Scegli tra gli sfondi dell’app o usa le tue foto."
+        "text": "Sfondi dal taglio cinematografico ispirati alla Scrittura. Scegli tra gli sfondi dell’app o usa le tue foto."
       },
       "preview": {
-        "title": "Anteprima dal vivo",
-        "text": "Guarda qualsiasi sfondo dal vivo prima di impostarlo.",
+        "title": "Anteprima in tempo reale",
+        "text": "Guarda come appare qualsiasi sfondo prima di impostarlo.",
         "makerLink": "Prova il creatore di sfondi →"
       }
     },
@@ -143,7 +143,7 @@
       },
       {
         "title": "Guarda e imposta",
-        "description": "Guardalo dal vivo prima di impostarlo. FaithWall lo applica con un comando rapido di Apple e resta lì finché non ne scegli un altro."
+        "description": "Guarda come appare prima di impostarlo. FaithWall lo applica con un comando rapido di Apple e il versetto resta lì finché non ne scegli un altro."
       }
     ],
     "app": {
@@ -170,7 +170,7 @@
         "$id": "how-it-works",
         "$visual": "setup",
         "q": "Come funziona FaithWall?",
-        "a": "Il versetto lo scegli tu, per libro, capitolo e versetto oppure con la ricerca, tra {translations} traduzioni. Poi decidi come vederlo: come sfondo a tutto schermo sulla schermata di blocco, applicato con un comando rapido di Apple, oppure come widget compatto sulla schermata di blocco che mostra il versetto scelto (l’impostazione facoltativa «Ruota i versetti automaticamente», disattivata di default, gli fa mostrare versetti a caso, che cambiano ogni ora, ogni 8 ore o una volta al giorno). FaithWall include una Bibbia in cui sfogliare tutti i libri e i capitoli per trovare il tuo versetto, ma è pensata per la schermata di blocco, non per lo studio."
+        "a": "Il versetto lo scegli tu, per libro, capitolo e versetto oppure con la ricerca, tra {translations} traduzioni. Poi decidi come vederlo: come sfondo a tutto schermo sulla schermata di blocco, applicato con un comando rapido di Apple, oppure come widget compatto sulla schermata di blocco che mostra il versetto scelto (l’impostazione facoltativa «Ruota i versetti automaticamente», disattivata di default, gli fa mostrare versetti a caso, che cambiano ogni ora, ogni 8 ore o una volta al giorno). FaithWall include una Bibbia in cui sfogliare tutti i libri e i capitoli per trovare il tuo versetto, ma l’app è pensata per la schermata di blocco, non per lo studio biblico."
       },
       {
         "$id": "which-iphones",
