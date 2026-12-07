@@ -1,15 +1,44 @@
 import { useState, useEffect, useRef, useCallback } from 'react';
 import { ChevronDown, Menu, X } from 'lucide-react';
 import { Link } from 'react-router-dom';
-import { appStoreUrl } from '../lib/appStore';
 import { useStaticBars } from '../lib/useVisualZoom';
 import { COMPARE_LINKS, GUIDE_LINKS, TOOL_LINKS, type SiteLink } from '../lib/siteLinks';
+import en from '../data/i18n/en/ui.json';
+import { useAppStoreUrl, useCopy, useIsLocalized, usePagePath } from '../i18n/LangContext';
 
 const NAV_LINK = 'text-lg font-semibold text-white hover:text-white/70 transition-colors duration-300 px-3 xl:px-4 py-3 rounded-lg';
 const GROUP_LABEL = 'px-3 pt-2 pb-1 text-[13px] font-semibold uppercase tracking-wider text-white/65';
 const PANEL_LINK = 'block rounded-lg px-3 py-2.5 text-base font-semibold text-white/85 hover:bg-white/5 hover:text-white transition-colors';
 const MOBILE_ROW = 'flex min-h-[48px] items-center rounded-lg px-4 text-lg font-semibold text-white/85 hover:bg-white/5 hover:text-white transition-colors';
 const MOBILE_TOP_ROW = 'flex min-h-[52px] items-center rounded-lg px-4 text-xl font-semibold text-white/85 hover:bg-white/5 hover:text-white transition-colors';
+
+/** Page ids (src/data/i18n/routes.json) behind the Guides menu and the footer columns of a translated page. */
+export const GUIDE_PAGES = [
+  'daily-scripture-lock-screen',
+  'prayer-life-iphone',
+  'bible-study-tools-ios',
+  'faith-based-productivity',
+  'christian-app-comparisons',
+] as const;
+export const TOOL_PAGES = ['wallpaper-maker', 'random-verse'] as const;
+
+/**
+ * Site links of the page's language. English pages keep the lists of lib/siteLinks. A translated page links only
+ * what is published in its language (guides, tools; no blog, no comparison pages): a page that is held or not
+ * translated is left out, and `home` is the language's own home page, also for the #anchors.
+ */
+export function useSiteNav() {
+  const t = useCopy('ui', en);
+  const localized = useIsLocalized();
+  const pathOf = usePagePath();
+  if (!localized) return { localized, home: '/', guides: GUIDE_LINKS, tools: TOOL_LINKS, compare: COMPARE_LINKS };
+  const live = (ids: readonly (keyof typeof en.links)[]): SiteLink[] =>
+    ids.flatMap((id) => {
+      const href = pathOf(id);
+      return href ? [{ name: t.links[id], href }] : [];
+    });
+  return { localized, home: pathOf('home') ?? '/', guides: live(GUIDE_PAGES), tools: live(TOOL_PAGES), compare: [] as SiteLink[] };
+}
 
 function LinkGroup({ label, links, onNavigate }: { label: string; links: SiteLink[]; onNavigate: () => void }) {
   return (
@@ -34,6 +63,8 @@ function LinkGroup({ label, links, onNavigate }: { label: string; links: SiteLin
  * Enter/Space toggle (native button), Escape closes and returns focus to the button, a click or focus outside closes.
  */
 function GuidesMenu() {
+  const t = useCopy('ui', en).nav;
+  const nav = useSiteNav();
   const [open, setOpen] = useState(false);
   const wrapRef = useRef<HTMLDivElement>(null);
   const buttonRef = useRef<HTMLButtonElement>(null);
@@ -53,6 +84,9 @@ function GuidesMenu() {
       document.removeEventListener('focusin', onFocusIn);
     };
   }, [open]);
+
+  // A translated page whose language has no guide and no tool yet: no menu.
+  if (nav.localized && nav.guides.length + nav.tools.length === 0) return null;
 
   return (
     <div
@@ -74,7 +108,7 @@ function GuidesMenu() {
         aria-controls="guides-menu-panel"
         onClick={() => setOpen((v) => !v)}
       >
-        Guides
+        {t.guides}
         <ChevronDown className={`h-4 w-4 transition-transform duration-200 ${open ? 'rotate-180' : ''}`} aria-hidden="true" />
       </button>
       <div
@@ -84,11 +118,20 @@ function GuidesMenu() {
         }`}
       >
         <div className="grid grid-cols-2 gap-x-4">
-          <LinkGroup label="Guides" links={GUIDE_LINKS} onNavigate={() => setOpen(false)} />
-          <div className="space-y-2">
-            <LinkGroup label="Compare" links={COMPARE_LINKS} onNavigate={() => setOpen(false)} />
-            <LinkGroup label="Free tools" links={TOOL_LINKS} onNavigate={() => setOpen(false)} />
-          </div>
+          {nav.localized ? (
+            <>
+              {nav.guides.length > 0 && <LinkGroup label={t.guides} links={nav.guides} onNavigate={() => setOpen(false)} />}
+              {nav.tools.length > 0 && <LinkGroup label={t.freeTools} links={nav.tools} onNavigate={() => setOpen(false)} />}
+            </>
+          ) : (
+            <>
+              <LinkGroup label={t.guides} links={GUIDE_LINKS} onNavigate={() => setOpen(false)} />
+              <div className="space-y-2">
+                <LinkGroup label={t.compare} links={COMPARE_LINKS} onNavigate={() => setOpen(false)} />
+                <LinkGroup label={t.freeTools} links={TOOL_LINKS} onNavigate={() => setOpen(false)} />
+              </div>
+            </>
+          )}
         </div>
       </div>
     </div>
@@ -96,6 +139,11 @@ function GuidesMenu() {
 }
 
 export default function Navigation() {
+  const t = useCopy('ui', en).nav;
+  const nav = useSiteNav();
+  const storeUrl = useAppStoreUrl()('web-site');
+  // "/#features" on English pages, "/es#features" on a translated one.
+  const anchor = (id: string) => `${nav.home}#${id}`;
   const [hasScrolled, setHasScrolled] = useState(false);
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
   const [containerSize, setContainerSize] = useState({ width: 0, height: 0 });
@@ -329,7 +377,7 @@ export default function Navigation() {
 
           <div className="relative">
             <div className="flex items-center justify-between pl-5 pr-2 py-1.5 md:pl-7 md:pr-3 md:py-2">
-              <Link to="/" className="flex items-center gap-2.5 group pl-1.5">
+              <Link to={nav.home} className="flex items-center gap-2.5 group pl-1.5">
                 <img
                   src="/icon-app-80.webp"
                   alt=""
@@ -346,34 +394,36 @@ export default function Navigation() {
               <div className="flex items-center gap-6 ml-auto">
                 <div className="hidden lg:flex items-center gap-1 xl:gap-2">
                   <GuidesMenu />
-                  <Link to="/blog" className={NAV_LINK}>
-                    Blog
+                  {!nav.localized && (
+                    <Link to="/blog" className={NAV_LINK}>
+                      {t.blog}
+                    </Link>
+                  )}
+                  <Link to={anchor('features')} className={NAV_LINK}>
+                    {t.features}
                   </Link>
-                  <Link to="/#features" className={NAV_LINK}>
-                    Features
+                  <Link to={anchor('how-it-works')} className={NAV_LINK}>
+                    {t.howItWorks}
                   </Link>
-                  <Link to="/#how-it-works" className={NAV_LINK}>
-                    How it works
-                  </Link>
-                  <Link to="/#faq" className={NAV_LINK}>
-                    FAQ
+                  <Link to={anchor('faq')} className={NAV_LINK}>
+                    {t.faq}
                   </Link>
                 </div>
 
                 <a
-                  href={appStoreUrl('web-site')}
+                  href={storeUrl}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="hidden lg:inline-flex items-center justify-center px-7 py-3 bg-white text-surface text-xl font-semibold rounded-full hover:bg-white/90 transition-colors duration-300"
                 >
-                  Get the app
+                  {t.getApp}
                 </a>
 
                 <button
                   ref={menuButtonRef}
                   onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
                   className="lg:hidden p-2 text-white hover:text-white/70 transition-colors duration-300"
-                  aria-label="Toggle menu"
+                  aria-label={t.toggleMenu}
                   aria-expanded={isMobileMenuOpen}
                   aria-controls="mobile-menu-panel"
                 >
@@ -403,68 +453,82 @@ export default function Navigation() {
           }}
         >
           <div className="flex-1 min-h-0 overflow-y-auto overscroll-contain p-3 pb-1">
-            <p className={GROUP_LABEL}>Guides</p>
-            <ul>
-              {GUIDE_LINKS.map((l) => (
-                <li key={l.href}>
-                  <Link to={l.href} className={MOBILE_ROW} onClick={closeMobile}>
-                    {l.name}
+            {nav.guides.length > 0 && (
+              <>
+                <p className={GROUP_LABEL}>{t.guides}</p>
+                <ul>
+                  {nav.guides.map((l) => (
+                    <li key={l.href}>
+                      <Link to={l.href} className={MOBILE_ROW} onClick={closeMobile}>
+                        {l.name}
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
+              </>
+            )}
+            {nav.compare.length > 0 && (
+              <>
+                <p className={`${GROUP_LABEL} mt-2`}>{t.compare}</p>
+                <ul>
+                  {nav.compare.map((l) => (
+                    <li key={l.href}>
+                      <Link to={l.href} className={MOBILE_ROW} onClick={closeMobile}>
+                        {l.name}
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
+              </>
+            )}
+            {nav.tools.length > 0 && (
+              <>
+                <p className={nav.guides.length > 0 ? `${GROUP_LABEL} mt-2` : GROUP_LABEL}>{t.freeTools}</p>
+                <ul>
+                  {nav.tools.map((l) => (
+                    <li key={l.href}>
+                      <Link to={l.href} className={MOBILE_ROW} onClick={closeMobile}>
+                        {l.name}
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
+              </>
+            )}
+            <ul className={nav.guides.length + nav.tools.length > 0 ? 'mt-2 pt-2 border-t border-surface-border' : undefined}>
+              {!nav.localized && (
+                <li>
+                  <Link to="/blog" className={MOBILE_TOP_ROW} onClick={closeMobile}>
+                    {t.blog}
                   </Link>
                 </li>
-              ))}
-            </ul>
-            <p className={`${GROUP_LABEL} mt-2`}>Compare</p>
-            <ul>
-              {COMPARE_LINKS.map((l) => (
-                <li key={l.href}>
-                  <Link to={l.href} className={MOBILE_ROW} onClick={closeMobile}>
-                    {l.name}
-                  </Link>
-                </li>
-              ))}
-            </ul>
-            <p className={`${GROUP_LABEL} mt-2`}>Free tools</p>
-            <ul>
-              {TOOL_LINKS.map((l) => (
-                <li key={l.href}>
-                  <Link to={l.href} className={MOBILE_ROW} onClick={closeMobile}>
-                    {l.name}
-                  </Link>
-                </li>
-              ))}
-            </ul>
-            <ul className="mt-2 pt-2 border-t border-surface-border">
+              )}
               <li>
-                <Link to="/blog" className={MOBILE_TOP_ROW} onClick={closeMobile}>
-                  Blog
+                <Link to={anchor('features')} className={MOBILE_TOP_ROW} onClick={closeMobile}>
+                  {t.features}
                 </Link>
               </li>
               <li>
-                <Link to="/#features" className={MOBILE_TOP_ROW} onClick={closeMobile}>
-                  Features
+                <Link to={anchor('how-it-works')} className={MOBILE_TOP_ROW} onClick={closeMobile}>
+                  {t.howItWorks}
                 </Link>
               </li>
               <li>
-                <Link to="/#how-it-works" className={MOBILE_TOP_ROW} onClick={closeMobile}>
-                  How it works
-                </Link>
-              </li>
-              <li>
-                <Link to="/#faq" className={MOBILE_TOP_ROW} onClick={closeMobile}>
-                  FAQ
+                <Link to={anchor('faq')} className={MOBILE_TOP_ROW} onClick={closeMobile}>
+                  {t.faq}
                 </Link>
               </li>
             </ul>
           </div>
           <div className="shrink-0 p-3 pt-2 border-t border-surface-border">
             <a
-              href={appStoreUrl('web-site')}
+              href={storeUrl}
               target="_blank"
               rel="noopener noreferrer"
               className="flex items-center justify-center w-full px-8 py-3.5 bg-white text-surface text-xl font-semibold rounded-full transition-colors"
               onClick={() => setIsMobileMenuOpen(false)}
             >
-              Get the app
+              {t.getApp}
             </a>
           </div>
         </div>

@@ -1,0 +1,225 @@
+{
+  "meta": {
+    "title": "FaithWall — Daily Bible Verse Lock Screen App for iPhone",
+    "description": "FaithWall (Faith Wall) is an iPhone app, free to download, that puts the Bible verses you choose on your lock screen. See how it works and which translations it supports.",
+    "imageAlt": "FaithWall — Daily Bible Verses on Your iPhone Lock Screen"
+  },
+  "schema": {
+    "appDescription": "FaithWall is an iOS app that displays daily Bible verses on the iPhone lock screen using wallpapers and widgets. Pick your own verse and see Scripture every time you check your phone. Free to download.",
+    "offerDescription": "Free to download.",
+    "operatingSystem": "iOS {minIOS} or later"
+  },
+  "verses": [
+    {
+      "$v": "19:23:1",
+      "ref": "Psalm 23:1",
+      "text": "The LORD is my shepherd; I shall not want."
+    },
+    {
+      "$v": "50:4:13",
+      "ref": "Philippians 4:13",
+      "text": "I can do all things through Christ which strengtheneth me."
+    },
+    {
+      "$v": "19:46:1",
+      "ref": "Psalm 46:1",
+      "text": "God is our refuge and strength, a very present help in trouble."
+    },
+    {
+      "$v": "19:119:105",
+      "ref": "Psalm 119:105",
+      "text": "Thy word is a lamp unto my feet, and a light unto my path."
+    },
+    {
+      "$v": "47:5:7",
+      "ref": "2 Corinthians 5:7",
+      "text": "For we walk by faith, not by sight."
+    },
+    {
+      "$v": "40:11:28",
+      "ref": "Matthew 11:28",
+      "text": "Come unto me, all ye that labour and are heavy laden, and I will give you rest."
+    }
+  ],
+  "usedBy": "Used by {users} people",
+  "getFaithWall": "Get FaithWall",
+  "hero": {
+    "title": {
+      "lead": "Daily Scripture",
+      "accent": "On Your Lock Screen"
+    },
+    "sub": "Pick any verse in {translations} translations, and FaithWall sets it as your iPhone Lock Screen wallpaper. Change it whenever you like.",
+    "listedAs": "Listed on the App Store as {storeName}",
+    "stageLabel": "FaithWall example: an iPhone Lock Screen with a chosen Bible verse, and a Home Screen widget that shows your verse (it can rotate fresh verses if you turn on Auto-rotate verses)",
+    "labels": {
+      "widget": "Widget",
+      "autoRotateOn": "Auto-rotate verses on",
+      "lockScreen": "Lock Screen",
+      "verseYouPick": "the verse you pick",
+      "dayYourVerse": "Day {n} · your verse",
+      "dayNextVerse": "Day {n} · next verse"
+    },
+    "chips": {
+      "translations": "{translations} translations",
+      "appLanguages": "{languages} app languages",
+      "lockOrWidget": "Lock Screen or widget"
+    }
+  },
+  "stats": {
+    "installed": "People have installed FaithWall",
+    "translations": "Bible translations to pick from",
+    "rating": "US App Store rating"
+  },
+  "features": {
+    "eyebrow": "Features",
+    "title": {
+      "lead": "Everything you need for",
+      "accent": "daily spiritual growth"
+    },
+    "tiles": {
+      "lockScreen": {
+        "title": "The Verse You Need, on Your Lock Screen",
+        "text": "Pick a verse by book, chapter and verse, or search for it, in {translations} translations. FaithWall sets it as your wallpaper, and it stays there until you choose another."
+      },
+      "widget": {
+        "title": "A Widget That Starts With Your Verse",
+        "text": "On iOS 16 or later, add a Home Screen or Lock Screen widget. Turn on rotation and it starts with your verse, then shows a fresh verse every hour, 8 hours or day."
+      },
+      "reminders": {
+        "title": "Daily Verse Reminders",
+        "text": "Daily verse reminders that call you back to Him."
+      },
+      "wallpapers": {
+        "title": "Faith Wallpapers",
+        "text": "Cinematic, Scripture-inspired backgrounds. Choose from curated wallpapers or use your own photos."
+      },
+      "preview": {
+        "title": "Preview It Live",
+        "text": "Preview any wallpaper live before you set it.",
+        "makerLink": "Try the wallpaper maker →"
+      }
+    },
+    "art": {
+      "homeScreen": "Home Screen",
+      "lockScreen": "Lock Screen",
+      "notification": {
+        "time": "now",
+        "title": "Quick moment of peace 🕊️",
+        "body": "Your daily verse is ready. Breathe and read."
+      }
+    },
+    "customiser": {
+      "background": "Background",
+      "text": "Text",
+      "backgrounds": {
+        "faithwall": "FaithWall",
+        "ocean-blue": "Ocean Blue",
+        "lavender-purple": "Lavender Purple",
+        "forest-green": "Forest Green",
+        "midnight-blue": "Midnight Blue",
+        "sunset-orange": "Sunset Orange"
+      },
+      "textColors": {
+        "white": "White",
+        "gold": "Gold",
+        "sky": "Sky"
+      }
+    }
+  },
+  "howItWorks": {
+    "eyebrow": "How It Works",
+    "title": {
+      "lead": "Set your verse once.",
+      "accent": "See it every time you look."
+    },
+    "steps": [
+      {
+        "title": "Download",
+        "description": "Download FaithWall from the App Store (free to download)."
+      },
+      {
+        "title": "Choose your verse",
+        "description": "Choose the verse you want to see on your lock screen."
+      },
+      {
+        "title": "Preview and set it",
+        "description": "Preview it live before you set it. FaithWall applies it with an Apple Shortcut, and it stays until you choose another."
+      }
+    ],
+    "app": {
+      "chooseYourVerse": "Choose Your Verse",
+      "explore": "Explore",
+      "search": "Search",
+      "write": "Write",
+      "continue": "Continue",
+      "setAsWallpaper": "Set as Wallpaper",
+      "updating": "Updating wallpaper...",
+      "updated": "Wallpaper Updated!"
+    }
+  },
+  "faq": {
+    "eyebrow": "FAQ",
+    "title": "Common questions",
+    "items": [
+      {
+        "$id": "what-is",
+        "q": "What is FaithWall?",
+        "a": "FaithWall is an iPhone app, free to download, that puts a Bible verse you choose on your lock screen as a wallpaper, or in a lock-screen widget that shows the verse you picked (an optional \"Auto-rotate verses\" setting, off by default, makes it show random verses instead). It installs on iOS {minIOS} or later; the lock-screen widget needs iOS 16 or later."
+      },
+      {
+        "$id": "how-it-works",
+        "$visual": "setup",
+        "q": "How does FaithWall work?",
+        "a": "You pick your own verse by book, chapter and verse or by search, in {translations} translations. Then you choose how to show it: a full-screen lock-screen wallpaper applied with an Apple Shortcut, or a compact lock-screen widget that shows the verse you picked (an optional \"Auto-rotate verses\" setting (off by default) makes it show random verses instead, changing every hour, every 8 hours or once a day). FaithWall has a built-in Bible browser (all books and chapters) for finding your verse, but it is built for the lock screen, not for study."
+      },
+      {
+        "$id": "which-iphones",
+        "q": "Which iPhones does FaithWall work on?",
+        "a": "FaithWall installs on iPhones running iOS {minIOS} or later. The lock-screen widget needs iOS 16 or later, because Apple added lock-screen widgets in iOS 16."
+      },
+      {
+        "$id": "random-verse",
+        "$requires": "random-verse",
+        "q": "Can I get a random Bible verse without downloading anything?",
+        "a": "Yes — try our random Bible verse generator for an instant verse with nothing to download. FaithWall is what you'd set up next if you want a verse you chose on your lock screen.",
+        "link": {
+          "$page": "random-verse",
+          "$path": "/random-bible-verse",
+          "text": "Try the random Bible verse generator"
+        }
+      }
+    ],
+    "diagram": {
+      "pick": "Pick your verse",
+      "choose": "Choose how to show it",
+      "wallpaperOrWidget": "Wallpaper or widget"
+    }
+  },
+  "finalCta": {
+    "title": {
+      "lead": "Start every day",
+      "accent": "with purpose"
+    },
+    "text": "Pick a Bible verse and put it on your lock screen, where you will see it every time you pick up your phone."
+  },
+  "phone": {
+    "search": "Search",
+    "apps": {
+      "calendar": "Calendar",
+      "photos": "Photos",
+      "weather": "Weather",
+      "notes": "Notes",
+      "clock": "Clock",
+      "maps": "Maps",
+      "camera": "Camera",
+      "books": "Books",
+      "music": "Music",
+      "files": "Files",
+      "mail": "Mail",
+      "health": "Health",
+      "settings": "Settings",
+      "messages": "Messages",
+      "compass": "Compass"
+    }
+  }
+}

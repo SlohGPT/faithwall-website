@@ -2,9 +2,11 @@ import { useEffect, useState } from 'react';
 import { BookOpen, ChevronRight, Languages, Smartphone } from 'lucide-react';
 import AppStoreButton, { CTA_BUTTON_CLASS } from './AppStoreButton';
 import { RatingLine } from './AppNudge';
-import { appStoreUrl } from '../lib/appStore';
 import facts from '../data/facts.json';
-import { SHOWCASE_VERSES } from '../data/showcaseVerses';
+import en from '../data/i18n/en/home.json';
+import { useShowcaseVerses } from '../data/showcaseVerses';
+import { useAppStoreUrl, useCopy, useIsLocalized, useLangSite } from '../i18n/LangContext';
+import { fill, splitAt } from './ui/fill';
 import AppLockScreen from './showcase/AppLockScreen';
 import HomeScreenPhone from './showcase/HomeScreen';
 import { useMediaQuery, usePageVisible, usePrefersReducedMotion } from './showcase/utils';
@@ -89,7 +91,7 @@ const LOOP_MS = 4000;
 
 const AVATARS = ['/assets/avatars/avatar-1-72.webp', '/assets/avatars/avatar-2-72.webp', '/assets/avatars/avatar-3-72.webp'];
 
-function useWidgetLoop() {
+function useWidgetLoop(count: number) {
   const reduced = usePrefersReducedMotion();
   const backShown = useMediaQuery('(min-width: 768px)');
   const visible = usePageVisible();
@@ -100,9 +102,9 @@ function useWidgetLoop() {
 
   useEffect(() => {
     if (!running) return;
-    const id = setInterval(() => setIndex((i) => (i + 1) % SHOWCASE_VERSES.length), LOOP_MS);
+    const id = setInterval(() => setIndex((i) => (i + 1) % count), LOOP_MS);
     return () => clearInterval(id);
-  }, [running]);
+  }, [running, count]);
 
   // Reduced motion: back to the static first state.
   useEffect(() => {
@@ -112,16 +114,17 @@ function useWidgetLoop() {
   return { index, setPaused };
 }
 
-function DayCounter({ index }: { index: number }) {
+function DayCounter({ index, count }: { index: number; count: number }) {
+  const t = useCopy('home', en).hero.labels;
   return (
     <span className="grid" aria-hidden="true">
-      {SHOWCASE_VERSES.map((_, i) => (
+      {Array.from({ length: count }, (_, i) => (
         <span
           key={i}
           className="col-start-1 row-start-1 text-brand transition-opacity duration-500"
           style={{ opacity: i === index ? 1 : 0 }}
         >
-          {`Day ${i + 1} · ${i === 0 ? 'your verse' : 'next verse'}`}
+          {fill(i === 0 ? t.dayYourVerse : t.dayNextVerse, { n: i + 1 })}
         </span>
       ))}
     </span>
@@ -129,13 +132,17 @@ function DayCounter({ index }: { index: number }) {
 }
 
 function PhoneStage() {
-  const { index, setPaused } = useWidgetLoop();
-  const lockVerse = SHOWCASE_VERSES[0];
+  const t = useCopy('home', en).hero;
+  const verses = useShowcaseVerses();
+  const { index, setPaused } = useWidgetLoop(verses.length);
+  const translations = splitAt(t.chips.translations, 'translations');
+  const appLanguages = splitAt(t.chips.appLanguages, 'languages');
+  const lockVerse = verses[0];
 
   return (
     <div
       role="img"
-      aria-label="FaithWall example: an iPhone Lock Screen with a chosen Bible verse, and a Home Screen widget that shows your verse (it can rotate fresh verses if you turn on Auto-rotate verses)"
+      aria-label={t.stageLabel}
       className="hero-stage animate-fade-in-slide"
       onPointerEnter={(e) => e.pointerType === 'mouse' && setPaused(true)}
       onPointerLeave={(e) => e.pointerType === 'mouse' && setPaused(false)}
@@ -153,7 +160,7 @@ function PhoneStage() {
         {/* back phone: Home Screen with the medium widget (tablet width and up) */}
         <div className="hero-back" data-hero-back>
           <div className="hero-back-dim">
-            <HomeScreenPhone verse={SHOWCASE_VERSES[index]} wallpaper="dawn" />
+            <HomeScreenPhone verse={verses[index]} wallpaper="dawn" />
           </div>
         </div>
 
@@ -164,30 +171,30 @@ function PhoneStage() {
 
         <div aria-hidden="true" className="hero-label hero-label-widget text-white/90">
           <div>
-            <span className="font-semibold text-white">Widget</span>
+            <span className="font-semibold text-white">{t.labels.widget}</span>
             <span className="text-white/40">{' · '}</span>
-            <span className="text-white/70">Auto-rotate verses on</span>
+            <span className="text-white/70">{t.labels.autoRotateOn}</span>
           </div>
-          <DayCounter index={index} />
+          <DayCounter index={index} count={verses.length} />
         </div>
         <div aria-hidden="true" className="hero-label hero-label-lock text-white/90">
-          <span className="font-semibold text-white">Lock Screen</span>
+          <span className="font-semibold text-white">{t.labels.lockScreen}</span>
           <span className="text-white/40">{' · '}</span>
-          <span className="text-white/70">the verse you pick</span>
+          <span className="text-white/70">{t.labels.verseYouPick}</span>
         </div>
         {/* feature chips: true facts from facts.json, in a row under the phones (wide layout only), never on a screen */}
         <div aria-hidden="true" className="hero-chips">
           <div className="hero-chip">
             <span className="hero-chip-ico"><BookOpen /></span>
-            {facts.translationCount} translations
+            {translations[0]}{facts.translationCount}{translations[1]}
           </div>
           <div className="hero-chip">
             <span className="hero-chip-ico"><Languages /></span>
-            {facts.uiLanguageCount} app languages
+            {appLanguages[0]}{facts.uiLanguageCount}{appLanguages[1]}
           </div>
           <div className="hero-chip">
             <span className="hero-chip-ico"><Smartphone /></span>
-            Lock Screen or widget
+            {t.chips.lockOrWidget}
           </div>
         </div>
       </div>
@@ -199,6 +206,12 @@ function PhoneStage() {
 }
 
 export default function Hero() {
+  const home = useCopy('home', en);
+  const t = home.hero;
+  const localized = useIsLocalized();
+  const site = useLangSite();
+  const storeUrl = useAppStoreUrl()('web-home-hero');
+  const listedAs = splitAt(t.listedAs, 'storeName');
   return (
     <section data-hero className="hero relative overflow-hidden bg-surface">
       <style dangerouslySetInnerHTML={{ __html: HERO_CSS }} />
@@ -230,34 +243,34 @@ export default function Hero() {
                   />
                 ))}
               </div>
-              <span className="text-base font-medium text-white/70">{`Used by ${facts.userFloorText} people`}</span>
+              <span className="text-base font-medium text-white/70">{fill(home.usedBy, { users: facts.userFloorText })}</span>
             </div>
 
             <h1 className="hero-h1 font-bold tracking-tight text-white animate-fade-up-d2">
-              Daily Scripture
+              {t.title.lead}
               <br />
-              <span className="text-white/40">On Your Lock Screen</span>
+              <span className="text-white/40">{t.title.accent}</span>
             </h1>
 
             <p className="hero-sub max-w-xl text-balance text-white/60 animate-fade-up-d3">
-              {`Pick any verse in ${facts.translationCount} translations, and FaithWall sets it as your iPhone Lock Screen wallpaper. Change it whenever you like.`}
+              {fill(t.sub, { translations: facts.translationCount })}
             </p>
 
             <div className="animate-fade-up-d4">
               <div data-hero-cta className="hero-ctas flex flex-row flex-wrap items-center gap-x-4 gap-y-3">
-                <AppStoreButton size="cta" href={appStoreUrl('web-home-hero')} />
+                <AppStoreButton size="cta" href={storeUrl} />
                 <a
-                  href={appStoreUrl('web-home-hero')}
+                  href={storeUrl}
                   target="_blank"
                   rel="noopener noreferrer"
                   className={CTA_BUTTON_CLASS}
                 >
-                  Get FaithWall
+                  {home.getFaithWall}
                   <ChevronRight className="ml-1.5 hidden h-5 w-5 sm:block lg:h-6 lg:w-6" aria-hidden="true" />
                 </a>
               </div>
               <RatingLine className="hero-rating mt-3 text-sm text-white/60" />
-              <p className="mt-1.5 text-sm text-white/50">Listed on the App Store as {facts.storeName}</p>
+              <p className="mt-1.5 text-sm text-white/50">{listedAs[0]}{localized ? site.store.name : facts.storeName}{listedAs[1]}</p>
             </div>
           </div>
 

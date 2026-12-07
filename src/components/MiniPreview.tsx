@@ -1,6 +1,8 @@
 import { useEffect, useState, type RefObject } from 'react';
 import { Eye } from 'lucide-react';
 import { useStaticBars } from '../lib/useVisualZoom';
+import en from '../data/i18n/en/ui.json';
+import { useCopy } from '../i18n/LangContext';
 
 interface MiniPreviewProps {
   /** The full preview. The pill only shows while this is off-screen. */
@@ -18,6 +20,7 @@ interface MiniPreviewProps {
  * is on screen it sits above it (StickyInstallBar publishes --install-bar-h).
  */
 export default function MiniPreview({ previewRef, areaRef, downloadRef }: MiniPreviewProps) {
+  const t = useCopy('ui', en).miniPreview;
   const [previewInView, setPreviewInView] = useState(true);
   const [areaInView, setAreaInView] = useState(false);
   const [downloadInView, setDownloadInView] = useState(false);
@@ -52,7 +55,7 @@ export default function MiniPreview({ previewRef, areaRef, downloadRef }: MiniPr
   return (
     <button
       type="button"
-      aria-label="Show preview"
+      aria-label={t.show}
       onClick={scrollBack}
       tabIndex={show ? 0 : -1}
       aria-hidden={show ? undefined : true}
@@ -62,7 +65,7 @@ export default function MiniPreview({ previewRef, areaRef, downloadRef }: MiniPr
       style={{ bottom: 'calc(var(--install-bar-h, env(safe-area-inset-bottom, 0px)) + 12px)' }}
     >
       <Eye className="h-4 w-4" aria-hidden="true" />
-      Preview
+      {t.label}
     </button>
   );
 }

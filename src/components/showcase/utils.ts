@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
+import { useIsLocalized, useLang } from '../../i18n/LangContext';
 
 /** Container-query width unit helper: cq(5) -> "5cqw". Every mockup sizes itself from its own screen width. */
 export const cq = (n: number) => `${Math.round(n * 1000) / 1000}cqw`;
@@ -39,17 +40,23 @@ export function usePageVisible(): boolean {
   return visible;
 }
 
-/** "Monday, November 16": the Lock Screen date line, written in full as iOS does (weekday, month, day; en-US). */
-export function formatLockDate(d: Date): string {
-  return d.toLocaleDateString('en-US', { weekday: 'long', month: 'long', day: 'numeric' });
+/**
+ * "Monday, November 16": the Lock Screen date line, written in full as iOS does (weekday, month, day).
+ * en-US on English pages; a translated page passes its own locale.
+ */
+export function formatLockDate(d: Date, locale = 'en-US'): string {
+  return d.toLocaleDateString(locale, { weekday: 'long', month: 'long', day: 'numeric' });
 }
 
 /** Visitor's date for the Lock Screen. Empty on the server and the first client render, filled in after mount. */
 export function useLockDate(): string {
   const [label, setLabel] = useState('');
+  const localized = useIsLocalized();
+  const { htmlLang } = useLang();
+  const locale = localized ? htmlLang : 'en-US';
   useEffect(() => {
-    setLabel(formatLockDate(new Date()));
-  }, []);
+    setLabel(formatLockDate(new Date(), locale));
+  }, [locale]);
   return label;
 }
 

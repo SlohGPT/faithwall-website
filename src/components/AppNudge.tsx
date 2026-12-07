@@ -1,9 +1,11 @@
 import { Check, Star } from 'lucide-react';
 import AppStoreButton from './AppStoreButton';
 import InstallHandoff from './InstallHandoff';
-import { appStoreUrl } from '../lib/appStore';
 import { useIsAndroid } from '../hooks/useIsAndroid';
 import facts from '../data/facts.json';
+import en from '../data/i18n/en/ui.json';
+import { useAppStoreUrl, useCopy } from '../i18n/LangContext';
+import { fill } from './ui/fill';
 
 interface AppNudgeProps {
   /** App Store campaign token for this placement (see src/lib/appStore.ts). */
@@ -25,11 +27,12 @@ interface AppNudgeProps {
 
 /** "4.7 on the US App Store", only while facts.rating.show is on. Public App Store data, no structured data. */
 export function RatingLine({ className = '' }: { className?: string }) {
+  const t = useCopy('ui', en).appStore;
   if (!facts.rating.show) return null;
   return (
     <p className={`flex items-center gap-1.5 ${className}`}>
       <Star className="h-4 w-4 shrink-0 fill-current text-amber-300" aria-hidden="true" />
-      <span>{`${facts.rating.value} on the ${facts.rating.storefront.toUpperCase()} App Store`}</span>
+      <span>{fill(t.rating, { rating: facts.rating.value, storefront: facts.rating.storefront.toUpperCase() })}</span>
     </p>
   );
 }
@@ -47,7 +50,9 @@ export default function AppNudge({
   children,
   className = '',
 }: AppNudgeProps) {
-  const href = appStoreUrl(campaign);
+  const ui = useCopy('ui', en);
+  const t = ui.install;
+  const href = useAppStoreUrl()(campaign);
   const isAndroid = useIsAndroid();
 
   if (variant === 'inline') {
@@ -60,7 +65,7 @@ export default function AppNudge({
           rel="noopener noreferrer"
           className="text-brand hover:text-brand-light underline underline-offset-2"
         >
-          Get FaithWall on the App Store
+          {ui.appStore.getOnAppStore}
         </a>
       </p>
     );
@@ -72,7 +77,7 @@ export default function AppNudge({
     return (
       <div
         role="group"
-        aria-label="Get FaithWall on iPhone"
+        aria-label={t.cardLabel}
         data-install-card={placement}
         data-nosnippet=""
         className={`relative isolate overflow-hidden rounded-3xl border border-brand/25 bg-gradient-to-b from-brand/[0.16] to-brand/[0.04] px-6 py-8 text-center sm:px-10 sm:py-10 ${className}`}
@@ -96,11 +101,11 @@ export default function AppNudge({
               )}
               {title && <p className="mt-4 text-[17px] font-bold leading-snug text-white/90">{title}</p>}
         <p className="mx-auto mt-5 max-w-[28rem] text-[20px] font-bold leading-snug text-white [text-wrap:balance] sm:text-[22px]">
-          {children ?? 'Pick a Bible verse and FaithWall puts it on your lock screen.'}
+          {children ?? t.pitch}
         </p>
-              <p className="mt-2 text-[15px] leading-snug text-white/60 [text-wrap:balance]">{`iPhone · ${facts.minIOSText} · ${facts.installLine.replace(/\.$/, '')}`}</p>
+              <p className="mt-2 text-[15px] leading-snug text-white/60 [text-wrap:balance]">{fill(t.requirements, { minIOS: facts.minIOS })}</p>
               <RatingLine className="mt-1 justify-center text-[15px] leading-snug text-white/60" />
-              {isAndroid && <p className="mt-1 text-[15px] leading-snug text-white/75">FaithWall is made for iPhone.</p>}
+              {isAndroid && <p className="mt-1 text-[15px] leading-snug text-white/75">{t.madeForIphone}</p>}
         {/* Apple's badge rules: clear space of at least a quarter of its height (14-16 px) on every side. */}
         <div className="mt-7 flex justify-center">
           <AppStoreButton size="xl" theme="light" href={href} />

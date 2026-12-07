@@ -6,25 +6,11 @@ import SectionHeading from './ui/SectionHeading';
 import CrossPattern from './ui/CrossPattern';
 import { ChooseVerseScreen, DownloadScreen, ReviewScreen } from './howitworks/AppScreens';
 import { useOnScreen } from './howitworks/useOnScreen';
+import en from '../data/i18n/en/home.json';
+import { useCopy } from '../i18n/LangContext';
 
-// The step copy is the site's wording (the first step keeps its sentence exactly).
-const STEPS = [
-    {
-        number: '01',
-        title: 'Download',
-        description: 'Download FaithWall from the App Store (free to download).',
-    },
-    {
-        number: '02',
-        title: 'Choose your verse',
-        description: 'Choose the verse you want to see on your lock screen.',
-    },
-    {
-        number: '03',
-        title: 'Preview and set it',
-        description: 'Preview it live before you set it. FaithWall applies it with an Apple Shortcut, and it stays until you choose another.',
-    },
-] as const;
+// The step copy is the site's wording (src/data/i18n/<lang>/home.json `howItWorks.steps`; the first step keeps its sentence exactly).
+const NUMBERS = ['01', '02', '03'];
 
 function StepCard({
     index,
@@ -35,14 +21,14 @@ function StepCard({
     children: ReactNode;
     stageRef?: Ref<HTMLDivElement>;
 }) {
-    const step = STEPS[index];
+    const step = useCopy('home', en).howItWorks.steps[index];
     return (
         <Reveal delay={index * 0.06} className="h-full">
             <GlassCard as="article" className="flex h-full flex-col overflow-hidden">
                 <div className="p-6 pb-6 sm:p-7 sm:pb-6 md:p-5 md:pb-6 lg:p-8 lg:pb-6">
                     <div className="mb-4 flex items-center gap-3">
                         <span className="inline-flex h-9 min-w-[2.25rem] items-center justify-center rounded-full border border-brand/30 bg-brand/10 px-2.5 text-sm font-bold tracking-wide text-brand">
-                            {step.number}
+                            {NUMBERS[index]}
                         </span>
                         <span aria-hidden="true" className="h-px flex-1 bg-gradient-to-r from-brand/30 to-transparent" />
                     </div>
@@ -68,6 +54,7 @@ function StepCard({
 }
 
 export default function HowItWorksAndPreview() {
+    const t = useCopy('home', en).howItWorks;
     const [stageRef, onScreen] = useOnScreen<HTMLDivElement>();
 
     return (
@@ -81,7 +68,7 @@ export default function HowItWorksAndPreview() {
             <div aria-hidden="true" className="pointer-events-none absolute inset-x-0 bottom-0 h-24 bg-gradient-to-t from-surface to-transparent" />
 
             <div className="container-main relative z-10">
-                <SectionHeading eyebrow="How It Works" title="Set your verse once." muted="See it every time you look." align="center" />
+                <SectionHeading eyebrow={t.eyebrow} title={t.title.lead} muted={t.title.accent} align="center" />
 
                 <ol className="mt-14 grid list-none gap-5 sm:mt-16 md:grid-cols-3 lg:gap-6">
                     <li><StepCard index={0}><DownloadScreen /></StepCard></li>

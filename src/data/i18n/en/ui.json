@@ -1,0 +1,91 @@
+{
+  "nav": {
+    "guides": "Guides",
+    "compare": "Compare",
+    "freeTools": "Free tools",
+    "blog": "Blog",
+    "features": "Features",
+    "howItWorks": "How it works",
+    "faq": "FAQ",
+    "getApp": "Get the app",
+    "toggleMenu": "Toggle menu"
+  },
+  "links": {
+    "daily-scripture-lock-screen": "Daily Scripture Guide",
+    "prayer-life-iphone": "Prayer Life Guide",
+    "bible-study-tools-ios": "Bible Study Tools",
+    "faith-based-productivity": "Faith-Based Productivity",
+    "christian-app-comparisons": "App Comparisons",
+    "wallpaper-maker": "Wallpaper maker",
+    "random-verse": "Random Bible verse"
+  },
+  "footer": {
+    "tagline": "Daily scripture and inspiration on your lock screen.",
+    "downloadLink": "Download FaithWall on the App Store",
+    "columnLabel": "Footer: {title}",
+    "about": "About",
+    "features": "Features",
+    "download": "Download",
+    "faq": "FAQ",
+    "socials": "Socials",
+    "guides": "Guides",
+    "tools": "Tools",
+    "compare": "Compare",
+    "company": "Company",
+    "aboutKarol": "About Karol",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Use",
+    "eula": "EULA",
+    "contact": "Contact",
+    "popularPosts": "Popular posts",
+    "allPosts": "All posts",
+    "trademark": "Apple, the Apple logo, iPhone and App Store are trademarks of Apple Inc., registered in the U.S. and other countries and regions.",
+    "copyright": "© 2026 FaithWall. Made with love for the Lord.",
+    "builtBy": "Built by",
+    "agencyLabel": "karchi. digital agency",
+    "language": "Language",
+    "socialModal": {
+      "title": "Growing Together",
+      "body": "We're a new app and haven't launched our social channels just yet. Check back soon!",
+      "close": "Got it"
+    }
+  },
+  "appStore": {
+    "badgeAlt": "Download on the App Store",
+    "getOnAppStore": "Get FaithWall on the App Store",
+    "rating": "{rating} on the {storefront} App Store"
+  },
+  "install": {
+    "cardLabel": "Get FaithWall on iPhone",
+    "pitch": "Pick a Bible verse and FaithWall puts it on your lock screen.",
+    "requirements": "iPhone · iOS {minIOS} or later · Free to download",
+    "madeForIphone": "FaithWall is made for iPhone."
+  },
+  "handoff": {
+    "qrAlt": "QR code: download FaithWall from the App Store",
+    "scan": "Scan with your iPhone camera",
+    "copyThisLink": "Copy this link:",
+    "copy": "Copy link",
+    "copied": "Copied",
+    "copiedStatus": "Link copied",
+    "onComputer": "On a computer? Scan a code with your iPhone"
+  },
+  "stickyBar": {
+    "label": "Install FaithWall",
+    "dismiss": "Dismiss install banner",
+    "line": "A Bible verse on your Lock Screen"
+  },
+  "miniPreview": {
+    "show": "Show preview",
+    "label": "Preview"
+  },
+  "lockfig": {
+    "caption": "{reference} as a lock screen"
+  },
+  "notFound": {
+    "title": "Page Not Found | FaithWall",
+    "description": "The page you're looking for doesn't exist. Return to FaithWall to transform your lock screen with daily scripture.",
+    "text": "This page doesn't exist. Let's get you back to something meaningful.",
+    "back": "Back to Home"
+  }
+}
