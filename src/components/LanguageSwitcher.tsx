@@ -13,11 +13,12 @@ export default function LanguageSwitcher({ className = '' }: { className?: strin
   if (twins.length < 2) return null;
   return (
     <nav aria-label={t.language} className={className}>
-      <ul className="flex flex-wrap items-center justify-center gap-x-5 gap-y-1 md:justify-start">
+      {/* Only classes the English pages already use: the site CSS is inlined in every page and must not change. */}
+      <ul className="text-center md:text-left" style={{ margin: '0 -0.625rem' }}>
         {twins.map(({ lang, path }) => {
           const active = lang.code === current.code;
           return (
-            <li key={lang.code}>
+            <li key={lang.code} className="inline-block" style={{ margin: '0 0.625rem' }}>
               <a
                 href={path}
                 hrefLang={lang.hreflang}

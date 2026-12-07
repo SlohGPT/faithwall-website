@@ -57,7 +57,5 @@ export const en = {
 
 export type MakerCopy = typeof en;
 
-/** Puts values into the {placeholders} of a text from the language file. Unknown placeholders stay as written. */
-export function fill(template: string, vars: Record<string, string | number>): string {
-  return template.replace(/\{(\w+)\}/g, (whole, key: string) => (key in vars ? String(vars[key]) : whole));
-}
+/** One placeholder helper for the whole site (src/i18n/format.ts). */
+export { fill } from '../../i18n/format';

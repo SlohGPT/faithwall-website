@@ -33,6 +33,7 @@ import { MakerIcons, MakerMakeSteps, MakerSetSteps } from '../components/visual-
 import { PhotoError, loadPhotoFile, type LoadedPhoto } from '../lib/photo';
 import verses from '../data/randomVerses.json';
 import { NS, en, fill } from '../components/maker/copy';
+import { parts } from '../i18n/format';
 import { SITE } from '../i18n/langs';
 import { useAppStoreUrl, useCopy, useIsLocalized, useLang, useLangSite, usePagePath } from '../i18n/LangContext';
 import { useRich } from '../i18n/Rich';
@@ -657,7 +658,13 @@ export default function WallpaperMaker() {
                 </DeviceMockup>
               </div>
               <p className="mt-4 text-center text-xs text-white/65">
-                {fill(showGuide ? c.preview.captionWithFrame : c.preview.caption, { width: size.width, height: size.height })}
+                {/* English keeps the exact text pieces it had before the text moved to the language file. */}
+                {localized
+                  ? fill(showGuide ? c.preview.captionWithFrame : c.preview.caption, { width: size.width, height: size.height })
+                  : [
+                      ...parts(c.preview.caption, { width: size.width, height: size.height }),
+                      showGuide ? c.preview.captionWithFrame.slice(c.preview.caption.length) : '',
+                    ]}
               </p>
               {canDrag && <p className="mt-1 text-center text-xs text-brand-light">{c.preview.dragHint}</p>}
               <label className="mt-3 flex items-center justify-center gap-2 text-sm text-white/70 cursor-pointer">
@@ -1085,7 +1092,7 @@ export default function WallpaperMaker() {
                   {busy ? c.download.busy : c.download.button}
                 </button>
                 <p className="-mt-1 text-center text-xs text-white/65">
-                  {fill(c.download.facts, { width: size.width, height: size.height })}
+                  {parts(c.download.facts, { width: size.width, height: size.height })}
                 </p>
                 <button
                   type="button"
@@ -1190,12 +1197,12 @@ export default function WallpaperMaker() {
               <p className="text-white/80 leading-relaxed mb-4">{c.guide.set.intro}</p>
               <MakerSetSteps labels={c.guide.set.diagram} />
               <p className="text-white/75 leading-relaxed">
-                {c.guide.set.homeScreen}
-                {/* English only: the walkthrough is an English blog post. */}
-                {!localized && (
+                {/* English only: the walkthrough is an English blog post. One text piece, as before the move. */}
+                {localized ? (
+                  c.guide.set.homeScreen
+                ) : (
                   <>
-                    {' '}
-                    A fuller walkthrough, including the free ways to find verse images, is in our guide to a{' '}
+                    {`${c.guide.set.homeScreen} A fuller walkthrough, including the free ways to find verse images, is in our guide to a`}{' '}
                     <Link to="/blog/scripture-wallpaper-for-iphone-free" className={LINK_CLASS}>
                       scripture wallpaper for iPhone
                     </Link>

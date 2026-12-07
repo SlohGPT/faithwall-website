@@ -78,7 +78,7 @@ export default function Footer() {
   return (
     <footer data-site-footer className="bg-surface border-t border-surface-border relative">
       <div className="container-main py-16">
-        <div className={`grid grid-cols-2 gap-x-8 gap-y-10 ${nav.localized ? 'lg:grid-cols-[1.1fr_1fr_1fr_1fr]' : 'lg:grid-cols-[1.1fr_1fr_1fr_1fr_1.35fr]'} lg:gap-x-10 mb-16`}>
+        <div className={`grid grid-cols-2 gap-x-8 gap-y-10 ${nav.localized ? 'lg:grid-cols-4' : 'lg:grid-cols-[1.1fr_1fr_1fr_1fr_1.35fr]'} lg:gap-x-10 mb-16`}>
           <div className="col-span-2 lg:col-span-1">
             <div className="flex items-center gap-2.5 mb-4">
               <img
