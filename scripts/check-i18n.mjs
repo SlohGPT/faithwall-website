@@ -9,7 +9,8 @@
  *   - values under keys that start with "$" are identical to English ($id, $v, $requires, coordinates),
  *     except "$note" (free), "$native" (a verse's place in that language's Bible, scripts/i18n-verses.mjs) and
  *     keys that start with "$hidden" (a list of ids a language hides, such as a font that lacks its script),
- *   - the same {placeholders} and the same [[link targets]] as the English text, link targets are real pages,
+ *   - the same {placeholders} and the same [[link targets]] as the English text, link targets are real pages
+ *     ({bibleName} and {bibleLabel} count as one: a language whose Bible has one name may keep either),
  *   - verse objects ({"$v": …}) have ref and text (their wording is checked by scripts/i18n-verses.mjs check).
  * Guide pages (pillar-<id>.json, written per country, not key by key): the fields and section types of
  * src/pages/LocalPillar.tsx, links only as [[page-id|text]], no Markdown links into the English site.
@@ -36,7 +37,15 @@ const problems = [];
 const warnings = [];
 const fail = (where, msg) => problems.push(`${where}: ${msg}`);
 
-const placeholders = (s) => [...s.matchAll(/\{(\w+)\}/g)].map((m) => m[1]).sort().join(',');
+// {bibleName} and {bibleLabel} are the long and the short name of the language's Bible. Where the two are the
+// same words (Russian, Chinese, Korean) a sentence with both would say the name twice, so a translated text may
+// keep either one; it must keep at least one where the English has one.
+const BIBLE = new Set(['bibleName', 'bibleLabel']);
+const names = (s) => [...new Set([...s.matchAll(/\{(\w+)\}/g)].map((m) => m[1]))];
+const placeholders = (s) => {
+  const all = names(s);
+  return [...all.filter((n) => !BIBLE.has(n)), ...(all.some((n) => BIBLE.has(n)) ? ['bibleName|bibleLabel'] : [])].sort().join(',');
+};
 const linkTargets = (s) => [...s.matchAll(/\[\[([^|\]]+)\|[^\]]+\]\]/g)].map((m) => m[1].trim());
 const words = (s) => s.split(/\s+/).filter((w) => /\p{L}{2,}/u.test(w)).length;
 
