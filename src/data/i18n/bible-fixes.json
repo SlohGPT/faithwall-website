@@ -38,6 +38,13 @@
     },
     {
       "bible": "porblivre",
+      "at": "42:2:19",
+      "from": "considerando -as",
+      "to": "considerando-as",
+      "why": "stray space before the hyphen; the pronoun joins the verb"
+    },
+    {
+      "bible": "porblivre",
       "at": "47:5:17",
       "from": "criatura é ;",
       "to": "criatura é;",
@@ -329,6 +336,27 @@
       "from": "Ensina -nos",
       "to": "Ensina-nos",
       "why": "split word; the pronoun joins the verb with a hyphen and no space"
+    },
+    {
+      "bible": "frejnd",
+      "at": "23:9:5",
+      "from": "✶Dieu fort",
+      "to": "Dieu fort",
+      "why": "editor's mark of the Darby edition before a name of God; it is not part of the reading text"
+    },
+    {
+      "bible": "riveduta",
+      "at": "23:9:6",
+      "from": "un fanciullo ci è stato dato",
+      "to": "un figliuolo ci è stato dato",
+      "why": "wrong word in the app's copy: the Riveduta reads \"un fanciullo ci è nato, un figliuolo ci è stato dato\""
+    },
+    {
+      "bible": "chiuns",
+      "at": "40:1:23",
+      "from": "人要称他的名为以马内利。",
+      "to": "人要称他的名为以马内利。（以马内利翻出来就是「神与我们同在」。）",
+      "why": "the clean-up drops every bracket in this Bible as an editor's note; this one is part of the verse and is put back"
     }
   ]
 }

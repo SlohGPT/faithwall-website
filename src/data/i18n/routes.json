@@ -154,6 +154,24 @@
         "pl": "/pl/blog/cytaty-z-biblii-na-nowy-rok",
         "ko": "/ko/blog/new-year-bible-verses-lock-screen"
       }
+    },
+    "christmas-bible-verse-lock-screen-iphone": {
+      "type": "post",
+      "guide": "daily-scripture-lock-screen",
+      "ct": "web-blog-body",
+      "lastmod": "2026-12-08",
+      "paths": {
+        "en": "/blog/christmas-bible-verse-lock-screen-iphone",
+        "es": "/es/blog/versiculos-de-navidad",
+        "pt": "/pt/blog/versiculos-de-natal",
+        "fr": "/fr/blog/verset-biblique-noel",
+        "de": "/de/blog/bibelverse-weihnachten",
+        "it": "/it/blog/versetti-bibbia-natale",
+        "ru": "/ru/blog/bibleiskie-stihi-na-rozhdestvo",
+        "zh-hans": "/zh-hans/blog/christmas-bible-verse-lock-screen-iphone",
+        "pl": "/pl/blog/cytaty-z-biblii-na-boze-narodzenie",
+        "ko": "/ko/blog/christmas-bible-verse-lock-screen-iphone"
+      }
     }
   }
 }
