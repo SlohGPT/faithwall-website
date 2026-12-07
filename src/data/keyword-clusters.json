@@ -1,7 +1,7 @@
 {
   "engine_version": "1.2.0",
   "site": "faithwall.app",
-  "updated": "2026-11-30",
+  "updated": "2026-12-07",
   "clusters": [
     {
       "id": "random-bible-verse-generator",
@@ -461,7 +461,7 @@
       "content_type": "compare",
       "target_url": "/blog/best-free-bible-app-iphone",
       "decision": "hold",
-      "hold_reason": "p72 control group until 2026-12-02 (conversion-layer read-out); p66, a factual row swap from 2026-12-08, is the only queued change",
+      "hold_reason": "p72 control group until 2026-12-02 (conversion-layer read-out); p66, a factual row swap from 2026-12-08, is the only queued change Read-out 2026-12-07: release; the hold ends when p72 runs (after p66, 12-08). p85 re-reads the page from 12-22.",
       "held_until": "2026-12-02",
       "evidence": [
         {
@@ -801,7 +801,7 @@
           "note": "The when-you-feel and strength seeds return a wide spread of feelings; no page of ours covers them"
         }
       ],
-      "notes": "Candidate free tool: pick a feeling, get a KJV verse, set it as a lock screen. Before building: the same demand in a later run, the §5 product-fit line and Karol's copy review."
+      "notes": "Candidate free tool: pick a feeling, get a KJV verse, set it as a lock screen. Before building: the same demand in a later run, the §5 product-fit line and Karol's copy review. 2026-12-07: the grief post has no visibility past day 14; p86 decides retarget or fold from 12-24."
     },
     {
       "id": "ai-mode-follow-ups",
@@ -1064,6 +1064,40 @@
       ],
       "queue_id": "p83",
       "notes": "The weakest of the four passage posts: drop it first if the earlier ones index slowly. The laptop phrasing is out of scope."
+    },
+    {
+      "id": "lent-bible-verses",
+      "name": "Lent Bible verses",
+      "head_keyword": "lent bible verses",
+      "members": [
+        "lent bible verses",
+        "lent bible verses short",
+        "lent bible verses images",
+        "lent wallpaper",
+        "lent wallpaper for iphone",
+        "lent wallpaper for phone",
+        "lent wallpaper aesthetic",
+        "ash wednesday bible verse",
+        "ash wednesday bible verse images"
+      ],
+      "intent": "informational",
+      "content_type": "blog",
+      "target_url": "/blog/lent-bible-verses-lock-screen",
+      "decision": "new-post",
+      "evidence": [
+        {
+          "type": "autocomplete",
+          "fetched": "2026-11-20",
+          "note": "The Lent verses seed returns short, image and kids phrasings, plus Catholic and other-language phrasings"
+        },
+        {
+          "type": "autocomplete",
+          "fetched": "2026-12-07",
+          "note": "The Lent wallpaper seed returns iPhone, phone and aesthetic phrasings; the Ash Wednesday seed returns an images phrasing"
+        }
+      ],
+      "queue_id": "p84",
+      "notes": "Ships from 2027-01-06 (Ash Wednesday 2027-02-10). Other languages, computer, iPad and desktop phrasings are out of scope (English only, phone screens only)."
     }
   ]
 }

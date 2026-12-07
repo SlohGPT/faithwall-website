@@ -6,30 +6,23 @@ Items the SEO autopilot can't do itself. Newest first. Resolved items are delete
 
 - **Optional phone check: does the Verses app still open?** `/blog/bible-memorization-apps-iphone` now says Verses (Verses, Ltd. Co.) was last updated on 2020-03-13 and tells readers to weigh that. The run has no iPhone, so the post says nothing about whether the app still works. If you install it, write one line here (opens or not, and your iOS version), and a later run adds it to the post as a dated note.
 
-## 2026-12-03 (merge gate: p82, the Jeremiah 29:11 wallpaper post)
-
-- **Request indexing once for the Jeremiah 29:11 post.** In Search Console, inspect `https://faithwall.app/blog/jeremiah-29-11-wallpaper-iphone` and click Request indexing. It went live today about 10:20 CET and IndexNow was sent; Google has no ping.
-
 ## 2026-12-02 (autopilot: p63, the audit of the four October posts)
 
 - **Fold the Olive Tree post into the Bible study app page after p72? (your call).** `/blog/bible-app-vs-olive-tree` is still unknown to Google, and the hub and `/blog/best-bible-study-app-iphone-2026` already answer reading versus study between them. The audit proposes a permanent redirect into the study page, carrying over the post's at-a-glance table and its "which app is the Bible App" line. The study page is a held control page, so nothing can run before p72. The short-verses, prayer-prompts and grief posts stay: each is indexed and covers something no other page does (the full audit is in p63's close-out notes). Write yes or no here, and the weekly refresh queues or drops the merge.
 - **Delete the held study-group post?** `bible-study-group-iphone-tools` failed the demand test: nothing on record shows people search its phrase, and FaithWall covers only one of the three jobs it describes. It stays unpublished. If you agree, delete its entry in `src/data/blogPosts.json`, its file `src/data/posts/bible-study-group-iphone-tools.json` and its cover entry in `src/data/blogCovers.json`, or ask a session to. The autopilot never deletes it.
 
-## 2026-12-01 (merge gate: p69, the New Year verses post)
+## 2026-12-07 (weekly refresh)
 
-- **Request indexing once for the New Year post.** In Search Console, inspect `https://faithwall.app/blog/new-year-bible-verses-lock-screen` and click Request indexing. It went live today about 10:00 CET and IndexNow was sent; Google has no ping.
-
-## 2026-11-30 (weekly refresh)
-
-- **Google's November core update is over, and the site is back.** Google's status page marks it complete on 11-24. The 11-19/20 dip has recovered: the latest days are back at the level before it. Nothing for you to do.
-- **A December core update is coming.** Google pre-announced it on 11-24 without a date. If it lands around 12-07, the control-group read-out still runs and records the overlap. Nothing for you to do.
-- **All four new posts are indexed.** The Christmas, men's, Psalm 91 and sleep posts were each indexed within a day, so the two Request indexing asks for Psalm 91 and sleep are done. `/blog/bible-app-vs-olive-tree` is still unknown to Google; p63's audit from 12-02 decides it.
-- **The hub's NLT row still swaps on 12-08** (p66, to Literal Word: Bible & Lexicon). If you'd rather drop the row, keep it, or name another app, add a line here before 12-08.
-- **Brand KPI, for your information:** the one-word "faithwall" query still ranks first, and its clicks eased a little further. Branded share of clicks keeps falling because generator clicks keep growing. Nothing is credited to outreach.
-- **Facts check:** `check-facts` passed with no change (title, iOS minimum and rating all match the App Store).
-- **Still waiting on you, unchanged:** the Apple agreement (11-16 night, first item), which the first campaign read around 12-15 needs (11-16 evening, item 1). The control-group read-out runs on the 12-07 refresh.
-- **Google-change watch:** nothing new deprecates or penalizes anything the site does. **Still proposed from 10-26 (your call):** Google's generative-AI content guide (updated 10-01) asks sites to fact-check AI output by hand, titles, meta descriptions, structured data and alt text included, and suggests telling readers how the content was made. Options: a short, honest "how these pages are made" line on the About page, and/or a weekly spot-check by you of one autopilot page.
-
+- **The control-group read-out is done: release.** Treated posts did not lose Search visibility against the held pages after the install cards shipped; they did a little better on clicks, impressions and position. So the hold ends: p66 (the hub's NLT row swap) runs on 12-08, then p72 releases the hold. Nothing for you to do.
+- **Google's December core update had not started on 12-07.** It is still only a notice on Google's status page.
+- **Request indexing once for `/blog/bible-app-vs-olive-tree`.** It is the only sitemap URL Google still doesn't know (since October). Every other URL is indexed, including the New Year and Jeremiah 29:11 posts, so those two asks are done.
+- **Your Olive Tree call (12-02 item below) can now run.** The read-out is written, so a yes there gets the fold queued at the next refresh.
+- **The App Store rating moved down a tenth.** `facts.json` follows it, so the site shows the current rating after the next deploy. Nothing for you to do.
+- **The hub slipped about a place and lost clicks while it was held.** p85 re-reads it on 12-21 and, if it is still down, does a fact-and-answer pass from 12-22.
+- **Brand KPI, for your information:** the one-word "faithwall" query still ranks first; its clicks eased again, and branded share keeps falling because the generator keeps growing. Nothing is credited to outreach.
+- **Generative AI report, read this week in your Chrome:** AI Overviews and AI Mode visibility rose against the week before; the daily-scripture pillar, the generator and the maker lead it. The numbers are in your local report.
+- **Still waiting on you, unchanged:** the Apple agreement (11-16 night, first item), which the first campaign read around 12-15 needs (11-16 evening, item 1).
+- **Google-change watch:** nothing new deprecates or penalizes anything the site does. **Still proposed from 10-26 (your call):** Google's generative-AI content guide asks sites to fact-check AI output by hand and suggests telling readers how the content was made. Options: a short, honest "how these pages are made" line on the About page, and/or a weekly spot-check by you of one autopilot page.
 ## 2026-11-26 (autopilot: p81, the sleep verses post)
 
 - **Keep the sleep link if either linking post is merged or retired.** `lock-screen-verses-for-anxiety` and `psalm-23-wallpaper-iphone` now carry this post's day-one links. Whichever page absorbs one of them should keep a link to `/blog/bible-verses-for-sleep-lock-screen`.
@@ -52,7 +45,7 @@ Items the SEO autopilot can't do itself. Newest first. Resolved items are delete
 Checked against primary sources on 2026-11-17. Three small items, only you can do them.
 
 - **1. Bing Webmaster Tools (10 minutes, then monthly).** Verify faithwall.app if it isn't verified yet. Then open AI Performance (public preview since 2026-02-10: citations, cited pages and sample grounding queries) and note the citations once a month.
-- **2. Search Console's Generative AI performance report: export it by hand once a month (5 minutes).** It is in the UI only (rolled out to all sites as of 2026-08-31) and has no API: we tested the service account, and every AI `searchType`/`type` value returns HTTP 400. Save each export into the private faithwall-gsc folder.
+- **2. Search Console's Generative AI performance report:** covered. The weekly refresh reads it in your Chrome from 12-07 and keeps the numbers privately.
 - **3. App Store Connect idea, after the 12-02 read-out: custom product pages.** Different App Store page versions for different traffic sources. Don't start before the read-out.
 
 ## 2026-11-17 (how the wallpaper really updates)
