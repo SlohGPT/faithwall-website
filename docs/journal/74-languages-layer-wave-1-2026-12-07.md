@@ -294,3 +294,28 @@ The full list with reasons is in `docs/languages-handover.md`, section 9. The on
    odd in French and German. The app repo was not touched.
 5. **For the sister sites:** port steps in hand-over section 5, engine sha256 values in section 3.
 6. **One look on a device per language** at Apple's menu names (hand-over 9.14).
+
+## Night of 12-07, part 2: the hub's three follow-ups
+
+The hub checked the merge from outside and found one gap: language home pages were linked from the English
+home page only. Karol lifted the evening's budget hold about 22:00 (relayed by the hub: "you have a great night
+in front of you to build everything"). The hub asked for three units in order, each merged and checked live on
+its own: (1) footer links, (2) the prompt changes of hand-over section 6, (3) wave 2.
+
+### Unit 1: every page links the language home pages (`d8d5008`, live 12-07 21:54 CET)
+
+- **Asked:** every English page, also one without a twin (`/blog`), links the nine language home pages; every
+  translated page links all language homes.
+- **Built:** `src/components/LanguageSwitcher.tsx` now writes up to two footer rows. Row 1 is unchanged (this
+  page in its languages, only when it has twins). Row 2 is new: "FaithWall:" plus the home page in all ten
+  languages, on every page that is not itself a home page. `isHeld()` in `src/i18n/routes.ts`: a page whose twins
+  are held renders no language links at all. No new text to translate (the row's name is the brand), no CSS
+  change (only classes already in use, the margin is an inline style).
+- **Drop watch kept:** `/random-bible-verse` is the one page without the row. Compared with the build before the
+  change (asset hash names normalised): that page identical, the other 126 pages differ inside `<footer>` only.
+- **Verified:** build 127 routes, check-i18n, verses, lint-i18n, gates, lint-facts (`--all`, `--dist`), link
+  graph (0 orphans), engine tests, kw check: all exit 0; typecheck 5 (baseline). One look at 375 px: two centred
+  rows, wrapping cleanly. Live: all 127 sitemap URLs fetched, each footer has the ten home links, the watched
+  page has none; `page-checks --live` 0 FAIL. Proof: `curl -s https://faithwall.app/blog | grep -o
+  '<footer.*</footer>' | grep -o 'href="/\(es\|pt\|fr\|de\|it\|ru\|zh-hans\|pl\|ko\)"' | sort -u | wc -l` gives 9.
+- **Annotation:** row `2026-12-07,d8d5008` (footer template change, sitewide) in the private annotations file.
