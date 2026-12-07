@@ -1,7 +1,7 @@
 import { Link } from 'react-router-dom';
 import { ChevronRight } from 'lucide-react';
 import { useCopy } from '../i18n/LangContext';
-import enArticle from '../data/i18n/en/article.json';
+import enUi from '../data/i18n/en/ui.json';
 
 interface Crumb {
   label: string;
@@ -10,7 +10,7 @@ interface Crumb {
 
 /** One line on phones: the current-page crumb is cut with an ellipsis (the full text stays in the DOM). */
 export default function Breadcrumbs({ crumbs }: { crumbs: Crumb[] }) {
-  const t = useCopy('article', enArticle);
+  const t = useCopy('ui', enUi).nav;
   return (
     <nav aria-label={t.breadcrumb} className="text-[14px] leading-5 text-white/65">
       <ol className="flex flex-nowrap items-center gap-1">

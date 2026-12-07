@@ -8,7 +8,8 @@
     "howItWorks": "How it works",
     "faq": "FAQ",
     "getApp": "Get the app",
-    "toggleMenu": "Toggle menu"
+    "toggleMenu": "Toggle menu",
+    "breadcrumb": "Breadcrumb"
   },
   "links": {
     "daily-scripture-lock-screen": "Daily Scripture Guide",

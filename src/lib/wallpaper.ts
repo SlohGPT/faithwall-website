@@ -40,6 +40,20 @@ export const PHONE_SAFE_BOTTOM = 0.12;
 const SERIF = 'Georgia, "Times New Roman", Times, serif';
 const SANS = '"DM Sans", system-ui, -apple-system, "Segoe UI", sans-serif';
 
+/*
+ * System fonts for scripts the Latin stacks above do not cover well. They are added only when the text being drawn
+ * needs them (see styleForText), so Latin text keeps exactly the stacks above.
+ */
+const HAN_SERIF =
+  '"Songti SC", "STSong", "Noto Serif CJK SC", "Noto Serif SC", "Source Han Serif SC", "SimSun", "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC"';
+const HAN_SANS =
+  '"PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", "Noto Sans SC", "Source Han Sans SC"';
+const HANGUL_SERIF =
+  '"AppleMyungjo", "Nanum Myeongjo", "Noto Serif KR", "Noto Serif CJK KR", "Batang", "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR"';
+const HANGUL_SANS = '"Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", "Noto Sans CJK KR"';
+/** Greek, Cyrillic, Armenian, Hebrew and Arabic letters: scripts the DM Sans web font files do not have. */
+const NOT_IN_DM_SANS = /[\u0370-\u058F\u05D0-\u06FF\u1C80-\u1C8F\u1F00-\u1FFE\uA640-\uA66E]/;
+
 export interface StylePreset {
   id: StyleId;
   label: string;
@@ -202,12 +216,15 @@ export interface PrefillParams {
   size: SizeId | null;
 }
 
-/** Parse ?text=&ref=&tr=&style=&size= (all optional). Accepts a query string with or without the leading "?". */
-export function parsePrefill(search: string): PrefillParams {
+/**
+ * Parse ?text=&ref=&tr=&style=&size= (all optional). Accepts a query string with or without the leading "?".
+ * `maxTranslation`: translated pages allow a longer translation label (some Bible names are longer than 16).
+ */
+export function parsePrefill(search: string, maxTranslation = MAX_TRANSLATION): PrefillParams {
   const params = new URLSearchParams(search);
   const text = sanitizeText(params.get('text'), MAX_TEXT);
   const ref = sanitizeText(params.get('ref'), MAX_REF);
-  const tr = sanitizeText(params.get('tr'), MAX_TRANSLATION);
+  const tr = sanitizeText(params.get('tr'), maxTranslation);
   const styleParam = params.get('style');
   const sizeParam = params.get('size');
   const style = STYLE_PRESETS.find((p) => p.id === styleParam)?.id ?? null;
@@ -222,12 +239,90 @@ export function parsePrefill(search: string): PrefillParams {
 /** Returns the rendered width in px of `str` at `fontPx` (and the style's face). */
 export type MeasureFn = (fontPx: number, str: string) => number;
 
+/* Scripts written without spaces (Chinese, Japanese): a line may break between any two characters. */
+const HAN_KANA = /[\u2E80-\u2FDF\u3000-\u30FF\u3400-\u4DBF\u4E00-\u9FFF\uF900-\uFAFF\uFF00-\uFFEF\u{20000}-\u{2FA1F}]/u;
+/* Korean: breaks at spaces like Latin text; only a word wider than the line is cut inside. */
+const HANGUL = /[\u1100-\u11FF\u3130-\u318F\uA960-\uA97F\uAC00-\uD7FF]/;
+/** Characters that must not start a line (closing punctuation, small kana): they stay with the character before. */
+const NO_LINE_START = new Set(
+  Array.from('，。、；：！？）」』”’》〉】〕］｝…—‥·・％‰〜～ー々ぁぃぅぇぉっゃゅょァィゥェォッャュョ,.;:!?)]}%')
+);
+/** Characters that must not end a line (opening punctuation): they stay with the character after. */
+const NO_LINE_END = new Set(Array.from('（「『“‘《〈【〔［｛([{'));
+
+/** True when the text holds Chinese/Japanese characters or CJK punctuation. */
+export function hasHanKana(text: string): boolean {
+  return HAN_KANA.test(text);
+}
+/** True when the text holds Korean Hangul. */
+export function hasHangul(text: string): boolean {
+  return HANGUL.test(text);
+}
+
+/**
+ * Splits one space-free word into the pieces a line may be broken between. `breakable` says which characters are
+ * a piece of their own (every Han/Kana character, or every character of an over-long Korean word); other
+ * characters (Latin letters, digits) stay together as a run. Closing punctuation is glued to the piece before it
+ * and opening punctuation to the piece after it, so no line starts or ends with the wrong mark.
+ */
+export function breakPieces(word: string, breakable: (ch: string) => boolean): string[] {
+  const pieces: string[] = [];
+  let opening = '';
+  let run = '';
+  const flushRun = () => {
+    if (run) {
+      pieces.push(opening + run);
+      opening = '';
+      run = '';
+    }
+  };
+  for (const ch of Array.from(word)) {
+    if (NO_LINE_START.has(ch)) {
+      if (run) run += ch;
+      else if (opening || pieces.length === 0) opening += ch;
+      else pieces[pieces.length - 1] += ch;
+    } else if (NO_LINE_END.has(ch)) {
+      flushRun();
+      opening += ch;
+    } else if (breakable(ch)) {
+      flushRun();
+      pieces.push(opening + ch);
+      opening = '';
+    } else {
+      run += ch;
+    }
+  }
+  flushRun();
+  if (opening) {
+    if (pieces.length) pieces[pieces.length - 1] += opening;
+    else pieces.push(opening);
+  }
+  return pieces;
+}
+
 /**
  * Greedy word wrap. Honours explicit newlines and hard-breaks a single word
  * that is wider than the line (so nothing ever overflows the box).
+ *
+ * Latin, Cyrillic and other spaced scripts break at spaces only. Chinese and Japanese text (no spaces) breaks
+ * between any two characters, Korean at spaces first; both keep closing punctuation off the start of a line and
+ * opening punctuation off its end (see breakPieces). Text without such characters wraps exactly as it always did.
  */
 export function wrapLines(text: string, maxWidth: number, fontPx: number, measure: MeasureFn): string[] {
   const out: string[] = [];
+  // Cuts something wider than the box into box-wide chunks; returns the last, unfinished chunk.
+  const hardBreak = (units: string[]): string => {
+    let chunk = '';
+    for (const u of units) {
+      if (chunk && measure(fontPx, chunk + u) > maxWidth) {
+        out.push(chunk);
+        chunk = u;
+      } else {
+        chunk += u;
+      }
+    }
+    return chunk;
+  };
   const paragraphs = text.split(/\r?\n/);
   for (const para of paragraphs) {
     const words = para.split(/\s+/).filter(Boolean);
@@ -236,6 +331,22 @@ export function wrapLines(text: string, maxWidth: number, fontPx: number, measur
     }
     let line = '';
     for (const word of words) {
+      if (HAN_KANA.test(word)) {
+        // No spaces to break at: fill the line piece by piece.
+        let sep = line ? ' ' : '';
+        for (const piece of breakPieces(word, (ch) => HAN_KANA.test(ch))) {
+          const candidate = line + sep + piece;
+          sep = '';
+          if (measure(fontPx, candidate) <= maxWidth) {
+            line = candidate;
+            continue;
+          }
+          if (line) out.push(line);
+          if (measure(fontPx, piece) <= maxWidth) line = piece;
+          else line = hardBreak(HANGUL.test(piece) ? breakPieces(piece, () => true) : Array.from(piece));
+        }
+        continue;
+      }
       const candidate = line ? `${line} ${word}` : word;
       if (measure(fontPx, candidate) <= maxWidth) {
         line = candidate;
@@ -248,17 +359,8 @@ export function wrapLines(text: string, maxWidth: number, fontPx: number, measur
       if (measure(fontPx, word) <= maxWidth) {
         line = word;
       } else {
-        // Single word wider than the box: break it by characters.
-        let chunk = '';
-        for (const ch of Array.from(word)) {
-          if (chunk && measure(fontPx, chunk + ch) > maxWidth) {
-            out.push(chunk);
-            chunk = ch;
-          } else {
-            chunk += ch;
-          }
-        }
-        line = chunk;
+        // Single word wider than the box: break it by characters (Korean: never leaving punctuation at a line start).
+        line = hardBreak(HANGUL.test(word) ? breakPieces(word, () => true) : Array.from(word));
       }
     }
     if (line) out.push(line);
@@ -383,6 +485,28 @@ export function fontString(style: StylePreset, px: number): string {
   return `${style.italic ? 'italic ' : ''}${style.weight} ${px}px ${style.family}`;
 }
 
+/**
+ * The preset as it should be drawn for this text. Latin text: the preset itself, untouched.
+ * - Chinese/Japanese or Korean text: that script's system fonts go in front of the stack (so its punctuation
+ *   and digits come from one font), and italic is switched off (those fonts have no italic; a slanted fake reads badly).
+ * - Cyrillic, Greek and other letters the DM Sans files lack: DM Sans is left out, so a word is never drawn half in
+ *   DM Sans and half in a fallback font. The serif stack (Georgia, Times) already covers Cyrillic and Polish.
+ * Canvas drawing, text measuring, font loading and the style buttons all use this one function.
+ */
+export function styleForText(style: StylePreset, text: string): StylePreset {
+  const sans = /sans-serif\s*$/.test(style.family);
+  if (HANGUL.test(text)) {
+    return { ...style, italic: false, family: `${sans ? HANGUL_SANS : HANGUL_SERIF}, ${style.family}` };
+  }
+  if (HAN_KANA.test(text)) {
+    return { ...style, italic: false, family: `${sans ? HAN_SANS : HAN_SERIF}, ${style.family}` };
+  }
+  if (sans && NOT_IN_DM_SANS.test(text)) {
+    return { ...style, family: style.family.replace(/^"DM Sans",\s*/, '') };
+  }
+  return style;
+}
+
 /** Reference line shown under the verse, e.g. "John 3:16 · KJV". */
 export function referenceLine(ref: string, translation: string): string {
   return [ref.trim(), translation.trim()].filter(Boolean).join(' · ');
@@ -391,7 +515,10 @@ export function referenceLine(ref: string, translation: string): string {
 export function drawWallpaper(ctx: CanvasRenderingContext2D, spec: WallpaperSpec): FitResult {
   const { size } = spec;
   // With a photo, keep the chosen typography but swap in readable text colours and a shadow.
-  const style = spec.photo ? photoTextStyle(spec.style, spec.photo.textTone ?? 'light') : spec.style;
+  const style = styleForText(
+    spec.photo ? photoTextStyle(spec.style, spec.photo.textTone ?? 'light') : spec.style,
+    `${spec.text} ${spec.reference}`
+  );
   const w = size.width;
   const h = size.height;
 
@@ -695,8 +822,9 @@ function setLetterSpacing(ctx: CanvasRenderingContext2D, value: string) {
 /** Fonts the canvas needs before drawing, in `document.fonts.load` form. */
 export function fontLoadSpecs(style: StylePreset, sampleText: string): Array<[string, string]> {
   const sample = sampleText || 'Abc';
+  const drawn = styleForText(style, sample);
   return [
-    [fontString(style, 40), sample],
-    [refFont(style, 20), sample],
+    [fontString(drawn, 40), sample],
+    [refFont(drawn, 20), sample],
   ];
 }
