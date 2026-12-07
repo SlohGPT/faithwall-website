@@ -1,0 +1,24 @@
+{
+  "query": "isaiah 41:10 wallpaper iphone",
+  "page_types": ["product", "list", "other"],
+  "must_answer": [
+    "where to get an Isaiah 41:10 wallpaper for iPhone",
+    "how to set it as the lock screen",
+    "what the verse says, in which translation"
+  ],
+  "sub_questions": [
+    "Does Isaiah 41:10 fit on an iPhone lock screen?",
+    "How do you set an Isaiah 41:10 wallpaper on iPhone?",
+    "How do you split Isaiah 41:10 into three lock screens?",
+    "Which part of Isaiah 41:10 should you set?"
+  ],
+  "gap": "None of the ranking pages counts the verse or checks it against the clock. We measured the 37-word KJV verse with the site's own wallpaper layout code (8 lines at full size), split it at its semicolons into three screens of 3, 2 and 4 lines, and give a named-author pick of which part to set, with Isaiah 41:13 (20 words, 4 lines) as the short sibling.",
+  "app_fact": "FaithWall sets one whole verse the user picks (search or the built-in Bible browser, KJV or any of 24 translations) as the lock-screen wallpaper through an Apple Shortcut, and it stays until the user picks another; the widget rotates only with the optional Auto-rotate verses setting, off by default.",
+  "written": "2026-12-07",
+  "sources": [
+    { "url": "https://stilldaretohope.gumroad.com/l/rlroa", "title": "FREE Bible Verse Wallpaper: Isaiah 41:10" },
+    { "url": "https://www.igeeksblog.com/aesthetic-bible-verse-wallpapers-for-iphone/", "title": "22 Beautiful Aesthetic Bible Verse Wallpapers for iPhone" },
+    { "url": "https://wallpapers.com/encouraging-bible-verses-pictures", "title": "Encouraging Bible Verses Pictures" },
+    { "url": "https://www.youversion.com/news/youversion-announces-2026-verse-of-the-year", "title": "YouVersion Names Romans 12:2 as the Global Verse of the Year for 2026" }
+  ]
+}
