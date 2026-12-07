@@ -1,0 +1,605 @@
+{
+  "verses": [
+    {
+      "$v": "43:3:16",
+      "$theme": "love",
+      "ref": "Jean 3:16",
+      "text": "Car Dieu a tant aimé le monde, qu’il a donné son Fils unique, afin que quiconque croit en lui ne périsse pas, mais qu’il ait la vie éternelle."
+    },
+    {
+      "$v": "50:4:13",
+      "$theme": "strength",
+      "ref": "Philippiens 4:13",
+      "text": "Je puis toutes choses en celui qui me fortifie."
+    },
+    {
+      "$v": "19:23:1",
+      "$theme": "peace",
+      "ref": "Psaume 23:1",
+      "text": "Psaume de David. L’Éternel est mon berger : je ne manquerai de rien."
+    },
+    {
+      "$v": "20:3:5-6",
+      "$theme": "guidance",
+      "ref": "Proverbes 3:5-6",
+      "text": "Confie-toi de tout ton cœur à l’Éternel, et ne t’appuie pas sur ton intelligence ; dans toutes tes voies connais-le, et il dirigera tes sentiers."
+    },
+    {
+      "$v": "23:41:10",
+      "$theme": "strength",
+      "ref": "Ésaïe 41:10",
+      "text": "ne crains point, car je suis avec toi ; ne sois pas inquiet, car moi je suis ton Dieu. Je te fortifierai ; oui, je t’aiderai ; oui, je te soutiendrai par la droite de ma justice."
+    },
+    {
+      "$v": "24:29:11",
+      "$theme": "hope",
+      "ref": "Jérémie 29:11",
+      "text": "Car moi je connais les pensées que je pense à votre égard, dit l’Éternel, pensées de paix et non de mal, pour vous donner un avenir et une espérance."
+    },
+    {
+      "$v": "45:8:28",
+      "$theme": "hope",
+      "ref": "Romains 8:28",
+      "text": "– mais nous savons que toutes choses travaillent ensemble pour le bien de ceux qui aiment Dieu, de ceux qui sont appelés selon son propos."
+    },
+    {
+      "$v": "6:1:9",
+      "$theme": "courage",
+      "ref": "Josué 1:9",
+      "text": "Ne t’ai-je pas commandé : Fortifie-toi et sois ferme ? Ne te laisse point terrifier, et ne sois point effrayé ; car l’Éternel, ton Dieu, est avec toi partout où tu iras."
+    },
+    {
+      "$v": "19:46:1",
+      "$theme": "comfort",
+      "ref": "Psaume 46:2",
+      "text": "Dieu est notre refuge et notre force, un secours dans les détresses, toujours facile à trouver."
+    },
+    {
+      "$v": "40:11:28",
+      "$theme": "comfort",
+      "ref": "Matthieu 11:28",
+      "text": "Venez à moi, vous tous qui vous fatiguez et qui êtes chargés, et moi, je vous donnerai du repos."
+    },
+    {
+      "$v": "47:5:17",
+      "$theme": "hope",
+      "ref": "2 Corinthiens 5:17",
+      "text": "En sorte que si quelqu’un est en Christ, c’est une nouvelle création : les choses vieilles sont passées ; voici, toutes choses sont faites nouvelles ;"
+    },
+    {
+      "$v": "49:2:10",
+      "$theme": "faith",
+      "ref": "Éphésiens 2:10",
+      "text": "car nous sommes son ouvrage, ayant été créés dans le christ Jésus pour les bonnes œuvres que Dieu a préparées à l’avance, afin que nous marchions en elles."
+    },
+    {
+      "$v": "50:4:6-7",
+      "$theme": "peace",
+      "ref": "Philippiens 4:6-7",
+      "text": "ne vous inquiétez de rien, mais, en toutes choses, exposez vos requêtes à Dieu par des prières et des supplications avec des actions de grâces ; et la paix de Dieu, laquelle surpasse toute intelligence, gardera vos cœurs et vos pensées dans le christ Jésus."
+    },
+    {
+      "$v": "19:34:18",
+      "$theme": "comfort",
+      "ref": "Psaume 34:19",
+      "text": "L’Éternel est près de ceux qui ont le cœur brisé, et il sauve ceux qui ont l’esprit abattu."
+    },
+    {
+      "$v": "20:18:10",
+      "$theme": "strength",
+      "ref": "Proverbes 18:10",
+      "text": "Le nom de l’Éternel est une forte tour ; le juste y court et s’y trouve en une haute retraite."
+    },
+    {
+      "$v": "60:5:7",
+      "$theme": "peace",
+      "ref": "1 Pierre 5:7",
+      "text": "rejetant sur lui tout votre souci, car il a soin de vous."
+    },
+    {
+      "$v": "19:55:22",
+      "$theme": "peace",
+      "ref": "Psaume 55:23",
+      "text": "Rejette ton fardeau sur l’Éternel, et il te soutiendra ; il ne permettra jamais que le juste soit ébranlé."
+    },
+    {
+      "$v": "5:31:6",
+      "$theme": "courage",
+      "ref": "Deutéronome 31:6",
+      "text": "Fortifiez-vous et soyez fermes, ne les craignez pas, et ne soyez point épouvantés devant eux ; car c’est l’Éternel, ton Dieu, qui marche avec toi ; il ne te laissera pas et il ne t’abandonnera pas."
+    },
+    {
+      "$v": "19:118:24",
+      "$theme": "gratitude",
+      "ref": "Psaume 118:24",
+      "text": "C’est ici le jour que l’Éternel a fait ; égayons-nous et réjouissons-nous en lui !"
+    },
+    {
+      "$v": "16:8:10",
+      "$theme": "joy",
+      "ref": "Néhémie 8:10",
+      "text": "Et Néhémie leur dit : Allez, mangez de ce qui est gras et buvez de ce qui est doux, et envoyez des portions à ceux qui n’ont rien de préparé, car ce jour est saint, consacré à notre Seigneur. Et ne vous affligez pas, car la joie de l’Éternel est votre force."
+    },
+    {
+      "$v": "45:15:13",
+      "$theme": "hope",
+      "ref": "Romains 15:13",
+      "text": "Or que le Dieu d’espérance vous remplisse de toute joie et paix en croyant, pour que vous abondiez en espérance par la puissance de l’Esprit Saint."
+    },
+    {
+      "$v": "19:27:1",
+      "$theme": "courage",
+      "ref": "Psaume 27:1",
+      "text": "De David. L’Éternel est ma lumière et mon salut : de qui aurai-je peur ? L’Éternel est la force de ma vie : de qui aurai-je frayeur ?"
+    },
+    {
+      "$v": "23:40:31",
+      "$theme": "strength",
+      "ref": "Ésaïe 40:31",
+      "text": "mais ceux qui s’attendent à l’Éternel renouvelleront leur force ; ils s’élèveront avec des ailes, comme des aigles ; ils courront et ne se fatigueront pas, ils marcheront et ne se lasseront pas."
+    },
+    {
+      "$v": "40:6:33",
+      "$theme": "faith",
+      "ref": "Matthieu 6:33",
+      "text": "mais cherchez premièrement le royaume de Dieu et sa justice, et toutes ces choses vous seront données par-dessus."
+    },
+    {
+      "$v": "48:5:22-23",
+      "$theme": "faith",
+      "ref": "Galates 5:22-23",
+      "text": "Mais le fruit de l’Esprit est l’amour, la joie, la paix, la longanimité, la bienveillance, la bonté, la fidélité, la douceur, la tempérance : contre de telles choses, il n’y a pas de loi."
+    },
+    {
+      "$v": "46:13:4",
+      "$theme": "love",
+      "ref": "1 Corinthiens 13:4",
+      "text": "L’amour use de longanimité ; il est plein de bonté ; l’amour n’est pas envieux ; l’amour ne se vante pas ; il ne s’enfle pas d’orgueil ;"
+    },
+    {
+      "$v": "19:121:1-2",
+      "$theme": "guidance",
+      "ref": "Psaume 121:1-2",
+      "text": "Cantique des degrés. J’élève mes yeux vers les montagnes d’où vient mon secours ; Mon secours vient d’auprès de l’Éternel, qui a fait les cieux et la terre."
+    },
+    {
+      "$v": "19:91:1-2",
+      "$theme": "peace",
+      "ref": "Psaume 91:1-2",
+      "text": "Celui qui habite dans la demeure secrète du Très-haut logera à l’ombre du Tout-puissant. J’ai dit de l’Éternel : Il est ma confiance et mon lieu fort ; il est mon Dieu, je me confierai en lui."
+    },
+    {
+      "$v": "58:11:1",
+      "$theme": "faith",
+      "ref": "Hébreux 11:1",
+      "text": "Or la foi est l’assurance des choses qu’on espère, et la conviction de celles qu’on ne voit pas."
+    },
+    {
+      "$v": "55:1:7",
+      "$theme": "courage",
+      "ref": "2 Timothée 1:7",
+      "text": "car Dieu ne nous a pas donné un esprit de crainte, mais de puissance, et d’amour, et de conseil."
+    },
+    {
+      "$v": "19:37:4",
+      "$theme": "joy",
+      "ref": "Psaume 37:4",
+      "text": "et fais tes délices de l’Éternel : et il te donnera les demandes de ton cœur."
+    },
+    {
+      "$v": "20:16:3",
+      "$theme": "guidance",
+      "ref": "Proverbes 16:3",
+      "text": "Remets tes affaires à l’Éternel, et tes pensées seront accomplies."
+    },
+    {
+      "$v": "51:3:23",
+      "$theme": "guidance",
+      "ref": "Colossiens 3:23",
+      "text": "Quoi que vous fassiez, faites-le de cœur, comme pour le Seigneur et non pour les hommes,"
+    },
+    {
+      "$v": "52:5:16-18",
+      "$theme": "gratitude",
+      "ref": "1 Thessaloniciens 5:16-18",
+      "text": "Réjouissez-vous toujours. Priez sans cesse. En toutes choses rendez grâces, car telle est la volonté de Dieu dans le christ Jésus à votre égard."
+    },
+    {
+      "$v": "19:16:11",
+      "$theme": "joy",
+      "ref": "Psaume 16:11",
+      "text": "Tu me feras connaître le chemin de la vie ; ta face est un rassasiement de joie, il y a des plaisirs à ta droite pour toujours."
+    },
+    {
+      "$v": "25:3:22-23",
+      "$theme": "hope",
+      "ref": "Lamentations de Jérémie 3:22-23",
+      "text": "Ce sont les bontés de l’Éternel que nous ne sommes pas consumés, car ses compassions ne cessent pas ; elles sont nouvelles chaque matin ; grande est ta fidélité !"
+    },
+    {
+      "$v": "33:6:8",
+      "$theme": "guidance",
+      "ref": "Michée 6:8",
+      "text": "Il t’a déclaré, ô homme, ce qui est bon. Et qu’est-ce que l’Éternel recherche de ta part, sinon que tu fasses ce qui est droit, que tu aimes la bonté, et que tu marches humblement avec ton Dieu ?"
+    },
+    {
+      "$v": "40:5:16",
+      "$theme": "faith",
+      "ref": "Matthieu 5:16",
+      "text": "Que votre lumière luise ainsi devant les hommes, en sorte qu’ils voient vos bonnes œuvres, et qu’ils glorifient votre Père qui est dans les cieux."
+    },
+    {
+      "$v": "43:14:27",
+      "$theme": "peace",
+      "ref": "Jean 14:27",
+      "text": "Je vous laisse la paix ; je vous donne ma paix ; je ne vous donne pas, moi, comme le monde donne. Que votre cœur ne soit pas troublé, ni craintif."
+    },
+    {
+      "$v": "19:139:14",
+      "$theme": "gratitude",
+      "ref": "Psaume 139:14",
+      "text": "Je te célébrerai de ce que j’ai été fait d’une étrange et admirable manière. Tes œuvres sont merveilleuses, et mon âme le sait très bien."
+    },
+    {
+      "$v": "45:12:2",
+      "$theme": "faith",
+      "ref": "Romains 12:2",
+      "text": "Et ne vous conformez pas à ce siècle ; mais soyez transformés par le renouvellement de votre entendement, pour que vous discerniez quelle est la volonté de Dieu, bonne et agréable et parfaite."
+    },
+    {
+      "$v": "19:34:8",
+      "$theme": "gratitude",
+      "ref": "Psaume 34:9",
+      "text": "Goûtez et voyez que l’Éternel est bon ! Bienheureux l’homme qui se confie en lui !"
+    },
+    {
+      "$v": "20:31:25",
+      "$theme": "strength",
+      "ref": "Proverbes 31:25",
+      "text": "Elle est vêtue de force et de dignité, et elle se rit du jour à venir."
+    },
+    {
+      "$v": "19:73:26",
+      "$theme": "strength",
+      "ref": "Psaume 73:26",
+      "text": "Ma chair et mon cœur sont consumés ; Dieu est le rocher de mon cœur, et mon partage pour toujours."
+    },
+    {
+      "$v": "23:26:3",
+      "$theme": "peace",
+      "ref": "Ésaïe 26:3",
+      "text": "Tu garderas dans une paix parfaite l’esprit qui s’appuie sur toi, car il se confie en toi."
+    },
+    {
+      "$v": "19:30:5",
+      "$theme": "hope",
+      "ref": "Psaume 30:6",
+      "text": "Car il y a un moment dans sa colère, il y a une vie dans sa faveur ; le soir, les pleurs viennent loger avec nous, et le matin il y a un chant de joie."
+    },
+    {
+      "$v": "43:16:33",
+      "$theme": "courage",
+      "ref": "Jean 16:33",
+      "text": "Je vous ai dit ces choses, afin qu’en moi vous ayez la paix. Vous avez de la tribulation dans le monde ; mais ayez bon courage, moi j’ai vaincu le monde."
+    },
+    {
+      "$v": "19:121:7-8",
+      "$theme": "comfort",
+      "ref": "Psaume 121:7-8",
+      "text": "L’Éternel te gardera de tout mal ; il gardera ton âme. L’Éternel gardera ta sortie et ton entrée, dès maintenant et à toujours."
+    },
+    {
+      "$v": "59:1:2-3",
+      "$theme": "faith",
+      "ref": "Jacques 1:2-3",
+      "text": "Estimez-le comme une parfaite joie, mes frères, quand vous serez en butte à diverses tentations, sachant que l’épreuve de votre foi produit la patience."
+    },
+    {
+      "$v": "52:5:17",
+      "$theme": "faith",
+      "ref": "1 Thessaloniciens 5:17",
+      "text": "Priez sans cesse."
+    },
+    {
+      "$v": "45:5:8",
+      "$theme": "love",
+      "ref": "Romains 5:8",
+      "text": "mais Dieu constate son amour à lui envers nous, en ce que, lorsque nous étions encore pécheurs, Christ est mort pour nous."
+    },
+    {
+      "$v": "62:4:19",
+      "$theme": "love",
+      "ref": "1 Jean 4:19",
+      "text": "Nous, nous l’aimons parce que lui nous a aimés le premier."
+    },
+    {
+      "$v": "62:4:8",
+      "$theme": "love",
+      "ref": "1 Jean 4:8",
+      "text": "Celui qui n’aime pas n’a pas connu Dieu, car Dieu est amour."
+    },
+    {
+      "$v": "43:15:13",
+      "$theme": "love",
+      "ref": "Jean 15:13",
+      "text": "Personne n’a un plus grand amour que celui-ci, qu’il laisse sa vie pour ses amis."
+    },
+    {
+      "$v": "43:13:34",
+      "$theme": "love",
+      "ref": "Jean 13:34",
+      "text": "Je vous donne un commandement nouveau, que vous vous aimiez l’un l’autre ; comme je vous ai aimés, que vous aussi vous vous aimiez l’un l’autre."
+    },
+    {
+      "$v": "46:13:13",
+      "$theme": "love",
+      "ref": "1 Corinthiens 13:13",
+      "text": "Or maintenant ces trois choses demeurent : la foi, l’espérance, l’amour ; mais la plus grande de ces choses, c’est l’amour."
+    },
+    {
+      "$v": "19:28:7",
+      "$theme": "strength",
+      "ref": "Psaume 28:7",
+      "text": "L’Éternel est ma force et mon bouclier ; en lui mon cœur a eu sa confiance, et j’ai été secouru ; et mon cœur se réjouit, et je le célébrerai dans mon cantique."
+    },
+    {
+      "$v": "2:15:2",
+      "$theme": "strength",
+      "ref": "Exode 15:2",
+      "text": "Jah est ma force et mon cantique, et il a été mon salut. Il est mon ✶Dieu, et je lui préparerai une habitation, – le Dieu de mon père, et je l’exalterai."
+    },
+    {
+      "$v": "47:12:9",
+      "$theme": "strength",
+      "ref": "2 Corinthiens 12:9",
+      "text": "et il m’a dit : Ma grâce te suffit, car ma puissance s’accomplit dans l’infirmité. Je me glorifierai donc très volontiers plutôt dans mes infirmités, afin que la puissance du Christ demeure sur moi."
+    },
+    {
+      "$v": "35:3:19",
+      "$theme": "strength",
+      "ref": "Habakuk 3:19",
+      "text": "L’Éternel, le Seigneur, est ma force ; il rendra mes pieds pareils à ceux des biches, et il me fera marcher sur mes lieux élevés. Au chef de musique. Sur Neguinoth."
+    },
+    {
+      "$v": "34:1:7",
+      "$native": "34:1:7",
+      "$theme": "strength",
+      "ref": "Nahum 1:7",
+      "text": "L’Éternel est bon, un lieu fort au jour de la détresse, et il connaît ceux qui se confient en lui ;"
+    },
+    {
+      "$v": "4:6:24-26",
+      "$theme": "peace",
+      "ref": "Nombres 6:24-26",
+      "text": "L’Éternel te bénisse, et te garde ! L’Éternel fasse lever la lumière de sa face sur toi et use de grâce envers toi ! L’Éternel lève sa face sur toi et te donne la paix !"
+    },
+    {
+      "$v": "51:3:15",
+      "$theme": "peace",
+      "ref": "Colossiens 3:15",
+      "text": "Et que la paix du Christ, à laquelle aussi vous avez été appelés en un seul corps, préside dans vos cœurs ; et soyez reconnaissants."
+    },
+    {
+      "$v": "45:5:1",
+      "$theme": "peace",
+      "ref": "Romains 5:1",
+      "text": "Ayant donc été justifiés sur le principe de la foi, nous avons la paix avec Dieu par notre seigneur Jésus Christ,"
+    },
+    {
+      "$v": "19:29:11",
+      "$theme": "peace",
+      "ref": "Psaume 29:11",
+      "text": "L’Éternel donnera force à son peuple, l’Éternel bénira son peuple par la paix."
+    },
+    {
+      "$v": "19:119:105",
+      "$theme": "guidance",
+      "ref": "Psaume 119:105",
+      "text": "Ta parole est une lampe à mon pied, et une lumière à mon sentier."
+    },
+    {
+      "$v": "20:16:9",
+      "$theme": "guidance",
+      "ref": "Proverbes 16:9",
+      "text": "Le cœur de l’homme se propose sa voie, mais l’Éternel dispose ses pas."
+    },
+    {
+      "$v": "23:30:21",
+      "$theme": "guidance",
+      "ref": "Ésaïe 30:21",
+      "text": "et, que vous alliez à droite ou que vous alliez à gauche, tes oreilles entendront une parole derrière toi, disant : C’est ici le chemin, marchez-y."
+    },
+    {
+      "$v": "59:1:5",
+      "$theme": "guidance",
+      "ref": "Jacques 1:5",
+      "text": "Et si quelqu’un de vous manque de sagesse, qu’il demande à Dieu qui donne à tous libéralement et qui ne fait pas de reproches, et il lui sera donné ;"
+    },
+    {
+      "$v": "19:32:8",
+      "$theme": "guidance",
+      "ref": "Psaume 32:8",
+      "text": "Je t’instruirai, et je t’enseignerai le chemin où tu dois marcher ; je te conseillerai, ayant mon œil sur toi."
+    },
+    {
+      "$v": "19:39:7",
+      "$theme": "hope",
+      "ref": "Psaume 39:8",
+      "text": "Et maintenant, qu’est-ce que j’attends, Seigneur ? Mon attente est en toi."
+    },
+    {
+      "$v": "45:15:4",
+      "$theme": "hope",
+      "ref": "Romains 15:4",
+      "text": "Car toutes les choses qui ont été écrites auparavant ont été écrites pour notre instruction, afin que, par la patience et par la consolation des écritures, nous ayons espérance."
+    },
+    {
+      "$v": "56:2:13",
+      "$theme": "hope",
+      "ref": "Tite 2:13",
+      "text": "attendant la bienheureuse espérance et l’apparition de la gloire de notre grand Dieu et Sauveur Jésus Christ,"
+    },
+    {
+      "$v": "19:71:5",
+      "$theme": "hope",
+      "ref": "Psaume 71:5",
+      "text": "Car toi tu es mon attente, Seigneur Éternel ! ma confiance dès ma jeunesse."
+    },
+    {
+      "$v": "25:3:24",
+      "$theme": "hope",
+      "ref": "Lamentations de Jérémie 3:24",
+      "text": "L’Éternel est ma portion, dit mon âme ; c’est pourquoi j’espérerai en lui."
+    },
+    {
+      "$v": "46:16:13",
+      "$theme": "courage",
+      "ref": "1 Corinthiens 16:13",
+      "text": "Veillez, tenez ferme dans la foi ; soyez hommes, affermissez-vous."
+    },
+    {
+      "$v": "19:27:14",
+      "$theme": "courage",
+      "ref": "Psaume 27:14",
+      "text": "Attends-toi à l’Éternel ; fortifie-toi, et que ton cœur soit ferme : oui, attends-toi à l’Éternel."
+    },
+    {
+      "$v": "23:41:13",
+      "$theme": "courage",
+      "ref": "Ésaïe 41:13",
+      "text": "Car moi, l’Éternel, ton Dieu, je tiens ta droite, moi qui te dis : Ne crains point, moi je t’aiderai."
+    },
+    {
+      "$v": "5:3:22",
+      "$theme": "courage",
+      "ref": "Deutéronome 3:22",
+      "text": "Ne les craignez pas ; car l’Éternel, votre Dieu, est celui qui combat pour vous."
+    },
+    {
+      "$v": "6:1:5",
+      "$theme": "courage",
+      "ref": "Josué 1:5",
+      "text": "Personne ne tiendra devant toi, tous les jours de ta vie ; comme j’ai été avec Moïse, ainsi je serai avec toi : je ne te laisserai point et je ne t’abandonnerai point."
+    },
+    {
+      "$v": "47:1:3-4",
+      "$theme": "comfort",
+      "ref": "2 Corinthiens 1:3-4",
+      "text": "Béni soit le Dieu et Père de notre seigneur Jésus Christ, le Père des miséricordes et le Dieu de toute consolation, qui nous console à l’égard de toute notre affliction, afin que nous soyons capables de consoler ceux qui sont dans quelque affliction que ce soit, par la consolation dont nous sommes nous-mêmes consolés de Dieu."
+    },
+    {
+      "$v": "19:34:17",
+      "$theme": "comfort",
+      "ref": "Psaume 34:18",
+      "text": "Les justes crient, et l’Éternel entend, et il les délivre de toutes leurs détresses."
+    },
+    {
+      "$v": "23:43:2",
+      "$theme": "comfort",
+      "ref": "Ésaïe 43:2",
+      "text": "Quand tu passeras par les eaux, je serai avec toi, et par les rivières, elles ne te submergeront pas ; quand tu marcheras dans le feu, tu ne seras pas brûlé, et la flamme ne te consumera pas."
+    },
+    {
+      "$v": "19:147:3",
+      "$theme": "comfort",
+      "ref": "Psaume 147:3",
+      "text": "C’est lui qui guérit ceux qui ont le cœur brisé, et qui bande leurs plaies ;"
+    },
+    {
+      "$v": "40:5:4",
+      "$theme": "comfort",
+      "ref": "Matthieu 5:4",
+      "text": "bienheureux ceux qui mènent deuil, car c’est eux qui seront consolés ;"
+    },
+    {
+      "$v": "58:11:6",
+      "$theme": "faith",
+      "ref": "Hébreux 11:6",
+      "text": "Or, sans la foi il est impossible de lui plaire ; car il faut que celui qui s’approche de Dieu croie que Dieu est, et qu’il est le rémunérateur de ceux qui le recherchent."
+    },
+    {
+      "$v": "41:11:24",
+      "$theme": "faith",
+      "ref": "Marc 11:24",
+      "text": "C’est pourquoi je vous dis : Tout ce que vous demanderez en priant, croyez que vous le recevez, et il vous sera fait."
+    },
+    {
+      "$v": "47:5:7",
+      "$theme": "faith",
+      "ref": "2 Corinthiens 5:7",
+      "text": "car nous marchons par la foi, non par la vue ;"
+    },
+    {
+      "$v": "45:10:17",
+      "$theme": "faith",
+      "ref": "Romains 10:17",
+      "text": "Ainsi la foi est de ce qu’on entend, et ce qu’on entend par la parole de Dieu."
+    },
+    {
+      "$v": "49:2:8",
+      "$theme": "faith",
+      "ref": "Éphésiens 2:8",
+      "text": "Car vous êtes sauvés par la grâce, par la foi, et cela ne vient pas de vous, c’est le don de Dieu ;"
+    },
+    {
+      "$v": "43:15:11",
+      "$theme": "joy",
+      "ref": "Jean 15:11",
+      "text": "Je vous ai dit ces choses, afin que ma joie soit en vous, et que votre joie soit accomplie."
+    },
+    {
+      "$v": "35:3:18",
+      "$theme": "joy",
+      "ref": "Habakuk 3:18",
+      "text": "Mais moi, je me réjouirai en l’Éternel, je m’égaierai dans le Dieu de mon salut."
+    },
+    {
+      "$v": "19:5:11",
+      "$theme": "joy",
+      "ref": "Psaume 5:12",
+      "text": "Et tous ceux qui se confient en toi se réjouiront, ils chanteront de joie à toujours, et tu les protégeras ; et ceux qui aiment ton nom s’égaieront en toi."
+    },
+    {
+      "$v": "45:12:12",
+      "$theme": "joy",
+      "ref": "Romains 12:12",
+      "text": "vous réjouissant dans l’espérance ; patients dans la tribulation ; persévérants dans la prière ;"
+    },
+    {
+      "$v": "50:4:4",
+      "$theme": "joy",
+      "ref": "Philippiens 4:4",
+      "text": "Réjouissez-vous toujours dans le Seigneur ; encore une fois, je vous le dirai : réjouissez-vous."
+    },
+    {
+      "$v": "19:100:4",
+      "$theme": "gratitude",
+      "ref": "Psaume 100:4",
+      "text": "Entrez dans ses portes avec des actions de grâces, dans ses parvis avec des louanges. Célébrez-le, bénissez son nom !"
+    },
+    {
+      "$v": "51:3:17",
+      "$theme": "gratitude",
+      "ref": "Colossiens 3:17",
+      "text": "Et quelque chose que vous fassiez, en parole ou en œuvre, faites tout au nom du seigneur Jésus, rendant grâces par lui à Dieu le Père."
+    },
+    {
+      "$v": "13:16:34",
+      "$theme": "gratitude",
+      "ref": "1 Chroniques 16:34",
+      "text": "Célébrez l’Éternel, car il est bon, car sa bonté demeure à toujours."
+    },
+    {
+      "$v": "19:92:1",
+      "$theme": "gratitude",
+      "ref": "Psaume 92:2",
+      "text": "Il est bon de célébrer l’Éternel, et de chanter des cantiques à la gloire de ton nom, ô Très-haut !"
+    },
+    {
+      "$v": "49:5:20",
+      "$theme": "gratitude",
+      "ref": "Éphésiens 5:20",
+      "text": "rendant toujours grâces pour toutes choses, au nom de notre seigneur Jésus Christ, à Dieu le Père ;"
+    }
+  ]
+}

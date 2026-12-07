@@ -1,0 +1,604 @@
+{
+  "verses": [
+    {
+      "$v": "43:3:16",
+      "$theme": "love",
+      "ref": "Jana 3:16",
+      "text": "Tak bowiem Bóg umiłował świat, że dał swego jednorodzonego Syna, aby każdy, kto w niego wierzy, nie zginął, ale miał życie wieczne."
+    },
+    {
+      "$v": "50:4:13",
+      "$theme": "strength",
+      "ref": "Filipian 4:13",
+      "text": "Wszystko mogę w Chrystusie, który mnie umacnia."
+    },
+    {
+      "$v": "19:23:1",
+      "$theme": "peace",
+      "ref": "Psalm 23:1",
+      "text": "Pan jest moim pasterzem, niczego mi nie zabraknie."
+    },
+    {
+      "$v": "20:3:5-6",
+      "$theme": "guidance",
+      "ref": "Przysłów 3:5-6",
+      "text": "Ufaj Panu z całego swego serca i nie polegaj na swoim rozumie. Zważaj na niego we wszystkich swoich drogach, a on będzie prostować twoje ścieżki."
+    },
+    {
+      "$v": "23:41:10",
+      "$theme": "strength",
+      "ref": "Izajasza 41:10",
+      "text": "Nie bój się, bo ja jestem z tobą. Nie lękaj się, bo ja jestem twoim Bogiem. Umocnię cię, wspomogę cię i podeprę cię prawicą swojej sprawiedliwości."
+    },
+    {
+      "$v": "24:29:11",
+      "$theme": "hope",
+      "ref": "Jeremiasza 29:11",
+      "text": "Gdyż ja znam myśli, które mam o was, mówi Pan: myśli o pokoju, a nie o utrapieniu, aby zapewnić wam koniec, jakiego oczekujecie."
+    },
+    {
+      "$v": "45:8:28",
+      "$theme": "hope",
+      "ref": "Rzymian 8:28",
+      "text": "A wiemy, że wszystko współdziała dla dobra tych, którzy miłują Boga, to jest tych, którzy są powołani według postanowienia Boga."
+    },
+    {
+      "$v": "6:1:9",
+      "$theme": "courage",
+      "ref": "Jozuego 1:9",
+      "text": "Czyż ci nie nakazałem? Wzmocnij się i bądź mężny. Nie lękaj się i nie przerażaj, gdyż Pan, twój Bóg, jest z tobą, dokądkolwiek pójdziesz."
+    },
+    {
+      "$v": "19:46:1",
+      "$theme": "comfort",
+      "ref": "Psalm 46:1",
+      "text": "Bóg jest naszą ucieczką i siłą, najpewniejszą pomocą w utrapieniu."
+    },
+    {
+      "$v": "40:11:28",
+      "$theme": "comfort",
+      "ref": "Mateusza 11:28",
+      "text": "Przyjdźcie do mnie wszyscy, którzy jesteście spracowani i obciążeni, a ja wam dam odpoczynek."
+    },
+    {
+      "$v": "47:5:17",
+      "$theme": "hope",
+      "ref": "II Koryntian 5:17",
+      "text": "Tak więc jeśli ktoś jest w Chrystusie, nowym jest stworzeniem; to, co stare, przeminęło, oto wszystko stało się nowe."
+    },
+    {
+      "$v": "49:2:10",
+      "$theme": "faith",
+      "ref": "Efezjan 2:10",
+      "text": "Jesteśmy bowiem jego dziełem, stworzeni w Chrystusie Jezusie do dobrych uczynków, które Bóg wcześniej przygotował, abyśmy w nich postępowali."
+    },
+    {
+      "$v": "50:4:6-7",
+      "$theme": "peace",
+      "ref": "Filipian 4:6-7",
+      "text": "Nie troszczcie się o nic, ale we wszystkim przez modlitwę i prośbę z dziękczynieniem niech wasze pragnienia będą znane Bogu. A pokój Boży, który przewyższa wszelkie zrozumienie, będzie strzegł waszych serc i myśli w Chrystusie Jezusie."
+    },
+    {
+      "$v": "19:34:18",
+      "$theme": "comfort",
+      "ref": "Psalm 34:18",
+      "text": "Bliski jest Pan skruszonym w sercu i wybawia złamanych na duchu."
+    },
+    {
+      "$v": "20:18:10",
+      "$theme": "strength",
+      "ref": "Przysłów 18:10",
+      "text": "Imię Pana jest potężną wieżą, sprawiedliwy ucieka do niej i jest bezpieczny."
+    },
+    {
+      "$v": "60:5:7",
+      "$theme": "peace",
+      "ref": "I Piotra 5:7",
+      "text": "Wszystkie wasze troski przerzućcie na niego, gdyż on troszczy się o was."
+    },
+    {
+      "$v": "19:55:22",
+      "$theme": "peace",
+      "ref": "Psalm 55:22",
+      "text": "Przerzuć swój ciężar na Pana, a on cię podtrzyma; nie dopuści nigdy, by miał się zachwiać sprawiedliwy."
+    },
+    {
+      "$v": "5:31:6",
+      "$theme": "courage",
+      "ref": "Powtórzonego Prawa 31:6",
+      "text": "Wzmocnijcie się i bądźcie mężni, nie bójcie się ani się nie lękajcie ich, gdyż Pan, twój Bóg, on sam pójdzie z tobą, nie porzuci cię ani cię nie opuści."
+    },
+    {
+      "$v": "19:118:24",
+      "$theme": "gratitude",
+      "ref": "Psalm 118:24",
+      "text": "Oto dzień, który Pan uczynił, weselmy się i radujmy się w nim."
+    },
+    {
+      "$v": "16:8:10",
+      "$theme": "joy",
+      "ref": "Nehemiasza 8:10",
+      "text": "I powiedział im: Idźcie, jedzcie tłuste potrawy i pijcie słodki napój, i poślijcie porcje tym, którzy sobie nic nie przygotowali. Dzień ten jest bowiem święty dla naszego Pana. Dlatego nie smućcie się, gdyż radość Pana jest waszą siłą."
+    },
+    {
+      "$v": "45:15:13",
+      "$theme": "hope",
+      "ref": "Rzymian 15:13",
+      "text": "A Bóg nadziei niech was napełni wszelką radością i pokojem w wierze, abyście obfitowali w nadzieję przez moc Ducha Świętego."
+    },
+    {
+      "$v": "19:27:1",
+      "$theme": "courage",
+      "ref": "Psalm 27:1",
+      "text": "Pan jest moją światłością i moim zbawieniem, kogóż będę się bać? Pan jest mocą mego życia, kogóż mam się lękać?"
+    },
+    {
+      "$v": "23:40:31",
+      "$theme": "strength",
+      "ref": "Izajasza 40:31",
+      "text": "Ale ci, którzy oczekują Pana, nabiorą nowych sił; wzbiją się na skrzydłach jak orły, będą biec, a się nie zmęczą, będą chodzić, a nie ustaną."
+    },
+    {
+      "$v": "40:6:33",
+      "$theme": "faith",
+      "ref": "Mateusza 6:33",
+      "text": "Ale szukajcie najpierw królestwa Bożego i jego sprawiedliwości, a to wszystko będzie wam dodane."
+    },
+    {
+      "$v": "48:5:22-23",
+      "$theme": "faith",
+      "ref": "Galacjan 5:22-23",
+      "text": "Owocem zaś Ducha jest miłość, radość, pokój, cierpliwość, życzliwość, dobroć, wiara; Łagodność, powściągliwość. Przeciwko takim nie ma prawa."
+    },
+    {
+      "$v": "46:13:4",
+      "$theme": "love",
+      "ref": "I Koryntian 13:4",
+      "text": "Miłość jest cierpliwa, jest życzliwa. Miłość nie zazdrości, nie przechwala się, nie unosi się pychą;"
+    },
+    {
+      "$v": "19:121:1-2",
+      "$theme": "guidance",
+      "ref": "Psalm 121:1-2",
+      "text": "Oczy moje podnoszę ku górom, skąd przyjdzie mi pomoc. Moja pomoc jest od Pana, który stworzył niebo i ziemię."
+    },
+    {
+      "$v": "19:91:1-2",
+      "$theme": "peace",
+      "ref": "Psalm 91:1-2",
+      "text": "Kto mieszka pod osłoną Najwyższego, w cieniu Wszechmocnego przebywać będzie. Będę mówił o Panu: Moja ucieczka i twierdza, mój Bóg, jemu będę ufał."
+    },
+    {
+      "$v": "58:11:1",
+      "$theme": "faith",
+      "ref": "Hebrajczyków 11:1",
+      "text": "A wiara jest podstawą tego, czego się spodziewamy, i dowodem tego, czego nie widzimy."
+    },
+    {
+      "$v": "55:1:7",
+      "$theme": "courage",
+      "ref": "II Tymoteusza 1:7",
+      "text": "Nie dał nam bowiem Bóg ducha bojaźni, lecz mocy i miłości, i zdrowego umysłu."
+    },
+    {
+      "$v": "19:37:4",
+      "$theme": "joy",
+      "ref": "Psalm 37:4",
+      "text": "Rozkoszuj się Panem, a on spełni pragnienia twego serca."
+    },
+    {
+      "$v": "20:16:3",
+      "$theme": "guidance",
+      "ref": "Przysłów 16:3",
+      "text": "Powierz Panu swe dzieła, a twoje zamysły będą utwierdzone."
+    },
+    {
+      "$v": "51:3:23",
+      "$theme": "guidance",
+      "ref": "Kolosan 3:23",
+      "text": "A wszystko, co czynicie, z serca czyńcie, jak dla Pana, a nie dla ludzi;"
+    },
+    {
+      "$v": "52:5:16-18",
+      "$theme": "gratitude",
+      "ref": "I Tesaloniczan 5:16-18",
+      "text": "Zawsze się radujcie. Nieustannie się módlcie. Za wszystko dziękujcie. Taka jest bowiem wola Boga w Chrystusie Jezusie względem was."
+    },
+    {
+      "$v": "19:16:11",
+      "$theme": "joy",
+      "ref": "Psalm 16:11",
+      "text": "Dasz mi poznać drogę życia, pełnię radości przed twoim obliczem, rozkosze po twojej prawicy na wieki."
+    },
+    {
+      "$v": "25:3:22-23",
+      "$theme": "hope",
+      "ref": "Lamentacje 3:22-23",
+      "text": "To wielkie miłosierdzie Pana, że nie zginęliśmy, gdyż nie ustaje jego litość. Każdego poranka się odnawia, wielka jest twoja wierność."
+    },
+    {
+      "$v": "33:6:8",
+      "$theme": "guidance",
+      "ref": "Micheasza 6:8",
+      "text": "On ci oznajmił, człowieku, co jest dobre i czego Pan żąda od ciebie: jedynie tego, byś czynił sprawiedliwie, kochał miłosierdzie i pokornie chodził z twoim Bogiem."
+    },
+    {
+      "$v": "40:5:16",
+      "$theme": "faith",
+      "ref": "Mateusza 5:16",
+      "text": "Tak niech wasza światłość świeci przed ludźmi, aby widzieli wasze dobre uczynki i chwalili waszego Ojca, który jest w niebie."
+    },
+    {
+      "$v": "43:14:27",
+      "$theme": "peace",
+      "ref": "Jana 14:27",
+      "text": "Pokój zostawiam wam, mój pokój daję wam; daję wam nie tak, jak daje świat. Niech się nie trwoży wasze serce ani się nie lęka."
+    },
+    {
+      "$v": "19:139:14",
+      "$theme": "gratitude",
+      "ref": "Psalm 139:14",
+      "text": "Wysławiam cię, bo zostałem stworzony w sposób zadziwiający i cudowny; przedziwne są twoje dzieła, a moja dusza zna je bardzo dobrze."
+    },
+    {
+      "$v": "45:12:2",
+      "$theme": "faith",
+      "ref": "Rzymian 12:2",
+      "text": "A nie dostosowujcie się do tego świata, ale przemieńcie się przez odnowienie waszego umysłu, abyście mogli rozeznać, co jest dobrą, przyjemną i doskonałą wolą Boga."
+    },
+    {
+      "$v": "19:34:8",
+      "$theme": "gratitude",
+      "ref": "Psalm 34:8",
+      "text": "Skosztujcie i zobaczcie, jak dobry jest Pan: Błogosławiony człowiek, który mu ufa."
+    },
+    {
+      "$v": "20:31:25",
+      "$theme": "strength",
+      "ref": "Przysłów 31:25",
+      "text": "Siła i godność są jej strojem; będzie się cieszyła jeszcze w przyszłości."
+    },
+    {
+      "$v": "19:73:26",
+      "$theme": "strength",
+      "ref": "Psalm 73:26",
+      "text": "Choć moje ciało i serce ustanie, Bóg jest skałą mego serca i moim dziedzictwem na wieki."
+    },
+    {
+      "$v": "23:26:3",
+      "$theme": "peace",
+      "ref": "Izajasza 26:3",
+      "text": "Człowieka polegającego na tobie zachowujesz w doskonałym pokoju, bo tobie ufa."
+    },
+    {
+      "$v": "19:30:5",
+      "$theme": "hope",
+      "ref": "Psalm 30:5",
+      "text": "Jego gniew bowiem trwa tylko chwilę, a jego łaskawość przez całe życie; choćby płacz trwał przez noc, rankiem nastanie radość."
+    },
+    {
+      "$v": "43:16:33",
+      "$theme": "courage",
+      "ref": "Jana 16:33",
+      "text": "To wam powiedziałem, abyście mieli pokój we mnie. Na świecie będziecie mieć ucisk, ale ufajcie, ja zwyciężyłem świat."
+    },
+    {
+      "$v": "19:121:7-8",
+      "$theme": "comfort",
+      "ref": "Psalm 121:7-8",
+      "text": "Pan będzie cię strzegł od wszelkiego zła; on będzie strzegł twojej duszy. Pan będzie strzegł twego wyjścia i przyjścia, odtąd aż na wieki."
+    },
+    {
+      "$v": "59:1:2-3",
+      "$theme": "faith",
+      "ref": "Jakuba 1:2-3",
+      "text": "Poczytujcie to sobie za największą radość, moi bracia, gdy rozmaite próby przechodzicie; Wiedząc, że doświadczenie waszej wiary wyrabia cierpliwość."
+    },
+    {
+      "$v": "52:5:17",
+      "$theme": "faith",
+      "ref": "I Tesaloniczan 5:17",
+      "text": "Nieustannie się módlcie."
+    },
+    {
+      "$v": "45:5:8",
+      "$theme": "love",
+      "ref": "Rzymian 5:8",
+      "text": "Lecz Bóg okazuje nam swoją miłość przez to, że gdy jeszcze byliśmy grzesznikami, Chrystus za nas umarł."
+    },
+    {
+      "$v": "62:4:19",
+      "$theme": "love",
+      "ref": "1 Jana 4:19",
+      "text": "My go miłujemy, ponieważ on pierwszy nas umiłował."
+    },
+    {
+      "$v": "62:4:8",
+      "$theme": "love",
+      "ref": "1 Jana 4:8",
+      "text": "Kto nie miłuje, nie zna Boga, gdyż Bóg jest miłością."
+    },
+    {
+      "$v": "43:15:13",
+      "$theme": "love",
+      "ref": "Jana 15:13",
+      "text": "Nikt nie ma większej miłości od tej, gdy ktoś oddaje swoje życie za swoich przyjaciół."
+    },
+    {
+      "$v": "43:13:34",
+      "$theme": "love",
+      "ref": "Jana 13:34",
+      "text": "Daję wam nowe przykazanie, abyście się wzajemnie miłowali; tak jak ja was umiłowałem, abyście i wy wzajemnie się miłowali."
+    },
+    {
+      "$v": "46:13:13",
+      "$theme": "love",
+      "ref": "I Koryntian 13:13",
+      "text": "A teraz trwają wiara, nadzieja, miłość, te trzy. Z nich zaś największa jest miłość."
+    },
+    {
+      "$v": "19:28:7",
+      "$theme": "strength",
+      "ref": "Psalm 28:7",
+      "text": "Pan jest moją siłą i tarczą, moje serce jemu zaufało i doznałem pomocy; dlatego moje serce się rozweseliło i moją pieśnią będę go chwalić."
+    },
+    {
+      "$v": "2:15:2",
+      "$theme": "strength",
+      "ref": "Wyjścia 15:2",
+      "text": "Pan moją mocą i moją chwałą, bo stał się dla mnie zbawieniem. To mój Bóg, dlatego zbuduję mu przybytek, to Bóg mego ojca, dlatego będę go wywyższał."
+    },
+    {
+      "$v": "47:12:9",
+      "$theme": "strength",
+      "ref": "II Koryntian 12:9",
+      "text": "Lecz powiedział mi: Wystarczy ci moja łaska. Moja moc bowiem doskonali się w słabości. Najchętniej więc będę się chlubił z moich słabości, aby zamieszkała we mnie moc Chrystusa."
+    },
+    {
+      "$v": "35:3:19",
+      "$theme": "strength",
+      "ref": "Habakuka 3:19",
+      "text": "Pan Bóg jest moją siłą i uczyni moje nogi jak nogi łań, i sprawi, że będę chodzić po wyżynach. Przewodnikowi chóru, na moje instrumenty strunowe."
+    },
+    {
+      "$v": "34:1:7",
+      "$theme": "strength",
+      "ref": "Nahuma 1:7",
+      "text": "Dobry jest Pan – warownia w dniu ucisku; zna tych, którzy mu ufają."
+    },
+    {
+      "$v": "4:6:24-26",
+      "$theme": "peace",
+      "ref": "Liczb 6:24-26",
+      "text": "Niech ci błogosławi Pan i niech cię strzeże; Niech Pan rozjaśni nad tobą swoje oblicze i niech ci będzie łaskawy; Niech Pan zwróci ku tobie swoje oblicze i niech da ci pokój."
+    },
+    {
+      "$v": "51:3:15",
+      "$theme": "peace",
+      "ref": "Kolosan 3:15",
+      "text": "A pokój Boży niech rządzi w waszych sercach, do którego też jesteście powołani w jednym ciele. Bądźcie też wdzięczni."
+    },
+    {
+      "$v": "45:5:1",
+      "$theme": "peace",
+      "ref": "Rzymian 5:1",
+      "text": "Będąc więc usprawiedliwieni przez wiarę, mamy pokój z Bogiem przez naszego Pana Jezusa Chrystusa;"
+    },
+    {
+      "$v": "19:29:11",
+      "$theme": "peace",
+      "ref": "Psalm 29:11",
+      "text": "Pan doda mocy swojemu ludowi, Pan pobłogosławi swój lud pokojem."
+    },
+    {
+      "$v": "19:119:105",
+      "$theme": "guidance",
+      "ref": "Psalm 119:105",
+      "text": "Twoje słowo jest pochodnią dla moich nóg i światłością na mojej ścieżce."
+    },
+    {
+      "$v": "20:16:9",
+      "$theme": "guidance",
+      "ref": "Przysłów 16:9",
+      "text": "Serce człowieka obmyśla swe drogi, ale Pan kieruje jego krokami."
+    },
+    {
+      "$v": "23:30:21",
+      "$theme": "guidance",
+      "ref": "Izajasza 30:21",
+      "text": "Twoje uszy usłyszą słowo wołające za tobą: To jest droga, chodźcie nią – gdybyście zboczyli na prawo lub na lewo."
+    },
+    {
+      "$v": "59:1:5",
+      "$theme": "guidance",
+      "ref": "Jakuba 1:5",
+      "text": "A jeśli komuś z was brakuje mądrości, niech prosi Boga, który daje wszystkim obficie i bez wypominania, a będzie mu dana."
+    },
+    {
+      "$v": "19:32:8",
+      "$theme": "guidance",
+      "ref": "Psalm 32:8",
+      "text": "Pouczę cię i nauczę cię drogi, którą masz kroczyć, poprowadzę cię swoim okiem."
+    },
+    {
+      "$v": "19:39:7",
+      "$theme": "hope",
+      "ref": "Psalm 39:7",
+      "text": "A teraz czego mam oczekiwać, Panie? W tobie jest moja nadzieja."
+    },
+    {
+      "$v": "45:15:4",
+      "$theme": "hope",
+      "ref": "Rzymian 15:4",
+      "text": "Wszystko bowiem, co przedtem napisano, ku naszej nauce napisano, abyśmy przez cierpliwość i pociechę z Pism mieli nadzieję."
+    },
+    {
+      "$v": "56:2:13",
+      "$theme": "hope",
+      "ref": "Tytusa 2:13",
+      "text": "Oczekując błogosławionej nadziei i chwalebnego objawienia się wielkiego Boga i Zbawiciela naszego, Jezusa Chrystusa;"
+    },
+    {
+      "$v": "19:71:5",
+      "$theme": "hope",
+      "ref": "Psalm 71:5",
+      "text": "Ty bowiem jesteś moją nadzieją, Panie Boże, moją ufnością od młodości."
+    },
+    {
+      "$v": "25:3:24",
+      "$theme": "hope",
+      "ref": "Lamentacje 3:24",
+      "text": "Pan jest moim działem – mówi moja dusza – dlatego mam w nim nadzieję."
+    },
+    {
+      "$v": "46:16:13",
+      "$theme": "courage",
+      "ref": "I Koryntian 16:13",
+      "text": "Czuwajcie, trwajcie w wierze, bądźcie mężni, umacniajcie się."
+    },
+    {
+      "$v": "19:27:14",
+      "$theme": "courage",
+      "ref": "Psalm 27:14",
+      "text": "Oczekuj Pana, bądź dzielny, a on umocni twoje serce; oczekuj więc Pana."
+    },
+    {
+      "$v": "23:41:13",
+      "$theme": "courage",
+      "ref": "Izajasza 41:13",
+      "text": "Ja bowiem, Pan, twój Bóg, trzymam cię za twoją prawicę i mówię: Nie bój się, ja cię wspomogę."
+    },
+    {
+      "$v": "5:3:22",
+      "$theme": "courage",
+      "ref": "Powtórzonego Prawa 3:22",
+      "text": "Nie bójcie się ich, ponieważ sam Pan, wasz Bóg, walczy za was."
+    },
+    {
+      "$v": "6:1:5",
+      "$theme": "courage",
+      "ref": "Jozuego 1:5",
+      "text": "Nikt nie ostoi się przed tobą po wszystkie dni twego życia; jak byłem z Mojżeszem, tak będę z tobą. Nie porzucę cię ani cię nie opuszczę."
+    },
+    {
+      "$v": "47:1:3-4",
+      "$theme": "comfort",
+      "ref": "II Koryntian 1:3-4",
+      "text": "Błogosławiony niech będzie Bóg i Ojciec naszego Pana Jezusa Chrystusa, Ojciec miłosierdzia i Bóg wszelkiej pociechy; Który nas pociesza w każdym naszym utrapieniu, abyśmy i my mogli pocieszać tych, którzy są w jakimkolwiek ucisku, taką pociechą, jaką sami jesteśmy pocieszani przez Boga."
+    },
+    {
+      "$v": "19:34:17",
+      "$theme": "comfort",
+      "ref": "Psalm 34:17",
+      "text": "Wołają sprawiedliwi, a Pan wysłuchuje ich i uwalnia od wszelkich trudności."
+    },
+    {
+      "$v": "23:43:2",
+      "$theme": "comfort",
+      "ref": "Izajasza 43:2",
+      "text": "Gdy pójdziesz przez wody, będę z tobą, jeśli przez rzeki, one cię nie zaleją. Gdy pójdziesz przez ogień, nie spłoniesz i płomień cię nie spali."
+    },
+    {
+      "$v": "19:147:3",
+      "$theme": "comfort",
+      "ref": "Psalm 147:3",
+      "text": "On uzdrawia skruszonych w sercu i opatruje ich rany."
+    },
+    {
+      "$v": "40:5:4",
+      "$theme": "comfort",
+      "ref": "Mateusza 5:4",
+      "text": "Błogosławieni, którzy się smucą, ponieważ oni będą pocieszeni."
+    },
+    {
+      "$v": "58:11:6",
+      "$theme": "faith",
+      "ref": "Hebrajczyków 11:6",
+      "text": "Bez wiary zaś nie można podobać się Bogu, bo ten, kto przychodzi do Boga, musi wierzyć, że on jest i że nagradza tych, którzy go szukają."
+    },
+    {
+      "$v": "41:11:24",
+      "$theme": "faith",
+      "ref": "Marka 11:24",
+      "text": "Dlatego mówię wam: O cokolwiek prosicie w modlitwie, wierzcie, że otrzymacie, a stanie się wam."
+    },
+    {
+      "$v": "47:5:7",
+      "$theme": "faith",
+      "ref": "II Koryntian 5:7",
+      "text": "(Przez wiarę bowiem kroczymy, a nie przez widzenie.)"
+    },
+    {
+      "$v": "45:10:17",
+      "$theme": "faith",
+      "ref": "Rzymian 10:17",
+      "text": "Wiara więc jest ze słuchania, a słuchanie – przez słowo Boże."
+    },
+    {
+      "$v": "49:2:8",
+      "$theme": "faith",
+      "ref": "Efezjan 2:8",
+      "text": "Łaską bowiem jesteście zbawieni przez wiarę, i to nie jest z was, jest to dar Boga."
+    },
+    {
+      "$v": "43:15:11",
+      "$theme": "joy",
+      "ref": "Jana 15:11",
+      "text": "To wam powiedziałem, aby moja radość trwała w was i aby wasza radość była pełna."
+    },
+    {
+      "$v": "35:3:18",
+      "$theme": "joy",
+      "ref": "Habakuka 3:18",
+      "text": "Ja jednak będę się radował w Panu, rozraduję się w Bogu mojego zbawienia."
+    },
+    {
+      "$v": "19:5:11",
+      "$theme": "joy",
+      "ref": "Psalm 5:11",
+      "text": "Lecz niech się radują wszyscy, którzy tobie ufają; niech zawsze wykrzykują z radości, bo ty będziesz ich osłaniał. Niech rozradują się w tobie ci, którzy miłują twoje imię."
+    },
+    {
+      "$v": "45:12:12",
+      "$theme": "joy",
+      "ref": "Rzymian 12:12",
+      "text": "Radujący się w nadziei, cierpliwi w ucisku, nieustający w modlitwie;"
+    },
+    {
+      "$v": "50:4:4",
+      "$theme": "joy",
+      "ref": "Filipian 4:4",
+      "text": "Radujcie się zawsze w Panu; mówię ponownie, radujcie się."
+    },
+    {
+      "$v": "19:100:4",
+      "$theme": "gratitude",
+      "ref": "Psalm 100:4",
+      "text": "Wejdźcie w jego bramy z dziękczynieniem i do jego przedsionków z wychwalaniem; wysławiajcie go, błogosławcie jego imię;"
+    },
+    {
+      "$v": "51:3:17",
+      "$theme": "gratitude",
+      "ref": "Kolosan 3:17",
+      "text": "A wszystko, co czynicie w słowie lub w uczynku, wszystko czyńcie w imię Pana Jezusa, dziękując Bogu i Ojcu przez niego."
+    },
+    {
+      "$v": "13:16:34",
+      "$theme": "gratitude",
+      "ref": "I Kronik 16:34",
+      "text": "Wysławiajcie Pana, bo jest dobry, bo jego miłosierdzie trwa na wieki."
+    },
+    {
+      "$v": "19:92:1",
+      "$theme": "gratitude",
+      "ref": "Psalm 92:1",
+      "text": "Dobrą rzeczą jest wysławiać Pana i śpiewać twemu imieniu, o Najwyższy."
+    },
+    {
+      "$v": "49:5:20",
+      "$theme": "gratitude",
+      "ref": "Efezjan 5:20",
+      "text": "Dziękując zawsze za wszystko Bogu i Ojcu w imię naszego Pana Jezusa Chrystusa;"
+    }
+  ]
+}
