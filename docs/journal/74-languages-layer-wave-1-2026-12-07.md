@@ -511,6 +511,8 @@ with the same bytes as the repo; each language home page shows its own badge; th
 `lang-live-check.py`: 135 sitemap URLs, 71 language pages, 0 fails, "0 of 71 language pages still show English".
 Annotation row written.
 
-**Not checked.** The sticky install bar on a phone was not looked at with the wider French and Korean badges
-(7 and 10 px wider than the English one). Its text column shrinks and truncates by its classes, so the badge
-has the room; a look on a 375 px screen is still owed.
+**Sticky install bar on a phone** (live pages, headless Chrome with a 375 px phone screen, four language
+posts): the badge is drawn at its own width (Korean 130, French 127, German 120, Chinese 109 px, all 40 px
+tall), sits inside the bar with 12 px or more to the text, no text is cut, no sideways scroll. One finding: the
+wider Korean badge left the Korean line "잠금 화면에 성경 말씀을" one character too long, so the last particle
+stood alone on a second line. The line is now "잠금 화면에 성경 말씀" (ships with the next merge).
