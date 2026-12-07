@@ -13,6 +13,8 @@
  *                          and the subscription-mention rule over visible text, meta and JSON-LD; the source-only
  *                          prose-download-line rule is NOT checked here, use --all or --diff)
  *   --prompts <files...>   lint scheduled-task prompt files with the same text rules
+ *   --i18n                 the no-price rule over the translated text files (scripts/lint-i18n.mjs, word lists in
+ *                          src/data/i18n/price-words.json); also runs with --all and with --diff
  *   --self-test            run the built-in true-positive / negative checks of the text rules
  *
  * Exit code 1 on any FAIL. WARN never fails.
@@ -24,6 +26,7 @@ import { readFileSync, readdirSync, existsSync } from 'node:fs';
 import { join, dirname, relative, sep } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { execFileSync } from 'node:child_process';
+import { lintI18n } from './lint-i18n.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const facts = JSON.parse(readFileSync(join(ROOT, 'src/data/facts.json'), 'utf8'));
@@ -35,6 +38,28 @@ const CAMPAIGN_TOKENS = [
   'web-home-hero', 'web-site', 'web-blog-body', 'web-blog-mid', 'web-blog-end', 'web-blog-sticky',
   'web-pillar', 'web-cmp', 'web-maker', 'web-random', 'web-smart-banner', 'web-handoff',
 ];
+
+// Languages (src/data/i18n/languages.json, site.json). A page under a language's URL prefix carries the same
+// tokens with the language code as a suffix (web-site-es), 30 characters at most (Apple's limit for ct).
+const I18N_DIR = join(ROOT, 'src/data/i18n');
+const readIfThere = (f, fallback) => (existsSync(join(I18N_DIR, f)) ? JSON.parse(readFileSync(join(I18N_DIR, f), 'utf8')) : fallback);
+const LANGS = readIfThere('languages.json', { defaultLang: 'en', languages: [] });
+const LANG_SITE = readIfThere('site.json', { languages: {} }).languages;
+const TRANSLATED = LANGS.languages.filter((l) => l.code !== LANGS.defaultLang && l.path);
+/** The language of a dist file by its URL prefix; null = the default language. `r` is "dist/es/x/index.html". */
+function langOfDist(r) {
+  const p = '/' + r.replace(/^dist\//, '');
+  return TRANSLATED.find((l) => p.startsWith(`${l.path}/`)) ?? null;
+}
+/** Why a campaign token is wrong on a page of this language, or null. */
+function tokenProblem(ct, lang) {
+  if (!lang) return CAMPAIGN_TOKENS.includes(ct) ? null : `ct "${ct}" is not one of the 12 tokens`;
+  const suffix = `-${lang.code}`;
+  if (!ct.endsWith(suffix) || !CAMPAIGN_TOKENS.includes(ct.slice(0, -suffix.length))) {
+    return `ct "${ct}" is not one of the 12 tokens plus "${suffix}" (the page is ${lang.code})`;
+  }
+  return ct.length > 30 ? `ct "${ct}" is longer than 30 characters` : null;
+}
 
 // ---------------------------------------------------------------- text rules
 
@@ -520,6 +545,7 @@ function runDist() {
 
   for (const abs of htmlFiles) {
     const r = rel(abs);
+    const pageLang = langOfDist(r);
     const buf = readFileSync(abs);
     // (3) NUL bytes: React 18.3.1 writeStringChunk bug, stripped in prerender.mjs.
     if (buf.includes(0)) fail('dist-nul', r, 'contains NUL bytes');
@@ -536,7 +562,7 @@ function runDist() {
       if (u.searchParams.get('pt') !== PT) fail('dist-link-pt', r, `pt != ${PT}: ${href}`);
       const ct = u.searchParams.get('ct');
       if (!ct) fail('dist-link-ct', r, `no ct: ${href}`);
-      else if (!CAMPAIGN_TOKENS.includes(ct)) fail('dist-link-ct', r, `ct "${ct}" is not one of the 12 tokens: ${href}`);
+      else if (tokenProblem(ct, pageLang)) fail('dist-link-ct', r, `${tokenProblem(ct, pageLang)}: ${href}`);
     }
     // Smart App Banner carries a campaign too.
     const banner = /<meta\s+name="apple-itunes-app"\s+content="([^"]*)"/i.exec(html);
@@ -545,7 +571,8 @@ function runDist() {
       const ct = /[?&,\s]ct=([^&,\s]+)/.exec(content)?.[1];
       const pt = /(?:^|[?&,\s=])pt=([^&,\s]+)/.exec(content)?.[1];
       if (pt !== PT) fail('dist-link-pt', r, `apple-itunes-app pt != ${PT}: ${content}`);
-      if (!ct || !CAMPAIGN_TOKENS.includes(ct)) fail('dist-link-ct', r, `apple-itunes-app ct "${ct}" is not one of the 12 tokens`);
+      if (!ct) fail('dist-link-ct', r, 'apple-itunes-app has no ct');
+      else if (tokenProblem(ct, pageLang)) fail('dist-link-ct', r, `apple-itunes-app ${tokenProblem(ct, pageLang)}`);
     }
 
     // (7) subscription-mention over the visible text, meta content and JSON-LD strings (legal pages exempt)
@@ -588,12 +615,24 @@ function runDist() {
     mid.set(r, (html.match(/data-install-card="mid"/g) || []).length);
   }
 
-  // (2) one app node site-wide, on dist/index.html only
-  if (apps.length !== 1) fail('dist-app-node', 'dist/', `expected exactly one MobileApplication/SoftwareApplication node site-wide, found ${apps.length}${apps.length ? ` (${apps.map((a) => a.file).join(', ')})` : ''}`);
-  for (const a of apps) {
-    if (a.file !== 'dist/index.html') fail('dist-app-node', a.file, 'app node must be on the home page only');
+  // (2) one app node per language: the English one on dist/index.html, one on each translated home page, none elsewhere
+  const langHomes = new Map(TRANSLATED.map((l) => [`dist${l.path}/index.html`, l]));
+  const enApps = apps.filter((a) => !langHomes.has(a.file));
+  if (enApps.length !== 1) fail('dist-app-node', 'dist/', `expected exactly one MobileApplication/SoftwareApplication node outside the translated home pages, found ${enApps.length}${enApps.length ? ` (${enApps.map((a) => a.file).join(', ')})` : ''}`);
+  for (const a of enApps) {
+    if (a.file !== 'dist/index.html') fail('dist-app-node', a.file, 'app node must be on a home page only');
     if (a.node.operatingSystem !== facts.minIOSText) fail('dist-app-node', a.file, `operatingSystem "${a.node.operatingSystem}" != "${facts.minIOSText}"`);
     if (a.node.downloadUrl !== facts.storeUrl) fail('dist-app-node', a.file, `downloadUrl "${a.node.downloadUrl}" != "${facts.storeUrl}"`);
+  }
+  for (const [file, lang] of langHomes) {
+    if (!existsSync(join(ROOT, file))) continue; // the language is held or its home page is
+    const own = apps.filter((a) => a.file === file);
+    if (own.length !== 1) { fail('dist-app-node', file, `expected exactly one app node on the ${lang.code} home page, found ${own.length}`); continue; }
+    const { node } = own[0];
+    const store = LANG_SITE[lang.code]?.store?.url;
+    if (node.inLanguage !== lang.htmlLang) fail('dist-app-node', file, `inLanguage "${node.inLanguage}" != "${lang.htmlLang}"`);
+    if (node.downloadUrl !== store) fail('dist-app-node', file, `downloadUrl "${node.downloadUrl}" != "${store}" (site.json)`);
+    if (!String(node.operatingSystem ?? '').includes(`iOS ${facts.minIOS}`)) fail('dist-app-node', file, `operatingSystem "${node.operatingSystem}" does not name iOS ${facts.minIOS}`);
   }
 
   // (4) 404.html
@@ -984,12 +1023,20 @@ if (argv.includes('--probe')) {
 }
 
 if (argv.length === 0 || argv.includes('--help') || argv.includes('-h')) {
-  console.log('Usage: node scripts/lint-facts.mjs [--all] [--diff <base> [--worktree]] [--dist] [--prompts <files...>]');
+  console.log('Usage: node scripts/lint-facts.mjs [--all] [--diff <base> [--worktree]] [--dist] [--i18n] [--prompts <files...>]');
   process.exit(argv.length === 0 ? 1 : 0);
 }
 
 const flag = (n) => argv.includes(n);
 const valueOf = (n) => { const i = argv.indexOf(n); return i >= 0 ? argv[i + 1] : undefined; };
+
+// Translated text: the no-price rule in every language of the site. Always over all files, a diff too:
+// one translated line is cheap to check and a word list can change without the text changing.
+if (flag('--i18n') || flag('--all') || flag('--diff')) {
+  const hits = lintI18n(ROOT);
+  for (const h of hits) fail(h.id, `src/data/i18n/${h.file}`, `${h.where}: ${h.text}`);
+  console.log(`i18n: ${TRANSLATED.length} translated language(s), ${hits.length} hit(s) of the no-price rule`);
+}
 
 if (flag('--all')) runText(allFiles(), null);
 

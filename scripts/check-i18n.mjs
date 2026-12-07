@@ -7,7 +7,8 @@
  *   - the file exists in the language (a published language carries every text file, held pages included),
  *   - same keys, same array lengths, every text non-empty,
  *   - values under keys that start with "$" are identical to English ($id, $v, $requires, coordinates),
- *     except "$note" (free) and "$native" (a verse's place in that language's Bible, scripts/i18n-verses.mjs),
+ *     except "$note" (free), "$native" (a verse's place in that language's Bible, scripts/i18n-verses.mjs) and
+ *     keys that start with "$hidden" (a list of ids a language hides, such as a font that lacks its script),
  *   - the same {placeholders} and the same [[link targets]] as the English text, link targets are real pages,
  *   - verse objects ({"$v": …}) have ref and text (their wording is checked by scripts/i18n-verses.mjs check).
  * Guide pages (pillar-<id>.json, written per country, not key by key): the fields and section types of
@@ -50,6 +51,10 @@ function checkTargets(where, text) {
 /** Same shape as English, key by key. */
 function compare(where, en, tr, key = '') {
   if (key === '$note') return;
+  if (key.startsWith('$hidden')) {
+    if (!Array.isArray(tr) || tr.some((id) => typeof id !== 'string')) fail(where, `"${key}" must be a list of ids`);
+    return;
+  }
   if (key.startsWith('$')) {
     if (JSON.stringify(en) !== JSON.stringify(tr)) fail(where, `"${key}" must stay as in English (${JSON.stringify(en)})`);
     return;
