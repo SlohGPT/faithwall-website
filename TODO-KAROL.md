@@ -2,6 +2,11 @@
 
 Items the SEO autopilot can't do itself. Newest first. Resolved items are deleted at each weekly refresh, not archived here — the queue and `SEO-STRATEGY.md` carry the history.
 
+## 2026-12-07 (autopilot: p83, the Isaiah 41:10 wallpaper post)
+
+- **Request indexing once the merge gate has deployed it (1 minute).** The new URL is `/blog/isaiah-41-10-wallpaper-iphone`. In Search Console → URL Inspection, click **Request indexing** once.
+- **If you merge or retire `daily-scripture-wallpaper-iphone` (one of the five daily-change posts) or `lock-screen-verses-for-anxiety`, keep the Isaiah 41:10 link.** Both now carry this post's day-one links (each still at 5 links: the maker-gallery link became plain text to make room). Whichever page absorbs them should keep a link to `/blog/isaiah-41-10-wallpaper-iphone`.
+
 ## 2026-12-05 (autopilot: p71, the Bible memorization apps depth-pass)
 
 - **Optional phone check: does the Verses app still open?** `/blog/bible-memorization-apps-iphone` now says Verses (Verses, Ltd. Co.) was last updated on 2020-03-13 and tells readers to weigh that. The run has no iPhone, so the post says nothing about whether the app still works. If you install it, write one line here (opens or not, and your iOS version), and a later run adds it to the post as a dated note.
