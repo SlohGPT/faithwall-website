@@ -201,7 +201,7 @@ export default function Footer() {
           </div>
         </div>
 
-        {nav.localized && <LanguageSwitcher className="mt-8" />}
+        <LanguageSwitcher className="mt-8" />
 
         <p className="mt-8 text-center md:text-left text-white/65 text-xs leading-relaxed">
           {t.trademark}
