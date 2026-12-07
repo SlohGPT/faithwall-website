@@ -4,7 +4,7 @@ import facts from '../data/facts.json';
 import en from '../data/i18n/en/home.json';
 import { useShowcaseVerses } from '../data/showcaseVerses';
 import { useAppStoreUrl, useCopy } from '../i18n/LangContext';
-import { splitAt } from './ui/fill';
+import { splitAt } from '../i18n/format';
 import AppLockScreen from './showcase/AppLockScreen';
 import CrossPattern from './ui/CrossPattern';
 import GlowDisc from './ui/GlowDisc';

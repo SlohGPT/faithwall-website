@@ -6,7 +6,7 @@ import { LockScreensArt, ReminderArt, WallpapersArt, WidgetsArt } from './featur
 import facts from '../data/facts.json';
 import en from '../data/i18n/en/home.json';
 import { useCopy, useIsLocalized, usePagePath } from '../i18n/LangContext';
-import { fill } from './ui/fill';
+import { fill } from '../i18n/format';
 
 // Bento: >= 1024px [T1 T1 T2] / [T3 T4 T5]; 768-1023px [T1 T1] [T2 T3] [T4 T5]; phones one column.
 const ROW1_ART = 'h-[260px] sm:h-[340px]';

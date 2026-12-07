@@ -5,7 +5,7 @@ import { useIsAndroid } from '../hooks/useIsAndroid';
 import facts from '../data/facts.json';
 import en from '../data/i18n/en/ui.json';
 import { useAppStoreUrl, useCopy } from '../i18n/LangContext';
-import { fill } from './ui/fill';
+import { fill } from '../i18n/format';
 
 interface AppNudgeProps {
   /** App Store campaign token for this placement (see src/lib/appStore.ts). */

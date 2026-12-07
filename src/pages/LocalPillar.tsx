@@ -16,6 +16,7 @@ import { livePages, pageLastmod, pagePath } from '../i18n/routes';
 import { fill } from '../i18n/format';
 import { plain } from '../i18n/Rich';
 import enArticle from '../data/i18n/en/article.json';
+import enUi from '../data/i18n/en/ui.json';
 import type { BlogSection, PillarConfig } from '../types/blog';
 
 export interface PillarCopy {
@@ -34,6 +35,7 @@ export default function LocalPillar({ id }: { id: string }) {
   const lang = useLang();
   const copy = useCopy<PillarCopy | null>(`pillar-${id}`, null);
   const t = useCopy('article', enArticle);
+  const ui = useCopy('ui', enUi);
   const path = pagePath(id, lang.code);
   if (!copy || !path) return <NotFound />;
 
@@ -41,7 +43,7 @@ export default function LocalPillar({ id }: { id: string }) {
   const home = pagePath('home', lang.code);
   const date = pageLastmod(id, lang.code);
   const title = `${copy.metaTitle} | FaithWall`;
-  const pageNames = t.pages as Record<string, string>;
+  const pageNames = ui.links as Record<string, string>;
 
   const pillar: PillarConfig = {
     slug: id,

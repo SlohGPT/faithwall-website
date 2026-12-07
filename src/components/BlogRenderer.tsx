@@ -13,6 +13,7 @@ import PostIllustration from './illustrations';
 import { useAppStoreUrl, useCopy, useIsLocalized, usePagePath } from '../i18n/LangContext';
 import { fill, localLinks } from '../i18n/format';
 import enArticle from '../data/i18n/en/article.json';
+import enUi from '../data/i18n/en/ui.json';
 import { isConversionHeld } from '../data/conversionHold';
 import { useIsAndroid } from '../hooks/useIsAndroid';
 import facts from '../data/facts.json';
@@ -228,7 +229,7 @@ function midCardIndex(sections: BlogSection[], h2Indexes: number[], illustration
 
 /** The post's own closing block on pages that are not held back: title and description, install line, requirements, rating, badge, QR on desktop. */
 function EndCta({ section, campaign }: { section: Extract<BlogSection, { type: 'cta' }>; campaign: string }) {
-  const t = useCopy('article', enArticle);
+  const ui = useCopy('ui', enUi);
   const store = useAppStoreUrl();
   const localized = useIsLocalized();
   const href = tagAppStoreHref(section.buttonUrl, campaign, store);
@@ -242,10 +243,11 @@ function EndCta({ section, campaign }: { section: Extract<BlogSection, { type: '
       <h3 className="text-2xl md:text-3xl font-black text-white mb-3">{section.title}</h3>
       <p className="text-white/80 mb-4 max-w-[32rem] mx-auto">{section.description}</p>
       <div className="mb-6 space-y-1 text-[15px] leading-snug text-white/70">
-        <p>{localized ? t.installLine : facts.installLine}</p>
-        <p>{localized ? t.requirements : `iPhone · ${facts.minIOSText}`}</p>
+        {/* Translated pages say both in one line, the same line as the install cards (ui.json install.requirements). */}
+        <p>{localized ? fill(ui.install.requirements, { minIOS: facts.minIOS }) : facts.installLine}</p>
+        {!localized && <p>{`iPhone · ${facts.minIOSText}`}</p>}
         <RatingLine className="justify-center" />
-        {isAndroid && <p>{t.madeForIphone}</p>}
+        {isAndroid && <p>{ui.install.madeForIphone}</p>}
       </div>
       <div className="flex justify-center">
         <AppStoreButton size="xl" href={href} theme="light" />

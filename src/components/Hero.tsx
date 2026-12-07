@@ -6,7 +6,7 @@ import facts from '../data/facts.json';
 import en from '../data/i18n/en/home.json';
 import { useShowcaseVerses } from '../data/showcaseVerses';
 import { useAppStoreUrl, useCopy, useIsLocalized, useLangSite } from '../i18n/LangContext';
-import { fill, splitAt } from './ui/fill';
+import { fill, splitAt } from '../i18n/format';
 import AppLockScreen from './showcase/AppLockScreen';
 import HomeScreenPhone from './showcase/HomeScreen';
 import { useMediaQuery, usePageVisible, usePrefersReducedMotion } from './showcase/utils';

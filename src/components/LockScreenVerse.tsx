@@ -3,7 +3,7 @@ import { pickLockPalette, lockVerseSize } from '../lib/lockScreenPalettes';
 import en from '../data/i18n/en/ui.json';
 import { useCopy } from '../i18n/LangContext';
 import { useVerseFont } from '../data/showcaseVerses';
-import { splitAt } from './ui/fill';
+import { splitAt } from '../i18n/format';
 
 /**
  * A verse block drawn as the top of an iPhone lock screen, in the same look as

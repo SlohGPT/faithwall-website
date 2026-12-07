@@ -13,7 +13,7 @@ import { useHomeFaq } from '../data/homeFaq';
 import { useVerseSerif } from '../data/showcaseVerses';
 import { SITE } from '../i18n/langs';
 import { useCopy, useIsLocalized, useLang, useLangSite, usePagePath } from '../i18n/LangContext';
-import { fill } from '../components/ui/fill';
+import { fill } from '../i18n/format';
 
 // A hairline that fades out at both ends, so neighbouring sections meet softly instead of at a hard edge.
 function Seam() {

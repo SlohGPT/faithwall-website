@@ -7,7 +7,7 @@ import { useSiteNav } from './Navigation';
 import { POPULAR_POSTS, type SiteLink } from '../lib/siteLinks';
 import en from '../data/i18n/en/ui.json';
 import { useAppStoreUrl, useCopy } from '../i18n/LangContext';
-import { fill } from './ui/fill';
+import { fill } from '../i18n/format';
 
 const SOCIALS = ['Instagram', 'TikTok', 'X'];
 

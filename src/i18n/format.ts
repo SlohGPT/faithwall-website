@@ -1,6 +1,9 @@
 /**
  * Placeholders in the language files: "Last updated {date}".
  *
+ * Facts (numbers, iOS version, store name) are passed in from src/data/facts.json or the language's site data,
+ * so translators never type them. An unknown placeholder is left as written.
+ *
  * `fill` returns one string (attributes, meta tags, JSON-LD).
  * `parts` returns the pieces as separate text children, exactly what the JSX `Last updated {date}` produces,
  * so an English template moved into a language file renders byte for byte as before.
@@ -9,6 +12,13 @@ const PLACEHOLDER = /\{(\w+)\}/g;
 
 export function fill(template: string, vars: Record<string, string | number>): string {
   return template.replace(PLACEHOLDER, (m, name: string) => (name in vars ? String(vars[name]) : m));
+}
+
+/** The text before and after one placeholder, for templates that wrap the value in their own element. */
+export function splitAt(template: string, name: string): [string, string] {
+  const token = `{${name}}`;
+  const at = template.indexOf(token);
+  return at < 0 ? [template, ''] : [template.slice(0, at), template.slice(at + token.length)];
 }
 
 export function parts(template: string, vars: Record<string, string | number>): string[] {

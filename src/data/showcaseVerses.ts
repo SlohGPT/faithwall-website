@@ -1,13 +1,12 @@
-import randomVerses from './randomVerses.json';
 import en from './i18n/en/home.json';
 import { useCopy } from '../i18n/LangContext';
 
 /**
  * Verses shown in the homepage mockups (hero, features, How it works). They live in the language files
  * (src/data/i18n/<lang>/home.json `verses`: `$v` = book:chapter:verse, `ref` and `text` filled from the language's
- * own Bible by a script, never typed by hand). The English ones must be the KJV text of randomVerses.json: a missing
- * reference, another translation or another wording fails the build, so a mockup can never show a verse the site
- * does not carry.
+ * own Bible by scripts/i18n-verses.mjs, never typed by hand). The English ones must be the KJV text of
+ * randomVerses.json: scripts/check-i18n.mjs fails the build on a missing reference, another translation or another
+ * wording, so a mockup can never show a verse the site does not carry.
  */
 export interface ShowcaseVerse {
   reference: string;
@@ -23,19 +22,6 @@ interface VerseCopy {
 const toShowcase = (verses: VerseCopy[]): ShowcaseVerse[] => verses.map((v) => ({ reference: v.ref, text: v.text }));
 
 export const SHOWCASE_VERSES: ShowcaseVerse[] = toShowcase(en.verses);
-
-for (const verse of SHOWCASE_VERSES) {
-  const row = (randomVerses as { reference: string; text: string; translation: string }[]).find(
-    (v) => v.reference === verse.reference,
-  );
-  if (!row) throw new Error(`showcaseVerses: ${verse.reference} is missing from randomVerses.json`);
-  if (row.translation !== 'KJV') {
-    throw new Error(`showcaseVerses: ${verse.reference} is ${row.translation} in randomVerses.json, expected KJV`);
-  }
-  if (row.text !== verse.text) {
-    throw new Error(`showcaseVerses: ${verse.reference} in en/home.json is not the text of randomVerses.json`);
-  }
-}
 
 // One array per language file, so a verse keeps its identity between renders (the mockups crossfade on identity).
 const cache = new WeakMap<object, ShowcaseVerse[]>([[en.verses, SHOWCASE_VERSES]]);

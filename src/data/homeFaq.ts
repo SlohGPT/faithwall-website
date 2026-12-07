@@ -1,7 +1,7 @@
 import facts from './facts.json';
 import en from './i18n/en/home.json';
 import { useCopy, useIsLocalized, usePagePath } from '../i18n/LangContext';
-import { fill } from '../components/ui/fill';
+import { fill } from '../i18n/format';
 
 /**
  * Single source for the visible home FAQ (TestimonialsAndFAQ) and the FAQPage JSON-LD (Home.tsx).
