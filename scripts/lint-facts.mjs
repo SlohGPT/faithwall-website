@@ -295,7 +295,7 @@ function lintText(text, out) {
     }
     // widget rotation default
     if (aboutFw && !(aboutOtherApp && !FW_DOC) && !OTHER_APPS.test(s) && !/\?\s*["']?\s*$/.test(s) && !/\b(?:another|other) apps?\b/i.test(s) && WIDGET_ROTATION.test(s) && !hasOptIn(s) && !NEG_ROT.test(s)) {
-      out.push({ id: 'widget-rotation-default', soft: true, s: s.replace(/\s+/g, ' ').slice(0, 190) });
+      out.push({ id: 'widget-rotation-default', soft: true, s: s.replace(/\s+/g, ' ').slice(0, 190), full: s.replace(/\s+/g, ' ').trim() });
     }
   }
 }
@@ -403,13 +403,19 @@ function isLintable(relPath) {
   return /^public\/[^/]+\.(txt|md)$/.test(relPath);
 }
 
+// The product-fact rules below are English patterns. On a translated text file they see nothing, or by accident
+// a look-alike word (French "rotation" next to "widget") without being able to read the qualifier beside it. So
+// the files of the translated languages are left to their own rule (--i18n, the no-price rule per language) and
+// to the independent second read each language gets before it ships (docs/languages-handover.md, section 4).
+const TRANSLATED_TEXT = new RegExp(`^src/data/i18n/(?:${TRANSLATED.map((l) => l.code).join('|') || '-'})/`);
+
 function allFiles() {
   return [
     ...walk(join(ROOT, 'src')),
     join(ROOT, 'index.html'),
     ...walk(join(ROOT, 'public')).filter((f) => /^public\/[^/]+\.(txt|md)$/.test(rel(f))),
     ...walk(join(ROOT, '.claude/skills')),
-  ].filter((f) => existsSync(f) && isLintable(rel(f)));
+  ].filter((f) => existsSync(f) && isLintable(rel(f)) && !TRANSLATED_TEXT.test(rel(f)));
 }
 
 // ---------------------------------------------------------------- diff mode
@@ -476,6 +482,20 @@ function report() {
 
 // ---------------------------------------------------------------- text modes
 
+// --diff: a soft rule fails only NEW claims. A sentence that merely moved to another file (the whole sentence is
+// already in the base tree, for example English template text moved from a component into
+// src/data/i18n/en/*.json) is old text in a new place: it stays the WARN it already is in --all.
+let DIFF_BASE = null;
+function movedFromBase(h) {
+  if (!DIFF_BASE || !h.full || h.full.length < 60) return false;
+  try {
+    git(['grep', '-q', '-F', '-e', h.full, DIFF_BASE, '--', 'src', 'index.html', 'public']);
+    return true;
+  } catch {
+    return false; // not found (git grep exits 1), or any git error: treat as new text
+  }
+}
+
 function runText(files, rangesByFile) {
   for (const abs of files) {
     const r = rel(abs);
@@ -486,8 +506,9 @@ function runText(files, rangesByFile) {
         const inAdded = h.lines === null || h.lines.some((l) => ranges.some(([a, b]) => l >= a && l <= b));
         if (!inAdded) continue;
       }
-      // soft rules: WARN in --all, FAIL on added lines in --diff
+      // soft rules: WARN in --all, FAIL on added lines in --diff (WARN when the sentence only moved)
       if (h.soft && !ranges) warn(h.id, `${r} ${h.loc}`, h.s);
+      else if (h.soft && movedFromBase(h)) warn(`${h.id} (moved text, already on ${DIFF_BASE})`, `${r} ${h.loc}`, h.s);
       else fail(h.id, `${r} ${h.loc}`, h.s);
     }
   }
@@ -1046,6 +1067,7 @@ if (flag('--diff')) {
   try {
     git(['rev-parse', '--verify', '--quiet', `${base}^{commit}`]);
     const ranges = addedRanges(base, flag('--worktree'));
+    DIFF_BASE = base;
     runText(allFiles(), ranges);
   } catch (e) {
     fail('diff-base', base, `cannot diff against "${base}": ${String(e.message).split('\n')[0]}`);
