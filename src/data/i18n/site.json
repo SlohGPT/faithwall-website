@@ -1,5 +1,5 @@
 {
-  "_note": "Site facts per language that are not part of the shared language list: the App Store storefront of the language (`store.url` without campaign parameters, `store.name` = the listing title there) and the Bible the app ships for it (`bible.id` = folder under public/bible/, `label` = short name shown next to a verse, `name` = full name, `credit` = line a licence asks for). Spanish is labelled RV1909, never RVR. Verified against the public App Store lookup on 2026-12-07 and the app's BibleModels.swift. Read by src/pages/Localized.tsx (translated pages only) and the Node scripts.",
+  "_note": "Site facts per language that are not part of the shared language list: the App Store storefront of the language (`store.url` without campaign parameters, `store.name` = the listing title there) and the Bible the app ships for it (`bible.id` = folder under public/bible/, `label` = short name shown next to a verse, `name` = full name, `credit` = line a licence asks for). Spanish is labelled RV1909, never RVR. Verified against the public App Store lookup on 2026-12-07 and the app's BibleModels.swift. `number` = how the language writes a number: `group` = the sign between thousands (\\u00a0 is a no-break space), `decimal` = the decimal sign, `groupFrom` = the smallest number that gets grouped (Spanish, Polish and Russian leave four-digit numbers whole: 1000, 10 000). English has none and keeps its own formatting. Read by src/pages/Localized.tsx (translated pages only) and the Node scripts.",
   "languages": {
     "en": {
       "store": {
@@ -25,6 +25,11 @@
         "label": "RV1909",
         "name": "Reina-Valera (1909)",
         "credit": ""
+      },
+      "number": {
+        "group": "\u00a0",
+        "decimal": ",",
+        "groupFrom": 10000
       }
     },
     "pt": {
@@ -38,6 +43,10 @@
         "label": "Bíblia Livre",
         "name": "Bíblia Livre (BLIVRE)",
         "credit": "Texto bíblico: Bíblia Livre (BLIVRE), licença Creative Commons Atribuição (CC BY)."
+      },
+      "number": {
+        "group": ".",
+        "decimal": ","
       }
     },
     "fr": {
@@ -51,6 +60,10 @@
         "label": "Darby",
         "name": "Bible Darby",
         "credit": ""
+      },
+      "number": {
+        "group": "\u00a0",
+        "decimal": ","
       }
     },
     "de": {
@@ -64,6 +77,10 @@
         "label": "Schlachter 1951",
         "name": "Schlachter (1951)",
         "credit": ""
+      },
+      "number": {
+        "group": ".",
+        "decimal": ","
       }
     },
     "it": {
@@ -77,6 +94,10 @@
         "label": "Riveduta 1927",
         "name": "Riveduta (1927)",
         "credit": ""
+      },
+      "number": {
+        "group": ".",
+        "decimal": ","
       }
     },
     "ru": {
@@ -90,6 +111,11 @@
         "label": "Синодальный перевод",
         "name": "Синодальный перевод",
         "credit": ""
+      },
+      "number": {
+        "group": "\u00a0",
+        "decimal": ",",
+        "groupFrom": 10000
       }
     },
     "zh-hans": {
@@ -103,6 +129,10 @@
         "label": "和合本",
         "name": "和合本",
         "credit": ""
+      },
+      "number": {
+        "group": ",",
+        "decimal": "."
       }
     },
     "pl": {
@@ -116,6 +146,11 @@
         "label": "UBG",
         "name": "Uwspółcześniona Biblia Gdańska",
         "credit": ""
+      },
+      "number": {
+        "group": "\u00a0",
+        "decimal": ",",
+        "groupFrom": 10000
       }
     },
     "ko": {
@@ -129,6 +164,10 @@
         "label": "개역성경",
         "name": "개역성경",
         "credit": ""
+      },
+      "number": {
+        "group": ",",
+        "decimal": "."
       }
     }
   }

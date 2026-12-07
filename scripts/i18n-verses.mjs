@@ -18,6 +18,7 @@
  *
  * "text" may be a part of the verse (a psalm title cut off, one clause of a long verse): check only demands
  * that every word of it stands in the Bible at that place, in that order. fill never overwrites such a text.
+ * A plain typo in a Bible's data is corrected by a listed fix in src/data/i18n/bible-fixes.json, never by hand.
  *
  * The Bible texts are not in this repo. The cache (default ~/.claude/faithwall-gsc/bibles, or --cache <dir>)
  * holds one JSON per Bible: six from scrollmapper/bible_databases at a pinned commit, three read from the
@@ -156,6 +157,17 @@ function parseRef(ref) {
 const books = readJson(join(I18N, 'bible-books.json')).languages;
 const site = readJson(join(I18N, 'site.json')).languages;
 
+// Listed corrections of slips in a Bible's digitized text (src/data/i18n/bible-fixes.json). A fix whose wrong
+// words are no longer in the verse stops the script: the source was corrected and the fix must go.
+const FIXES = existsSync(join(I18N, 'bible-fixes.json')) ? readJson(join(I18N, 'bible-fixes.json')).fixes : [];
+function fixed(id, b, c, v, text) {
+  for (const f of FIXES.filter((x) => x.bible === id && x.at === `${b}:${c}:${v}`)) {
+    if (!text.includes(f.from)) throw new Error(`bible-fixes.json: "${f.from}" is not in ${id} ${f.at}; delete the fix`);
+    text = text.replace(f.from, f.to);
+  }
+  return text;
+}
+
 /** The verse in the language's Bible: { ref, text } or { error }. `native` overrides the automatic numbering. */
 function lookup(lang, vRef, native) {
   const id = site[lang]?.bible?.id;
@@ -175,10 +187,11 @@ function lookup(lang, vRef, native) {
     place = { b: k.b, c: first.c, v: first.v, to: last.v };
   }
   const chapter = bible(id).books[place.b - 1]?.chapters[place.c - 1];
-  const verses = chapter?.slice(place.v - 1, place.to);
-  if (!verses || verses.length !== place.to - place.v + 1 || verses.some((t) => !t)) {
+  const raw = chapter?.slice(place.v - 1, place.to);
+  if (!raw || raw.length !== place.to - place.v + 1 || raw.some((t) => !t)) {
     return { error: `${vRef}: no text at ${place.b}:${place.c}:${place.v} in ${id}` };
   }
+  const verses = raw.map((t, i) => fixed(id, place.b, place.c, place.v + i, t));
   const name = place.b === 19 && names.psalm ? names.psalm : names.books[place.b - 1];
   const sep = names.refSep ?? ':';
   const ref = `${name} ${place.c}${sep}${place.v}${place.to > place.v ? `-${place.to}` : ''}`;

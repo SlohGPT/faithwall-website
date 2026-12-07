@@ -1,0 +1,8 @@
+{
+  "$note": "Hand-checked corrections of slips in a Bible's digitized text (a missing accent, a split or wrong word), applied by scripts/i18n-verses.mjs when it reads a verse. `bible` = the Bible id of site.json, `at` = the verse's own place in that Bible (book:chapter:verse), `from` = the exact wrong words, `to` = the right ones, `why` = how it was checked. Keep the list short: a fix is for a plain typo only, never for wording. The script stops when `from` is no longer in the verse, so a corrected source is noticed and the fix can be deleted. The app's own data still has these slips (reported to the app's owner).",
+  "fixes": [
+    { "bible": "porblivre", "at": "13:16:34", "from": "Celebrai a o SENHOR", "to": "Celebrai ao SENHOR", "why": "split word; Portuguese has no \"a o\"" },
+    { "bible": "porblivre", "at": "20:3:6", "from": "em todas os teus caminhos", "to": "em todos os teus caminhos", "why": "gender slip; \"caminhos\" is masculine" },
+    { "bible": "riveduta", "at": "19:34:18", "from": "L’Eterno e vicino", "to": "L’Eterno è vicino", "why": "missing accent; the Riveduta 1927 reads \"è vicino\"" }
+  ]
+}

@@ -3,8 +3,8 @@ import InstallHandoff from './InstallHandoff';
 import facts from '../data/facts.json';
 import en from '../data/i18n/en/home.json';
 import { useShowcaseVerses } from '../data/showcaseVerses';
-import { useAppStoreUrl, useCopy } from '../i18n/LangContext';
-import { splitAt } from '../i18n/format';
+import { useAppStoreUrl, useCopy, useNumberFormat } from '../i18n/LangContext';
+import { localNumber, splitAt } from '../i18n/format';
 import AppLockScreen from './showcase/AppLockScreen';
 import CrossPattern from './ui/CrossPattern';
 import GlowDisc from './ui/GlowDisc';
@@ -16,6 +16,8 @@ export default function FinalCTA() {
   const verses = useShowcaseVerses();
   const storeUrl = useAppStoreUrl()('web-site');
   const [usedByBefore, usedByAfter] = splitAt(home.usedBy, 'users');
+  const nf = useNumberFormat();
+  const users = nf ? `${localNumber(facts.userFloor, 0, nf)}+` : facts.userFloorText;
   return (
     <section className="section-space relative bg-surface">
       <div className="container-main">
@@ -56,7 +58,7 @@ export default function FinalCTA() {
                 </div>
 
                 <p className="mt-8 text-sm text-white/60">
-                  {usedByBefore}<span className="font-semibold text-white">{facts.userFloorText}</span>{usedByAfter}
+                  {usedByBefore}<span className="font-semibold text-white">{users}</span>{usedByAfter}
                 </p>
               </div>
 

@@ -22,10 +22,11 @@ export interface Lang {
   status: string;
 }
 
-/** Site facts of a language (src/data/i18n/site.json): its App Store storefront and its Bible. */
+/** Site facts of a language (src/data/i18n/site.json): its App Store storefront, its Bible, how it writes numbers. */
 export interface LangSite {
   store: { country: string; url: string; name: string };
   bible: { id: string; label: string; name: string; credit?: string };
+  number?: { group: string; decimal: string; groupFrom?: number };
 }
 
 export const LANGS = languages as Lang[];

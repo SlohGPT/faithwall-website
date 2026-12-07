@@ -5,8 +5,8 @@ import { RatingLine } from './AppNudge';
 import facts from '../data/facts.json';
 import en from '../data/i18n/en/home.json';
 import { useShowcaseVerses } from '../data/showcaseVerses';
-import { useAppStoreUrl, useCopy, useIsLocalized, useLangSite } from '../i18n/LangContext';
-import { fill, splitAt } from '../i18n/format';
+import { useAppStoreUrl, useCopy, useIsLocalized, useLangSite, useNumberFormat } from '../i18n/LangContext';
+import { fill, localNumber, splitAt } from '../i18n/format';
 import AppLockScreen from './showcase/AppLockScreen';
 import HomeScreenPhone from './showcase/HomeScreen';
 import { useMediaQuery, usePageVisible, usePrefersReducedMotion } from './showcase/utils';
@@ -210,6 +210,8 @@ export default function Hero() {
   const t = home.hero;
   const localized = useIsLocalized();
   const site = useLangSite();
+  const nf = useNumberFormat();
+  const users = nf ? `${localNumber(facts.userFloor, 0, nf)}+` : facts.userFloorText;
   const storeUrl = useAppStoreUrl()('web-home-hero');
   const listedAs = splitAt(t.listedAs, 'storeName');
   return (
@@ -243,7 +245,7 @@ export default function Hero() {
                   />
                 ))}
               </div>
-              <span className="text-base font-medium text-white/70">{fill(home.usedBy, { users: facts.userFloorText })}</span>
+              <span className="text-base font-medium text-white/70">{fill(home.usedBy, { users })}</span>
             </div>
 
             <h1 className="hero-h1 font-bold tracking-tight text-white animate-fade-up-d2">

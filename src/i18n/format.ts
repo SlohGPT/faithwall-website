@@ -47,6 +47,24 @@ export function localLinks(markdown: string, pathOf: (id: string) => string | nu
   });
 }
 
+/** How a language writes a number (site.json `number`). */
+export interface NumberFormat {
+  group: string;
+  decimal: string;
+  /** The smallest number that gets grouped; 1000 when not set. */
+  groupFrom?: number;
+}
+
+/**
+ * A number written the way a language writes it: "1.000" in German, "4,6" for a rating.
+ * Plain string work, no Intl: the server and every browser must print the same text.
+ */
+export function localNumber(n: number, decimals: number, f: NumberFormat): string {
+  const [int, frac] = n.toFixed(decimals).split('.');
+  const grouped = Math.abs(n) >= (f.groupFrom ?? 1000) ? int.replace(/\B(?=(\d{3})+(?!\d))/g, f.group) : int;
+  return frac ? grouped + f.decimal + frac : grouped;
+}
+
 /** A date of the language files (YYYY-MM-DD) written out in a language. UTC, so server and browser agree. */
 export function longDate(iso: string, locale: string): string {
   const d = new Date(iso);

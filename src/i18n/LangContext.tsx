@@ -56,6 +56,15 @@ export function useLangSite(): LangSite {
   return useContext(LangCtx).site;
 }
 
+/**
+ * How the current language writes numbers, or undefined on English pages: those keep the text they always had
+ * (facts.userFloorText, toLocaleString('en-US')), so nothing in them moves.
+ */
+export function useNumberFormat(): LangSite['number'] {
+  const { lang, site } = useContext(LangCtx);
+  return lang.code === DEFAULT_LANG.code ? undefined : site.number;
+}
+
 /** True on a translated page. English pages must render exactly as before: branch on this, never on the code. */
 export function useIsLocalized(): boolean {
   return useContext(LangCtx).lang.code !== DEFAULT_LANG.code;
