@@ -1,0 +1,364 @@
+{
+  "meta": {
+    "title": "Fond d’écran verset biblique : créateur gratuit pour iPhone",
+    "description": "Crée un fond d’écran verset biblique pour iPhone, Android ou ordinateur. Choisis un style, garde le verset à l’écart de l’horloge et télécharge l’image."
+  },
+  "schema": {
+    "name": "Créateur de fonds d’écran avec verset biblique",
+    "browserRequirements": "Nécessite un navigateur récent compatible avec le canvas HTML5",
+    "featureList": [
+      "Formats de fond d’écran pour iPhone, iPhone Pro Max, Android et ordinateur 4K",
+      "Sept styles générés, sans photos de banque d’images",
+      "Le texte reste à l’écart de l’horloge et des boutons du bas de l’écran verrouillé de l’iPhone",
+      "Fonctionne dans le navigateur ; rien n’est envoyé sur un serveur"
+    ],
+    "authorJobTitle": "Fondateur"
+  },
+  "breadcrumbs": {
+    "home": "Accueil",
+    "page": "Fond d’écran verset biblique"
+  },
+  "hero": {
+    "eyebrow": "Outil gratuit",
+    "title": "Fond d’écran verset biblique : crée le tien",
+    "intro": "Écris ou choisis un verset, choisis un style et une taille d’écran, puis télécharge un fond d’écran pour l’écran verrouillé de ton iPhone, ton téléphone Android ou ton ordinateur. Sur les formats téléphone, le verset reste à l’écart de l’horloge et des boutons du bas."
+  },
+  "preview": {
+    "canvasLabel": "Aperçu du fond d’écran : {text} {reference}",
+    "caption": "Aperçu en {width}×{height} px, identique à l’image téléchargée",
+    "captionWithFrame": "Aperçu en {width}×{height} px, identique à l’image téléchargée. Le cadre et l’interface de l’écran verrouillé n’apparaissent qu’ici",
+    "dragHint": "Fais glisser l’aperçu pour déplacer ta photo",
+    "guidePhone": "Afficher le repère de l’horloge (aperçu uniquement)",
+    "guideDesktop": "Afficher la barre des menus et le Dock (aperçu uniquement)",
+    "pillLabel": "Afficher l’aperçu",
+    "pill": "Aperçu"
+  },
+  "verse": {
+    "heading": "Verset",
+    "textLabel": "Texte du verset",
+    "textPlaceholder": "Écris ou colle un verset",
+    "referenceLabel": "Référence",
+    "translationLabel": "Traduction",
+    "random": "Verset au hasard",
+    "source": "Le verset au hasard et les suggestions reprennent le texte de la {bibleName}, qui est dans le domaine public."
+  },
+  "quickVerses": [
+    {
+      "$v": "43:3:16",
+      "ref": "Jean 3:16",
+      "text": "Car Dieu a tant aimé le monde, qu’il a donné son Fils unique, afin que quiconque croit en lui ne périsse pas, mais qu’il ait la vie éternelle."
+    },
+    {
+      "$v": "19:23:1",
+      "ref": "Psaume 23:1",
+      "text": "L’Éternel est mon berger : je ne manquerai de rien."
+    },
+    {
+      "$v": "50:4:13",
+      "ref": "Philippiens 4:13",
+      "text": "Je puis toutes choses en celui qui me fortifie."
+    },
+    {
+      "$v": "23:41:10",
+      "ref": "Ésaïe 41:10",
+      "text": "ne crains point, car je suis avec toi ; ne sois pas inquiet, car moi je suis ton Dieu. Je te fortifierai ; oui, je t’aiderai ; oui, je te soutiendrai par la droite de ma justice."
+    },
+    {
+      "$v": "24:29:11",
+      "ref": "Jérémie 29:11",
+      "text": "Car moi je connais les pensées que je pense à votre égard, dit l’Éternel, pensées de paix et non de mal, pour vous donner un avenir et une espérance."
+    },
+    {
+      "$v": "6:1:9",
+      "ref": "Josué 1:9",
+      "text": "Ne t’ai-je pas commandé : Fortifie-toi et sois ferme ? Ne te laisse point terrifier, et ne sois point effrayé ; car l’Éternel, ton Dieu, est avec toi partout où tu iras."
+    },
+    {
+      "$v": "19:46:1",
+      "ref": "Psaume 46:2",
+      "text": "Dieu est notre refuge et notre force, un secours dans les détresses, toujours facile à trouver."
+    }
+  ],
+  "moreVerses": [
+    {
+      "$v": "20:3:5-6",
+      "ref": "Proverbes 3:5-6",
+      "text": "Confie-toi de tout ton cœur à l’Éternel, et ne t’appuie pas sur ton intelligence ; dans toutes tes voies connais-le, et il dirigera tes sentiers."
+    },
+    {
+      "$v": "45:8:28",
+      "ref": "Romains 8:28",
+      "text": "mais nous savons que toutes choses travaillent ensemble pour le bien de ceux qui aiment Dieu, de ceux qui sont appelés selon son propos."
+    },
+    {
+      "$v": "40:11:28",
+      "ref": "Matthieu 11:28",
+      "text": "Venez à moi, vous tous qui vous fatiguez et qui êtes chargés, et moi, je vous donnerai du repos."
+    },
+    {
+      "$v": "47:5:17",
+      "ref": "2 Corinthiens 5:17",
+      "text": "En sorte que si quelqu’un est en Christ, c’est une nouvelle création : les choses vieilles sont passées ; voici, toutes choses sont faites nouvelles"
+    },
+    {
+      "$v": "19:34:18",
+      "ref": "Psaume 34:19",
+      "text": "L’Éternel est près de ceux qui ont le cœur brisé, et il sauve ceux qui ont l’esprit abattu."
+    },
+    {
+      "$v": "60:5:7",
+      "ref": "1 Pierre 5:7",
+      "text": "rejetant sur lui tout votre souci, car il a soin de vous."
+    },
+    {
+      "$v": "23:40:31",
+      "ref": "Ésaïe 40:31",
+      "text": "mais ceux qui s’attendent à l’Éternel renouvelleront leur force ; ils s’élèveront avec des ailes, comme des aigles ; ils courront et ne se fatigueront pas, ils marcheront et ne se lasseront pas."
+    },
+    {
+      "$v": "40:6:33",
+      "ref": "Matthieu 6:33",
+      "text": "mais cherchez premièrement le royaume de Dieu et sa justice, et toutes ces choses vous seront données par-dessus."
+    },
+    {
+      "$v": "58:11:1",
+      "ref": "Hébreux 11:1",
+      "text": "Or la foi est l’assurance des choses qu’on espère, et la conviction de celles qu’on ne voit pas."
+    },
+    {
+      "$v": "55:1:7",
+      "ref": "2 Timothée 1:7",
+      "text": "car Dieu ne nous a pas donné un esprit de crainte, mais de puissance, et d’amour, et de conseil."
+    },
+    {
+      "$v": "19:119:105",
+      "ref": "Psaume 119:105",
+      "text": "Ta parole est une lampe à mon pied, et une lumière à mon sentier."
+    },
+    {
+      "$v": "43:14:27",
+      "ref": "Jean 14:27",
+      "text": "Je vous laisse la paix ; je vous donne ma paix ; je ne vous donne pas, moi, comme le monde donne. Que votre cœur ne soit pas troublé, ni craintif."
+    },
+    {
+      "$v": "25:3:22-23",
+      "ref": "Lamentations de Jérémie 3:22-23",
+      "text": "Ce sont les bontés de l’Éternel que nous ne sommes pas consumés, car ses compassions ne cessent pas ; elles sont nouvelles chaque matin ; grande est ta fidélité !"
+    }
+  ],
+  "background": {
+    "heading": "Fond",
+    "legend": "Style du fond",
+    "$hiddenStyles": [],
+    "sample": "Aa",
+    "styles": {
+      "black": "Noir pur",
+      "dark-gradient": "Dégradé sombre",
+      "sunrise": "Lever de soleil",
+      "cream": "Papier crème",
+      "navy-gold": "Bleu marine et or",
+      "minimal-white": "Blanc épuré",
+      "bold-sans": "Sans-serif gras"
+    },
+    "yourPhoto": "Ta photo"
+  },
+  "photo": {
+    "opening": "Ouverture de la photo...",
+    "chooseOther": "Choisir une autre photo",
+    "choose": "Choisir une photo",
+    "formats": "JPG, PNG ou WebP depuis ton appareil",
+    "privacy": "Ta photo est traitée dans ton navigateur et n’est envoyée nulle part.",
+    "errors": {
+      "generic": "Impossible d’ouvrir cette photo. Essaie un fichier JPG ou PNG.",
+      "not-image": "Ce fichier n’est pas une image. Choisis une photo JPG ou PNG.",
+      "too-large": "Cette photo est très lourde (plus de 60 Mo). Essaie un JPG ou un PNG plus léger.",
+      "decode": "Impossible d’ouvrir cette photo. Le format HEIC et certains fichiers très lourds ne sont pas pris en charge par tous les navigateurs. Enregistre-la en JPG ou en PNG, puis choisis-la de nouveau."
+    },
+    "zoom": "Zoom",
+    "leftRight": "Gauche / droite",
+    "upDown": "Haut / bas",
+    "darken": "Assombrir pour la lisibilité",
+    "lighten": "Éclaircir pour la lisibilité",
+    "blur": "Flou",
+    "textColour": "Couleur du texte",
+    "toneLight": "Blanc",
+    "toneDark": "Sombre",
+    "lettering": "Typographie",
+    "$hiddenLettering": [],
+    "letteringStyles": {
+      "black": "Serif",
+      "sunrise": "Serif italique",
+      "dark-gradient": "Sans-serif",
+      "bold-sans": "Gras"
+    },
+    "reset": "Réinitialiser les réglages",
+    "remove": "Retirer la photo"
+  },
+  "size": {
+    "heading": "Taille et position",
+    "legend": "Taille d’écran",
+    "sizes": {
+      "iphone": "iPhone",
+      "iphone-pro-max": "iPhone Pro Max",
+      "android": "Android",
+      "desktop-4k": "Ordinateur fixe / portable 4K"
+    },
+    "positionLegend": "Position du verset",
+    "positions": {
+      "middle": "milieu",
+      "lower": "bas"
+    }
+  },
+  "download": {
+    "heading": "Télécharger",
+    "button": "Télécharger en PNG",
+    "busy": "Création de l’image...",
+    "facts": "{width}×{height} px, sans filigrane, rien n’est envoyé",
+    "share": "Enregistrer ou partager l’image",
+    "shareTitle": "Fond d’écran verset biblique",
+    "filePrefix": "fond-ecran-verset-biblique",
+    "fileFallback": "verset",
+    "status": {
+      "rendering": "Création de ton fond d’écran...",
+      "failed": "Ton navigateur n’a pas pu créer l’image. Essaie avec un autre navigateur.",
+      "shareCancelled": "Partage annulé. Ton image reste disponible ci-dessous.",
+      "shared": "C’est fait. Choisis « Enregistrer l’image » dans la feuille de partage pour l’ajouter à Photos.",
+      "downloaded": "Téléchargé. Regarde dans ton dossier Téléchargements ou dans Photos."
+    },
+    "saved": "Enregistré"
+  },
+  "next": {
+    "heading": "Maintenant, définis-le comme fond d’écran",
+    "iphone": {
+      "title": "iPhone",
+      "steps": [
+        "Choisis « Enregistrer l’image » dans la feuille de partage (ou utilise « Télécharger en PNG »).",
+        "Ouvre Photos, ouvre l’image, touche Partager, puis « Utiliser comme fond d’écran ».",
+        "Ou va dans Réglages, Fond d’écran, Ajouter un fond d’écran, Photos, et sélectionne-la.",
+        "Laisse l’aperçu tel quel : l’image est déjà à la taille de l’écran."
+      ]
+    },
+    "android": {
+      "title": "Android",
+      "steps": [
+        "Ouvre l’image dans Photos ou dans Galerie.",
+        "Touche le menu à trois points et choisis « Définir comme fond d’écran ».",
+        "Choisis Écran de verrouillage, Écran d’accueil ou les deux."
+      ]
+    },
+    "desktop": {
+      "title": "Ordinateur fixe ou portable",
+      "steps": [
+        "Windows : clic droit sur le fichier, puis « Choisir comme arrière-plan du Bureau ».",
+        "Mac : Réglages Système, Fond d’écran, Ajouter une photo."
+      ]
+    },
+    "again": "Besoin du fichier à nouveau ?",
+    "downloadFile": "Télécharger {filename}"
+  },
+  "quickAnswer": {
+    "label": "En bref :",
+    "text": "ce créateur gratuit de fonds d’écran avec verset biblique transforme n’importe quel verset en image pour téléphone ou ordinateur, directement dans ton navigateur, avec une mise en page qui garde le texte à l’écart de l’horloge et des boutons du bas de l’écran verrouillé de l’iPhone, et l’exporte en PNG sans rien envoyer sur un serveur."
+  },
+  "guide": {
+    "make": {
+      "heading": "Comment créer un fond d’écran avec un verset biblique pour iPhone ?",
+      "intro": "Écris ou colle un verset, ajoute la référence, choisis un style et la taille iPhone, puis enregistre l’image. Le créateur ci-dessus la dessine sur un canvas dans ton navigateur, garde les mots hors de la zone de l’horloge et exporte un PNG que tu peux définir comme écran verrouillé depuis Photos en quelques gestes.",
+      "diagram": [
+        "Verset",
+        "Style",
+        "Taille",
+        "Enregistrer"
+      ],
+      "steps": [
+        "Saisis le verset, ou touche « Verset au hasard » ou l’une des suggestions. La référence se place sur sa propre ligne, sous le texte.",
+        "Choisis un style. Noir pur, Bleu marine et or et Papier crème sont les plus lisibles.",
+        "Laisse la taille sur iPhone, et passe de « Milieu » à « Bas » si tu veux le verset plus haut ou plus bas sur l’écran.",
+        "Touche « Enregistrer ou partager l’image », puis suis les étapes qui s’affichent pour ton appareil."
+      ]
+    },
+    "size": {
+      "heading": "Quelle taille doit faire un fond d’écran pour l’écran verrouillé de l’iPhone ?",
+      "paragraphs": [
+        "Utilise une image de la même forme que ton écran. Pour les iPhone standard récents, c’est 1179×2556 pixels ; les modèles Pro Max et Plus utilisent 1290×2796. Les iPhone plus récents diffèrent de quelques pour cent, et iOS adapte à l’écran une image de même forme : les deux préréglages iPhone proposés ici conviennent donc à tous les modèles.",
+        "Les téléphones Android utilisent le plus souvent 1080×2400, et un écran d’ordinateur 4K fait 3840×2160. Une image plus grande ne gêne jamais ; une forme différente, si : iOS et Android rognent un fond d’écran qui n’a pas les proportions de l’écran, et c’est ainsi que des versets se retrouvent coupés sur les bords."
+      ]
+    },
+    "zones": {
+      "heading": "Où placer le texte pour que l’horloge ne le cache pas ?",
+      "paragraphs": [
+        "Garde le verset hors du tiers supérieur, où se trouvent la date, l’horloge et les widgets de l’écran verrouillé, et hors des dix pour cent du bas, où sont les boutons de la lampe torche et de l’appareil photo. Sur les formats téléphone, cet outil réserve les 35 % du haut et les 12 % du bas, puis centre ou abaisse le verset dans l’espace restant.",
+        "Les longs versets rétrécissent pour tenir dans cet espace au lieu de passer sous l’horloge : une courte promesse s’affiche en grands caractères, un verset de psaume entier en caractères plus petits. Pour voir les zones, active le repère de l’horloge dans l’aperçu. Il ne fait jamais partie de l’image exportée."
+      ]
+    },
+    "set": {
+      "heading": "Comment mettre une image de verset biblique en écran verrouillé ?",
+      "intro": "Sur iPhone, enregistre l’image dans Photos, ouvre-la, touche Partager, puis « Utiliser comme fond d’écran ». Tu peux aussi passer par Réglages, Fond d’écran, Ajouter un fond d’écran, puis Photos. Sur Android, ouvre l’image dans ta galerie, touche le menu, choisis « Définir comme fond d’écran », puis Écran de verrouillage.",
+      "diagram": [
+        "Photos",
+        "Partager",
+        "Fond d’écran"
+      ],
+      "homeScreen": "iOS te laisse aussi choisir si la même image apparaît sur ton écran d’accueil."
+    },
+    "desktop": {
+      "heading": "Peut-on créer un fond d’écran avec verset biblique pour PC, Mac ou Android ?",
+      "text": "Oui. Choisis le préréglage Android (1080×2400) pour la plupart des téléphones, ou Ordinateur fixe / portable 4K (3840×2160) pour un fond au format large. L’espacement prévu pour l’horloge et les boutons ne s’applique qu’aux formats téléphone : sur ordinateur, le verset est donc centré avec une large marge. Noir pur et Sans-serif gras rendent tous deux très bien sur un bureau sombre."
+    },
+    "daily": {
+      "heading": "Comment avoir un nouveau verset chaque jour sans refaire le fond d’écran ?",
+      "paragraphs": [
+        "Un fond d’écran fait à la main reste le même jusqu’à ce que tu le refasses. FaithWall, une app iPhone, t’évite cette corvée : tu choisis un verset dans l’app, et il arrive sur ton écran verrouillé en fond d’écran plein écran ou dans un widget d’écran verrouillé. Plus besoin d’ouvrir un éditeur chaque fois que tu veux un autre verset.",
+        "Tu choisis toi-même le verset, par livre, chapitre et verset ou par recherche, dans 24 traductions. Il rejoint ensuite l’écran verrouillé de l’une de ces deux façons : en fond d’écran plein écran, appliqué par un raccourci Apple, qui reste en place jusqu’à ce que tu choisisses un autre verset ; ou dans un widget d’écran verrouillé qui affiche ton verset. Un réglage facultatif du widget, « Rotation automatique des versets », désactivé par défaut, lui fait afficher à la place des versets au hasard, chaque heure, toutes les 8 heures ou chaque jour. Côté fonds, l’app propose 15 Fonds de foi, tes propres photos, des dégradés, et du noir ou du gris unis."
+      ],
+      "more": "Envie d’en savoir plus avant ? Lis le [[daily-scripture-lock-screen|guide du verset sur l’écran verrouillé]], ou passe par le [[random-verse|générateur de versets bibliques au hasard]] s’il te faut un verset pour commencer."
+    }
+  },
+  "cta": {
+    "heading": "Mets un verset sur ton écran verrouillé sans le refaire à la main",
+    "text": "Dans FaithWall, une app iPhone, tu choisis toi-même le verset, par livre, chapitre et verset ou par recherche, dans 24 traductions. Il arrive ensuite sur ton écran verrouillé en fond d’écran plein écran appliqué par un raccourci Apple, ou dans un widget d’écran verrouillé qui affiche ce verset (un réglage facultatif, désactivé par défaut, lui fait afficher à la place des versets au hasard, chaque heure, toutes les 8 heures ou chaque jour).",
+    "backgrounds": "Côté fonds d’écran : 15 Fonds de foi, tes propres photos, des dégradés, et du noir ou du gris unis."
+  },
+  "faq": {
+    "heading": "Questions fréquentes",
+    "items": [
+      {
+        "question": "Ce créateur de fonds d’écran avec verset biblique est-il gratuit ?",
+        "answer": "Oui. Pas d’inscription, pas de filigrane, et tu peux créer autant de fonds d’écran que tu veux. L’image est dessinée dans ton navigateur et rien de ce que tu écris n’est envoyé."
+      },
+      {
+        "question": "L’image exportée contient-elle le repère de l’horloge ?",
+        "answer": "Non. Le repère discret de l’horloge et des boutons n’apparaît que dans l’aperçu à l’écran, pour te montrer où l’écran verrouillé de l’iPhone viendra recouvrir l’image. Le fichier que tu enregistres ne contient que le fond et le verset."
+      },
+      {
+        "question": "Quelle traduction de la Bible puis-je utiliser ?",
+        "answer": "Écris ou colle le texte que tu veux et indique la traduction de ton choix. Le bouton « Verset au hasard » et les suggestions reprennent le texte de la {bibleName}, qui est dans le domaine public. Beaucoup de traductions modernes sont protégées par le droit d’auteur : si tu comptes publier une image, vérifie d’abord les règles de citation de l’éditeur."
+      },
+      {
+        "question": "Puis-je utiliser ma propre photo en fond ?",
+        "answer": "Oui. Choisis « Ta photo » dans Fond, puis zoome et fais-la glisser pour la cadrer, et sers-toi des curseurs d’assombrissement et de flou pour que le verset reste lisible. La photo est traitée dans ton navigateur et n’est envoyée nulle part. FaithWall, l’app iPhone, peut aussi placer les versets que tu choisis sur tes propres photos, des dégradés, du noir ou du gris unis, ou ses 15 Fonds de foi."
+      },
+      {
+        "question": "Pourquoi le verset est-il placé bas sur les fonds d’écran iPhone ?",
+        "answer": "L’écran verrouillé de l’iPhone affiche la date, l’horloge et les éventuels widgets sur le tiers supérieur de l’image environ, et les boutons de la lampe torche et de l’appareil photo se trouvent en bas. Sur les formats téléphone, le créateur garde le verset entre ces deux zones. Utilise « Milieu » ou « Bas » pour l’ajuster dans cet espace."
+      },
+      {
+        "question": "Quelle est la différence entre ce créateur et FaithWall ?",
+        "answer": "Cette page crée une image que tu définis toi-même comme fond d’écran. FaithWall est une app iPhone : tu y choisis un verset (par référence ou par recherche, dans 24 traductions) et elle le met sur ton écran verrouillé, en fond d’écran appliqué par un raccourci Apple ou dans un widget d’écran verrouillé qui affiche ce verset (un réglage facultatif, désactivé par défaut, lui fait afficher des versets au hasard à la place)."
+      }
+    ]
+  },
+  "gallery": {
+    "heading": "Fonds d’écran avec verset biblique prêts à l’emploi",
+    "intro": "Chaque image est en taille réelle : les fonds d’écran iPhone font 1179 sur 2556 et ceux pour ordinateur sont en 4K. Pour en utiliser un sur iPhone, enregistre-le dans Photos (ouvre l’image, touche-la longuement, puis choisis « Enregistrer dans Photos »), ouvre-le dans Photos, touche Partager, puis « Utiliser comme fond d’écran ». Le verset est volontairement placé plus bas que le milieu, car l’écran verrouillé affiche la date, l’horloge et les widgets sur le tiers supérieur de l’image. Touche Personnaliser pour ouvrir le même verset et le même style dans le créateur ci-dessus et tout modifier.",
+    "filterLabel": "Filtrer les fonds d’écran par thème",
+    "all": "Tous",
+    "phones": "Fonds d’écran pour l’écran verrouillé de l’iPhone",
+    "desktops": "Fonds d’écran 4K pour ordinateur",
+    "download": "Télécharger",
+    "customize": "Personnaliser",
+    "source": "Le texte des versets est celui de la {bibleName}, qui est dans le domaine public.",
+    "imageName": "Fond d’écran verset biblique {reference} {translation}",
+    "imageCaption": "{reference} {translation} : {text}"
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "meta": {
+    "title": "Versículo de la Biblia al azar: {count} versículos, {themes} temas",
+    "description": "Un versículo de la Biblia al azar con un toque: {count} versículos conocidos en {themes} temas, de la {bibleName}. Cópialo, compártelo o hazlo tu fondo."
+  },
+  "breadcrumbHome": "Inicio",
+  "breadcrumb": "Versículo al azar",
+  "kicker": "Generador de versículos",
+  "h1": "Versículo de la Biblia al azar",
+  "intro": "Este generador te muestra un versículo al azar cada vez que tocas el botón. Saca uno de entre {count} versículos conocidos en {themes} temas, como paz, esperanza y fortaleza, cada uno citado palabra por palabra de la {bibleName} con su referencia. Elige un tema, o deja todos activados y que decida el azar.",
+  "card": {
+    "quote": "«{text}»",
+    "attribution": "{ref} ({bibleLabel})",
+    "shareText": "«{text}» ({ref}, {bibleLabel})",
+    "newVerse": "Otro versículo",
+    "copy": "Copiar",
+    "copied": "Copiado",
+    "share": "Compartir",
+    "makeWallpaper": "Hacerlo fondo de pantalla de bloqueo",
+    "themesLabel": "Temas",
+    "allThemes": "Todos los temas",
+    "source": "Uno de {count} versículos de la {bibleName}."
+  },
+  "themes": {
+    "comfort": "Consuelo",
+    "courage": "Valentía",
+    "faith": "Fe",
+    "gratitude": "Gratitud",
+    "guidance": "Dirección",
+    "hope": "Esperanza",
+    "joy": "Gozo",
+    "love": "Amor",
+    "peace": "Paz",
+    "strength": "Fortaleza"
+  },
+  "sections": [
+    {
+      "heading": "¿Qué hace un generador de versículos de la Biblia al azar?",
+      "paragraphs": [
+        "Un generador de versículos bíblicos al azar elige por ti un versículo de la Escritura con solo tocar un botón, sin registrarte y sin tener que escoger libro ni capítulo. Este saca el versículo de una lista de {count} versículos conocidos, así que cada resultado vale la pena leerlo dos veces.",
+        "Los versículos están agrupados en {themes} temas: amor, paz, fortaleza, esperanza, consuelo, fe, gozo, gratitud, valentía y dirección. Elige un tema cuando necesites una palabra para un día en particular, o deja todos los temas activados para una verdadera sorpresa."
+      ]
+    },
+    {
+      "heading": "¿Sirve como generador de citas bíblicas?",
+      "paragraphs": [
+        "Sí. Cada resultado trae el versículo con su referencia y el nombre de la Biblia al lado, así que puedes copiarlo o compartirlo como una cita bíblica bien citada. Para convertir una cita en una imagen para la pantalla de bloqueo del iPhone, ábrela en nuestro [[wallpaper-maker|creador de fondos de pantalla con versículos bíblicos]]."
+      ]
+    },
+    {
+      "heading": "¿De verdad es al azar?",
+      "paragraphs": [
+        "Dentro de la lista, sí. Cada toque saca un versículo del tema elegido con las mismas probabilidades, usando el generador de números aleatorios de tu navegador, y nunca muestra el mismo versículo dos veces seguidas. La lista está escogida a mano y no es la Biblia entera, así que aquí no te va a tocar una genealogía ni un pasaje de leyes."
+      ]
+    },
+    {
+      "heading": "¿Qué Biblia usa este generador?",
+      "paragraphs": [
+        "Todos los versículos vienen de la {bibleName}, y su nombre corto, {bibleLabel}, aparece junto a cada referencia. Es la Biblia que la app FaithWall usa en este idioma. Los versículos se citan palabra por palabra, sin paráfrasis."
+      ]
+    },
+    {
+      "heading": "¿Cómo puedo ver un versículo bíblico cada día sin abrir una página?",
+      "paragraphs": [
+        "La forma más fácil es una app que mantenga la Escritura en la pantalla de bloqueo de tu iPhone. FaithWall lo hace con un versículo que eliges tú, como fondo de pantalla aplicado mediante un atajo de iOS o como widget de la pantalla de bloqueo que muestra ese versículo (un ajuste opcional, desactivado de forma predeterminada, hace que el widget muestre versículos al azar en su lugar).",
+        "Nuestra [[daily-scripture-lock-screen|guía del versículo del día en la pantalla de bloqueo]] explica la configuración, las diferencias entre fondo y widget, y qué versículos se leen mejor en una pantalla pequeña. Si un versículo de aquí te llama la atención, el botón que tiene debajo lo convierte en una imagen de fondo."
+      ]
+    },
+    {
+      "heading": "¿Cómo uso un versículo al azar para memorizar o para mi devocional?",
+      "paragraphs": [
+        "Toma el versículo al azar como punto de partida, no como toda la práctica. Léelo en voz alta unas cuantas veces y quédate con él un minuto. Para memorizar, elige el tema que va con lo que estás trabajando, como fortaleza o paz, y toca hasta que un versículo te hable de eso.",
+        "Copia el versículo, anota la referencia además de las palabras y luego lee en tu Biblia el capítulo que lo rodea."
+      ]
+    }
+  ],
+  "faqHeading": "Preguntas frecuentes",
+  "faq": [
+    {
+      "question": "¿De dónde salen estos versículos?",
+      "answer": "De la {bibleName} ({bibleLabel}). La lista tiene {count} versículos conocidos en {themes} temas, cada uno citado palabra por palabra con su referencia."
+    },
+    {
+      "question": "¿Puedo poner uno de estos versículos en mi pantalla de bloqueo?",
+      "answer": "Sí. El botón de fondo de pantalla que hay debajo de cada versículo abre nuestro creador de fondos con ese versículo ya escrito. Si quieres un versículo que se quede en tu pantalla de bloqueo, FaithWall es una app para iPhone en la que eliges un versículo y lo muestra como fondo aplicado con un atajo o como widget de la pantalla de bloqueo con ese versículo (un ajuste opcional, desactivado de forma predeterminada, hace que el widget muestre versículos al azar en su lugar)."
+    },
+    {
+      "question": "¿Es la misma lista de versículos que usa FaithWall?",
+      "answer": "No. Esta página usa su propia lista corta. En FaithWall, el versículo de tu fondo lo eliges tú, y la app incluye una Biblia para recorrer libros y capítulos hasta encontrarlo."
+    },
+    {
+      "question": "¿Este generador guarda o registra algo?",
+      "answer": "No inicias sesión para usar esta página, y la selección al azar ocurre en tu navegador. No se envía a ningún lado qué versículo te tocó."
+    },
+    {
+      "question": "¿Qué diferencia hay con un versículo del día?",
+      "answer": "Un versículo del día es un versículo fijo que cambia según un horario, normalmente cada 24 horas. Este generador te da un versículo nuevo cada vez que tocas, sin horario y sin esperar. Va bien para un momento rápido, pero tienes que abrir esta página para verlo; una app de pantalla de bloqueo deja a la vista el versículo que elegiste cada vez que miras el teléfono."
+    },
+    {
+      "question": "¿El versículo al azar sale de toda la Biblia?",
+      "answer": "No. Esta página se limita a {count} versículos escogidos a mano, para que cada toque te dé un versículo que puedas usar enseguida, un poco como sacar una tarjeta de una cajita de promesas. Para leer capítulos enteros, abre tu Biblia o una app de la Biblia."
+    }
+  ]
+}

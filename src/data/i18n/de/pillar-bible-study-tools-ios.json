@@ -1,0 +1,66 @@
+{
+  "title": "Bibelstudium auf dem iPhone: der Werkzeugkasten 2026",
+  "intro": "Das Handy ist oft der Ort, an dem das Bibelstudium einschläft: Die Ablenkung gewinnt, und der Vers von 7 Uhr ist um 7:05 Uhr vergessen. Ein paar gut gewählte iOS-Werkzeuge können das umdrehen. Richtig genutzt ist das iPhone ein starker Begleiter fürs Bibelstudium.",
+  "metaTitle": "Bibelstudium auf dem iPhone: Apps und Methode (2026)",
+  "metaDescription": "Bibelstudium auf dem iPhone: Bibel-App, Auswendiglernen, Kommentar und ein Vers auf dem Sperrbildschirm, dazu eine einfache Methode für eine Woche.",
+  "howToName": "Einen Bibelvers eine Woche lang mit dem iPhone studieren",
+  "sections": [
+    {
+      "type": "callout",
+      "icon": "zap",
+      "title": "Kurz gesagt",
+      "content": "**Die beste Ausstattung fürs Bibelstudium auf dem iPhone** besteht aus vier Werkzeugen, die je eine Sache gut machen: eine Bibel-App wie YouVersion zum Lesen und für Lesepläne, eine Studienbibliothek wie Olive Tree oder Logos für Kommentare, eine App zum Auswendiglernen mit verteilter Wiederholung und FaithWall, um den Vers der Woche auf deinem Sperrbildschirm zu halten. Versuch nicht, mehr zu lesen: Lies langsamer."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Die vier Säulen des Bibelstudiums auf dem iPhone"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**Eine Haupt-App zum Lesen**: deine Übersetzung, deine Notizen, deine Markierungen an einem Ort.",
+        "**Eine App zum Auswendiglernen**: Durch verteilte Wiederholung wandern Verse vom Auge ins Herz.",
+        "**Ein Kommentar**: Wenn ein Vers sperrig ist, sollte der Zusammenhang zwei Fingertipps entfernt sein.",
+        "**Eine Fläche, die dich nicht vergessen lässt**: ein Vers auf dem Sperrbildschirm, ein Widget, eine tägliche Erinnerung."
+      ]
+    },
+    {
+      "type": "tip",
+      "content": "Nimm dir nicht **mehr Lesen** vor. Nimm dir **langsameres Lesen** vor. Ein Vers, zehn Minuten, dreimal pro Woche: Das bringt mehr als ein Kapitel am Tag, von dem nichts hängen bleibt."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Eine Methode für eine Woche"
+    },
+    {
+      "type": "steps",
+      "items": [
+        "Sonntag: Wähle einen Vers und bring ihn mit FaithWall auf deinen Sperrbildschirm. Dort bleibt er, bis du einen anderen wählst.",
+        "Montag: Lies den Abschnitt drumherum in deiner Bibel-App. Markiere.",
+        "Dienstag: Lies das ganze Kapitel. Notiere den Zusammenhang.",
+        "Mittwoch: Lies einen Kommentar zu diesem Vers. Schreib einen Satz auf.",
+        "Donnerstag: Bete den Vers. Mach daraus eine Anrede an Gott, eine Bitte, einen Dank.",
+        "Freitag: Teile ihn. Schick ihn einem Freund oder einer Freundin, mit einem Satz dazu, was er dir gegeben hat."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "FaithWall hat einen eingebauten Bibel-Browser (alle Bücher und Kapitel, 24 Übersetzungen), damit du deinen Vers findest, ist aber für den Sperrbildschirm gebaut, nicht fürs Studium: Für alles andere bleibst du bei deiner Bibel-App. Bei der Auswahl hilft der [[christian-app-comparisons|Vergleich christlicher Apps]], bei der Einrichtung des Wochenverses der [[daily-scripture-lock-screen|Ratgeber zum Bibelvers auf dem Sperrbildschirm]]. Und für ein selbst gestaltetes Bild gibt es den [[wallpaper-maker|Generator für Bibelvers-Hintergrundbilder]]."
+    },
+    {
+      "type": "verse",
+      "$v": "19:119:11",
+      "reference": "Psalm 119,11",
+      "text": "Ich habe dein Wort in meinem Herzen geborgen, auf daß ich nicht an dir sündige."
+    },
+    {
+      "type": "cta",
+      "title": "Behalte den Vers der Woche vor Augen",
+      "description": "Du wählst den Vers in FaithWall. Er bleibt auf deinem Sperrbildschirm, während du ihn studierst.",
+      "buttonText": "FaithWall laden",
+      "buttonUrl": "https://apps.apple.com/de/app/id6756815070"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "crumbHome": "首页",
+  "pillarKicker": "专题指南",
+  "updatedBy": "最后更新：{date} · 作者：Karol Billik",
+  "contents": "本页内容（{count}）",
+  "tip": "提示",
+  "important": "重要",
+  "swipeToCompare": "左右滑动对比",
+  "tableLabel": "表格：{columns}",
+  "comparisonTable": "对比表",
+  "download": "下载",
+  "stepName": "第{n}步",
+  "moreHeading": "更多FaithWall内容"
+}

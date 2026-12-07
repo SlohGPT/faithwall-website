@@ -1,0 +1,92 @@
+{
+  "nav": {
+    "guides": "가이드",
+    "compare": "비교",
+    "freeTools": "무료 도구",
+    "blog": "블로그",
+    "features": "기능",
+    "howItWorks": "사용 방법",
+    "faq": "자주 묻는 질문",
+    "getApp": "앱 받기",
+    "toggleMenu": "메뉴 열기/닫기",
+    "breadcrumb": "현재 위치"
+  },
+  "links": {
+    "daily-scripture-lock-screen": "잠금 화면 말씀 가이드",
+    "prayer-life-iphone": "기도 생활 가이드",
+    "bible-study-tools-ios": "성경 공부 도구",
+    "faith-based-productivity": "신앙과 생산성 가이드",
+    "christian-app-comparisons": "앱 비교",
+    "wallpaper-maker": "말씀 배경화면 만들기",
+    "random-verse": "말씀 뽑기"
+  },
+  "footer": {
+    "tagline": "잠금 화면에 말씀을 두고, 날마다 눈에 담으세요.",
+    "downloadLink": "App Store에서 FaithWall 다운로드",
+    "columnLabel": "푸터: {title}",
+    "about": "소개",
+    "features": "기능",
+    "download": "다운로드",
+    "faq": "자주 묻는 질문",
+    "socials": "소셜",
+    "guides": "가이드",
+    "tools": "도구",
+    "compare": "비교",
+    "company": "회사",
+    "aboutKarol": "Karol 소개",
+    "privacy": "개인정보 처리방침",
+    "terms": "이용 약관",
+    "eula": "최종 사용자 사용권 계약",
+    "contact": "문의",
+    "popularPosts": "인기 글",
+    "allPosts": "모든 글",
+    "trademark": "Apple, Apple 로고, iPhone, App Store는 미국 및 그 밖의 나라와 지역에 등록된 Apple Inc.의 상표",
+    "copyright": "© 2026 FaithWall. 주님을 향한 사랑으로 만들었어요.",
+    "builtBy": "웹사이트 제작:",
+    "agencyLabel": "karchi. 디지털 에이전시",
+    "language": "언어",
+    "socialModal": {
+      "title": "함께 자라 가요",
+      "body": "FaithWall은 새로 나온 앱이라 소셜 계정이 아직 없어요. 조금 뒤에 다시 들러 주세요!",
+      "close": "확인"
+    }
+  },
+  "appStore": {
+    "badgeAlt": "App Store에서 다운로드하기",
+    "getOnAppStore": "App Store에서 FaithWall 받기",
+    "rating": "{storefront} App Store 평점 {rating}"
+  },
+  "install": {
+    "cardLabel": "iPhone에 FaithWall 설치하기",
+    "pitch": "성경 구절을 고르면 FaithWall이 잠금 화면에 올려 줘요.",
+    "requirements": "iPhone · iOS {minIOS} 이상 · 무료 다운로드",
+    "madeForIphone": "FaithWall은 iPhone용으로 만든 앱이에요."
+  },
+  "handoff": {
+    "qrAlt": "QR 코드: App Store에서 FaithWall 다운로드",
+    "scan": "iPhone 카메라로 스캔하세요",
+    "copyThisLink": "이 링크를 복사하세요:",
+    "copy": "링크 복사",
+    "copied": "복사됨",
+    "copiedStatus": "링크를 복사했어요",
+    "onComputer": "컴퓨터로 보고 계세요? iPhone으로 스캔하세요"
+  },
+  "stickyBar": {
+    "label": "FaithWall 설치",
+    "dismiss": "설치 배너 닫기",
+    "line": "잠금 화면에 성경 말씀을"
+  },
+  "miniPreview": {
+    "show": "미리보기 보기",
+    "label": "미리보기"
+  },
+  "lockfig": {
+    "caption": "{reference} 잠금 화면 예시"
+  },
+  "notFound": {
+    "title": "페이지를 찾을 수 없어요 | FaithWall",
+    "description": "찾으시는 페이지가 없어요. FaithWall로 돌아가 직접 고른 성경 구절을 iPhone 잠금 화면에 올려 보세요.",
+    "text": "이 페이지는 없어요. 더 의미 있는 곳으로 안내해 드릴게요.",
+    "back": "홈으로 돌아가기"
+  }
+}

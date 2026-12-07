@@ -1,0 +1,364 @@
+{
+  "meta": {
+    "title": "Fondos de pantalla cristianos con versículos: crea el tuyo",
+    "description": "Crea fondos de pantalla cristianos con un versículo bíblico para iPhone, Android o PC. Elige un estilo, aleja el versículo del reloj y descarga la imagen."
+  },
+  "schema": {
+    "name": "Creador de fondos de pantalla con versículos bíblicos",
+    "browserRequirements": "Requiere un navegador web moderno compatible con canvas de HTML5",
+    "featureList": [
+      "Tamaños de fondo para iPhone, iPhone Pro Max, Android y escritorio 4K",
+      "Siete estilos generados, sin fotos de archivo",
+      "Mantiene el texto lejos del reloj y de los botones inferiores de la pantalla de bloqueo del iPhone",
+      "Funciona en el navegador; no se sube nada"
+    ],
+    "authorJobTitle": "Fundador"
+  },
+  "breadcrumbs": {
+    "home": "Inicio",
+    "page": "Fondos de pantalla cristianos"
+  },
+  "hero": {
+    "eyebrow": "Herramienta gratuita",
+    "title": "Fondos de pantalla cristianos con versículos bíblicos",
+    "intro": "Crea fondos de pantalla cristianos con el versículo que tú elijas: escríbelo o escógelo de la lista, decide un estilo y un tamaño de pantalla, y descarga la imagen para la pantalla de bloqueo de tu iPhone, tu teléfono Android o tu computadora. En los tamaños de teléfono, el versículo queda lejos del reloj y de los botones inferiores."
+  },
+  "preview": {
+    "canvasLabel": "Vista previa del fondo: {text} {reference}",
+    "caption": "Vista previa a {width}×{height} px, dibujada exactamente igual que la descarga",
+    "captionWithFrame": "Vista previa a {width}×{height} px, dibujada exactamente igual que la descarga. El marco y los elementos de la pantalla de bloqueo solo se muestran aquí",
+    "dragHint": "Arrastra la vista previa para mover tu foto",
+    "guidePhone": "Mostrar guía del reloj (solo en la vista previa)",
+    "guideDesktop": "Mostrar barra de menús y Dock (solo en la vista previa)",
+    "pillLabel": "Mostrar vista previa",
+    "pill": "Vista previa"
+  },
+  "verse": {
+    "heading": "Versículo",
+    "textLabel": "Texto del versículo",
+    "textPlaceholder": "Escribe o pega un versículo",
+    "referenceLabel": "Referencia",
+    "translationLabel": "Traducción",
+    "random": "Versículo al azar",
+    "source": "El versículo al azar y las selecciones rápidas usan el texto de la {bibleLabel}, de dominio público."
+  },
+  "quickVerses": [
+    {
+      "$v": "43:3:16",
+      "ref": "Juan 3:16",
+      "text": "Porque de tal manera amó Dios al mundo, que ha dado á su Hijo unigénito, para que todo aquel que en él cree, no se pierda, mas tenga vida eterna."
+    },
+    {
+      "$v": "19:23:1",
+      "ref": "Salmo 23:1",
+      "text": "Jehová es mi pastor; nada me faltará."
+    },
+    {
+      "$v": "50:4:13",
+      "ref": "Filipenses 4:13",
+      "text": "Todo lo puedo en Cristo que me fortalece."
+    },
+    {
+      "$v": "23:41:10",
+      "ref": "Isaías 41:10",
+      "text": "No temas, que yo soy contigo; no desmayes, que yo soy tu Dios que te esfuerzo: siempre te ayudaré, siempre te sustentaré con la diestra de mi justicia."
+    },
+    {
+      "$v": "24:29:11",
+      "ref": "Jeremías 29:11",
+      "text": "Porque yo sé los pensamientos que tengo acerca de vosotros, dice Jehová, pensamientos de paz, y no de mal, para daros el fin que esperáis."
+    },
+    {
+      "$v": "6:1:9",
+      "ref": "Josué 1:9",
+      "text": "Mira que te mando que te esfuerces y seas valiente: no temas ni desmayes, porque Jehová tu Dios será contigo en donde quiera que fueres."
+    },
+    {
+      "$v": "19:46:1",
+      "ref": "Salmo 46:1",
+      "text": "Dios es nuestro amparo y fortaleza, nuestro pronto auxilio en las tribulaciones."
+    }
+  ],
+  "moreVerses": [
+    {
+      "$v": "20:3:5-6",
+      "ref": "Proverbios 3:5-6",
+      "text": "Fíate de Jehová de todo tu corazón, y no estribes en tu prudencia. Reconócelo en todos tus caminos, y él enderezará tus veredas."
+    },
+    {
+      "$v": "45:8:28",
+      "ref": "Romanos 8:28",
+      "text": "Y sabemos que á los que á Dios aman, todas las cosas les ayudan á bien, es á saber, á los que conforme al propósito son llamados."
+    },
+    {
+      "$v": "40:11:28",
+      "ref": "Mateo 11:28",
+      "text": "Venid á mí todos los que estáis trabajados y cargados, que yo os haré descansar."
+    },
+    {
+      "$v": "47:5:17",
+      "ref": "2 Corintios 5:17",
+      "text": "De modo que si alguno está en Cristo, nueva criatura es: las cosas viejas pasaron; he aquí todas son hechas nuevas."
+    },
+    {
+      "$v": "19:34:18",
+      "ref": "Salmo 34:18",
+      "text": "Cercano está Jehová á los quebrantados de corazón; y salvará á los contritos de espíritu."
+    },
+    {
+      "$v": "60:5:7",
+      "ref": "1 Pedro 5:7",
+      "text": "Echando toda vuestra solicitud en él, porque él tiene cuidado de vosotros."
+    },
+    {
+      "$v": "23:40:31",
+      "ref": "Isaías 40:31",
+      "text": "Mas los que esperan á Jehová tendrán nuevas fuerzas; levantarán las alas como águilas; correrán, y no se cansarán; caminarán, y no se fatigarán."
+    },
+    {
+      "$v": "40:6:33",
+      "ref": "Mateo 6:33",
+      "text": "Mas buscad primeramente el reino de Dios y su justicia, y todas estas cosas os serán añadidas."
+    },
+    {
+      "$v": "58:11:1",
+      "ref": "Hebreos 11:1",
+      "text": "Es pues la fe la sustancia de las cosas que se esperan, la demostración de las cosas que no se ven."
+    },
+    {
+      "$v": "55:1:7",
+      "ref": "2 Timoteo 1:7",
+      "text": "Porque no nos ha dado Dios el espíritu de temor, sino el de fortaleza, y de amor, y de templanza."
+    },
+    {
+      "$v": "19:119:105",
+      "ref": "Salmo 119:105",
+      "text": "Lámpara es á mis pies tu palabra, y lumbrera á mi camino."
+    },
+    {
+      "$v": "43:14:27",
+      "ref": "Juan 14:27",
+      "text": "La paz os dejo, mi paz os doy: no como el mundo la da, yo os la doy. No se turbe vuestro corazón, ni tenga miedo."
+    },
+    {
+      "$v": "25:3:22-23",
+      "ref": "Lamentaciones 3:22-23",
+      "text": "Es por la misericordia de Jehová que no somos consumidos, porque nunca decayeron sus misericordias. Nuevas son cada mañana; grande es tu fidelidad."
+    }
+  ],
+  "background": {
+    "heading": "Fondo",
+    "legend": "Estilo del fondo",
+    "$hiddenStyles": [],
+    "sample": "Aa",
+    "styles": {
+      "black": "Negro puro",
+      "dark-gradient": "Degradado oscuro",
+      "sunrise": "Amanecer",
+      "cream": "Papel crema",
+      "navy-gold": "Azul marino y dorado",
+      "minimal-white": "Blanco minimalista",
+      "bold-sans": "Sans en negrita"
+    },
+    "yourPhoto": "Tu foto"
+  },
+  "photo": {
+    "opening": "Abriendo la foto...",
+    "chooseOther": "Elegir otra foto",
+    "choose": "Elegir una foto",
+    "formats": "JPG, PNG o WebP desde tu dispositivo",
+    "privacy": "Tu foto nunca sale de tu dispositivo.",
+    "errors": {
+      "generic": "No pudimos abrir esa foto. Prueba con un JPG o PNG.",
+      "not-image": "Ese archivo no es una imagen. Elige una foto JPG o PNG.",
+      "too-large": "Esa foto es muy grande (más de 60 MB). Prueba con un JPG o PNG más pequeño.",
+      "decode": "No pudimos abrir esa foto. HEIC y algunos archivos muy grandes no funcionan en todos los navegadores. Guárdala como JPG o PNG y vuelve a elegirla."
+    },
+    "zoom": "Zoom",
+    "leftRight": "Izquierda / derecha",
+    "upDown": "Arriba / abajo",
+    "darken": "Oscurecer para leer mejor",
+    "lighten": "Aclarar para leer mejor",
+    "blur": "Desenfoque",
+    "textColour": "Color del texto",
+    "toneLight": "Blanco",
+    "toneDark": "Oscuro",
+    "lettering": "Tipo de letra",
+    "$hiddenLettering": [],
+    "letteringStyles": {
+      "black": "Serif",
+      "sunrise": "Serif cursiva",
+      "dark-gradient": "Sans",
+      "bold-sans": "Negrita"
+    },
+    "reset": "Restablecer ajustes",
+    "remove": "Quitar foto"
+  },
+  "size": {
+    "heading": "Tamaño y posición",
+    "legend": "Tamaño de pantalla",
+    "sizes": {
+      "iphone": "iPhone",
+      "iphone-pro-max": "iPhone Pro Max",
+      "android": "Android",
+      "desktop-4k": "Escritorio / portátil 4K"
+    },
+    "positionLegend": "Posición del versículo",
+    "positions": {
+      "middle": "centro",
+      "lower": "más abajo"
+    }
+  },
+  "download": {
+    "heading": "Descargar",
+    "button": "Descargar PNG",
+    "busy": "Generando...",
+    "facts": "{width}×{height} px, sin marca de agua, no se sube nada",
+    "share": "Guardar o compartir imagen",
+    "shareTitle": "Fondo de pantalla con versículo bíblico",
+    "filePrefix": "fondo-versiculo-biblico",
+    "fileFallback": "versiculo",
+    "status": {
+      "rendering": "Generando tu fondo de pantalla...",
+      "failed": "Tu navegador no pudo crear la imagen. Prueba con otro navegador.",
+      "shareCancelled": "Cancelaste el envío. Tu imagen sigue lista aquí abajo.",
+      "shared": "Listo. Elige Guardar imagen en el menú de compartir para dejarla en Fotos.",
+      "downloaded": "Descargada. Revisa tu carpeta Descargas o Fotos."
+    },
+    "saved": "Guardada"
+  },
+  "next": {
+    "heading": "Ahora ponlo como fondo de pantalla",
+    "iphone": {
+      "title": "iPhone",
+      "steps": [
+        "Elige Guardar imagen en el menú de compartir (o usa Descargar PNG).",
+        "Abre Fotos, abre la imagen, toca Compartir y luego Usar como fondo de pantalla.",
+        "O ve a Ajustes, Fondo de pantalla, añade un fondo nuevo, toca Fotos y elígela.",
+        "Deja la vista previa como está: la imagen ya encaja en la pantalla."
+      ]
+    },
+    "android": {
+      "title": "Android",
+      "steps": [
+        "Abre la imagen en Fotos o en la Galería.",
+        "Toca el menú de tres puntos y elige Establecer como fondo de pantalla.",
+        "Elige Pantalla de bloqueo, Pantalla de inicio o ambas."
+      ]
+    },
+    "desktop": {
+      "title": "Computadora de escritorio o portátil",
+      "steps": [
+        "Windows: haz clic derecho en el archivo y elige Establecer como fondo de escritorio.",
+        "Mac: abre Ajustes del Sistema, entra en Fondo de pantalla y añade la foto."
+      ]
+    },
+    "again": "¿Necesitas el archivo otra vez?",
+    "downloadFile": "Descargar {filename}"
+  },
+  "quickAnswer": {
+    "label": "Respuesta rápida:",
+    "text": "este creador gratuito de fondos de pantalla con versículos bíblicos convierte cualquier versículo en una imagen para teléfono o computadora desde tu navegador, con un diseño que deja el texto lejos del reloj y de los botones inferiores de la pantalla de bloqueo del iPhone, y la exporta como PNG sin subir nada."
+  },
+  "guide": {
+    "make": {
+      "heading": "¿Cómo hago un fondo de pantalla con un versículo bíblico para iPhone?",
+      "intro": "Escribe o pega un versículo, añade la referencia, elige un estilo y el tamaño iPhone, y guarda la imagen. El creador de arriba la dibuja en un lienzo dentro de tu navegador, mantiene las palabras fuera de la zona del reloj y exporta un PNG que puedes poner como pantalla de bloqueo desde Fotos en unos pocos toques.",
+      "diagram": [
+        "Versículo",
+        "Estilo",
+        "Tamaño",
+        "Guardar"
+      ],
+      "steps": [
+        "Escribe el versículo, o toca Versículo al azar o una selección rápida. La referencia va en su propia línea, debajo del texto.",
+        "Elige un estilo. Negro puro, azul marino y dorado, y papel crema son los más fáciles de leer.",
+        "Deja el tamaño en iPhone y cambia el versículo entre Centro y Más abajo si lo quieres más arriba o más abajo en la pantalla.",
+        "Toca Guardar o compartir imagen y sigue los pasos que aparecen para tu dispositivo."
+      ]
+    },
+    "size": {
+      "heading": "¿Qué tamaño debe tener un fondo para la pantalla de bloqueo del iPhone?",
+      "paragraphs": [
+        "Usa una imagen con la misma forma que tu pantalla. En los iPhone estándar recientes son 1179×2556 píxeles, y los modelos Pro Max y Plus usan 1290×2796. Los iPhone más nuevos varían en un pequeño porcentaje, e iOS ajusta una imagen de la misma forma para que encaje, así que los dos tamaños de iPhone de esta página sirven para todos los modelos.",
+        "Los teléfonos Android suelen usar 1080×2400, y una pantalla 4K de escritorio o portátil mide 3840×2160. Una imagen más grande nunca estorba, pero una forma distinta sí: iOS y Android recortan el fondo que no coincide con las proporciones de la pantalla, y por eso hay versículos que salen cortados en los bordes."
+      ]
+    },
+    "zones": {
+      "heading": "¿Dónde pongo el texto para que el reloj no lo tape?",
+      "paragraphs": [
+        "Deja el versículo fuera del tercio superior, donde están la fecha, el reloj y los widgets de la pantalla de bloqueo, y fuera del diez por ciento inferior, donde están los botones de la linterna y la cámara. En los tamaños de teléfono, esta herramienta reserva el 35 % superior y el 12 % inferior, y luego centra o baja el versículo en el espacio que queda.",
+        "Los versículos largos se reducen para caber en ese espacio en lugar de quedar debajo del reloj, así que una promesa corta sale con letra grande y un versículo entero de un salmo, con letra más pequeña. Si quieres ver las zonas, activa la guía del reloj en la vista previa. Nunca forma parte de la imagen exportada."
+      ]
+    },
+    "set": {
+      "heading": "¿Cómo pongo una imagen con un versículo bíblico en la pantalla de bloqueo?",
+      "intro": "En iPhone, guarda la imagen en Fotos, ábrela, toca Compartir y luego Usar como fondo de pantalla. También puedes ir a Ajustes, Fondo de pantalla, añadir un fondo nuevo y elegir Fotos. En Android, abre la imagen en tu galería, toca el menú, elige Establecer como fondo de pantalla y selecciona Pantalla de bloqueo.",
+      "diagram": [
+        "Fotos",
+        "Compartir",
+        "Usar como fondo"
+      ],
+      "homeScreen": "iOS también te deja elegir si la misma imagen aparece en tu pantalla de inicio."
+    },
+    "desktop": {
+      "heading": "¿Puedo hacer un fondo con un versículo bíblico para PC, portátil o Android?",
+      "text": "Sí. Elige el tamaño Android (1080×2400) para la mayoría de los teléfonos, o Escritorio / portátil 4K (3840×2160) para un fondo panorámico. La separación del reloj y de los botones solo se aplica a los tamaños de teléfono, así que en el escritorio el versículo queda centrado con un margen amplio. Negro puro y sans en negrita quedan muy bien en escritorios oscuros."
+    },
+    "daily": {
+      "heading": "¿Cómo cambio de versículo sin rehacer el fondo de pantalla cada vez?",
+      "paragraphs": [
+        "Un fondo hecho a mano no cambia hasta que lo vuelves a hacer. FaithWall, una app para iPhone, te ahorra ese trabajo: eliges un versículo en la app y llega a tu pantalla de bloqueo como fondo a pantalla completa o como widget, así que no tienes que abrir un editor cada vez que quieras otro versículo.",
+        "El versículo lo eliges tú, por libro, capítulo y versículo o con el buscador, en 24 traducciones. Luego llega a la pantalla de bloqueo de una de dos maneras: como fondo a pantalla completa que aplica un atajo de Apple, o como widget de la pantalla de bloqueo que muestra el versículo que elegiste; si activas el ajuste opcional «Rotar versículos automáticamente», el widget pasa a mostrar versículos al azar cada hora, cada 8 horas o cada día. Para el fondo puedes usar los 15 Fondos de fe, tus propias fotos, degradados o un color liso negro o gris."
+      ],
+      "more": "¿Quieres leer más antes? Consulta la [[daily-scripture-lock-screen|guía del versículo del día en la pantalla de bloqueo]], o el [[random-verse|generador de versículos bíblicos al azar]] si necesitas un versículo para empezar."
+    }
+  },
+  "cta": {
+    "heading": "Pon un versículo en tu pantalla de bloqueo sin rehacer la imagen",
+    "text": "En FaithWall, una app para iPhone, el versículo lo eliges tú, por libro, capítulo y versículo o con el buscador, en 24 traducciones. Llega a tu pantalla de bloqueo como fondo a pantalla completa aplicado con un atajo de Apple, o como widget de la pantalla de bloqueo que muestra ese versículo; con el ajuste opcional «Rotar versículos automáticamente», el widget muestra versículos al azar cada hora, cada 8 horas o cada día.",
+    "backgrounds": "Para el fondo puedes usar los 15 Fondos de fe, tus propias fotos, degradados o un color liso negro o gris."
+  },
+  "faq": {
+    "heading": "Preguntas frecuentes",
+    "items": [
+      {
+        "question": "¿Este creador de fondos con versículos bíblicos es gratis?",
+        "answer": "Sí. No hay que crear una cuenta, no hay marca de agua y puedes hacer todos los fondos que quieras. La imagen se dibuja en tu navegador y nada de lo que escribes se sube a ningún servidor."
+      },
+      {
+        "question": "¿La imagen exportada incluye la guía del reloj?",
+        "answer": "No. La guía tenue del reloj y de los botones aparece solo en la vista previa, para que veas dónde dibuja la pantalla de bloqueo del iPhone encima de la imagen. El archivo que guardas tiene solo el fondo y el versículo."
+      },
+      {
+        "question": "¿Qué traducción de la Biblia puedo usar?",
+        "answer": "Escribe o pega cualquier texto y ponle la traducción que quieras. El botón Versículo al azar y las selecciones rápidas usan el texto de la {bibleName}, que es de dominio público. Muchas traducciones modernas tienen derechos de autor, así que, si piensas publicar una imagen, revisa antes las normas de cita de la editorial."
+      },
+      {
+        "question": "¿Puedo usar mi propia foto como fondo?",
+        "answer": "Sí. Elige «Tu foto» en Fondo, acércala y arrástrala hasta dejarla en su sitio, y usa los controles de oscurecer y desenfocar para que el versículo se lea bien. La foto se procesa en tu navegador y nunca sale de tu dispositivo. FaithWall, la app para iPhone, también puede poner los versículos que eliges sobre tus propias fotos, degradados, un negro o gris liso o sus 15 Fondos de fe."
+      },
+      {
+        "question": "¿Por qué el versículo queda tan abajo en los fondos para iPhone?",
+        "answer": "La pantalla de bloqueo del iPhone dibuja la fecha, el reloj y los widgets sobre más o menos el tercio superior de la imagen, y los botones de la linterna y la cámara quedan abajo. En los tamaños de teléfono, el creador mantiene el versículo entre esas dos zonas. Usa el control Centro o Más abajo para moverlo dentro de ese espacio."
+      },
+      {
+        "question": "¿Qué diferencia hay entre este creador y FaithWall?",
+        "answer": "Esta página hace una imagen que tú pones a mano. FaithWall es una app para iPhone en la que eliges un versículo (por referencia o con el buscador, en 24 traducciones) y la app lo pone en tu pantalla de bloqueo como fondo aplicado con un atajo de Apple, o como widget de la pantalla de bloqueo que muestra ese versículo (o versículos al azar, si activas el ajuste opcional «Rotar versículos automáticamente»)."
+      }
+    ]
+  },
+  "gallery": {
+    "heading": "Fondos de pantalla cristianos listos para usar",
+    "intro": "Cada uno es una imagen a tamaño completo: los fondos para iPhone miden 1179 por 2556 y los de escritorio son 4K. Para usar uno en un iPhone, guárdalo en Fotos (abre la imagen, mantenla pulsada y elige guardarla en Fotos), ábrelo en Fotos, toca Compartir y luego Usar como fondo de pantalla. El versículo queda a propósito por debajo del centro, porque la pantalla de bloqueo dibuja la fecha, el reloj y los widgets sobre el tercio superior de la imagen. Toca Personalizar para abrir el mismo versículo y estilo en el creador de arriba y cambiar lo que quieras.",
+    "filterLabel": "Filtrar fondos por tema",
+    "all": "Todos",
+    "phones": "Fondos para la pantalla de bloqueo del iPhone",
+    "desktops": "Fondos 4K para escritorio y portátil",
+    "download": "Descargar",
+    "customize": "Personalizar",
+    "source": "El texto de los versículos es de la {bibleName}, que es de dominio público.",
+    "imageName": "Fondo de pantalla con {reference} ({translation})",
+    "imageCaption": "{reference} {translation}: {text}"
+  }
+}

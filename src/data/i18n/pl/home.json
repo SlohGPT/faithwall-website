@@ -1,0 +1,225 @@
+{
+  "meta": {
+    "title": "FaithWall – werset biblijny na ekranie blokady iPhone’a",
+    "description": "FaithWall (Faith Wall) to aplikacja na iPhone’a do pobrania za darmo: umieszcza werset biblijny, który wybierasz, na ekranie blokady. Zobacz, jak działa.",
+    "imageAlt": "FaithWall – wersety biblijne na ekranie blokady twojego iPhone’a"
+  },
+  "schema": {
+    "appDescription": "FaithWall to aplikacja na iOS, która pokazuje werset biblijny na ekranie blokady iPhone’a: jako tapetę albo w widżecie. Werset wybierasz samodzielnie i widzisz Słowo Boże za każdym razem, gdy spoglądasz na telefon. Do pobrania za darmo.",
+    "offerDescription": "Do pobrania za darmo.",
+    "operatingSystem": "iOS {minIOS} lub nowszy"
+  },
+  "verses": [
+    {
+      "$v": "19:23:1",
+      "ref": "Psalm 23:1",
+      "text": "Pan jest moim pasterzem, niczego mi nie zabraknie."
+    },
+    {
+      "$v": "50:4:13",
+      "ref": "Filipian 4:13",
+      "text": "Wszystko mogę w Chrystusie, który mnie umacnia."
+    },
+    {
+      "$v": "19:46:1",
+      "ref": "Psalm 46:1",
+      "text": "Bóg jest naszą ucieczką i siłą, najpewniejszą pomocą w utrapieniu."
+    },
+    {
+      "$v": "19:119:105",
+      "ref": "Psalm 119:105",
+      "text": "Twoje słowo jest pochodnią dla moich nóg i światłością na mojej ścieżce."
+    },
+    {
+      "$v": "47:5:7",
+      "ref": "II Koryntian 5:7",
+      "text": "Przez wiarę bowiem kroczymy, a nie przez widzenie."
+    },
+    {
+      "$v": "40:11:28",
+      "ref": "Mateusza 11:28",
+      "text": "Przyjdźcie do mnie wszyscy, którzy jesteście spracowani i obciążeni, a ja wam dam odpoczynek."
+    }
+  ],
+  "usedBy": "Z aplikacji korzysta {users} osób",
+  "getFaithWall": "Pobierz FaithWall",
+  "hero": {
+    "title": {
+      "lead": "Twój werset biblijny",
+      "accent": "na ekranie blokady"
+    },
+    "sub": "Wybierz dowolny werset z {translations} przekładów, a FaithWall ustawi go jako tapetę ekranu blokady iPhone’a. Zmieniasz go, kiedy chcesz.",
+    "listedAs": "W App Store pod nazwą {storeName}",
+    "stageLabel": "Przykład FaithWall: ekran blokady iPhone’a z wybranym wersetem biblijnym oraz widżet na ekranie początkowym, który pokazuje twój werset (może pokazywać inne wersety, jeśli włączysz „Automatycznie zmieniaj wersety”)",
+    "labels": {
+      "widget": "Widżet",
+      "autoRotateOn": "Automatycznie zmieniaj wersety: wł.",
+      "lockScreen": "Ekran blokady",
+      "verseYouPick": "werset, który wybierasz",
+      "dayYourVerse": "Dzień {n} · twój werset",
+      "dayNextVerse": "Dzień {n} · następny werset"
+    },
+    "chips": {
+      "translations": "{translations} przekłady Biblii",
+      "appLanguages": "Aplikacja w {languages} językach",
+      "lockOrWidget": "Ekran blokady lub widżet"
+    }
+  },
+  "stats": {
+    "installed": "osób zainstalowało FaithWall",
+    "translations": "przekłady Biblii do wyboru",
+    "rating": "ocena w amerykańskim App Store"
+  },
+  "features": {
+    "eyebrow": "Funkcje",
+    "title": {
+      "lead": "Wszystko, czego potrzebujesz,",
+      "accent": "by codziennie wzrastać w wierze"
+    },
+    "tiles": {
+      "lockScreen": {
+        "title": "Werset, którego potrzebujesz, na ekranie blokady",
+        "text": "Wybierz werset według księgi, rozdziału i wersetu albo go wyszukaj, w {translations} przekładach. FaithWall ustawia go jako tapetę i werset zostaje, dopóki nie wybierzesz innego."
+      },
+      "widget": {
+        "title": "Widżet, który pokazuje twój werset",
+        "text": "Od iOS 16 możesz dodać widżet do ekranu blokady lub ekranu początkowego: pokazuje wybrany przez ciebie werset. Jeśli włączysz „Automatycznie zmieniaj wersety”, zamiast niego pokazuje losowe wersety: co godzinę, co 8 godzin lub raz dziennie."
+      },
+      "reminders": {
+        "title": "Codzienne przypomnienia o wersecie",
+        "text": "Codzienne przypomnienia o wersecie, które przywołują cię z powrotem do Niego."
+      },
+      "wallpapers": {
+        "title": "Tapety wiary",
+        "text": "Filmowe tła inspirowane Biblią. Wybieraj spośród starannie dobranych tapet albo użyj własnych zdjęć."
+      },
+      "preview": {
+        "title": "Podgląd na żywo",
+        "text": "Zobacz każdą tapetę w podglądzie na żywo, zanim ją ustawisz.",
+        "makerLink": "Wypróbuj kreator tapet →"
+      }
+    },
+    "art": {
+      "homeScreen": "Ekran początkowy",
+      "lockScreen": "Ekran blokady",
+      "notification": {
+        "time": "teraz",
+        "title": "Krótka chwila spokoju 🕊️",
+        "body": "Twój werset na dziś jest gotowy. Odetchnij i przeczytaj."
+      }
+    },
+    "customiser": {
+      "background": "Tło",
+      "text": "Tekst",
+      "backgrounds": {
+        "faithwall": "FaithWall",
+        "ocean-blue": "Błękit oceanu",
+        "lavender-purple": "Lawendowy fiolet",
+        "forest-green": "Leśna zieleń",
+        "midnight-blue": "Granat",
+        "sunset-orange": "Pomarańcz zachodu słońca"
+      },
+      "textColors": {
+        "white": "Biały",
+        "gold": "Złoty",
+        "sky": "Błękitny"
+      }
+    }
+  },
+  "howItWorks": {
+    "eyebrow": "Jak to działa",
+    "title": {
+      "lead": "Wybierz werset raz.",
+      "accent": "Widzisz go przy każdym spojrzeniu."
+    },
+    "steps": [
+      {
+        "title": "Pobierz",
+        "description": "Pobierz FaithWall z App Store (pobieranie za darmo)."
+      },
+      {
+        "title": "Wybierz swój werset",
+        "description": "Wybierz werset, który chcesz widzieć na ekranie blokady."
+      },
+      {
+        "title": "Zobacz podgląd i ustaw",
+        "description": "Obejrzyj podgląd na żywo, zanim ustawisz tapetę. FaithWall stosuje ją za pomocą skrótu Apple i werset zostaje, dopóki nie wybierzesz innego."
+      }
+    ],
+    "app": {
+      "chooseYourVerse": "Wybierz swój werset",
+      "explore": "Przeglądaj",
+      "search": "Szukaj",
+      "write": "Napisz",
+      "continue": "Dalej",
+      "setAsWallpaper": "Ustaw jako tapetę",
+      "updating": "Aktualizuję tapetę…",
+      "updated": "Tapeta zaktualizowana!"
+    }
+  },
+  "faq": {
+    "eyebrow": "FAQ",
+    "title": "Najczęstsze pytania",
+    "items": [
+      {
+        "$id": "what-is",
+        "q": "Czym jest FaithWall?",
+        "a": "FaithWall to aplikacja na iPhone’a do pobrania za darmo, która umieszcza wybrany przez ciebie werset biblijny na ekranie blokady: jako tapetę albo w widżecie ekranu blokady, który pokazuje wybrany werset (opcjonalne ustawienie „Automatycznie zmieniaj wersety”, domyślnie wyłączone, sprawia, że widżet pokazuje zamiast niego losowe wersety). Aplikację zainstalujesz na iOS {minIOS} lub nowszym; widżet ekranu blokady wymaga iOS 16 lub nowszego."
+      },
+      {
+        "$id": "how-it-works",
+        "$visual": "setup",
+        "q": "Jak działa FaithWall?",
+        "a": "Werset wybierasz samodzielnie: według księgi, rozdziału i wersetu albo przez wyszukiwanie, w {translations} przekładach. Potem decydujesz, jak ma się pojawić: jako pełnoekranowa tapeta ekranu blokady, którą stosuje skrót Apple, albo w kompaktowym widżecie ekranu blokady, który pokazuje wybrany werset (opcjonalne ustawienie „Automatycznie zmieniaj wersety”, domyślnie wyłączone, sprawia, że widżet pokazuje zamiast niego losowe wersety: co godzinę, co 8 godzin lub raz dziennie). W FaithWall jest wbudowana przeglądarka Biblii (wszystkie księgi i rozdziały), która pomaga znaleźć werset, ale aplikacja powstała z myślą o ekranie blokady, a nie o studium Biblii."
+      },
+      {
+        "$id": "which-iphones",
+        "q": "Na jakich iPhone’ach działa FaithWall?",
+        "a": "FaithWall zainstalujesz na iPhone’ach z iOS {minIOS} lub nowszym. Widżet ekranu blokady wymaga iOS 16 lub nowszego, bo Apple wprowadziło widżety ekranu blokady właśnie w iOS 16."
+      },
+      {
+        "$id": "random-verse",
+        "$requires": "random-verse",
+        "q": "Czy mogę wylosować cytat z Biblii bez pobierania czegokolwiek?",
+        "a": "Tak: nasz generator wersetów biblijnych od razu pokazuje losowy werset, bez żadnego pobierania. FaithWall to kolejny krok, jeśli chcesz mieć na ekranie blokady werset, który wybierasz samodzielnie.",
+        "link": {
+          "$page": "random-verse",
+          "$path": "/random-bible-verse",
+          "text": "Losuj cytat z Biblii"
+        }
+      }
+    ],
+    "diagram": {
+      "pick": "Wybierz werset",
+      "choose": "Wybierz sposób wyświetlania",
+      "wallpaperOrWidget": "Tapeta lub widżet"
+    }
+  },
+  "finalCta": {
+    "title": {
+      "lead": "Zaczynaj każdy dzień",
+      "accent": "od Słowa Bożego"
+    },
+    "text": "Wybierz werset biblijny i umieść go na ekranie blokady: zobaczysz go za każdym razem, gdy weźmiesz telefon do ręki."
+  },
+  "phone": {
+    "search": "Szukaj",
+    "apps": {
+      "calendar": "Kalendarz",
+      "photos": "Zdjęcia",
+      "weather": "Pogoda",
+      "notes": "Notatki",
+      "clock": "Zegar",
+      "maps": "Mapy",
+      "camera": "Aparat",
+      "books": "Książki",
+      "music": "Muzyka",
+      "files": "Pliki",
+      "mail": "Mail",
+      "health": "Zdrowie",
+      "settings": "Ustawienia",
+      "messages": "Wiadomości",
+      "compass": "Kompas"
+    }
+  }
+}

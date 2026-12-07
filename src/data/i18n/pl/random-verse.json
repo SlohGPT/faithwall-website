@@ -1,0 +1,104 @@
+{
+  "meta": {
+    "title": "Losuj cytat z Biblii: {count} wersetów, {themes} tematów",
+    "description": "Wylosuj cytat z Biblii: {count} znanych wersetów na {themes} tematów, dosłownie z {bibleLabel}. Skopiuj go, udostępnij albo zrób z niego tapetę."
+  },
+  "breadcrumbHome": "Strona główna",
+  "breadcrumb": "Losuj cytat z Biblii",
+  "kicker": "Narzędzie biblijne",
+  "h1": "Losuj cytat z Biblii: generator wersetów biblijnych",
+  "intro": "Wylosuj cytat z Biblii: ten generator przy każdym stuknięciu pokazuje losowy werset biblijny. Czerpie z {count} znanych wersetów na {themes} tematów, takich jak pokój, nadzieja i siła; każdy jest zacytowany dosłownie z przekładu „{bibleName}”, z odniesieniem. Wybierz temat albo zostaw wszystkie i zdaj się na los.",
+  "card": {
+    "quote": "„{text}”",
+    "attribution": "{ref} ({bibleLabel})",
+    "shareText": "„{text}” ({ref}, {bibleLabel})",
+    "newVerse": "Nowy werset",
+    "copy": "Kopiuj",
+    "copied": "Skopiowano",
+    "share": "Udostępnij",
+    "makeWallpaper": "Zrób z niego tapetę",
+    "themesLabel": "Tematy",
+    "allThemes": "Wszystkie tematy",
+    "source": "Jeden z {count} wersetów z przekładu „{bibleName}”."
+  },
+  "themes": {
+    "comfort": "Pocieszenie",
+    "courage": "Odwaga",
+    "faith": "Wiara",
+    "gratitude": "Wdzięczność",
+    "guidance": "Prowadzenie",
+    "hope": "Nadzieja",
+    "joy": "Radość",
+    "love": "Miłość",
+    "peace": "Pokój",
+    "strength": "Siła"
+  },
+  "sections": [
+    {
+      "heading": "Jak działa losowanie cytatu z Biblii?",
+      "paragraphs": [
+        "Generator losowych wersetów biblijnych wybiera dla ciebie werset z Biblii po jednym stuknięciu, bez rejestracji i bez samodzielnego szukania księgi czy rozdziału. Ten czerpie z {count} znanych wersetów, więc każdy wynik jest wersetem, który warto przeczytać dwa razy.",
+        "Wersety są ułożone w {themes} tematów: miłość, pokój, siła, nadzieja, pocieszenie, wiara, radość, wdzięczność, odwaga i prowadzenie. Wybierz temat, jeśli szukasz słowa na konkretny dzień, albo zostaw wszystkie, jeśli chcesz dać się zaskoczyć."
+      ]
+    },
+    {
+      "heading": "Czy wylosowany cytat mogę skopiować i udostępnić?",
+      "paragraphs": [
+        "Tak. Każdy wynik to pełny werset z odniesieniem i oznaczeniem przekładu obok, więc możesz go skopiować albo udostępnić jako poprawnie opisany cytat z Biblii. Aby zrobić z cytatu obraz na ekran blokady iPhone’a, otwórz go w naszym [[wallpaper-maker|kreatorze tapet z wersetem biblijnym]]."
+      ]
+    },
+    {
+      "heading": "Czy wybór jest naprawdę losowy?",
+      "paragraphs": [
+        "W obrębie listy tak. Każde stuknięcie losuje z równym prawdopodobieństwem werset z wybranego tematu, za pomocą generatora liczb losowych twojej przeglądarki, a ten sam werset nigdy nie pojawia się dwa razy z rzędu. Lista jest dobrana ręcznie i nie obejmuje całej Biblii, więc nie trafisz tu na rodowód ani na przepis prawa."
+      ]
+    },
+    {
+      "heading": "Z jakiej Biblii korzysta ten generator?",
+      "paragraphs": [
+        "Wszystkie wersety pochodzą z przekładu „{bibleName}”, a jego skrót, {bibleLabel}, stoi przy każdym odniesieniu. To Biblia, której aplikacja FaithWall używa w tym języku. Wersety są cytowane dosłownie, niczego nie parafrazujemy."
+      ]
+    },
+    {
+      "heading": "Jak widzieć werset biblijny każdego dnia bez otwierania strony?",
+      "paragraphs": [
+        "Najprościej z aplikacją, która trzyma Słowo Boże na ekranie blokady iPhone’a. FaithWall robi to z wersetem, który wybierasz samodzielnie: jako tapetę, którą stosuje skrót iOS, albo jako widżet ekranu blokady, który pokazuje ten werset (opcjonalne ustawienie, domyślnie wyłączone, sprawia, że widżet pokazuje zamiast niego losowe wersety).",
+        "Nasz [[daily-scripture-lock-screen|poradnik o wersecie biblijnym na ekranie blokady]] wyjaśnia konfigurację, różnicę między tapetą a widżetem i to, jakie wersety najlepiej sprawdzają się na małym ekranie. Jeśli jakiś werset tutaj do ciebie przemówi, przycisk pod nim zrobi z niego tapetę."
+      ]
+    },
+    {
+      "heading": "Jak wykorzystać losowy werset do nauki na pamięć albo w czasie osobistej modlitwy?",
+      "paragraphs": [
+        "Potraktuj losowy werset jako punkt wyjścia, a nie całe ćwiczenie. Przeczytaj go kilka razy na głos, a potem zostań przy nim przez minutę. Do nauki na pamięć wybierz temat, który pasuje do tego, nad czym teraz pracujesz, na przykład siłę albo pokój, i stukaj, aż trafisz na werset, który do tego przemawia.",
+        "Skopiuj werset, zapisz obok słów także odniesienie, a potem przeczytaj w swojej Biblii cały rozdział, z którego pochodzi."
+      ]
+    }
+  ],
+  "faqHeading": "Najczęstsze pytania",
+  "faq": [
+    {
+      "question": "Skąd pochodzą te wersety?",
+      "answer": "Z przekładu „{bibleName}”. Lista zawiera {count} znanych wersetów na {themes} tematów, każdy zacytowany dosłownie, z odniesieniem."
+    },
+    {
+      "question": "Czy mogę ustawić któryś z tych wersetów jako ekran blokady?",
+      "answer": "Tak. Przycisk tapety pod każdym wersetem otwiera nasz kreator tapet z tym wersetem. A jeśli chcesz, żeby werset został na ekranie blokady, jest FaithWall: w tej aplikacji na iPhone’a wybierasz werset, a ona pokazuje go jako tapetę, którą stosuje skrót, albo jako widżet ekranu blokady z tym wersetem (opcjonalne ustawienie, domyślnie wyłączone, sprawia, że widżet pokazuje zamiast niego losowe wersety)."
+    },
+    {
+      "question": "Czy to ta sama lista wersetów co w FaithWall?",
+      "answer": "Nie. Ta strona czerpie z własnej krótkiej listy. W FaithWall werset na tapetę wybierasz samodzielnie, a aplikacja ma wbudowaną przeglądarkę Biblii, która pomaga go znaleźć."
+    },
+    {
+      "question": "Czy ten generator coś śledzi albo zapisuje?",
+      "answer": "Nie logujesz się, żeby korzystać z tej strony, a losowanie odbywa się w twojej przeglądarce. To, który werset wylosujesz, nie jest nigdzie wysyłane."
+    },
+    {
+      "question": "Czym to się różni od cytatu z Biblii na dziś?",
+      "answer": "Cytat z Biblii na dziś, czyli werset dnia, to jeden ustalony werset, który zmienia się według harmonogramu, zwykle co 24 godziny. Ten generator daje ci nowy werset przy każdym stuknięciu, bez harmonogramu i bez czekania. To dobre na krótką chwilę, ale musisz w tym celu otworzyć stronę, podczas gdy aplikacja na ekran blokady trzyma werset przed twoimi oczami."
+    },
+    {
+      "question": "Czy cytat jest losowany z całej Biblii?",
+      "answer": "Nie. Ta strona trzyma się {count} ręcznie dobranych wersetów, więc każde stuknięcie daje werset, którego możesz od razu użyć. Aby czytać całe rozdziały, otwórz swoją Biblię albo aplikację biblijną."
+    }
+  ]
+}

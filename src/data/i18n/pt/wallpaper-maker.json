@@ -1,0 +1,364 @@
+{
+  "meta": {
+    "title": "Papel de parede com versículo bíblico: criador grátis",
+    "description": "Crie um papel de parede com versículo bíblico para iPhone, Android ou PC. Escolha um estilo, deixe o versículo longe do relógio e baixe a imagem."
+  },
+  "schema": {
+    "name": "Criador de papéis de parede com versículos bíblicos",
+    "browserRequirements": "Requer um navegador moderno compatível com canvas do HTML5",
+    "featureList": [
+      "Tamanhos de papel de parede para iPhone, iPhone Pro Max, Android e desktop 4K",
+      "Sete estilos gerados, sem fotos de banco de imagens",
+      "Mantém o texto longe do relógio e dos botões inferiores da tela de bloqueio do iPhone",
+      "Funciona no navegador; nada é enviado"
+    ],
+    "authorJobTitle": "Fundador"
+  },
+  "breadcrumbs": {
+    "home": "Início",
+    "page": "Papel de parede com versículo bíblico"
+  },
+  "hero": {
+    "eyebrow": "Ferramenta gratuita",
+    "title": "Papel de parede com versículo bíblico: crie o seu",
+    "intro": "Digite ou escolha um versículo, defina um estilo e um tamanho de tela e baixe um papel de parede para a tela de bloqueio do iPhone, para o celular Android ou para o computador. Nos tamanhos de celular, o versículo fica longe do relógio e dos botões inferiores."
+  },
+  "preview": {
+    "canvasLabel": "Pré-visualização do papel de parede: {text} {reference}",
+    "caption": "Pré-visualização em {width}×{height} px, desenhada exatamente como o arquivo baixado",
+    "captionWithFrame": "Pré-visualização em {width}×{height} px, desenhada exatamente como o arquivo baixado. A moldura e os elementos da tela de bloqueio aparecem só aqui",
+    "dragHint": "Arraste a pré-visualização para mover sua foto",
+    "guidePhone": "Mostrar guia do relógio (só na pré-visualização)",
+    "guideDesktop": "Mostrar barra de menus e Dock (só na pré-visualização)",
+    "pillLabel": "Mostrar pré-visualização",
+    "pill": "Pré-visualização"
+  },
+  "verse": {
+    "heading": "Versículo",
+    "textLabel": "Texto do versículo",
+    "textPlaceholder": "Digite ou cole um versículo",
+    "referenceLabel": "Referência",
+    "translationLabel": "Tradução",
+    "random": "Versículo aleatório",
+    "source": "O versículo aleatório e as escolhas rápidas usam o texto da {bibleLabel}, publicada sob a licença Creative Commons Atribuição (CC BY)."
+  },
+  "quickVerses": [
+    {
+      "$v": "43:3:16",
+      "ref": "João 3:16",
+      "text": "Porque Deus amou ao mundo de tal maneira, que deu o seu Filho unigênito; para que todo aquele que nele crê não pereça, mas tenha a vida eterna."
+    },
+    {
+      "$v": "19:23:1",
+      "ref": "Salmo 23:1",
+      "text": "O SENHOR é meu pastor, nada me faltará."
+    },
+    {
+      "$v": "50:4:13",
+      "ref": "Filipenses 4:13",
+      "text": "Posso todas as coisas naquele que me fortalece."
+    },
+    {
+      "$v": "23:41:10",
+      "ref": "Isaías 41:10",
+      "text": "Não temas, porque eu estou contigo; não te assombres, porque eu sou teu Deus. Eu te fortaleço, te ajudo, e te sustento com a minha mão direita de justiça."
+    },
+    {
+      "$v": "24:29:11",
+      "ref": "Jeremias 29:11",
+      "text": "Porque eu sei os pensamentos que penso quanto a vós, diz o SENHOR, pensamentos de paz, e não de mal, para vos dar um futuro com esperança."
+    },
+    {
+      "$v": "6:1:9",
+      "ref": "Josué 1:9",
+      "text": "Olha que te mando que te esforces e sejas valente: não temas nem desmaies, porque o SENHOR teu Deus será contigo onde quer que fores."
+    },
+    {
+      "$v": "19:46:1",
+      "ref": "Salmo 46:1",
+      "text": "Deus é nosso refúgio e força; socorro oportuno nas angústias."
+    }
+  ],
+  "moreVerses": [
+    {
+      "$v": "20:3:5-6",
+      "ref": "Provérbios 3:5-6",
+      "text": "Confia no SENHOR com todo o teu coração; e não te apoies em teu próprio entendimento. Dá reconhecimento a ele em todos os teus caminhos; e ele endireitará tuas veredas."
+    },
+    {
+      "$v": "45:8:28",
+      "ref": "Romanos 8:28",
+      "text": "E sabemos que todas as coisas juntamente contribuem para o bem daqueles que amam a Deus, dos que são chamados segundo o seu propósito."
+    },
+    {
+      "$v": "40:11:28",
+      "ref": "Mateus 11:28",
+      "text": "Vinde a mim todos vós que estais cansados e sobrecarregados, e eu vos farei descansar."
+    },
+    {
+      "$v": "47:5:17",
+      "ref": "2 Coríntios 5:17",
+      "text": "Portanto, se alguém está em Cristo, uma nova criatura é"
+    },
+    {
+      "$v": "19:34:18",
+      "ref": "Salmo 34:18",
+      "text": "O SENHOR está perto daqueles que estão com o coração partido"
+    },
+    {
+      "$v": "60:5:7",
+      "ref": "1 Pedro 5:7",
+      "text": "Lançando sobre ele toda a vossa ansiedade; porque ele tem cuidado de vós."
+    },
+    {
+      "$v": "23:40:31",
+      "ref": "Isaías 40:31",
+      "text": "Mas os que confiam no SENHOR renovarão as forças, subirão com asas como águias; correrão, e não se cansarão; caminharão, e não se fatigarão."
+    },
+    {
+      "$v": "40:6:33",
+      "ref": "Mateus 6:33",
+      "text": "Mas buscai primeiramente o seu Reino e a sua justiça, e todas estas coisas vos serão acrescentadas."
+    },
+    {
+      "$v": "58:11:1",
+      "ref": "Hebreus 11:1",
+      "text": "Ora, a fé é a certeza das coisas que se esperam, e a prova das coisas que não se veem."
+    },
+    {
+      "$v": "55:1:7",
+      "ref": "2 Timóteo 1:7",
+      "text": "Pois Deus não nos deu espírito de medo; mas sim de força, de amor, e de moderação."
+    },
+    {
+      "$v": "19:119:105",
+      "ref": "Salmo 119:105",
+      "text": "Tua palavra é lâmpada para meus pés e luz para meu caminho."
+    },
+    {
+      "$v": "43:14:27",
+      "ref": "João 14:27",
+      "text": "A paz vos deixo, minha paz vos dou"
+    },
+    {
+      "$v": "25:3:22-23",
+      "ref": "Lamentações 3:22-23",
+      "text": "É pelas bondades do SENHOR que não somos consumidos, porque suas misericórdias não têm fim. Elas são novas a cada manhã; grande é a tua fidelidade."
+    }
+  ],
+  "background": {
+    "heading": "Fundo",
+    "legend": "Estilo do fundo",
+    "$hiddenStyles": [],
+    "sample": "Aa",
+    "styles": {
+      "black": "Preto puro",
+      "dark-gradient": "Degradê escuro",
+      "sunrise": "Nascer do sol",
+      "cream": "Papel creme",
+      "navy-gold": "Azul-marinho e dourado",
+      "minimal-white": "Branco minimalista",
+      "bold-sans": "Sans em negrito"
+    },
+    "yourPhoto": "Sua foto"
+  },
+  "photo": {
+    "opening": "Abrindo a foto...",
+    "chooseOther": "Escolher outra foto",
+    "choose": "Escolher uma foto",
+    "formats": "JPG, PNG ou WebP do seu aparelho",
+    "privacy": "Sua foto nunca sai do seu aparelho.",
+    "errors": {
+      "generic": "Não conseguimos abrir essa foto. Tente um JPG ou PNG.",
+      "not-image": "Esse arquivo não é uma imagem. Escolha uma foto JPG ou PNG.",
+      "too-large": "Essa foto é grande demais (mais de 60 MB). Tente um JPG ou PNG menor.",
+      "decode": "Não conseguimos abrir essa foto. HEIC e alguns arquivos muito grandes não funcionam em todos os navegadores. Salve como JPG ou PNG e escolha de novo."
+    },
+    "zoom": "Zoom",
+    "leftRight": "Esquerda / direita",
+    "upDown": "Para cima / para baixo",
+    "darken": "Escurecer para ler melhor",
+    "lighten": "Clarear para ler melhor",
+    "blur": "Desfoque",
+    "textColour": "Cor do texto",
+    "toneLight": "Branco",
+    "toneDark": "Escuro",
+    "lettering": "Tipo de letra",
+    "$hiddenLettering": [],
+    "letteringStyles": {
+      "black": "Serifada",
+      "sunrise": "Serifada itálica",
+      "dark-gradient": "Sans",
+      "bold-sans": "Negrito"
+    },
+    "reset": "Redefinir ajustes",
+    "remove": "Remover foto"
+  },
+  "size": {
+    "heading": "Tamanho e posição",
+    "legend": "Tamanho da tela",
+    "sizes": {
+      "iphone": "iPhone",
+      "iphone-pro-max": "iPhone Pro Max",
+      "android": "Android",
+      "desktop-4k": "Desktop / notebook 4K"
+    },
+    "positionLegend": "Posição do versículo",
+    "positions": {
+      "middle": "centro",
+      "lower": "mais abaixo"
+    }
+  },
+  "download": {
+    "heading": "Baixar",
+    "button": "Baixar PNG",
+    "busy": "Gerando...",
+    "facts": "{width}×{height} px, sem marca-d'água, nada é enviado",
+    "share": "Salvar ou compartilhar imagem",
+    "shareTitle": "Papel de parede com versículo bíblico",
+    "filePrefix": "papel-de-parede-versiculo-biblico",
+    "fileFallback": "versiculo",
+    "status": {
+      "rendering": "Gerando seu papel de parede...",
+      "failed": "Seu navegador não conseguiu criar a imagem. Tente outro navegador.",
+      "shareCancelled": "Compartilhamento cancelado. Sua imagem continua pronta aqui embaixo.",
+      "shared": "Pronto. Escolha Salvar Imagem no menu de compartilhamento para guardá-la no Fotos.",
+      "downloaded": "Baixada. Confira a pasta Downloads ou o app Fotos."
+    },
+    "saved": "Salva"
+  },
+  "next": {
+    "heading": "Agora defina como papel de parede",
+    "iphone": {
+      "title": "iPhone",
+      "steps": [
+        "Escolha Salvar Imagem no menu de compartilhamento (ou use Baixar PNG).",
+        "Abra o app Fotos, abra a imagem, toque em Compartilhar e depois em Usar como Imagem de Fundo.",
+        "Ou vá em Ajustes, Imagem de Fundo, adicione uma nova imagem de fundo, toque em Fotos e escolha a imagem.",
+        "Deixe a pré-visualização como está: a imagem já se encaixa na tela."
+      ]
+    },
+    "android": {
+      "title": "Android",
+      "steps": [
+        "Abra a imagem no Fotos ou na Galeria.",
+        "Toque no menu de três pontos e escolha Definir como papel de parede.",
+        "Escolha Tela de bloqueio, Tela inicial ou ambas."
+      ]
+    },
+    "desktop": {
+      "title": "Computador ou notebook",
+      "steps": [
+        "Windows: clique com o botão direito no arquivo e escolha Definir como plano de fundo da área de trabalho.",
+        "Mac: abra Ajustes do Sistema, entre em Imagem de Fundo e adicione a foto."
+      ]
+    },
+    "again": "Precisa do arquivo de novo?",
+    "downloadFile": "Baixar {filename}"
+  },
+  "quickAnswer": {
+    "label": "Resposta rápida:",
+    "text": "este criador gratuito de papéis de parede com versículos bíblicos transforma qualquer versículo em uma imagem para celular ou computador direto no navegador, com um layout que deixa o texto longe do relógio e dos botões inferiores da tela de bloqueio do iPhone, e exporta em PNG sem enviar nada."
+  },
+  "guide": {
+    "make": {
+      "heading": "Como faço um papel de parede com versículo bíblico para iPhone?",
+      "intro": "Digite ou cole um versículo, adicione a referência, escolha um estilo e o tamanho iPhone e salve a imagem. O criador acima desenha tudo em um canvas dentro do navegador, mantém as palavras fora da área do relógio e exporta um PNG que você define como tela de bloqueio pelo app Fotos em poucos toques.",
+      "diagram": [
+        "Versículo",
+        "Estilo",
+        "Tamanho",
+        "Salvar"
+      ],
+      "steps": [
+        "Digite o versículo, ou toque em Versículo aleatório ou em uma escolha rápida. A referência fica em uma linha própria, abaixo do texto.",
+        "Escolha um estilo. Preto puro, azul-marinho e dourado e papel creme são os mais fáceis de ler.",
+        "Deixe o tamanho em iPhone e alterne o versículo entre Centro e Mais abaixo se quiser que ele fique mais alto ou mais baixo na tela.",
+        "Toque em Salvar ou compartilhar imagem e siga os passos que aparecem para o seu aparelho."
+      ]
+    },
+    "size": {
+      "heading": "Que tamanho deve ter um papel de parede para a tela de bloqueio do iPhone?",
+      "paragraphs": [
+        "Use uma imagem com o mesmo formato da sua tela. Nos iPhones padrão recentes são 1179×2556 pixels, e os modelos Pro Max e Plus usam 1290×2796. Os iPhones mais novos variam alguns por cento, e o iOS ajusta uma imagem do mesmo formato para encaixar, então os dois tamanhos de iPhone desta página servem para todos os modelos.",
+        "Celulares Android costumam usar 1080×2400, e uma tela 4K de desktop ou notebook tem 3840×2160. Uma imagem maior nunca atrapalha, mas um formato diferente, sim: o iOS e o Android cortam o papel de parede que não bate com a proporção da tela, e é por isso que alguns versículos saem cortados nas bordas."
+      ]
+    },
+    "zones": {
+      "heading": "Onde colocar o texto para o relógio não cobrir?",
+      "paragraphs": [
+        "Deixe o versículo fora do terço superior, onde ficam a data, o relógio e os widgets da tela de bloqueio, e fora dos dez por cento inferiores, onde ficam os botões da lanterna e da câmera. Nos tamanhos de celular, esta ferramenta reserva os 35% de cima e os 12% de baixo e depois centraliza ou desce o versículo no espaço que sobra.",
+        "Versículos longos diminuem para caber nesse espaço em vez de ficar embaixo do relógio, então uma promessa curta sai em letras grandes e um versículo inteiro de um salmo, em letras menores. Se quiser ver as áreas, ative a guia do relógio na pré-visualização. Ela nunca faz parte da imagem exportada."
+      ]
+    },
+    "set": {
+      "heading": "Como coloco uma imagem com versículo bíblico na tela de bloqueio?",
+      "intro": "No iPhone, salve a imagem no Fotos, abra-a, toque em Compartilhar e depois em Usar como Imagem de Fundo. Você também pode ir em Ajustes, Imagem de Fundo, adicionar uma nova imagem de fundo e escolher Fotos. No Android, abra a imagem na galeria, toque no menu, escolha Definir como papel de parede e selecione Tela de bloqueio.",
+      "diagram": [
+        "Fotos",
+        "Compartilhar",
+        "Imagem de Fundo"
+      ],
+      "homeScreen": "O iOS também deixa você escolher se a mesma imagem aparece na tela de início."
+    },
+    "desktop": {
+      "heading": "Posso fazer um papel de parede com versículo bíblico para PC, notebook ou Android?",
+      "text": "Sim. Escolha o tamanho Android (1080×2400) para a maioria dos celulares, ou Desktop / notebook 4K (3840×2160) para um papel de parede widescreen. O afastamento do relógio e dos botões vale só para os tamanhos de celular, então no desktop o versículo fica centralizado, com uma margem ampla. Preto puro e sans em negrito ficam muito bem em áreas de trabalho escuras."
+    },
+    "daily": {
+      "heading": "Como troco de versículo sem refazer o papel de parede toda vez?",
+      "paragraphs": [
+        "Um papel de parede feito à mão não muda até você fazer outro. O FaithWall, um app para iPhone, poupa esse trabalho: você escolhe um versículo no app e ele chega à sua tela de bloqueio como papel de parede em tela cheia ou como widget, então não precisa abrir um editor toda vez que quiser outro versículo.",
+        "Quem escolhe o versículo é você, por livro, capítulo e versículo ou pela busca, em 24 traduções. Depois ele chega à tela de bloqueio de um destes dois jeitos: como papel de parede em tela cheia, aplicado por um atalho da Apple, ou como widget da tela de bloqueio que mostra o versículo que você escolheu; se você ativar o ajuste opcional “Rotacionar versículos automaticamente”, o widget passa a mostrar versículos aleatórios a cada hora, a cada 8 horas ou todo dia. Para o fundo, você pode usar os 15 Papéis de parede de fé, suas próprias fotos, degradês ou uma cor lisa, preta ou cinza."
+      ],
+      "more": "Quer ler mais antes? Veja o [[daily-scripture-lock-screen|guia do versículo do dia na tela de bloqueio]], ou o [[random-verse|gerador de versículos bíblicos aleatórios]], se precisar de um versículo para começar."
+    }
+  },
+  "cta": {
+    "heading": "Coloque um versículo na tela de bloqueio sem refazer a imagem",
+    "text": "No FaithWall, um app para iPhone, quem escolhe o versículo é você, por livro, capítulo e versículo ou pela busca, em 24 traduções. Ele chega à sua tela de bloqueio como papel de parede em tela cheia, aplicado com um atalho da Apple, ou como widget da tela de bloqueio que mostra esse versículo; com o ajuste opcional “Rotacionar versículos automaticamente”, o widget mostra versículos aleatórios a cada hora, a cada 8 horas ou todo dia.",
+    "backgrounds": "Para o fundo, você pode usar os 15 Papéis de parede de fé, suas próprias fotos, degradês ou uma cor lisa, preta ou cinza."
+  },
+  "faq": {
+    "heading": "Perguntas frequentes",
+    "items": [
+      {
+        "question": "Este criador de papéis de parede com versículos bíblicos é gratuito?",
+        "answer": "Sim. Não é preciso criar conta, não há marca-d'água e você pode fazer quantos papéis de parede quiser. A imagem é desenhada no seu navegador, e nada do que você digita é enviado a um servidor."
+      },
+      {
+        "question": "A imagem exportada inclui a guia do relógio?",
+        "answer": "Não. A guia discreta do relógio e dos botões aparece só na pré-visualização, para você ver onde a tela de bloqueio do iPhone desenha por cima da imagem. O arquivo que você salva tem só o fundo e o versículo."
+      },
+      {
+        "question": "Que tradução da Bíblia posso usar?",
+        "answer": "Digite ou cole qualquer texto e informe a tradução que quiser. O botão Versículo aleatório e as escolhas rápidas usam o texto da {bibleName}, publicada sob a licença Creative Commons Atribuição (CC BY). Muitas traduções modernas têm direitos autorais; se você pretende publicar uma imagem, confira antes as regras de citação da editora."
+      },
+      {
+        "question": "Posso usar minha própria foto como fundo?",
+        "answer": "Sim. Escolha “Sua foto” em Fundo, aproxime e arraste até ela ficar no lugar e use os controles de escurecer e desfocar para o versículo ficar legível. A foto é processada no seu navegador e nunca sai do seu aparelho. O FaithWall, o app para iPhone, também pode colocar os versículos que você escolhe sobre suas próprias fotos, degradês, um preto ou cinza liso ou os 15 Papéis de parede de fé do app."
+      },
+      {
+        "question": "Por que o versículo fica tão embaixo nos papéis de parede para iPhone?",
+        "answer": "A tela de bloqueio do iPhone desenha a data, o relógio e os widgets sobre mais ou menos o terço superior da imagem, e os botões da lanterna e da câmera ficam embaixo. Nos tamanhos de celular, o criador mantém o versículo entre essas duas áreas. Use o controle Centro ou Mais abaixo para movê-lo dentro desse espaço."
+      },
+      {
+        "question": "Qual é a diferença entre este criador e o FaithWall?",
+        "answer": "Esta página faz uma imagem que você define à mão. O FaithWall é um app para iPhone em que você escolhe um versículo (pela referência ou pela busca, em 24 traduções) e o app o coloca na sua tela de bloqueio como papel de parede aplicado com um atalho da Apple, ou como widget da tela de bloqueio que mostra esse versículo (ou versículos aleatórios, se você ativar o ajuste opcional “Rotacionar versículos automaticamente”)."
+      }
+    ]
+  },
+  "gallery": {
+    "heading": "Papéis de parede com versículos bíblicos prontos para usar",
+    "intro": "Cada um é uma imagem em tamanho real: os papéis de parede para iPhone têm 1179 por 2556 e os de desktop são 4K. Para usar um deles no iPhone, salve-o no Fotos (abra a imagem, mantenha o dedo sobre ela e escolha salvar no Fotos), abra-o no Fotos, toque em Compartilhar e depois em Usar como Imagem de Fundo. O versículo fica de propósito abaixo do centro, porque a tela de bloqueio desenha a data, o relógio e os widgets sobre o terço superior da imagem. Toque em Personalizar para abrir o mesmo versículo e estilo no criador acima e mudar o que quiser.",
+    "filterLabel": "Filtrar papéis de parede por tema",
+    "all": "Todos",
+    "phones": "Papéis de parede para a tela de bloqueio do iPhone",
+    "desktops": "Papéis de parede 4K para desktop e notebook",
+    "download": "Baixar",
+    "customize": "Personalizar",
+    "source": "O texto dos versículos é da {bibleName}, publicada sob a licença Creative Commons Atribuição (CC BY).",
+    "imageName": "Papel de parede com {reference} ({translation})",
+    "imageCaption": "{reference} {translation}: {text}"
+  }
+}

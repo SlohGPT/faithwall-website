@@ -1,0 +1,92 @@
+{
+  "nav": {
+    "guides": "Ratgeber",
+    "compare": "Vergleich",
+    "freeTools": "Kostenlose Tools",
+    "blog": "Blog",
+    "features": "Funktionen",
+    "howItWorks": "So funktioniert es",
+    "faq": "FAQ",
+    "getApp": "App laden",
+    "toggleMenu": "Menü öffnen oder schließen",
+    "breadcrumb": "Navigationspfad"
+  },
+  "links": {
+    "daily-scripture-lock-screen": "Bibelvers auf dem Sperrbildschirm",
+    "prayer-life-iphone": "Gebetsleben mit dem iPhone",
+    "bible-study-tools-ios": "Bibelstudium auf dem iPhone",
+    "faith-based-productivity": "Christliche Produktivität",
+    "christian-app-comparisons": "Christliche Apps im Vergleich",
+    "wallpaper-maker": "Hintergrundbild erstellen",
+    "random-verse": "Bibelvers ziehen"
+  },
+  "footer": {
+    "tagline": "Dein Bibelvers auf dem Sperrbildschirm, Tag für Tag.",
+    "downloadLink": "FaithWall im App Store laden",
+    "columnLabel": "Fußzeile: {title}",
+    "about": "Über uns",
+    "features": "Funktionen",
+    "download": "Download",
+    "faq": "FAQ",
+    "socials": "Soziale Medien",
+    "guides": "Ratgeber",
+    "tools": "Tools",
+    "compare": "Vergleich",
+    "company": "Unternehmen",
+    "aboutKarol": "Über Karol",
+    "privacy": "Datenschutzerklärung",
+    "terms": "Nutzungsbedingungen",
+    "eula": "Lizenzvereinbarung (EULA)",
+    "contact": "Kontakt",
+    "popularPosts": "Beliebte Beiträge",
+    "allPosts": "Alle Beiträge",
+    "trademark": "Apple, das Apple-Logo, iPhone und App Store sind Marken von Apple Inc., die in den USA und in anderen Ländern und Regionen eingetragen sind.",
+    "copyright": "© 2026 FaithWall. Mit Liebe für den Herrn gemacht.",
+    "builtBy": "Entwickelt von",
+    "agencyLabel": "karchi. Digitalagentur",
+    "language": "Sprache",
+    "socialModal": {
+      "title": "Wir wachsen gemeinsam",
+      "body": "FaithWall ist noch eine junge App, und unsere Social-Media-Kanäle sind noch nicht gestartet. Schau bald wieder vorbei!",
+      "close": "Alles klar"
+    }
+  },
+  "appStore": {
+    "badgeAlt": "Laden im App Store",
+    "getOnAppStore": "FaithWall im App Store laden",
+    "rating": "{rating} im App Store ({storefront})"
+  },
+  "install": {
+    "cardLabel": "FaithWall für das iPhone laden",
+    "pitch": "Wähle einen Bibelvers, und FaithWall bringt ihn auf deinen Sperrbildschirm.",
+    "requirements": "iPhone · iOS {minIOS} oder neuer · Kostenloser Download",
+    "madeForIphone": "FaithWall ist für das iPhone gemacht."
+  },
+  "handoff": {
+    "qrAlt": "QR-Code: FaithWall im App Store laden",
+    "scan": "Mit der iPhone-Kamera scannen",
+    "copyThisLink": "Diesen Link kopieren:",
+    "copy": "Link kopieren",
+    "copied": "Kopiert",
+    "copiedStatus": "Link kopiert",
+    "onComputer": "Am Computer? Scanne den Code mit deinem iPhone"
+  },
+  "stickyBar": {
+    "label": "FaithWall installieren",
+    "dismiss": "Installationshinweis schließen",
+    "line": "Bibelvers auf dem Sperrbildschirm"
+  },
+  "miniPreview": {
+    "show": "Vorschau anzeigen",
+    "label": "Vorschau"
+  },
+  "lockfig": {
+    "caption": "{reference} als Sperrbildschirm"
+  },
+  "notFound": {
+    "title": "Seite nicht gefunden | FaithWall",
+    "description": "Die gesuchte Seite gibt es nicht. Zurück zu FaithWall: Bring einen Bibelvers auf deinen Sperrbildschirm.",
+    "text": "Diese Seite gibt es nicht. Wir bringen dich zurück zu etwas, das trägt.",
+    "back": "Zur Startseite"
+  }
+}

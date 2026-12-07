@@ -1,0 +1,225 @@
+{
+  "meta": {
+    "title": "FaithWall: versículos bíblicos na sua tela de bloqueio",
+    "description": "O FaithWall (Faith Wall) é um app para iPhone, com download gratuito, que coloca na tela de bloqueio o versículo bíblico que você escolhe. Veja como.",
+    "imageAlt": "FaithWall: versículos bíblicos na tela de bloqueio do seu iPhone"
+  },
+  "schema": {
+    "appDescription": "O FaithWall é um app para iPhone que mostra na tela de bloqueio o versículo bíblico que você escolhe, como papel de parede ou como widget. Escolha seu versículo e veja a Palavra toda vez que olhar para o celular. Download gratuito.",
+    "offerDescription": "Download gratuito.",
+    "operatingSystem": "iOS {minIOS} ou posterior"
+  },
+  "verses": [
+    {
+      "$v": "19:23:1",
+      "ref": "Salmo 23:1",
+      "text": "O SENHOR é meu pastor, nada me faltará."
+    },
+    {
+      "$v": "50:4:13",
+      "ref": "Filipenses 4:13",
+      "text": "Posso todas as coisas naquele que me fortalece."
+    },
+    {
+      "$v": "19:46:1",
+      "ref": "Salmo 46:1",
+      "text": "Deus é nosso refúgio e força; socorro oportuno nas angústias."
+    },
+    {
+      "$v": "19:119:105",
+      "ref": "Salmo 119:105",
+      "text": "Tua palavra é lâmpada para meus pés e luz para meu caminho."
+    },
+    {
+      "$v": "47:5:7",
+      "ref": "2 Coríntios 5:7",
+      "text": "Pois andamos pela fé, e não pela vista"
+    },
+    {
+      "$v": "40:11:28",
+      "ref": "Mateus 11:28",
+      "text": "Vinde a mim todos vós que estais cansados e sobrecarregados, e eu vos farei descansar."
+    }
+  ],
+  "usedBy": "Já são {users} pessoas usando",
+  "getFaithWall": "Baixar o FaithWall",
+  "hero": {
+    "title": {
+      "lead": "Versículos bíblicos",
+      "accent": "na sua tela de bloqueio"
+    },
+    "sub": "Escolha qualquer versículo em {translations} traduções e o FaithWall o coloca como papel de parede da tela de bloqueio do seu iPhone. Troque quando quiser.",
+    "listedAs": "Na App Store, aparece como {storeName}",
+    "stageLabel": "Exemplo do FaithWall: a tela de bloqueio de um iPhone com um versículo bíblico escolhido e um widget na tela de início que mostra o seu versículo (pode mostrar outros versículos se você ativar “Rotacionar versículos automaticamente”)",
+    "labels": {
+      "widget": "Widget",
+      "autoRotateOn": "Rotação automática ativada",
+      "lockScreen": "Tela de bloqueio",
+      "verseYouPick": "o versículo que você escolhe",
+      "dayYourVerse": "Dia {n} · seu versículo",
+      "dayNextVerse": "Dia {n} · outro versículo"
+    },
+    "chips": {
+      "translations": "{translations} traduções",
+      "appLanguages": "App em {languages} idiomas",
+      "lockOrWidget": "Papel de parede ou widget"
+    }
+  },
+  "stats": {
+    "installed": "Pessoas instalaram o FaithWall",
+    "translations": "Traduções da Bíblia para escolher",
+    "rating": "Avaliação na App Store dos EUA"
+  },
+  "features": {
+    "eyebrow": "Recursos",
+    "title": {
+      "lead": "Tudo o que você precisa para",
+      "accent": "crescer na fé a cada dia"
+    },
+    "tiles": {
+      "lockScreen": {
+        "title": "O versículo de que você precisa, na sua tela de bloqueio",
+        "text": "Escolha um versículo por livro, capítulo e versículo, ou use a busca, em {translations} traduções. O FaithWall o coloca como papel de parede, e ele fica ali até você escolher outro."
+      },
+      "widget": {
+        "title": "Um widget com o seu versículo",
+        "text": "No iOS 16 ou posterior, adicione um widget à tela de início ou à tela de bloqueio. Ele mostra o versículo que você escolheu; se você ativar a rotação, passa a mostrar versículos aleatórios a cada hora, a cada 8 horas ou todo dia."
+      },
+      "reminders": {
+        "title": "Lembretes diários",
+        "text": "Lembretes diários que chamam você de volta para Ele."
+      },
+      "wallpapers": {
+        "title": "Papéis de parede de fé",
+        "text": "Papéis de parede cinematográficos inspirados nas Escrituras. Escolha entre os fundos do app ou use suas próprias fotos."
+      },
+      "preview": {
+        "title": "Pré-visualização ao vivo",
+        "text": "Veja qualquer papel de parede ao vivo antes de aplicar.",
+        "makerLink": "Experimente o criador de papéis de parede →"
+      }
+    },
+    "art": {
+      "homeScreen": "Tela de início",
+      "lockScreen": "Tela de bloqueio",
+      "notification": {
+        "time": "agora",
+        "title": "Um momento de paz 🕊️",
+        "body": "Seu versículo está esperando. Respire e leia."
+      }
+    },
+    "customiser": {
+      "background": "Fundo",
+      "text": "Texto",
+      "backgrounds": {
+        "faithwall": "FaithWall",
+        "ocean-blue": "Azul oceano",
+        "lavender-purple": "Lavanda",
+        "forest-green": "Verde floresta",
+        "midnight-blue": "Azul meia-noite",
+        "sunset-orange": "Laranja pôr do sol"
+      },
+      "textColors": {
+        "white": "Branco",
+        "gold": "Dourado",
+        "sky": "Azul-céu"
+      }
+    }
+  },
+  "howItWorks": {
+    "eyebrow": "Como funciona",
+    "title": {
+      "lead": "Defina seu versículo uma vez.",
+      "accent": "Veja-o toda vez que olhar para o celular."
+    },
+    "steps": [
+      {
+        "title": "Baixe",
+        "description": "Baixe o FaithWall na App Store (o download é gratuito)."
+      },
+      {
+        "title": "Escolha seu versículo",
+        "description": "Escolha o versículo que você quer ver na sua tela de bloqueio."
+      },
+      {
+        "title": "Veja e aplique",
+        "description": "Veja ao vivo antes de aplicar. O FaithWall aplica o papel de parede com um atalho da Apple, e ele fica até você escolher outro."
+      }
+    ],
+    "app": {
+      "chooseYourVerse": "Escolha seu versículo",
+      "explore": "Explorar",
+      "search": "Buscar",
+      "write": "Escrever",
+      "continue": "Continuar",
+      "setAsWallpaper": "Usar como papel de parede",
+      "updating": "Atualizando papel de parede...",
+      "updated": "Papel de Parede Atualizado!"
+    }
+  },
+  "faq": {
+    "eyebrow": "Perguntas",
+    "title": "As dúvidas mais comuns",
+    "items": [
+      {
+        "$id": "what-is",
+        "q": "O que é o FaithWall?",
+        "a": "O FaithWall é um app para iPhone, com download gratuito, que coloca na sua tela de bloqueio o versículo bíblico que você escolhe: como papel de parede, ou em um widget da tela de bloqueio que mostra esse versículo (o ajuste opcional “Rotacionar versículos automaticamente”, desativado por padrão, faz o widget mostrar versículos aleatórios no lugar dele). Ele funciona no iOS {minIOS} ou posterior; o widget da tela de bloqueio exige o iOS 16 ou posterior."
+      },
+      {
+        "$id": "how-it-works",
+        "$visual": "setup",
+        "q": "Como o FaithWall funciona?",
+        "a": "Quem escolhe o versículo é você, por livro, capítulo e versículo ou pela busca, em {translations} traduções. Depois você decide como quer vê-lo: como papel de parede em tela cheia na tela de bloqueio, aplicado com um atalho da Apple, ou como um widget compacto na tela de bloqueio que mostra o versículo escolhido (o ajuste opcional “Rotacionar versículos automaticamente”, desativado por padrão, faz o widget mostrar versículos aleatórios, que mudam a cada hora, a cada 8 horas ou uma vez por dia). O FaithWall traz uma Bíblia para você percorrer todos os livros e capítulos e encontrar seu versículo, mas foi pensado para a tela de bloqueio, não para o estudo."
+      },
+      {
+        "$id": "which-iphones",
+        "q": "Em quais iPhones o FaithWall funciona?",
+        "a": "O FaithWall pode ser instalado em qualquer iPhone com iOS {minIOS} ou posterior. O widget da tela de bloqueio precisa do iOS 16 ou posterior, porque foi no iOS 16 que a Apple trouxe os widgets para a tela de bloqueio."
+      },
+      {
+        "$id": "random-verse",
+        "$requires": "random-verse",
+        "q": "Posso ver um versículo bíblico aleatório sem baixar nada?",
+        "a": "Sim: experimente nosso gerador de versículos bíblicos aleatórios e veja um versículo na hora, sem baixar nada. O FaithWall é o passo seguinte, se você quer manter na tela de bloqueio um versículo escolhido por você.",
+        "link": {
+          "$page": "random-verse",
+          "$path": "/random-bible-verse",
+          "text": "Experimentar o gerador de versículos aleatórios"
+        }
+      }
+    ],
+    "diagram": {
+      "pick": "Escolha seu versículo",
+      "choose": "Escolha como ver",
+      "wallpaperOrWidget": "Papel de parede ou widget"
+    }
+  },
+  "finalCta": {
+    "title": {
+      "lead": "Comece cada dia",
+      "accent": "com propósito"
+    },
+    "text": "Escolha um versículo bíblico e coloque-o na sua tela de bloqueio, onde você o verá toda vez que pegar o celular."
+  },
+  "phone": {
+    "search": "Buscar",
+    "apps": {
+      "calendar": "Calendário",
+      "photos": "Fotos",
+      "weather": "Tempo",
+      "notes": "Notas",
+      "clock": "Relógio",
+      "maps": "Mapas",
+      "camera": "Câmera",
+      "books": "Livros",
+      "music": "Música",
+      "files": "Arquivos",
+      "mail": "Mail",
+      "health": "Saúde",
+      "settings": "Ajustes",
+      "messages": "Mensagens",
+      "compass": "Bússola"
+    }
+  }
+}

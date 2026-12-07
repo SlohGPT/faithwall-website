@@ -1,0 +1,73 @@
+{
+  "title": "Christliche Produktivität: das iPhone für ein ausgerichtetes Leben einrichten",
+  "intro": "Die meisten Produktivitätstipps zielen auf Leistung. Christliche Produktivität zielt tiefer: treu umgehen mit dem, was Gott dir anvertraut hat. Dieser Ratgeber beschreibt die iPhone-Einstellungen, die einem solchen Leben dienen: fokussiert, rhythmisch, betend und auf leise Weise gegen den Strom.",
+  "metaTitle": "Christliche Produktivität: iPhone-Einstellungen 2026",
+  "metaDescription": "Christliche Produktivität auf dem iPhone: ein Fokus, wenige Erinnerungen, ein Bibelvers auf dem Sperrbildschirm und Stille Zeit am Morgen.",
+  "howToName": "Einen Fokus „Stille Zeit“ auf dem iPhone einrichten",
+  "sections": [
+    {
+      "type": "callout",
+      "icon": "zap",
+      "title": "Kurz gesagt",
+      "content": "**Christliche Produktivität** heißt, Zeit, Aufmerksamkeit und Werkzeuge an dem auszurichten, was in Ewigkeit zählt, statt an Leistungskennzahlen. Auf dem iPhone reichen drei Einstellungen: ein Fokus „Stille Zeit“ (zum Beispiel von 6 bis 7 Uhr), drei Erinnerungen für deine Rhythmen (täglich, wöchentlich, saisonal) und ein Bibelvers auf dem Sperrbildschirm für die Arbeitsstunden. Wenige Werkzeuge, über Jahre wiederholt."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Der versteckte Haken klassischer Produktivitätsmethoden"
+    },
+    {
+      "type": "paragraph",
+      "text": "Jede Minute, die du gewinnst, ist eine Minute, die dir jemand verkaufen will. Das iPhone ist von Haus aus darauf angelegt, deine Aufmerksamkeit zu binden, und Produktivitäts-Apps übernehmen oft dieselbe Logik: mehr Serien, die nicht reißen dürfen, mehr Dopamin, mehr Zähler, die steigen. Ein Ansatz aus dem Glauben stellt eine andere Frage: **Was lasse ich wachsen, und für Wen?**"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Drei Rhythmen, die sich lohnen"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**Täglich:** Bibel, Gebet, eine Tat der Liebe.",
+        "**Wöchentlich:** ein Ruhetag, der Gottesdienst, Zeit in der Natur.",
+        "**Saisonal:** eine Zeit der Umkehr, ein Blick auf deine Großzügigkeit, echte Ruhe im Evangelium."
+      ]
+    },
+    {
+      "type": "tip",
+      "content": "Halte es einfach, wenn du diese Rhythmen verfolgst: Drei wiederkehrende Erinnerungen in der App Erinnerungen sind besser als ein Dashboard mit fünfzig Gewohnheiten. Wenn das Ganze nicht auf einen Blick auf deinen Home-Bildschirm passt, hat das System schon verloren."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Der Fokus „Stille Zeit“"
+    },
+    {
+      "type": "steps",
+      "items": [
+        "Öffne Einstellungen, dann Fokus, tippe auf das Pluszeichen und wähle Eigener.",
+        "Nenne ihn **Stille Zeit** und wähle eine ruhige Farbe.",
+        "Erlaube Mitteilungen von Ehepartner, Kindern und Notfallkontakten. Sonst nichts.",
+        "Füge einen Zeitplan hinzu: täglich von 6 bis 7 Uhr (oder das Zeitfenster, das zu dir passt).",
+        "Sichere den Fokus. Eine Stunde am Tag schweigt dein Handy und lässt dich mit Gottes Wort allein."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Dein Vers hängt nicht vom Fokus ab: Du wählst ihn in FaithWall, und er bleibt den ganzen Tag auf deinem Sperrbildschirm, bis du einen anderen wählst. Der [[daily-scripture-lock-screen|Ratgeber zum Bibelvers auf dem Sperrbildschirm]] erklärt die Einrichtung, und der [[prayer-life-iphone|Ratgeber zum Gebetsleben]] ergänzt diese Einstellung um Gebetswecker. Dein Bild kannst du auch selbst gestalten, mit dem [[wallpaper-maker|Generator für Bibelvers-Hintergrundbilder]]."
+    },
+    {
+      "type": "verse",
+      "$v": "51:3:23",
+      "reference": "Kolosser 3,23",
+      "text": "Was immer ihr tut, das tut von Herzen, als für den Herrn und nicht für Menschen"
+    },
+    {
+      "type": "cta",
+      "title": "Ein Vers für deine Arbeitsstunden",
+      "description": "Wähle ihn in FaithWall: Er bleibt auf deinem Sperrbildschirm und erinnert dich daran, für Wen du arbeitest.",
+      "buttonText": "FaithWall laden",
+      "buttonUrl": "https://apps.apple.com/de/app/id6756815070"
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "nav": {
+    "guides": "Guides",
+    "compare": "Comparer",
+    "freeTools": "Outils gratuits",
+    "blog": "Blog",
+    "features": "Fonctionnalités",
+    "howItWorks": "Comment ça marche",
+    "faq": "FAQ",
+    "getApp": "Obtenir l’app",
+    "toggleMenu": "Ouvrir ou fermer le menu",
+    "breadcrumb": "Fil d’Ariane"
+  },
+  "links": {
+    "daily-scripture-lock-screen": "Verset du jour : le guide",
+    "prayer-life-iphone": "Vie de prière : le guide",
+    "bible-study-tools-ios": "Outils d’étude biblique",
+    "faith-based-productivity": "Productivité chrétienne",
+    "christian-app-comparisons": "Comparatif d’applications",
+    "wallpaper-maker": "Créateur de fonds d’écran",
+    "random-verse": "Verset biblique aléatoire"
+  },
+  "footer": {
+    "tagline": "Un verset biblique sur ton écran verrouillé, jour après jour.",
+    "downloadLink": "Télécharger FaithWall sur l’App Store",
+    "columnLabel": "Pied de page : {title}",
+    "about": "À propos",
+    "features": "Fonctionnalités",
+    "download": "Télécharger",
+    "faq": "FAQ",
+    "socials": "Réseaux sociaux",
+    "guides": "Guides",
+    "tools": "Outils",
+    "compare": "Comparer",
+    "company": "Entreprise",
+    "aboutKarol": "À propos de Karol",
+    "privacy": "Politique de confidentialité",
+    "terms": "Conditions d’utilisation",
+    "eula": "Contrat de licence",
+    "contact": "Contact",
+    "popularPosts": "Articles populaires",
+    "allPosts": "Tous les articles",
+    "trademark": "Apple, le logo Apple, iPhone et App Store sont des marques d’Apple Inc., déposées aux États-Unis et dans d’autres pays et régions.",
+    "copyright": "© 2026 FaithWall. Fait avec amour pour le Seigneur.",
+    "builtBy": "Conçu par",
+    "agencyLabel": "karchi. agence numérique",
+    "language": "Langue",
+    "socialModal": {
+      "title": "On grandit ensemble",
+      "body": "FaithWall est une jeune app et nos réseaux sociaux ne sont pas encore ouverts. Reviens bientôt !",
+      "close": "Compris"
+    }
+  },
+  "appStore": {
+    "badgeAlt": "Télécharger dans l’App Store",
+    "getOnAppStore": "Obtenir FaithWall sur l’App Store",
+    "rating": "{rating} sur l’App Store ({storefront})"
+  },
+  "install": {
+    "cardLabel": "Obtenir FaithWall sur iPhone",
+    "pitch": "Choisis un verset biblique et FaithWall le met sur ton écran verrouillé.",
+    "requirements": "iPhone · iOS {minIOS} ou version ultérieure · Téléchargement gratuit",
+    "madeForIphone": "FaithWall est conçu pour l’iPhone."
+  },
+  "handoff": {
+    "qrAlt": "Code QR : télécharger FaithWall sur l’App Store",
+    "scan": "Scanne avec l’appareil photo de ton iPhone",
+    "copyThisLink": "Copie ce lien :",
+    "copy": "Copier le lien",
+    "copied": "Copié",
+    "copiedStatus": "Lien copié",
+    "onComputer": "Sur ordinateur ? Scanne un code avec ton iPhone"
+  },
+  "stickyBar": {
+    "label": "Installer FaithWall",
+    "dismiss": "Fermer la bannière d’installation",
+    "line": "Un verset sur ton écran verrouillé"
+  },
+  "miniPreview": {
+    "show": "Afficher l’aperçu",
+    "label": "Aperçu"
+  },
+  "lockfig": {
+    "caption": "{reference} sur un écran verrouillé"
+  },
+  "notFound": {
+    "title": "Page introuvable | FaithWall",
+    "description": "La page que tu cherches n’existe pas. Reviens sur FaithWall et mets un verset biblique sur ton écran verrouillé.",
+    "text": "Cette page n’existe pas. On te ramène vers quelque chose qui a du sens.",
+    "back": "Retour à l’accueil"
+  }
+}

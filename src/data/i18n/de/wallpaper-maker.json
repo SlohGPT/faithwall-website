@@ -1,0 +1,364 @@
+{
+  "meta": {
+    "title": "Christliche Hintergrundbilder mit Bibelvers – kostenlos",
+    "description": "Gestalte dein christliches Hintergrundbild mit Bibelvers für iPhone, Android oder Desktop: Stil wählen, Vers frei von der Uhr halten, Bild herunterladen."
+  },
+  "schema": {
+    "name": "Generator für Bibelvers-Hintergrundbilder",
+    "browserRequirements": "Benötigt einen aktuellen Webbrowser mit HTML5-Canvas-Unterstützung",
+    "featureList": [
+      "Hintergrundbild-Größen für iPhone, iPhone Pro Max, Android und 4K-Desktop",
+      "Sieben generierte Stile, keine Stockfotos",
+      "Hält den Text frei von der Uhr und den unteren Tasten des iPhone-Sperrbildschirms",
+      "Läuft im Browser; nichts wird hochgeladen"
+    ],
+    "authorJobTitle": "Gründer"
+  },
+  "breadcrumbs": {
+    "home": "Startseite",
+    "page": "Bibelvers-Hintergrundbild"
+  },
+  "hero": {
+    "eyebrow": "Kostenloses Tool",
+    "title": "Christliche Hintergrundbilder mit Bibelvers erstellen",
+    "intro": "Mach aus deinem Bibelvers ein christliches Hintergrundbild: Tippe oder wähle einen Vers, such dir einen Stil und eine Bildschirmgröße aus und lade das Bild für deinen iPhone-Sperrbildschirm, dein Android-Handy oder deinen Desktop herunter. Bei Handy-Größen bleibt der Vers frei von der Uhr und den unteren Tasten."
+  },
+  "preview": {
+    "canvasLabel": "Hintergrundbild-Vorschau: {text} {reference}",
+    "caption": "Vorschau in {width}×{height} px, genau wie der Download",
+    "captionWithFrame": "Vorschau in {width}×{height} px, genau wie der Download. Rahmen und Sperrbildschirm-Elemente siehst du nur hier",
+    "dragHint": "Ziehe die Vorschau, um dein Foto zu verschieben",
+    "guidePhone": "Uhr-Hilfslinie zeigen (nur Vorschau)",
+    "guideDesktop": "Menüleiste und Dock zeigen (nur Vorschau)",
+    "pillLabel": "Vorschau anzeigen",
+    "pill": "Vorschau"
+  },
+  "verse": {
+    "heading": "Vers",
+    "textLabel": "Verstext",
+    "textPlaceholder": "Vers eintippen oder einfügen",
+    "referenceLabel": "Stellenangabe",
+    "translationLabel": "Übersetzung",
+    "random": "Zufallsvers",
+    "source": "Zufallsvers und Schnellauswahl verwenden den Text der {bibleLabel}."
+  },
+  "quickVerses": [
+    {
+      "$v": "43:3:16",
+      "ref": "Johannes 3,16",
+      "text": "Denn Gott hat die Welt so geliebt, daß er seinen eingeborenen Sohn gab, damit jeder, der an ihn glaubt, nicht verloren gehe, sondern ewiges Leben habe."
+    },
+    {
+      "$v": "19:23:1",
+      "ref": "Psalm 23,1",
+      "text": "Der HERR ist mein Hirte; mir wird nichts mangeln."
+    },
+    {
+      "$v": "50:4:13",
+      "ref": "Philipper 4,13",
+      "text": "Ich vermag alles durch den, der mich stark macht."
+    },
+    {
+      "$v": "23:41:10",
+      "ref": "Jesaja 41,10",
+      "text": "fürchte dich nicht; denn ich bin mit dir; sei nicht ängstlich, denn ich bin dein Gott; ich stärke dich, ich helfe dir auch, ich erhalte dich durch die rechte Hand meiner Gerechtigkeit."
+    },
+    {
+      "$v": "24:29:11",
+      "ref": "Jeremia 29,11",
+      "text": "Denn ich weiß, was für Gedanken ich über euch habe, spricht der HERR, Gedanken des Friedens und nicht des Leides, euch eine Zukunft und eine Hoffnung zu geben."
+    },
+    {
+      "$v": "6:1:9",
+      "ref": "Josua 1,9",
+      "text": "Habe ich dir nicht geboten, daß du stark und fest sein sollst? Sei unerschrocken und unverzagt; denn der HERR, dein Gott, ist mit dir überall, wohin du gehst."
+    },
+    {
+      "$v": "19:46:1",
+      "ref": "Psalm 46,2",
+      "text": "Gott ist unsre Zuversicht und Stärke; eine Hilfe, in Nöten kräftig erfunden."
+    }
+  ],
+  "moreVerses": [
+    {
+      "$v": "20:3:5-6",
+      "ref": "Sprüche 3,5-6",
+      "text": "Vertraue auf den HERRN von ganzem Herzen und verlaß dich nicht auf deinen Verstand; erkenne ihn auf allen deinen Wegen, so wird er deine Pfade ebnen."
+    },
+    {
+      "$v": "45:8:28",
+      "ref": "Römer 8,28",
+      "text": "Wir wissen aber, daß denen, die Gott lieben, alles zum Besten mitwirkt, denen, die nach dem Vorsatz berufen sind."
+    },
+    {
+      "$v": "40:11:28",
+      "ref": "Matthäus 11,28",
+      "text": "Kommet her zu mir alle, die ihr mühselig und beladen seid, so will ich euch erquicken!"
+    },
+    {
+      "$v": "47:5:17",
+      "ref": "2. Korinther 5,17",
+      "text": "Darum, ist jemand in Christus, so ist er eine neue Kreatur; das Alte ist vergangen, siehe, es ist alles neu geworden!"
+    },
+    {
+      "$v": "19:34:18",
+      "ref": "Psalm 34,19",
+      "text": "Der HERR ist nahe denen, die zerbrochenen Herzens sind, und hilft denen, deren Geist zerschlagen ist."
+    },
+    {
+      "$v": "60:5:7",
+      "ref": "1. Petrus 5,7",
+      "text": "Alle eure Sorge werfet auf ihn; denn er sorgt für euch!"
+    },
+    {
+      "$v": "23:40:31",
+      "ref": "Jesaja 40,31",
+      "text": "die aber auf den HERRN harren, kriegen neue Kraft, daß sie auffahren mit Flügeln wie Adler, daß sie laufen und nicht matt werden, daß sie wandeln und nicht müde werden."
+    },
+    {
+      "$v": "40:6:33",
+      "ref": "Matthäus 6,33",
+      "text": "Trachtet aber zuerst nach dem Reiche Gottes und nach seiner Gerechtigkeit, so wird euch solches alles hinzugelegt werden."
+    },
+    {
+      "$v": "58:11:1",
+      "ref": "Hebräer 11,1",
+      "text": "Es ist aber der Glaube ein Beharren auf dem, was man hofft, eine Überzeugung von Tatsachen, die man nicht sieht."
+    },
+    {
+      "$v": "55:1:7",
+      "ref": "2. Timotheus 1,7",
+      "text": "denn Gott hat uns nicht einen Geist der Furchtsamkeit gegeben, sondern der Kraft und der Liebe und der Zucht."
+    },
+    {
+      "$v": "19:119:105",
+      "ref": "Psalm 119,105",
+      "text": "Dein Wort ist meines Fußes Leuchte und ein Licht für meinen Pfad."
+    },
+    {
+      "$v": "43:14:27",
+      "ref": "Johannes 14,27",
+      "text": "Frieden hinterlasse ich euch, meinen Frieden gebe ich euch. Nicht wie die Welt gibt, gebe ich euch; euer Herz errege sich nicht und verzage nicht!"
+    },
+    {
+      "$v": "25:3:22-23",
+      "ref": "Klagelieder 3,22-23",
+      "text": "Gnadenbeweise des HERRN sind's, daß wir nicht gänzlich aufgerieben wurden, denn seine Barmherzigkeit ist nicht zu Ende; sie ist alle Morgen neu, und deine Treue ist groß!"
+    }
+  ],
+  "background": {
+    "heading": "Hintergrund",
+    "legend": "Hintergrundstil",
+    "$hiddenStyles": [],
+    "sample": "Aa",
+    "styles": {
+      "black": "Reines Schwarz",
+      "dark-gradient": "Dunkler Verlauf",
+      "sunrise": "Sonnenaufgang",
+      "cream": "Cremepapier",
+      "navy-gold": "Marineblau und Gold",
+      "minimal-white": "Schlichtes Weiß",
+      "bold-sans": "Serifenlos fett"
+    },
+    "yourPhoto": "Dein Foto"
+  },
+  "photo": {
+    "opening": "Foto wird geöffnet...",
+    "chooseOther": "Anderes Foto wählen",
+    "choose": "Foto wählen",
+    "formats": "JPG, PNG oder WebP von deinem Gerät",
+    "privacy": "Dein Foto wird in deinem Browser verarbeitet und nirgendwohin gesendet.",
+    "errors": {
+      "generic": "Dieses Foto ließ sich nicht öffnen. Versuch es mit einem JPG oder PNG.",
+      "not-image": "Diese Datei ist kein Bild. Wähle ein Foto im Format JPG oder PNG.",
+      "too-large": "Dieses Foto ist sehr groß (über 60 MB). Versuch es mit einem kleineren JPG oder PNG.",
+      "decode": "Dieses Foto ließ sich nicht öffnen. HEIC und manche sehr große Dateien werden nicht von jedem Browser unterstützt. Speichere es als JPG oder PNG und wähle es erneut."
+    },
+    "zoom": "Zoom",
+    "leftRight": "Links / rechts",
+    "upDown": "Hoch / runter",
+    "darken": "Abdunkeln für bessere Lesbarkeit",
+    "lighten": "Aufhellen für bessere Lesbarkeit",
+    "blur": "Weichzeichnen",
+    "textColour": "Textfarbe",
+    "toneLight": "Weiß",
+    "toneDark": "Dunkel",
+    "lettering": "Schrift",
+    "$hiddenLettering": [],
+    "letteringStyles": {
+      "black": "Serif",
+      "sunrise": "Serif kursiv",
+      "dark-gradient": "Serifenlos",
+      "bold-sans": "Fett"
+    },
+    "reset": "Anpassungen zurücksetzen",
+    "remove": "Foto entfernen"
+  },
+  "size": {
+    "heading": "Größe und Position",
+    "legend": "Bildschirmgröße",
+    "sizes": {
+      "iphone": "iPhone",
+      "iphone-pro-max": "iPhone Pro Max",
+      "android": "Android",
+      "desktop-4k": "Desktop / Laptop 4K"
+    },
+    "positionLegend": "Position des Verses",
+    "positions": {
+      "middle": "mitte",
+      "lower": "tiefer"
+    }
+  },
+  "download": {
+    "heading": "Download",
+    "button": "PNG herunterladen",
+    "busy": "Wird erstellt...",
+    "facts": "{width}×{height} px, kein Wasserzeichen, nichts wird hochgeladen",
+    "share": "Bild sichern oder teilen",
+    "shareTitle": "Bibelvers-Hintergrundbild",
+    "filePrefix": "bibelvers-hintergrundbild",
+    "fileFallback": "vers",
+    "status": {
+      "rendering": "Dein Hintergrundbild wird erstellt...",
+      "failed": "Dein Browser konnte das Bild nicht erstellen. Versuch es mit einem anderen Browser.",
+      "shareCancelled": "Teilen abgebrochen. Dein Bild steht unten weiter bereit.",
+      "shared": "Fertig. Wähle im Teilen-Menü „Bild sichern“, um es in Fotos abzulegen.",
+      "downloaded": "Heruntergeladen. Schau in deinem Downloads-Ordner oder in Fotos nach."
+    },
+    "saved": "Gesichert"
+  },
+  "next": {
+    "heading": "Jetzt als Hintergrundbild festlegen",
+    "iphone": {
+      "title": "iPhone",
+      "steps": [
+        "Wähle im Teilen-Menü „Bild sichern“ (oder nutze „PNG herunterladen“).",
+        "Öffne Fotos, öffne das Bild, tippe auf Teilen und dann auf „Als Hintergrundbild verwenden“.",
+        "Oder geh zu Einstellungen, Hintergrundbild, Neues Hintergrundbild hinzufügen, Fotos und wähle es aus.",
+        "Lass die Vorschau, wie sie ist; das Bild passt bereits zum Bildschirm."
+      ]
+    },
+    "android": {
+      "title": "Android",
+      "steps": [
+        "Öffne das Bild in Fotos oder in der Galerie.",
+        "Tippe auf das Drei-Punkte-Menü und wähle „Als Hintergrund festlegen“.",
+        "Wähle Sperrbildschirm, Startbildschirm oder beides."
+      ]
+    },
+    "desktop": {
+      "title": "Desktop oder Laptop",
+      "steps": [
+        "Windows: Rechtsklick auf die Datei, dann „Als Desktophintergrund festlegen“ wählen.",
+        "Mac: Systemeinstellungen, Hintergrundbild, Foto hinzufügen."
+      ]
+    },
+    "again": "Brauchst du die Datei noch einmal?",
+    "downloadFile": "{filename} herunterladen"
+  },
+  "quickAnswer": {
+    "label": "Kurz gesagt:",
+    "text": "Dieser kostenlose Generator für Bibelvers-Hintergrundbilder macht in deinem Browser aus jedem Vers ein Bild fürs Handy oder den Desktop, mit einem Layout, das den Text von der Uhr und den unteren Tasten des iPhone-Sperrbildschirms fernhält, und exportiert es als PNG, ohne etwas hochzuladen."
+  },
+  "guide": {
+    "make": {
+      "heading": "Wie erstelle ich ein Bibelvers-Hintergrundbild fürs iPhone?",
+      "intro": "Tippe einen Vers ein oder füge ihn ein, ergänze die Stellenangabe, wähle einen Stil und die iPhone-Größe und sichere das Bild. Der Generator oben zeichnet es auf einem Canvas in deinem Browser, hält die Worte aus dem Bereich der Uhr heraus und exportiert ein PNG, das du in Fotos mit wenigen Fingertipps als Sperrbildschirm festlegst.",
+      "diagram": [
+        "Vers",
+        "Stil",
+        "Größe",
+        "Sichern"
+      ],
+      "steps": [
+        "Gib den Vers ein oder tippe auf „Zufallsvers“ oder einen Vers aus der Schnellauswahl. Die Stellenangabe steht in einer eigenen Zeile unter dem Text.",
+        "Wähle einen Stil. Reines Schwarz, Marineblau und Gold sowie Cremepapier lassen sich am besten lesen.",
+        "Lass die Größe auf iPhone und wechsle zwischen „Mitte“ und „Tiefer“, wenn der Vers höher oder tiefer stehen soll.",
+        "Tippe auf „Bild sichern oder teilen“ und folge dann den Schritten, die für dein Gerät erscheinen."
+      ]
+    },
+    "size": {
+      "heading": "Wie groß muss ein Hintergrundbild für den iPhone-Sperrbildschirm sein?",
+      "paragraphs": [
+        "Nimm ein Bild mit demselben Seitenverhältnis wie dein Bildschirm. Bei aktuellen Standard-iPhones sind das 1179×2556 Pixel, Pro-Max- und Plus-Modelle nutzen 1290×2796. Neuere iPhones weichen um wenige Prozent ab, und iOS skaliert ein Bild mit gleichem Seitenverhältnis passend; die beiden iPhone-Vorgaben hier funktionieren deshalb modellübergreifend.",
+        "Android-Handys nutzen meist 1080×2400, und ein 4K-Bildschirm am Desktop oder Laptop hat 3840×2160. Ein größeres Bild schadet nie, ein anderes Seitenverhältnis schon: iOS und Android beschneiden ein Hintergrundbild, das nicht zu den Proportionen des Bildschirms passt, und so werden Verse am Rand abgeschnitten."
+      ]
+    },
+    "zones": {
+      "heading": "Wohin mit dem Text, damit die Uhr ihn nicht verdeckt?",
+      "paragraphs": [
+        "Halte den Vers aus dem oberen Drittel heraus, wo auf dem Sperrbildschirm Datum, Uhr und Widgets sitzen, und aus den unteren zehn Prozent, wo die Tasten für Taschenlampe und Kamera liegen. Bei Handy-Größen reserviert dieses Tool die oberen 35 % und die unteren 12 % und setzt den Vers dann mittig oder tiefer in den Raum dazwischen.",
+        "Lange Verse werden kleiner gesetzt, damit sie in diesen Raum passen, statt unter die Uhr zu laufen: Eine kurze Verheißung bekommt große Schrift, ein ganzer Psalmvers kleinere. Wenn du die Zonen sehen willst, schalte in der Vorschau die Uhr-Hilfslinie ein. Sie ist nie Teil des exportierten Bildes."
+      ]
+    },
+    "set": {
+      "heading": "Wie lege ich ein Bibelvers-Bild als Sperrbildschirm fest?",
+      "intro": "Auf dem iPhone sicherst du das Bild in Fotos, öffnest es, tippst auf Teilen und dann auf „Als Hintergrundbild verwenden“. Du kannst auch über Einstellungen, Hintergrundbild, Neues Hintergrundbild hinzufügen und dann Fotos gehen. Auf Android öffnest du das Bild in deiner Galerie, tippst auf das Menü, wählst „Als Hintergrund festlegen“ und dann Sperrbildschirm.",
+      "diagram": [
+        "Fotos",
+        "Teilen",
+        "Hintergrundbild"
+      ],
+      "homeScreen": "iOS lässt dich außerdem wählen, ob dasselbe Bild auch auf deinem Home-Bildschirm erscheint."
+    },
+    "desktop": {
+      "heading": "Kann ich ein Bibelvers-Hintergrundbild für PC, Laptop oder Android erstellen?",
+      "text": "Ja. Wähle die Android-Vorgabe (1080×2400) für die meisten Handys oder Desktop / Laptop 4K (3840×2160) für einen Hintergrund im Breitformat. Der Abstand für Uhr und Tasten gilt nur für Handy-Größen; am Desktop steht der Vers daher mittig mit breitem Rand. Reines Schwarz und Serifenlos fett passen beide gut zu dunklen Desktops."
+    },
+    "daily": {
+      "heading": "Wie bekomme ich jeden Tag einen neuen Bibelvers, ohne das Hintergrundbild neu zu bauen?",
+      "paragraphs": [
+        "Ein Hintergrundbild, das du von Hand erstellst, bleibt gleich, bis du es neu baust. FaithWall, eine iPhone-App, nimmt dir diese Arbeit ab: Du wählst in der App einen Vers, und er kommt als bildschirmfüllendes Hintergrundbild oder als Sperrbildschirm-Widget auf deinen Sperrbildschirm. So musst du nicht jedes Mal einen Editor öffnen, wenn du einen anderen Vers möchtest.",
+        "Den Vers wählst du selbst, nach Buch, Kapitel und Vers oder über die Suche, in 24 Übersetzungen. Auf den Sperrbildschirm kommt er auf einem von zwei Wegen: als bildschirmfüllendes Hintergrundbild, das ein Apple-Kurzbefehl anwendet und das bleibt, bis du einen anderen Vers wählst, oder als Sperrbildschirm-Widget, das deinen Vers zeigt. Die optionale Widget-Einstellung „Verse automatisch wechseln“, standardmäßig aus, lässt das Widget stattdessen zufällige Verse zeigen, stündlich, alle 8 Stunden oder täglich. Als Hintergründe gibt es 15 Glaubens-Hintergründe, deine eigenen Fotos, Verläufe sowie schlichtes Schwarz oder Grau."
+      ],
+      "more": "Erst noch mehr lesen? Schau in den [[daily-scripture-lock-screen|Ratgeber zum Bibelvers auf dem Sperrbildschirm]] oder nutze den [[random-verse|Bibelvers-Generator]], wenn du einen Vers für den Anfang brauchst."
+    }
+  },
+  "cta": {
+    "heading": "Ein Vers auf deinem Sperrbildschirm, ohne ihn neu zu bauen",
+    "text": "In FaithWall, einer iPhone-App, wählst du den Vers selbst, nach Buch, Kapitel und Vers oder über die Suche, in 24 Übersetzungen. Er kommt dann als bildschirmfüllendes Hintergrundbild, das ein Apple-Kurzbefehl anwendet, auf deinen Sperrbildschirm oder als Sperrbildschirm-Widget, das diesen Vers zeigt (eine optionale Einstellung, standardmäßig aus, lässt es stattdessen zufällige Verse zeigen, stündlich, alle 8 Stunden oder täglich).",
+    "backgrounds": "Als Hintergründe gibt es 15 Glaubens-Hintergründe, deine eigenen Fotos, Verläufe sowie schlichtes Schwarz oder Grau."
+  },
+  "faq": {
+    "heading": "Häufige Fragen",
+    "items": [
+      {
+        "question": "Ist dieser Generator für Bibelvers-Hintergrundbilder kostenlos?",
+        "answer": "Ja. Ohne Anmeldung, ohne Wasserzeichen und ohne Limit, wie viele Hintergrundbilder du erstellst. Das Bild wird in deinem Browser gezeichnet, und nichts von dem, was du eintippst, wird hochgeladen."
+      },
+      {
+        "question": "Enthält das exportierte Bild die Uhr-Hilfslinie?",
+        "answer": "Nein. Die dezente Hilfslinie für Uhr und Tasten erscheint nur in der Vorschau auf dem Bildschirm, damit du siehst, wo der iPhone-Sperrbildschirm das Bild überlagert. Die Datei, die du sicherst, enthält nur den Hintergrund und den Vers."
+      },
+      {
+        "question": "Welche Bibelübersetzung kann ich verwenden?",
+        "answer": "Tippe oder füge einen beliebigen Text ein und gib dazu die Übersetzung an, die du möchtest. Die Taste „Zufallsvers“ und die Schnellauswahl verwenden den Text der {bibleLabel}. Viele moderne Übersetzungen sind urheberrechtlich geschützt; wenn du ein Bild öffentlich posten willst, prüfe vorher die Zitierregeln des Verlags."
+      },
+      {
+        "question": "Kann ich mein eigenes Foto als Hintergrund verwenden?",
+        "answer": "Ja. Wähle unter Hintergrund „Dein Foto“, zoome und ziehe es an die richtige Stelle und nutze die Regler zum Abdunkeln und Weichzeichnen, damit der Vers lesbar bleibt. Das Foto wird in deinem Browser verarbeitet und nirgendwohin gesendet. FaithWall, die iPhone-App, kann deine gewählten Verse ebenfalls auf eigene Fotos, Verläufe, schlichtes Schwarz oder Grau oder einen der 15 Glaubens-Hintergründe setzen."
+      },
+      {
+        "question": "Warum steht der Vers auf den iPhone-Hintergrundbildern so tief?",
+        "answer": "Der iPhone-Sperrbildschirm legt Datum, Uhr und eventuelle Widgets über etwa das obere Drittel des Bildes, und unten sitzen die Tasten für Taschenlampe und Kamera. Bei Handy-Größen hält der Generator den Vers zwischen diesen beiden Zonen. Mit „Mitte“ oder „Tiefer“ verschiebst du ihn innerhalb dieses Raums."
+      },
+      {
+        "question": "Was ist der Unterschied zwischen diesem Generator und FaithWall?",
+        "answer": "Diese Seite erstellt ein Bild, das du von Hand festlegst. FaithWall ist eine iPhone-App: Du wählst einen Vers (per Stellenangabe oder Suche, in 24 Übersetzungen), und die App bringt ihn auf deinen Sperrbildschirm, als Hintergrundbild, das ein Apple-Kurzbefehl anwendet, oder als Sperrbildschirm-Widget, das diesen Vers zeigt (eine optionale Einstellung, standardmäßig aus, lässt es stattdessen zufällige Verse zeigen)."
+      }
+    ]
+  },
+  "gallery": {
+    "heading": "Fertige Bibelvers-Hintergrundbilder",
+    "intro": "Jedes Bild hat volle Größe: iPhone-Hintergrundbilder haben 1179 mal 2556 Pixel, die für den Desktop sind in 4K. Um eines auf dem iPhone zu nutzen, sichere es in Fotos (Bild öffnen, gedrückt halten, dann „Zu Fotos hinzufügen“ wählen), öffne es in Fotos, tippe auf Teilen und dann auf „Als Hintergrundbild verwenden“. Der Vers steht absichtlich tiefer als die Mitte, weil der Sperrbildschirm Datum, Uhr und Widgets über das obere Drittel des Bildes legt. Tippe auf Anpassen, um denselben Vers und Stil oben im Generator zu öffnen und alles zu ändern.",
+    "filterLabel": "Hintergrundbilder nach Thema filtern",
+    "all": "Alle",
+    "phones": "Hintergrundbilder für den iPhone-Sperrbildschirm",
+    "desktops": "4K-Hintergrundbilder für Desktop und Laptop",
+    "download": "Herunterladen",
+    "customize": "Anpassen",
+    "source": "Der Verstext stammt aus der {bibleLabel}.",
+    "imageName": "Bibelvers-Hintergrundbild {reference} {translation}",
+    "imageCaption": "{reference} {translation}: {text}"
+  }
+}

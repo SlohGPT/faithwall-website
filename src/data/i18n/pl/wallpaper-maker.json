@@ -1,0 +1,364 @@
+{
+  "meta": {
+    "title": "Tapety chrześcijańskie na telefon – darmowy kreator",
+    "description": "Twórz tapety chrześcijańskie na telefon z wersetem biblijnym: wybierz styl, odsuń werset od zegara i pobierz obraz na iPhone’a lub Androida."
+  },
+  "schema": {
+    "name": "Kreator tapet z wersetem biblijnym",
+    "browserRequirements": "Wymaga aktualnej przeglądarki z obsługą HTML5 Canvas",
+    "featureList": [
+      "Rozmiary tapet na iPhone’a, iPhone’a Pro Max, Androida i komputer 4K",
+      "Siedem generowanych stylów, bez zdjęć stockowych",
+      "Trzyma tekst z dala od zegara i dolnych przycisków ekranu blokady iPhone’a",
+      "Działa w przeglądarce; nic nie jest wysyłane na serwer"
+    ],
+    "authorJobTitle": "Założyciel"
+  },
+  "breadcrumbs": {
+    "home": "Strona główna",
+    "page": "Tapeta z wersetem biblijnym"
+  },
+  "hero": {
+    "eyebrow": "Darmowe narzędzie",
+    "title": "Tapety chrześcijańskie na telefon z wersetem biblijnym",
+    "intro": "Zrób własną tapetę chrześcijańską: wpisz lub wybierz werset, dobierz styl i rozmiar ekranu, a potem pobierz ją na ekran blokady iPhone’a, telefon z Androidem albo komputer. W rozmiarach na telefon werset nie wchodzi pod zegar ani pod dolne przyciski."
+  },
+  "preview": {
+    "canvasLabel": "Podgląd tapety: {text} {reference}",
+    "caption": "Podgląd w {width}×{height} px, dokładnie taki jak pobrany plik",
+    "captionWithFrame": "Podgląd w {width}×{height} px, dokładnie taki jak pobrany plik. Ramkę i elementy ekranu blokady widać tylko tutaj",
+    "dragHint": "Przeciągnij podgląd, aby przesunąć zdjęcie",
+    "guidePhone": "Pokaż linię zegara (tylko w podglądzie)",
+    "guideDesktop": "Pokaż pasek menu i Dock (tylko w podglądzie)",
+    "pillLabel": "Pokaż podgląd",
+    "pill": "Podgląd"
+  },
+  "verse": {
+    "heading": "Werset",
+    "textLabel": "Tekst wersetu",
+    "textPlaceholder": "Wpisz lub wklej werset",
+    "referenceLabel": "Odniesienie",
+    "translationLabel": "Przekład",
+    "random": "Losowy werset",
+    "source": "Losowy werset i szybki wybór korzystają z tekstu przekładu „{bibleName}”."
+  },
+  "quickVerses": [
+    {
+      "$v": "43:3:16",
+      "ref": "Jana 3:16",
+      "text": "Tak bowiem Bóg umiłował świat, że dał swego jednorodzonego Syna, aby każdy, kto w niego wierzy, nie zginął, ale miał życie wieczne."
+    },
+    {
+      "$v": "19:23:1",
+      "ref": "Psalm 23:1",
+      "text": "Pan jest moim pasterzem, niczego mi nie zabraknie."
+    },
+    {
+      "$v": "50:4:13",
+      "ref": "Filipian 4:13",
+      "text": "Wszystko mogę w Chrystusie, który mnie umacnia."
+    },
+    {
+      "$v": "23:41:10",
+      "ref": "Izajasza 41:10",
+      "text": "Nie bój się, bo ja jestem z tobą. Nie lękaj się, bo ja jestem twoim Bogiem. Umocnię cię, wspomogę cię i podeprę cię prawicą swojej sprawiedliwości."
+    },
+    {
+      "$v": "24:29:11",
+      "ref": "Jeremiasza 29:11",
+      "text": "Gdyż ja znam myśli, które mam o was, mówi Pan: myśli o pokoju, a nie o utrapieniu, aby zapewnić wam koniec, jakiego oczekujecie."
+    },
+    {
+      "$v": "6:1:9",
+      "ref": "Jozuego 1:9",
+      "text": "Czyż ci nie nakazałem? Wzmocnij się i bądź mężny. Nie lękaj się i nie przerażaj, gdyż Pan, twój Bóg, jest z tobą, dokądkolwiek pójdziesz."
+    },
+    {
+      "$v": "19:46:1",
+      "ref": "Psalm 46:1",
+      "text": "Bóg jest naszą ucieczką i siłą, najpewniejszą pomocą w utrapieniu."
+    }
+  ],
+  "moreVerses": [
+    {
+      "$v": "20:3:5-6",
+      "ref": "Przysłów 3:5-6",
+      "text": "Ufaj Panu z całego swego serca i nie polegaj na swoim rozumie. Zważaj na niego we wszystkich swoich drogach, a on będzie prostować twoje ścieżki."
+    },
+    {
+      "$v": "45:8:28",
+      "ref": "Rzymian 8:28",
+      "text": "A wiemy, że wszystko współdziała dla dobra tych, którzy miłują Boga, to jest tych, którzy są powołani według postanowienia Boga."
+    },
+    {
+      "$v": "40:11:28",
+      "ref": "Mateusza 11:28",
+      "text": "Przyjdźcie do mnie wszyscy, którzy jesteście spracowani i obciążeni, a ja wam dam odpoczynek."
+    },
+    {
+      "$v": "47:5:17",
+      "ref": "II Koryntian 5:17",
+      "text": "Tak więc jeśli ktoś jest w Chrystusie, nowym jest stworzeniem; to, co stare, przeminęło, oto wszystko stało się nowe."
+    },
+    {
+      "$v": "19:34:18",
+      "ref": "Psalm 34:18",
+      "text": "Bliski jest Pan skruszonym w sercu i wybawia złamanych na duchu."
+    },
+    {
+      "$v": "60:5:7",
+      "ref": "I Piotra 5:7",
+      "text": "Wszystkie wasze troski przerzućcie na niego, gdyż on troszczy się o was."
+    },
+    {
+      "$v": "23:40:31",
+      "ref": "Izajasza 40:31",
+      "text": "Ale ci, którzy oczekują Pana, nabiorą nowych sił; wzbiją się na skrzydłach jak orły, będą biec, a się nie zmęczą, będą chodzić, a nie ustaną."
+    },
+    {
+      "$v": "40:6:33",
+      "ref": "Mateusza 6:33",
+      "text": "Ale szukajcie najpierw królestwa Bożego i jego sprawiedliwości, a to wszystko będzie wam dodane."
+    },
+    {
+      "$v": "58:11:1",
+      "ref": "Hebrajczyków 11:1",
+      "text": "A wiara jest podstawą tego, czego się spodziewamy, i dowodem tego, czego nie widzimy."
+    },
+    {
+      "$v": "55:1:7",
+      "ref": "II Tymoteusza 1:7",
+      "text": "Nie dał nam bowiem Bóg ducha bojaźni, lecz mocy i miłości, i zdrowego umysłu."
+    },
+    {
+      "$v": "19:119:105",
+      "ref": "Psalm 119:105",
+      "text": "Twoje słowo jest pochodnią dla moich nóg i światłością na mojej ścieżce."
+    },
+    {
+      "$v": "43:14:27",
+      "ref": "Jana 14:27",
+      "text": "Pokój zostawiam wam, mój pokój daję wam; daję wam nie tak, jak daje świat. Niech się nie trwoży wasze serce ani się nie lęka."
+    },
+    {
+      "$v": "25:3:22-23",
+      "ref": "Lamentacje 3:22-23",
+      "text": "To wielkie miłosierdzie Pana, że nie zginęliśmy, gdyż nie ustaje jego litość. Każdego poranka się odnawia, wielka jest twoja wierność."
+    }
+  ],
+  "background": {
+    "heading": "Tło",
+    "legend": "Styl tła",
+    "$hiddenStyles": [],
+    "sample": "Aa",
+    "styles": {
+      "black": "Czysta czerń",
+      "dark-gradient": "Ciemny gradient",
+      "sunrise": "Wschód słońca",
+      "cream": "Kremowy papier",
+      "navy-gold": "Granat i złoto",
+      "minimal-white": "Prosta biel",
+      "bold-sans": "Gruby bezszeryfowy"
+    },
+    "yourPhoto": "Twoje zdjęcie"
+  },
+  "photo": {
+    "opening": "Otwieram zdjęcie…",
+    "chooseOther": "Wybierz inne zdjęcie",
+    "choose": "Wybierz zdjęcie",
+    "formats": "JPG, PNG lub WebP z twojego urządzenia",
+    "privacy": "Zdjęcie jest przetwarzane w twojej przeglądarce i nie jest nigdzie wysyłane.",
+    "errors": {
+      "generic": "Nie udało się otworzyć tego zdjęcia. Spróbuj z plikiem JPG lub PNG.",
+      "not-image": "Ten plik nie jest obrazem. Wybierz zdjęcie w formacie JPG lub PNG.",
+      "too-large": "To zdjęcie jest bardzo duże (ponad 60 MB). Spróbuj z mniejszym plikiem JPG lub PNG.",
+      "decode": "Nie udało się otworzyć tego zdjęcia. Nie każda przeglądarka obsługuje HEIC i niektóre bardzo duże pliki. Zapisz je jako JPG lub PNG i wybierz ponownie."
+    },
+    "zoom": "Powiększenie",
+    "leftRight": "Lewo / prawo",
+    "upDown": "Góra / dół",
+    "darken": "Przyciemnij dla lepszej czytelności",
+    "lighten": "Rozjaśnij dla lepszej czytelności",
+    "blur": "Rozmycie",
+    "textColour": "Kolor tekstu",
+    "toneLight": "Biały",
+    "toneDark": "Ciemny",
+    "lettering": "Krój pisma",
+    "$hiddenLettering": [],
+    "letteringStyles": {
+      "black": "Szeryfowy",
+      "sunrise": "Szeryfowa kursywa",
+      "dark-gradient": "Bezszeryfowy",
+      "bold-sans": "Pogrubiony"
+    },
+    "reset": "Resetuj dopasowanie",
+    "remove": "Usuń zdjęcie"
+  },
+  "size": {
+    "heading": "Rozmiar i położenie",
+    "legend": "Rozmiar ekranu",
+    "sizes": {
+      "iphone": "iPhone",
+      "iphone-pro-max": "iPhone Pro Max",
+      "android": "Android",
+      "desktop-4k": "Komputer / laptop 4K"
+    },
+    "positionLegend": "Położenie wersetu",
+    "positions": {
+      "middle": "środek",
+      "lower": "niżej"
+    }
+  },
+  "download": {
+    "heading": "Pobieranie",
+    "button": "Pobierz PNG",
+    "busy": "Tworzę…",
+    "facts": "{width}×{height} px, bez znaku wodnego, nic nie jest wysyłane",
+    "share": "Zachowaj lub udostępnij obraz",
+    "shareTitle": "Tapeta z wersetem biblijnym",
+    "filePrefix": "tapeta-z-wersetem-biblijnym",
+    "fileFallback": "werset",
+    "status": {
+      "rendering": "Tworzę twoją tapetę…",
+      "failed": "Twoja przeglądarka nie zdołała utworzyć obrazu. Spróbuj w innej przeglądarce.",
+      "shareCancelled": "Udostępnianie anulowane. Obraz nadal czeka poniżej.",
+      "shared": "Gotowe. W menu udostępniania wybierz „Zachowaj obrazek”, aby trafił do Zdjęć.",
+      "downloaded": "Pobrano. Zajrzyj do folderu Pobrane albo do Zdjęć."
+    },
+    "saved": "Zachowano"
+  },
+  "next": {
+    "heading": "Teraz ustaw jako tapetę",
+    "iphone": {
+      "title": "iPhone",
+      "steps": [
+        "W menu udostępniania wybierz „Zachowaj obrazek” (albo użyj przycisku „Pobierz PNG”).",
+        "Otwórz Zdjęcia, otwórz obraz, stuknij Udostępnij, a potem „Użyj jako tapety”.",
+        "Albo przejdź do: Ustawienia, Tapeta, Dodaj nową tapetę, Zdjęcia i wybierz obraz.",
+        "Zostaw podgląd bez zmian; obraz jest już dopasowany do ekranu."
+      ]
+    },
+    "android": {
+      "title": "Android",
+      "steps": [
+        "Otwórz obraz w aplikacji Zdjęcia albo w Galerii.",
+        "Stuknij menu z trzema kropkami i wybierz „Ustaw jako tapetę”.",
+        "Wybierz ekran blokady, ekran główny albo oba."
+      ]
+    },
+    "desktop": {
+      "title": "Komputer lub laptop",
+      "steps": [
+        "Windows: kliknij plik prawym przyciskiem myszy i wybierz „Ustaw jako tło pulpitu”.",
+        "Mac: Ustawienia systemowe, Tapeta, Dodaj zdjęcie."
+      ]
+    },
+    "again": "Potrzebujesz pliku jeszcze raz?",
+    "downloadFile": "Pobierz {filename}"
+  },
+  "quickAnswer": {
+    "label": "W skrócie:",
+    "text": "Ten darmowy kreator tapet z wersetem biblijnym zamienia w twojej przeglądarce dowolny werset w obraz na telefon lub komputer, z układem, który trzyma tekst z dala od zegara i dolnych przycisków ekranu blokady iPhone’a, i eksportuje go jako PNG, niczego nie wysyłając na serwer."
+  },
+  "guide": {
+    "make": {
+      "heading": "Jak zrobić tapetę z wersetem biblijnym na iPhone’a?",
+      "intro": "Wpisz lub wklej werset, dodaj odniesienie, wybierz styl i rozmiar iPhone’a, a potem zachowaj obraz. Kreator powyżej rysuje go na elemencie canvas w twojej przeglądarce, trzyma słowa poza obszarem zegara i eksportuje plik PNG, który w Zdjęciach ustawisz jako ekran blokady kilkoma stuknięciami.",
+      "diagram": [
+        "Werset",
+        "Styl",
+        "Rozmiar",
+        "Zachowaj"
+      ],
+      "steps": [
+        "Wpisz werset albo stuknij „Losowy werset” lub jeden z wersetów szybkiego wyboru. Odniesienie stoi w osobnym wierszu pod tekstem.",
+        "Wybierz styl. Najlepiej czyta się Czystą czerń, Granat i złoto oraz Kremowy papier.",
+        "Zostaw rozmiar iPhone i przełączaj między „Środek” a „Niżej”, jeśli werset ma stać wyżej albo niżej.",
+        "Stuknij „Zachowaj lub udostępnij obraz” i wykonaj kroki, które pojawią się dla twojego urządzenia."
+      ]
+    },
+    "size": {
+      "heading": "Jaki rozmiar powinna mieć tapeta na ekran blokady iPhone’a?",
+      "paragraphs": [
+        "Wybierz obraz o takich samych proporcjach jak twój ekran. W aktualnych standardowych iPhone’ach to 1179×2556 pikseli, modele Pro Max i Plus mają 1290×2796. Nowsze iPhone’y różnią się o kilka procent, a iOS dopasowuje obraz o tych samych proporcjach; dlatego oba ustawienia dla iPhone’a działają na różnych modelach.",
+        "Telefony z Androidem mają najczęściej 1080×2400, a ekran 4K komputera lub laptopa to 3840×2160. Większy obraz nigdy nie szkodzi, inne proporcje już tak: iOS i Android przycinają tapetę, która nie pasuje do proporcji ekranu, i właśnie wtedy wersety zostają ucięte przy krawędzi."
+      ]
+    },
+    "zones": {
+      "heading": "Gdzie umieścić tekst, żeby zegar go nie zasłaniał?",
+      "paragraphs": [
+        "Trzymaj werset poza górną jedną trzecią obrazu, gdzie na ekranie blokady są data, zegar i widżety, oraz poza dolnymi dziesięcioma procentami, gdzie leżą przyciski latarki i aparatu. W rozmiarach na telefon to narzędzie rezerwuje górne 35% i dolne 12%, a werset ustawia pośrodku albo niżej w przestrzeni między nimi.",
+        "Długie wersety są składane mniejszą czcionką, żeby zmieściły się w tej przestrzeni, zamiast wchodzić pod zegar: krótka obietnica dostaje duże litery, cały werset psalmu mniejsze. Jeśli chcesz zobaczyć te strefy, włącz w podglądzie linię zegara. Nigdy nie jest ona częścią eksportowanego obrazu."
+      ]
+    },
+    "set": {
+      "heading": "Jak ustawić obraz z wersetem biblijnym jako ekran blokady?",
+      "intro": "Na iPhonie zachowaj obraz w Zdjęciach, otwórz go, stuknij Udostępnij, a potem „Użyj jako tapety”. Możesz też przejść przez Ustawienia, Tapeta, Dodaj nową tapetę i Zdjęcia. Na Androidzie otwórz obraz w galerii, stuknij menu, wybierz „Ustaw jako tapetę”, a potem ekran blokady.",
+      "diagram": [
+        "Zdjęcia",
+        "Udostępnij",
+        "Tapeta"
+      ],
+      "homeScreen": "iOS pozwala też wybrać, czy ten sam obraz ma się pojawić także na ekranie początkowym."
+    },
+    "desktop": {
+      "heading": "Czy mogę zrobić tapetę z wersetem biblijnym na komputer, laptop albo Androida?",
+      "text": "Tak. Wybierz ustawienie Android (1080×2400) dla większości telefonów albo Komputer / laptop 4K (3840×2160) dla tapety w poziomie. Odstęp na zegar i przyciski dotyczy tylko rozmiarów na telefon; na komputerze werset stoi więc pośrodku z szerokim marginesem. Czysta czerń i Gruby bezszeryfowy dobrze pasują do ciemnych pulpitów."
+    },
+    "daily": {
+      "heading": "Jak mieć codziennie nowy werset biblijny bez robienia tapety od nowa?",
+      "paragraphs": [
+        "Tapeta zrobiona ręcznie pozostaje taka sama, dopóki nie zrobisz jej od nowa. FaithWall, aplikacja na iPhone’a, zdejmuje z ciebie tę pracę: wybierasz werset w aplikacji, a on trafia na ekran blokady jako pełnoekranowa tapeta albo widżet ekranu blokady. Nie musisz więc otwierać edytora za każdym razem, gdy chcesz innego wersetu.",
+        "Werset wybierasz samodzielnie: według księgi, rozdziału i wersetu albo przez wyszukiwanie, w 24 przekładach. Na ekran blokady trafia jedną z dwóch dróg: jako pełnoekranowa tapeta, którą stosuje skrót Apple i która zostaje, dopóki nie wybierzesz innego wersetu, albo jako widżet ekranu blokady, który pokazuje twój werset. Opcjonalne ustawienie widżetu „Automatycznie zmieniaj wersety”, domyślnie wyłączone, sprawia, że widżet pokazuje zamiast niego losowe wersety: co godzinę, co 8 godzin lub raz dziennie. Jako tła masz do wyboru 15 Tapet wiary, własne zdjęcia, gradienty oraz prostą czerń lub szarość."
+      ],
+      "more": "Chcesz najpierw poczytać więcej? Zajrzyj do [[daily-scripture-lock-screen|poradnika o wersecie biblijnym na ekranie blokady]] albo skorzystaj z [[random-verse|generatora wersetów biblijnych]], jeśli potrzebujesz wersetu na początek."
+    }
+  },
+  "cta": {
+    "heading": "Werset na ekranie blokady bez robienia tapety od nowa",
+    "text": "W FaithWall, aplikacji na iPhone’a, wybierasz werset samodzielnie: według księgi, rozdziału i wersetu albo przez wyszukiwanie, w 24 przekładach. Trafia on potem na ekran blokady jako pełnoekranowa tapeta, którą stosuje skrót Apple, albo jako widżet ekranu blokady, który pokazuje ten werset (opcjonalne ustawienie, domyślnie wyłączone, sprawia, że widżet pokazuje zamiast niego losowe wersety: co godzinę, co 8 godzin lub raz dziennie).",
+    "backgrounds": "Jako tła masz do wyboru 15 Tapet wiary, własne zdjęcia, gradienty oraz prostą czerń lub szarość."
+  },
+  "faq": {
+    "heading": "Najczęstsze pytania",
+    "items": [
+      {
+        "question": "Czy ten kreator tapet z wersetem biblijnym jest darmowy?",
+        "answer": "Tak. Bez rejestracji, bez znaku wodnego i bez limitu liczby tapet. Obraz jest rysowany w twojej przeglądarce i nic z tego, co wpisujesz, nie jest wysyłane na serwer."
+      },
+      {
+        "question": "Czy wyeksportowany obraz zawiera linię zegara?",
+        "answer": "Nie. Delikatna linia pomocnicza zegara i przycisków pojawia się tylko w podglądzie na ekranie, żeby było widać, gdzie ekran blokady iPhone’a zakrywa obraz. Plik, który zachowujesz, zawiera tylko tło i werset."
+      },
+      {
+        "question": "Jakiego przekładu Biblii mogę użyć?",
+        "answer": "Wpisz lub wklej dowolny tekst i podaj przekład, z którego pochodzi. Przycisk „Losowy werset” i szybki wybór korzystają z tekstu przekładu „{bibleName}”. Wiele współczesnych przekładów jest chronionych prawem autorskim; jeśli chcesz opublikować obraz, sprawdź wcześniej zasady cytowania wydawcy."
+      },
+      {
+        "question": "Czy mogę użyć własnego zdjęcia jako tła?",
+        "answer": "Tak. W sekcji Tło wybierz „Twoje zdjęcie”, powiększ je i przeciągnij we właściwe miejsce, a suwakami przyciemnienia i rozmycia zadbaj o czytelność wersetu. Zdjęcie jest przetwarzane w twojej przeglądarce i nie jest nigdzie wysyłane. FaithWall, aplikacja na iPhone’a, także potrafi umieścić wybrane przez ciebie wersety na własnych zdjęciach, gradientach, prostej czerni lub szarości albo na jednej z 15 Tapet wiary."
+      },
+      {
+        "question": "Dlaczego na tapetach na iPhone’a werset stoi tak nisko?",
+        "answer": "Ekran blokady iPhone’a nakłada datę, zegar i ewentualne widżety na mniej więcej górną jedną trzecią obrazu, a na dole są przyciski latarki i aparatu. W rozmiarach na telefon kreator trzyma werset między tymi dwiema strefami. Opcjami „Środek” i „Niżej” przesuwasz go w obrębie tej przestrzeni."
+      },
+      {
+        "question": "Czym ten kreator różni się od FaithWall?",
+        "answer": "Ta strona tworzy obraz, który ustawiasz ręcznie. FaithWall to aplikacja na iPhone’a: wybierasz werset (według odniesienia albo przez wyszukiwanie, w 24 przekładach), a aplikacja umieszcza go na ekranie blokady jako tapetę, którą stosuje skrót Apple, albo jako widżet ekranu blokady, który pokazuje ten werset (opcjonalne ustawienie, domyślnie wyłączone, sprawia, że widżet pokazuje zamiast niego losowe wersety)."
+      }
+    ]
+  },
+  "gallery": {
+    "heading": "Gotowe tapety z wersetami biblijnymi",
+    "intro": "Każdy obraz ma pełny rozmiar: tapety na iPhone’a mają 1179 na 2556 pikseli, a te na komputer są w 4K. Aby użyć którejś na iPhonie, zachowaj ją w Zdjęciach (otwórz obraz, przytrzymaj go i wybierz „Dodaj do Zdjęć”), otwórz w Zdjęciach, stuknij Udostępnij, a potem „Użyj jako tapety”. Werset celowo stoi poniżej środka, bo ekran blokady nakłada datę, zegar i widżety na górną jedną trzecią obrazu. Stuknij Dostosuj, aby otworzyć ten sam werset i styl w kreatorze powyżej i zmienić wszystko.",
+    "filterLabel": "Filtruj tapety według tematu",
+    "all": "Wszystkie",
+    "phones": "Tapety na ekran blokady iPhone’a",
+    "desktops": "Tapety 4K na komputer i laptop",
+    "download": "Pobierz",
+    "customize": "Dostosuj",
+    "source": "Tekst wersetów pochodzi z przekładu „{bibleName}”.",
+    "imageName": "Tapeta z wersetem biblijnym {reference} {translation}",
+    "imageCaption": "{reference} {translation}: {text}"
+  }
+}

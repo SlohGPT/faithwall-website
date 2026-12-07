@@ -16,7 +16,7 @@
       "$v": "19:23:1",
       "$theme": "peace",
       "ref": "Psaume 23:1",
-      "text": "Psaume de David. L’Éternel est mon berger : je ne manquerai de rien."
+      "text": "L’Éternel est mon berger : je ne manquerai de rien."
     },
     {
       "$v": "20:3:5-6",
@@ -40,7 +40,7 @@
       "$v": "45:8:28",
       "$theme": "hope",
       "ref": "Romains 8:28",
-      "text": "– mais nous savons que toutes choses travaillent ensemble pour le bien de ceux qui aiment Dieu, de ceux qui sont appelés selon son propos."
+      "text": "mais nous savons que toutes choses travaillent ensemble pour le bien de ceux qui aiment Dieu, de ceux qui sont appelés selon son propos."
     },
     {
       "$v": "6:1:9",
@@ -64,7 +64,7 @@
       "$v": "47:5:17",
       "$theme": "hope",
       "ref": "2 Corinthiens 5:17",
-      "text": "En sorte que si quelqu’un est en Christ, c’est une nouvelle création : les choses vieilles sont passées ; voici, toutes choses sont faites nouvelles ;"
+      "text": "En sorte que si quelqu’un est en Christ, c’est une nouvelle création : les choses vieilles sont passées ; voici, toutes choses sont faites nouvelles"
     },
     {
       "$v": "49:2:10",
@@ -130,7 +130,7 @@
       "$v": "19:27:1",
       "$theme": "courage",
       "ref": "Psaume 27:1",
-      "text": "De David. L’Éternel est ma lumière et mon salut : de qui aurai-je peur ? L’Éternel est la force de ma vie : de qui aurai-je frayeur ?"
+      "text": "L’Éternel est ma lumière et mon salut : de qui aurai-je peur ? L’Éternel est la force de ma vie : de qui aurai-je frayeur ?"
     },
     {
       "$v": "23:40:31",
@@ -154,13 +154,13 @@
       "$v": "46:13:4",
       "$theme": "love",
       "ref": "1 Corinthiens 13:4",
-      "text": "L’amour use de longanimité ; il est plein de bonté ; l’amour n’est pas envieux ; l’amour ne se vante pas ; il ne s’enfle pas d’orgueil ;"
+      "text": "L’amour use de longanimité ; il est plein de bonté ; l’amour n’est pas envieux ; l’amour ne se vante pas ; il ne s’enfle pas d’orgueil"
     },
     {
       "$v": "19:121:1-2",
       "$theme": "guidance",
       "ref": "Psaume 121:1-2",
-      "text": "Cantique des degrés. J’élève mes yeux vers les montagnes d’où vient mon secours ; Mon secours vient d’auprès de l’Éternel, qui a fait les cieux et la terre."
+      "text": "J’élève mes yeux vers les montagnes d’où vient mon secours ; Mon secours vient d’auprès de l’Éternel, qui a fait les cieux et la terre."
     },
     {
       "$v": "19:91:1-2",
@@ -196,7 +196,7 @@
       "$v": "51:3:23",
       "$theme": "guidance",
       "ref": "Colossiens 3:23",
-      "text": "Quoi que vous fassiez, faites-le de cœur, comme pour le Seigneur et non pour les hommes,"
+      "text": "Quoi que vous fassiez, faites-le de cœur, comme pour le Seigneur et non pour les hommes"
     },
     {
       "$v": "52:5:16-18",
@@ -346,7 +346,7 @@
       "$v": "2:15:2",
       "$theme": "strength",
       "ref": "Exode 15:2",
-      "text": "Jah est ma force et mon cantique, et il a été mon salut. Il est mon ✶Dieu, et je lui préparerai une habitation, – le Dieu de mon père, et je l’exalterai."
+      "text": "Jah est ma force et mon cantique, et il a été mon salut."
     },
     {
       "$v": "47:12:9",
@@ -358,14 +358,14 @@
       "$v": "35:3:19",
       "$theme": "strength",
       "ref": "Habakuk 3:19",
-      "text": "L’Éternel, le Seigneur, est ma force ; il rendra mes pieds pareils à ceux des biches, et il me fera marcher sur mes lieux élevés. Au chef de musique. Sur Neguinoth."
+      "text": "L’Éternel, le Seigneur, est ma force ; il rendra mes pieds pareils à ceux des biches, et il me fera marcher sur mes lieux élevés."
     },
     {
       "$v": "34:1:7",
-      "$native": "34:1:7",
       "$theme": "strength",
       "ref": "Nahum 1:7",
-      "text": "L’Éternel est bon, un lieu fort au jour de la détresse, et il connaît ceux qui se confient en lui ;"
+      "text": "L’Éternel est bon, un lieu fort au jour de la détresse, et il connaît ceux qui se confient en lui",
+      "$native": "34:1:7"
     },
     {
       "$v": "4:6:24-26",
@@ -383,7 +383,7 @@
       "$v": "45:5:1",
       "$theme": "peace",
       "ref": "Romains 5:1",
-      "text": "Ayant donc été justifiés sur le principe de la foi, nous avons la paix avec Dieu par notre seigneur Jésus Christ,"
+      "text": "Ayant donc été justifiés sur le principe de la foi, nous avons la paix avec Dieu par notre seigneur Jésus Christ"
     },
     {
       "$v": "19:29:11",
@@ -413,7 +413,7 @@
       "$v": "59:1:5",
       "$theme": "guidance",
       "ref": "Jacques 1:5",
-      "text": "Et si quelqu’un de vous manque de sagesse, qu’il demande à Dieu qui donne à tous libéralement et qui ne fait pas de reproches, et il lui sera donné ;"
+      "text": "Et si quelqu’un de vous manque de sagesse, qu’il demande à Dieu qui donne à tous libéralement et qui ne fait pas de reproches, et il lui sera donné"
     },
     {
       "$v": "19:32:8",
@@ -437,7 +437,7 @@
       "$v": "56:2:13",
       "$theme": "hope",
       "ref": "Tite 2:13",
-      "text": "attendant la bienheureuse espérance et l’apparition de la gloire de notre grand Dieu et Sauveur Jésus Christ,"
+      "text": "attendant la bienheureuse espérance et l’apparition de la gloire de notre grand Dieu et Sauveur Jésus Christ"
     },
     {
       "$v": "19:71:5",
@@ -479,7 +479,7 @@
       "$v": "6:1:5",
       "$theme": "courage",
       "ref": "Josué 1:5",
-      "text": "Personne ne tiendra devant toi, tous les jours de ta vie ; comme j’ai été avec Moïse, ainsi je serai avec toi : je ne te laisserai point et je ne t’abandonnerai point."
+      "text": "comme j’ai été avec Moïse, ainsi je serai avec toi : je ne te laisserai point et je ne t’abandonnerai point."
     },
     {
       "$v": "47:1:3-4",
@@ -503,13 +503,13 @@
       "$v": "19:147:3",
       "$theme": "comfort",
       "ref": "Psaume 147:3",
-      "text": "C’est lui qui guérit ceux qui ont le cœur brisé, et qui bande leurs plaies ;"
+      "text": "C’est lui qui guérit ceux qui ont le cœur brisé, et qui bande leurs plaies"
     },
     {
       "$v": "40:5:4",
       "$theme": "comfort",
       "ref": "Matthieu 5:4",
-      "text": "bienheureux ceux qui mènent deuil, car c’est eux qui seront consolés ;"
+      "text": "bienheureux ceux qui mènent deuil, car c’est eux qui seront consolés"
     },
     {
       "$v": "58:11:6",
@@ -527,7 +527,7 @@
       "$v": "47:5:7",
       "$theme": "faith",
       "ref": "2 Corinthiens 5:7",
-      "text": "car nous marchons par la foi, non par la vue ;"
+      "text": "car nous marchons par la foi, non par la vue"
     },
     {
       "$v": "45:10:17",
@@ -539,7 +539,7 @@
       "$v": "49:2:8",
       "$theme": "faith",
       "ref": "Éphésiens 2:8",
-      "text": "Car vous êtes sauvés par la grâce, par la foi, et cela ne vient pas de vous, c’est le don de Dieu ;"
+      "text": "Car vous êtes sauvés par la grâce, par la foi, et cela ne vient pas de vous, c’est le don de Dieu"
     },
     {
       "$v": "43:15:11",
@@ -563,7 +563,7 @@
       "$v": "45:12:12",
       "$theme": "joy",
       "ref": "Romains 12:12",
-      "text": "vous réjouissant dans l’espérance ; patients dans la tribulation ; persévérants dans la prière ;"
+      "text": "vous réjouissant dans l’espérance ; patients dans la tribulation ; persévérants dans la prière"
     },
     {
       "$v": "50:4:4",
@@ -599,7 +599,7 @@
       "$v": "49:5:20",
       "$theme": "gratitude",
       "ref": "Éphésiens 5:20",
-      "text": "rendant toujours grâces pour toutes choses, au nom de notre seigneur Jésus Christ, à Dieu le Père ;"
+      "text": "rendant toujours grâces pour toutes choses, au nom de notre seigneur Jésus Christ, à Dieu le Père"
     }
   ]
 }

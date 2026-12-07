@@ -1,0 +1,66 @@
+{
+  "title": "Étude biblique sur iPhone : la boîte à outils 2026",
+  "intro": "Le téléphone est souvent l’endroit où l’étude biblique s’éteint : la distraction gagne, et le verset lu à 7 h est oublié à 7 h 05. Quelques outils iOS bien choisis peuvent pourtant inverser la tendance. Bien utilisé, l’iPhone est un formidable compagnon d’étude de la Bible.",
+  "metaTitle": "Étude biblique sur iPhone : apps et méthode (2026)",
+  "metaDescription": "Étudier la Bible sur iPhone : une app de lecture, la mémorisation, un commentaire et un verset sur l’écran verrouillé, avec une méthode sur une semaine.",
+  "howToName": "Étudier un verset de la Bible pendant une semaine avec son iPhone",
+  "sections": [
+    {
+      "type": "callout",
+      "icon": "zap",
+      "title": "En bref",
+      "content": "**Le meilleur équipement d’étude biblique sur iPhone** tient en quatre outils qui font chacun une seule chose : une app de lecture comme YouVersion pour lire et suivre un plan, une bibliothèque d’étude comme Olive Tree ou Logos pour les commentaires, une app de mémorisation pour la répétition espacée, et FaithWall pour garder le verset de la semaine sur ton écran verrouillé. Ne cherche pas à lire plus : cherche à lire plus lentement."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Les quatre piliers d’une étude biblique sur iPhone"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**Une app de lecture principale** : ta traduction, tes notes, tes passages surlignés, au même endroit.",
+        "**Une app de mémorisation** : les versets passent des yeux au cœur par la répétition espacée.",
+        "**Un commentaire** : quand un verset te résiste, le contexte doit être à deux gestes.",
+        "**Une surface qui t’empêche d’oublier** : un verset sur l’écran verrouillé, un widget, un rappel quotidien."
+      ]
+    },
+    {
+      "type": "tip",
+      "content": "Ne vise pas **plus de lecture**. Vise une **lecture plus lente**. Un verset, dix minutes, trois fois par semaine : cela vaut mieux qu’un chapitre par jour dont il ne te reste rien."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Une méthode sur une semaine"
+    },
+    {
+      "type": "steps",
+      "items": [
+        "Dimanche : choisis un verset et mets-le sur ton écran verrouillé avec FaithWall. Il y reste jusqu’à ce que tu en choisisses un autre.",
+        "Lundi : lis le paragraphe qui l’entoure dans ton app de Bible. Surligne.",
+        "Mardi : lis le chapitre entier. Note le contexte.",
+        "Mercredi : lis un commentaire sur ce verset. Écris une phrase.",
+        "Jeudi : prie le verset. Fais-en une adresse à Dieu, une demande, une action de grâce.",
+        "Vendredi : partage-le. Envoie-le à un ami avec une phrase sur ce qu’il t’a apporté."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "FaithWall intègre un navigateur biblique (tous les livres et chapitres, 24 traductions) pour trouver ton verset, mais l’app est pensée pour l’écran verrouillé, pas pour l’étude : garde ton app de lecture pour le reste. Pour choisir tes outils, vois le [[christian-app-comparisons|comparatif des applications chrétiennes]] ; pour installer le verset de la semaine, le [[daily-scripture-lock-screen|guide du verset sur l’écran verrouillé]]. Et si tu veux une image faite maison, le [[wallpaper-maker|créateur de fonds d’écran avec verset biblique]] est là pour ça."
+    },
+    {
+      "type": "verse",
+      "$v": "19:119:11",
+      "reference": "Psaume 119:11",
+      "text": "J’ai caché ta parole dans mon cœur, afin que je ne pèche pas contre toi."
+    },
+    {
+      "type": "cta",
+      "title": "Garde le verset de la semaine sous les yeux",
+      "description": "Tu choisis le verset dans FaithWall. Il reste sur ton écran verrouillé pendant que tu l’étudies.",
+      "buttonText": "Télécharger FaithWall",
+      "buttonUrl": "https://apps.apple.com/fr/app/id6756815070"
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "title": "Studium Biblii na iPhonie: zestaw narzędzi na 2026 rok",
+  "intro": "Telefon bywa miejscem, w którym studium Biblii zasypia: rozproszenie wygrywa, a werset z 7:00 jest zapomniany o 7:05. Kilka dobrze dobranych narzędzi iOS potrafi to odwrócić. Dobrze używany iPhone jest mocnym towarzyszem studium Biblii.",
+  "metaTitle": "Studium Biblii na iPhonie: aplikacje i metoda (2026)",
+  "metaDescription": "Studium Biblii na iPhonie: aplikacja z Biblią, nauka na pamięć, komentarz i werset na ekranie blokady, a do tego prosta metoda na jeden tydzień.",
+  "howToName": "Jak przez tydzień studiować jeden werset biblijny z iPhone’em",
+  "sections": [
+    {
+      "type": "callout",
+      "icon": "zap",
+      "title": "W skrócie",
+      "content": "**Najlepszy zestaw do studium Biblii na iPhonie** składa się z czterech narzędzi, z których każde dobrze robi jedną rzecz: aplikacji z Biblią, takiej jak YouVersion, do czytania i planów czytania, biblioteki do studium, takiej jak Olive Tree albo Logos, do komentarzy, aplikacji do nauki na pamięć z powtórkami rozłożonymi w czasie oraz FaithWall, który trzyma werset tygodnia na ekranie blokady. Nie próbuj czytać więcej: czytaj wolniej."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Cztery filary studium Biblii na iPhonie"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**Główna aplikacja do czytania**: twój przekład, twoje notatki i zaznaczenia w jednym miejscu.",
+        "**Aplikacja do nauki na pamięć**: dzięki powtórkom rozłożonym w czasie wersety wędrują z oczu do serca.",
+        "**Komentarz**: gdy werset jest trudny, kontekst powinien być o dwa stuknięcia stąd.",
+        "**Powierzchnia, która nie pozwala zapomnieć**: werset na ekranie blokady, widżet, codzienne przypomnienie."
+      ]
+    },
+    {
+      "type": "tip",
+      "content": "Nie postanawiaj **czytać więcej**. Postanów **czytać wolniej**. Jeden werset, dziesięć minut, trzy razy w tygodniu: to daje więcej niż rozdział dziennie, z którego nic nie zostaje."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Metoda na jeden tydzień"
+    },
+    {
+      "type": "steps",
+      "items": [
+        "Niedziela: wybierz werset i umieść go w FaithWall na ekranie blokady. Zostanie tam, dopóki nie wybierzesz innego.",
+        "Poniedziałek: przeczytaj fragment wokół niego w swojej aplikacji z Biblią. Zaznacz to, co ważne.",
+        "Wtorek: przeczytaj cały rozdział. Zanotuj kontekst.",
+        "Środa: przeczytaj komentarz do tego wersetu. Zapisz jedno zdanie.",
+        "Czwartek: módl się tym wersetem. Zamień go w zwrot do Boga, prośbę, dziękczynienie.",
+        "Piątek: podziel się nim. Wyślij go komuś bliskiemu, z jednym zdaniem o tym, co ci dał."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "FaithWall ma wbudowaną przeglądarkę Biblii (wszystkie księgi i rozdziały, 24 przekłady), która pomaga znaleźć werset, ale powstał z myślą o ekranie blokady, a nie o studium: do całej reszty zostań przy swojej aplikacji z Biblią. W wyborze pomoże [[christian-app-comparisons|porównanie aplikacji chrześcijańskich]], a w ustawieniu wersetu tygodnia [[daily-scripture-lock-screen|poradnik o wersecie biblijnym na ekranie blokady]]. Jeśli wolisz własny projekt obrazu, jest [[wallpaper-maker|kreator tapet z wersetem biblijnym]]."
+    },
+    {
+      "type": "verse",
+      "$v": "19:119:11",
+      "reference": "Psalm 119:11",
+      "text": "W swoim sercu zachowuję twoje słowa, aby nie zgrzeszyć przeciwko tobie."
+    },
+    {
+      "type": "cta",
+      "title": "Miej werset tygodnia przed oczami",
+      "description": "Wybierasz werset w FaithWall. Zostaje na ekranie blokady, kiedy go studiujesz.",
+      "buttonText": "Pobierz FaithWall",
+      "buttonUrl": "https://apps.apple.com/pl/app/id6756815070"
+    }
+  ]
+}

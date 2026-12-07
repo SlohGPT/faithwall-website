@@ -1,0 +1,14 @@
+{
+  "crumbHome": "Главная",
+  "pillarKicker": "Подробное руководство",
+  "updatedBy": "Обновлено {date} · Автор: Karol Billik",
+  "contents": "На этой странице ({count})",
+  "tip": "Совет",
+  "important": "Важно",
+  "swipeToCompare": "Листайте, чтобы сравнить",
+  "tableLabel": "Таблица: {columns}",
+  "comparisonTable": "Сравнительная таблица",
+  "download": "Скачать",
+  "stepName": "Шаг {n}",
+  "moreHeading": "Ещё от FaithWall"
+}

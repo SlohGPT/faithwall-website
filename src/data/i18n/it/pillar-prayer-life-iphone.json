@@ -1,0 +1,73 @@
+{
+  "title": "Vita di preghiera con l’iPhone: guida pratica",
+  "intro": "Il telefono è la cosa che interrompe di più la preghiera. Può anche essere quella che ti ci riporta. Questa guida parla di usare iOS con intenzione (sveglie, promemoria, full immersion e un versetto sempre in vista) per sostenere una vita di preghiera che dura davvero.",
+  "metaTitle": "Vita di preghiera con l’iPhone: sveglie e versetti",
+  "metaDescription": "Costruisci una vita di preghiera con l’iPhone: sveglie, promemoria, full immersion e un versetto sulla schermata di blocco che ti richiama a pregare.",
+  "howToName": "Impostare l’iPhone per sostenere la tua vita di preghiera",
+  "sections": [
+    {
+      "type": "callout",
+      "icon": "zap",
+      "title": "Risposta rapida",
+      "content": "**Costruire una vita di preghiera con l’iPhone** significa usare le sveglie, i promemoria e le full immersion di iOS per sostenere una preghiera costante, non per sostituirla. Il minimo: tre sveglie con un nome (mattina, mezzogiorno e sera), una full immersion per il tuo tempo da solo con Dio e un versetto sulla schermata di blocco che ti ricordi di pregare. Dai al ritmo qualche settimana per consolidarsi."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Parti dal segnale, non dall’app"
+    },
+    {
+      "type": "paragraph",
+      "text": "Quasi tutte le app di preghiera inciampano nello stesso punto: ti chiedono di ricordarti di aprirle. Le abitudini non funzionano così. Prima crea il segnale (un suono, un luogo, un orario) e poi metti il telefono al suo servizio."
+    },
+    {
+      "type": "tip",
+      "content": "**Aggancia la preghiera a qualcosa che fai già:** il primo caffè della mattina, il tragitto in treno o in metro, il momento in cui il telefono finisce sul comodino. Metti il promemoria dell’iPhone sopra quell’abitudine, invece di inventarne una nuova da zero."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Quattro impostazioni dell’iPhone che fanno la differenza"
+    },
+    {
+      "type": "steps",
+      "items": [
+        "**Un versetto sulla schermata di blocco:** scegli in FaithWall un versetto che ti richiami alla preghiera e lo avrai davanti ogni volta che prendi in mano il telefono.",
+        "**Tre sveglie al giorno:** mattina, mezzogiorno e sera. Dai a ciascuna il nome della preghiera («Ringraziamento», «Confessione», «Esame della giornata»). Quando suona, la spegni e preghi per un momento.",
+        "**Una full immersion «Con il Signore»:** silenzia tutto tranne la famiglia e programmala per il tuo orario di preghiera, per esempio dalle 6:30 alle 7:00.",
+        "**Un diario in Memo Vocali:** quando qualcosa ti tocca il cuore, dillo ad alta voce. È più veloce che scrivere, e più sincero."
+      ]
+    },
+    {
+      "type": "verse",
+      "$v": "52:5:17",
+      "reference": "1 Tessalonicesi 5:17",
+      "text": "Non cessate mai di pregare"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Che aspetto ha il «non cessate mai di pregare» su un iPhone"
+    },
+    {
+      "type": "paragraph",
+      "text": "Paolo non chiedeva un monologo senza pause. Descriveva un atteggiamento: una consapevolezza continua della presenza di Dio. L’iPhone può accompagnare questo atteggiamento con **piccoli richiami ripetuti**: un versetto sulla schermata di blocco, un promemoria che dice soltanto «respira, Lui è qui», una nota fissata in alto con le richieste del tuo gruppo di preghiera e i nomi delle persone per cui oggi hai promesso di pregare."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Quale versetto scegliere per ricordarti di pregare"
+    },
+    {
+      "type": "paragraph",
+      "text": "Quelli che parlano di preghiera e di riposo funzionano molto bene, perché sono brevi e vanno dritti al punto: 1 Tessalonicesi 5:17, Filippesi 4:6-7 o Matteo 11:28. Nella [[daily-scripture-lock-screen|guida al versetto del giorno sulla schermata di blocco]] trovi i passaggi per impostarlo, e con il [[random-verse|generatore di versetti biblici casuali]] puoi lasciarti sorprendere da un versetto che non avresti cercato."
+    },
+    {
+      "type": "cta",
+      "title": "Un versetto che ti richiama alla preghiera",
+      "description": "Scegli in FaithWall il versetto che vuoi avere presente e tienilo sulla schermata di blocco.",
+      "buttonText": "Scarica FaithWall",
+      "buttonUrl": "https://apps.apple.com/it/app/id6756815070"
+    }
+  ]
+}

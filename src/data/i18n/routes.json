@@ -24,14 +24,14 @@
       "lastmod": "2026-12-08",
       "paths": {
         "en": "/bible-verse-wallpaper-maker",
-        "es": "/es/fondos-de-pantalla-versiculos-biblicos",
-        "pt": "/pt/papel-de-parede-versiculo-biblico",
+        "es": "/es/fondos-de-pantalla-cristianos",
+        "pt": "/pt/papel-de-parede-com-versiculo-biblico",
         "fr": "/fr/fond-ecran-verset-biblique",
-        "de": "/de/bibelvers-hintergrundbild",
-        "it": "/it/sfondi-versetti-biblici",
-        "ru": "/ru/oboi-so-stihami-iz-biblii",
+        "de": "/de/christliche-hintergrundbilder-bibelvers",
+        "it": "/it/sfondi-con-versetti-biblici",
+        "ru": "/ru/hristianskie-oboi-na-telefon",
         "zh-hans": "/zh-hans/bible-verse-wallpaper-maker",
-        "pl": "/pl/tapeta-z-wersetem-biblijnym",
+        "pl": "/pl/tapety-chrzescijanskie-na-telefon",
         "ko": "/ko/bible-verse-wallpaper-maker"
       }
     },
@@ -42,14 +42,14 @@
       "lastmod": "2026-12-08",
       "paths": {
         "en": "/random-bible-verse",
-        "es": "/es/versiculo-biblico-al-azar",
-        "pt": "/pt/versiculo-biblico-aleatorio",
-        "fr": "/fr/verset-biblique-au-hasard",
-        "de": "/de/zufaelliger-bibelvers",
-        "it": "/it/versetto-a-caso-bibbia",
+        "es": "/es/versiculo-de-la-biblia-al-azar",
+        "pt": "/pt/versiculo-aleatorio-da-biblia",
+        "fr": "/fr/verset-biblique-aleatoire",
+        "de": "/de/bibelvers-ziehen",
+        "it": "/it/versetto-della-bibbia-a-caso",
         "ru": "/ru/sluchainyi-stih-iz-biblii",
         "zh-hans": "/zh-hans/random-bible-verse",
-        "pl": "/pl/losowy-werset-biblijny",
+        "pl": "/pl/losuj-cytat-z-biblii",
         "ko": "/ko/random-bible-verse"
       }
     },
@@ -59,14 +59,14 @@
       "lastmod": "2026-12-08",
       "paths": {
         "en": "/daily-scripture-lock-screen",
-        "es": "/es/versiculo-diario-pantalla-de-bloqueo",
-        "pt": "/pt/versiculo-diario-tela-de-bloqueio",
-        "fr": "/fr/verset-du-jour-ecran-verrouillage",
-        "de": "/de/taeglicher-bibelvers-sperrbildschirm",
-        "it": "/it/versetto-del-giorno-blocco-schermo",
-        "ru": "/ru/stih-dnya-ekran-blokirovki",
+        "es": "/es/versiculo-del-dia-pantalla-de-bloqueo",
+        "pt": "/pt/versiculo-do-dia-tela-de-bloqueio",
+        "fr": "/fr/verset-du-jour-ecran-verrouille",
+        "de": "/de/bibelvers-des-tages-sperrbildschirm",
+        "it": "/it/versetto-del-giorno-schermata-di-blocco",
+        "ru": "/ru/stih-dnya-iz-biblii-na-ekrane-blokirovki",
         "zh-hans": "/zh-hans/daily-scripture-lock-screen",
-        "pl": "/pl/werset-dnia-ekran-blokady",
+        "pl": "/pl/slowo-na-dzis-ekran-blokady",
         "ko": "/ko/daily-scripture-lock-screen"
       }
     },
@@ -83,7 +83,7 @@
         "it": "/it/vita-di-preghiera-iphone",
         "ru": "/ru/molitvennaya-zhizn-iphone",
         "zh-hans": "/zh-hans/prayer-life-iphone",
-        "pl": "/pl/zycie-modlitwy-iphone",
+        "pl": "/pl/zycie-modlitewne-iphone",
         "ko": "/ko/prayer-life-iphone"
       }
     },

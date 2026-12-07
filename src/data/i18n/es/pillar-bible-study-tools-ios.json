@@ -1,0 +1,71 @@
+{
+  "title": "Estudio bíblico en el iPhone: las herramientas que sí sirven",
+  "intro": "El teléfono suele ser el lugar donde el estudio bíblico se apaga: gana la distracción, y el versículo que leíste a las 7:00 ya se fue a las 7:05. Pero unas pocas herramientas de iOS pueden darle la vuelta. Bien usado, el iPhone es un equipo de estudio bíblico muy potente.",
+  "metaTitle": "Estudio bíblico en iPhone: apps y método (2026)",
+  "metaDescription": "Arma tu estudio bíblico en el iPhone: una app para leer, un sistema para memorizar, un comentario y un versículo en la pantalla de bloqueo.",
+  "howToName": "Estudiar un versículo bíblico durante una semana con el iPhone",
+  "sections": [
+    {
+      "type": "callout",
+      "icon": "zap",
+      "title": "Respuesta rápida",
+      "content": "**Para estudiar la Biblia en el iPhone** bastan cuatro herramientas, cada una con una sola tarea: YouVersion para leer y seguir planes de lectura, una app de estudio como Olive Tree para profundizar con comentarios, un sistema de memorización con repetición espaciada y FaithWall para tener el versículo de la semana en la pantalla de bloqueo. No busques leer más: busca leer más despacio."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Los cuatro pilares del estudio bíblico en el iPhone"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**Una app principal de lectura:** tu traducción, tus notas y tus subrayados en un solo lugar.",
+        "**Un sistema de memorización:** los versículos pasan de los ojos al corazón con repetición espaciada.",
+        "**Un comentario:** cuando un versículo te deja con dudas, quieres el contexto a dos toques.",
+        "**Una superficie que no te deje olvidar:** un versículo en la pantalla de bloqueo o en un widget."
+      ]
+    },
+    {
+      "type": "tip",
+      "content": "No busques **leer más**. Busca **leer más despacio**. Un versículo, diez minutos, tres veces por semana, vale más que un capítulo al día que luego no recuerdas."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "El método de una semana"
+    },
+    {
+      "type": "steps",
+      "items": [
+        "Domingo: elige un versículo y ponlo con FaithWall en tu pantalla de bloqueo. Se queda ahí toda la semana, hasta que elijas otro.",
+        "Lunes: lee el párrafo que lo rodea en tu app de la Biblia. Subraya.",
+        "Martes: lee el capítulo entero. Anota el contexto.",
+        "Miércoles: lee un comentario sobre el versículo. Escribe una frase.",
+        "Jueves: ora el versículo: conviértelo en alabanza, petición y acción de gracias.",
+        "Viernes: compártelo o enséñalo: mándaselo a un amigo con una frase sobre lo que significó para ti."
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Dónde encaja FaithWall en tu estudio"
+    },
+    {
+      "type": "paragraph",
+      "text": "FaithWall tiene su propia Biblia para recorrer libros y capítulos y encontrar tu versículo en 24 traducciones, pero está pensada para la pantalla de bloqueo, no para el estudio: para leer, subrayar y comparar, usa tu app de lectura. En la [[christian-app-comparisons|comparativa de apps cristianas]] vemos para qué sirve cada una, y si quieres preparar tú la imagen del versículo, prueba el [[wallpaper-maker|creador de fondos de pantalla con versículos bíblicos]]."
+    },
+    {
+      "type": "verse",
+      "$v": "19:119:11",
+      "reference": "Salmo 119:11",
+      "text": "En mi corazón he guardado tus dichos, para no pecar contra ti."
+    },
+    {
+      "type": "cta",
+      "title": "Ancla tu estudio con FaithWall",
+      "description": "Elige el versículo de la semana y tenlo delante cada vez que tomes el iPhone.",
+      "buttonText": "Descargar FaithWall",
+      "buttonUrl": "https://apps.apple.com/es/app/id6756815070"
+    }
+  ]
+}

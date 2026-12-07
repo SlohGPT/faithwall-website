@@ -1,0 +1,78 @@
+{
+  "title": "Productividad cristiana: configura tu iPhone para una vida centrada",
+  "intro": "Casi todos los consejos de productividad buscan producir más. La productividad cristiana busca algo más hondo: ser fiel con lo que Dios te dio. Esta guía es la configuración del iPhone para ese tipo de vida: enfocada, con ritmo, con oración y un poco a contracorriente.",
+  "metaTitle": "Productividad cristiana: configura tu iPhone (2026)",
+  "metaDescription": "Productividad cristiana en el iPhone: un modo de concentración para tu devocional, tres ritmos sencillos y un versículo en la pantalla de bloqueo.",
+  "howToName": "Crear un modo de concentración para tu tiempo devocional en el iPhone",
+  "sections": [
+    {
+      "type": "callout",
+      "icon": "zap",
+      "title": "Respuesta rápida",
+      "content": "**La productividad cristiana** consiste en ordenar tu tiempo, tu atención y tus herramientas según prioridades eternas y no según métricas de rendimiento. En el iPhone, lo mínimo es: un modo de concentración para tu tiempo devocional (por ejemplo, de 6 a 7 de la mañana), una lista sencilla con tres ritmos (diario, semanal y de temporada) y un versículo en la pantalla de bloqueo para las horas de trabajo. Poco cada día, sostenido durante años."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "La trampa de los sistemas de productividad de siempre"
+    },
+    {
+      "type": "paragraph",
+      "text": "Cada minuto que ahorras es un minuto que alguien quiere venderte. El iPhone, tal como viene, está diseñado para captar tu atención, y muchas apps de productividad siguen la misma lógica: más rachas, más dopamina, más números que suben. Un sistema basado en la fe hace otra pregunta: **¿qué estoy cultivando, y para Quién?**"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Tres ritmos que vale la pena cuidar"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**Diario:** Escritura, oración, un acto de amor.",
+        "**Semanal:** descanso, culto con tu iglesia, tiempo en la naturaleza.",
+        "**De temporada:** confesión, revisar tu generosidad, descansar en el evangelio."
+      ]
+    },
+    {
+      "type": "tip",
+      "content": "Para esto usa algo sencillo, como una lista de tres casillas en Recordatorios con su widget, y no un panel con 50 hábitos. Si no cabe de un vistazo en tu pantalla de inicio, el sistema ya perdió."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Un modo de concentración para tu tiempo devocional"
+    },
+    {
+      "type": "steps",
+      "items": [
+        "Abre Ajustes y entra en Concentración (en algunos iPhone aparece como Enfoque).",
+        "Toca + y elige Personalizado. Ponle un nombre, por ejemplo **Tiempo devocional**, y un color suave.",
+        "En las notificaciones permitidas, deja solo a tu cónyuge, tus hijos y tus contactos de emergencia.",
+        "Programa un horario: todos los días, de 6:00 a 7:00 (o la hora que te funcione).",
+        "Guarda. Durante una hora al día, tu teléfono se convierte en otro teléfono."
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Un versículo para las horas de trabajo"
+    },
+    {
+      "type": "paragraph",
+      "text": "Durante la jornada, deja que un versículo marque el tono. Elígelo en FaithWall y se quedará en tu pantalla de bloqueo hasta que escojas otro; Colosenses 3:23 es un buen comienzo. En la [[daily-scripture-lock-screen|guía del versículo del día en la pantalla de bloqueo]] verás cómo ponerlo, y en la [[prayer-life-iphone|guía de vida de oración con el iPhone]], cómo sumar alarmas de oración a tu día. Si prefieres una imagen hecha por ti, el [[wallpaper-maker|creador de fondos de pantalla con versículos bíblicos]] te la prepara en el navegador."
+    },
+    {
+      "type": "verse",
+      "$v": "51:3:23",
+      "reference": "Colosenses 3:23",
+      "text": "Y todo lo que hagáis, hacedlo de ánimo, como al Señor, y no á los hombres"
+    },
+    {
+      "type": "cta",
+      "title": "Un versículo para tus horas de trabajo",
+      "description": "Elige en FaithWall el versículo que quieres recordar y míralo cada vez que tomes el iPhone.",
+      "buttonText": "Descargar FaithWall",
+      "buttonUrl": "https://apps.apple.com/es/app/id6756815070"
+    }
+  ]
+}

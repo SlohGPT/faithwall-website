@@ -1,0 +1,73 @@
+{
+  "title": "Chrześcijańska produktywność: jak ustawić iPhone’a dla uporządkowanego życia",
+  "intro": "Większość porad o produktywności celuje w wydajność. Chrześcijańska produktywność sięga głębiej: chodzi o wierne gospodarowanie tym, co Bóg ci powierzył. Ten poradnik opisuje ustawienia iPhone’a, które służą takiemu życiu: skupionemu, rytmicznemu, rozmodlonemu i po cichu idącemu pod prąd.",
+  "metaTitle": "Chrześcijańska produktywność: ustawienia iPhone’a",
+  "metaDescription": "Chrześcijańska produktywność na iPhonie: tryb skupienia, kilka przypomnień, werset biblijny na ekranie blokady i poranny cichy czas.",
+  "howToName": "Jak ustawić tryb skupienia „Cichy czas” na iPhonie",
+  "sections": [
+    {
+      "type": "callout",
+      "icon": "zap",
+      "title": "W skrócie",
+      "content": "**Chrześcijańska produktywność** to układanie czasu, uwagi i narzędzi według tego, co liczy się w wieczności, a nie według wskaźników wydajności. Na iPhonie wystarczą trzy ustawienia: tryb skupienia „Cichy czas” (na przykład od 6:00 do 7:00), trzy przypomnienia dla twoich rytmów (dziennego, tygodniowego, sezonowego) i werset biblijny na ekranie blokady na godziny pracy. Niewiele narzędzi, powtarzanych przez lata."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Ukryty haczyk klasycznych metod produktywności"
+    },
+    {
+      "type": "paragraph",
+      "text": "Każda minuta, którą zyskujesz, to minuta, którą ktoś chce ci sprzedać. iPhone jest z natury zaprojektowany tak, by przykuwać twoją uwagę, a aplikacje do produktywności często przejmują tę samą logikę: więcej serii, których nie wolno przerwać, więcej dopaminy, więcej rosnących liczników. Podejście płynące z wiary stawia inne pytanie: **co pozwalam rosnąć i dla Kogo?**"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Trzy rytmy warte zachodu"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**Codziennie:** Biblia, modlitwa, jeden uczynek miłości.",
+        "**Co tydzień:** dzień odpoczynku, niedziela w kościele, czas na łonie natury.",
+        "**Sezonowo:** czas nawrócenia, przegląd własnej hojności, prawdziwy odpoczynek w Ewangelii."
+      ]
+    },
+    {
+      "type": "tip",
+      "content": "Śledź te rytmy prosto: trzy powtarzające się przypomnienia w aplikacji Przypomnienia są lepsze niż pulpit z pięćdziesięcioma nawykami. Jeśli całość nie mieści się na ekranie początkowym tak, by objąć ją jednym spojrzeniem, system już przegrał."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Tryb skupienia „Cichy czas”"
+    },
+    {
+      "type": "steps",
+      "items": [
+        "Otwórz Ustawienia, potem Skupienie, stuknij znak plus i wybierz Własne.",
+        "Nazwij tryb **Cichy czas** i wybierz spokojny kolor.",
+        "Zezwól na powiadomienia od współmałżonka, dzieci i kontaktów alarmowych. Od nikogo więcej.",
+        "Dodaj harmonogram: codziennie od 6:00 do 7:00 (albo w porze, która ci pasuje).",
+        "Zachowaj tryb. Przez godzinę dziennie telefon milczy i zostawia cię sam na sam ze Słowem Bożym."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Twój werset nie zależy od trybu skupienia: wybierasz go w FaithWall i zostaje na ekranie blokady przez cały dzień, dopóki nie wybierzesz innego. [[daily-scripture-lock-screen|Poradnik o wersecie biblijnym na ekranie blokady]] wyjaśnia konfigurację, a [[prayer-life-iphone|poradnik o życiu modlitewnym]] dodaje do tego ustawienia budziki modlitewne. Obraz możesz też zaprojektować samodzielnie w [[wallpaper-maker|kreatorze tapet z wersetem biblijnym]]."
+    },
+    {
+      "type": "verse",
+      "$v": "51:3:23",
+      "reference": "Kolosan 3:23",
+      "text": "A wszystko, co czynicie, z serca czyńcie, jak dla Pana, a nie dla ludzi"
+    },
+    {
+      "type": "cta",
+      "title": "Werset na godziny pracy",
+      "description": "Wybierz go w FaithWall: zostaje na ekranie blokady i przypomina, dla Kogo pracujesz.",
+      "buttonText": "Pobierz FaithWall",
+      "buttonUrl": "https://apps.apple.com/pl/app/id6756815070"
+    }
+  ]
+}
