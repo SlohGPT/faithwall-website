@@ -16,6 +16,10 @@ numbers here, and sha256 values are shortened to 12 characters.
   A language gets more only when the hub's monthly read shows it brings buyers: 20 US-equivalent clicks in 28
   days, or 5 installs on its campaign tokens. Nothing that is live is removed, ever. Full decision: hub
   `reports/who-pays/2026-12.md`.
+- **The switch (2026-12-08):** `src/data/i18n/languages.json`, `translations.maxPerDayAllLanguages`. 0 = closed:
+  the governor then prints `allowed=0` for every language, so no run may build a translated page or post. It
+  is 0 now. To open, the hub sets the number back (it was 9) when its monthly read shows a language passed
+  the gate. `maxPerDayPerLanguage` stays 1.
 - **Prompt lines added:** section 6 (all tagged `[LANG-2026-12-07]` in the six FaithWall task prompts). The
   autopilot builds a translated post only from a queue item ("translation batch"). No such item is queued, and
   only the refresh's LANGUAGES step (the hub's guide `languages-refresh-step.md`) would queue one, so the gate

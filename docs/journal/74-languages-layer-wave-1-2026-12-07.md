@@ -598,3 +598,12 @@ New Year post's URLs too, which had no ping of their own).
 **Where it stops.** Live: nine languages, 80 language pages (home, maker, five guides each; the New Year post
 in eight; the Christmas post in nine), 144 pages in all. Held: the nine generator twins (hand-over section 7).
 No further language unit is planned by this session. Open points 27 to 31 are in the hand-over.
+
+**The switch (2026-12-08, 01:20 CET, the hub's last order).** `languages.json`:
+`translations.maxPerDayAllLanguages` is 0 (was 9), with the reason in its note. The cap is the switch: 0 =
+closed. To open, the hub sets the number back when its monthly read shows a language passed the buyers gate.
+Proof on scratch copies of the governor's files (the real state file is unchanged): for 12-09 and 12-14 the
+governor prints `allowed=0` for all nine languages, limited by `all-languages` (with the old 9: `allowed=1`
+each); the English line is the same in both. Build 144 routes, `check-i18n`, gates, engine tests and
+`lint-facts` pass. The whole `dist` (1089 files) is byte-equal to the build before, so no page changed and no
+annotation row is needed. No task prompt, no queue item and no generator twin was touched.
