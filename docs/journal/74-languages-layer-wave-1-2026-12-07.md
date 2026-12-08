@@ -516,3 +516,85 @@ posts): the badge is drawn at its own width (Korean 130, French 127, German 120,
 tall), sits inside the bar with 12 px or more to the text, no text is cut, no sideways scroll. One finding: the
 wider Korean badge left the Korean line "잠금 화면에 성경 말씀을" one character too long, so the last particle
 stood alone on a second line. The line is now "잠금 화면에 성경 말씀" (ships with the next merge).
+
+**Added to the fix round after the hub's note (23:40 CET).** The badge download is Karol's own order, typed in
+the NoteWall session and passed on by the hub: "the CTA should be the SVG in that language. You can download it
+on some [Apple] server and actually use that", and "make sure it will be like that on every project of ours
+that needs it". Limits: Apple's own badge tool only, the nine locales only, files saved as they come. Checked:
+each file's `<title>` names its own locale (ES, PTBR, FR, DE, IT, RU, CNSC, PL, KR), none is the US-UK file; the
+hub's `lang-live-check.py --localized` exits 0 (0 of 71 language pages show an English badge, badge alt or a
+bare "Download").
+
+### Unit 4: the Christmas verses post in nine languages (2026-12-08, commit `b99a975`), and the stop
+
+**Decided.** Second translated post: the Christmas verses post
+(`/blog/christmas-bible-verse-lock-screen-iphone`), in season until 12-25 and named first by the per-language
+briefs. All nine languages, so this is Italian's first post. Dated 2026-12-08: the governor gives each language
+one translated post per UTC day and the New Year post used 12-07, and `page-checks` fails a date in the future,
+so the merge waited until after 01:00 CET (a background timer woke the session at 01:03).
+
+**The hub's decision at 23:15 (Karol's order through the hub).** This post is the last language unit. No more
+translated posts and no new language pages for now. A language gets more only when the hub's monthly read shows
+it brings buyers: 20 US-equivalent clicks in 28 days, or 5 installs on its campaign tokens. Nothing that is live
+is removed, ever. The generator's language twins stay held; the hub decides after the drop watch closes (12-15
+at the latest). Why: the US brings most of FaithWall's money, so the nine languages stay as a base and the daily
+machine stays English. Full decision: hub `reports/who-pays/2026-12.md`.
+
+**Built.**
+
+- `routes.json`: the post as a `post` page under the daily-scripture guide, ten paths. Slugs carry the phrase
+  people search: `versiculos-de-navidad`, `versiculos-de-natal`, `verset-biblique-noel`,
+  `bibelverse-weihnachten`, `versetti-bibbia-natale`, `bibleiskie-stihi-na-rozhdestvo`,
+  `cytaty-z-biblii-na-boze-narodzenie`; Chinese and Korean keep the English slug.
+- Nine `post-christmas-bible-verse-lock-screen-iphone.json`, 31 sections each: quick answer; the promise (three
+  verses from Isaiah); the birth (five verses from Luke, Matthew and John); joy, peace and light (four verses);
+  one verse for each week of Advent; how to put it on the lock screen (two ways, with links to the maker and the
+  guide); why a Christmas card image is no wallpaper. 12 verses per language, each from the language's own Bible
+  (108 verse objects, filled by `i18n-verses.mjs`, none typed).
+- `ui.json` in all ten languages: the link name of the post. Each language's daily-scripture guide and its New
+  Year post now list it.
+- The English post got hreflang lines and the first footer row. Its body is untouched (annotation row written).
+
+**Lesson: the duplicate gate reads translated posts against each other.** The first version reused the New
+Year post's outline and its steps list. `dedupe-check` failed it 32 times (a copied run of 53 to 63 words in
+the steps, shared text about 0.20, the Korean outline 0.75). The gate was right. The post got its own outline
+and wording and no steps list (it links to the guide for the steps). After that: 0 FAIL, shared text 1 to 4 %.
+The rule is in the hand-over recipe now.
+
+**Four corrections in the Bible data** (`bible-fixes.json`, each one listed with its reason):
+
+- Portuguese Luke 2:19: "considerando -as" became "considerando-as" (a stray space).
+- French Isaiah 9:5 (Darby numbering): a "✶" mark before "Dieu fort" removed.
+- Italian Isaiah 9:6: the app's Riveduta file says "un fanciullo ci è stato dato". The Riveduta says "un
+  figliuolo ci è stato dato" (checked on laparola.net). The site prints the right word. **The app's own data
+  file still has the fault** (open point 27; the app repo is not this session's to edit).
+- Chinese Matthew 1:23: the verse's own bracket "（以马内利翻出来就是「神与我们同在」。）" was cut by the fill
+  script, which drops every bracket in that Bible. Restored by a listed fix (open point 28).
+
+**Second read.** Three fresh readers (es/pt/fr/it, de/pl/ru, zh-hans/ko), without the English source. All nine:
+"publish after fixes". About 75 text fixes applied. Each finding was checked before it went in:
+
+- "The shortest of the twelve" was false in Polish and Korean and a tie in Chinese: reworded.
+- "Isaiah 9:6 is the longest" was false in Italian: reworded.
+- "Setup is short" is in no recorded fact: removed in all nine.
+- Not applied: Spanish "pesebre" to "nacimiento" (it would repeat the word in one sentence); the Russian spaced
+  hyphen in verse lines (it is the Bible data's own form, open point 29).
+
+**Checked before the merge.** Build: 144 routes, 0 failed. `check-i18n` 9 languages, 116 files, 0 warnings.
+Verses: 1392 checked, 0 need attention; `fill` wrote 0. `lint-i18n` 0 hits. Governor with `--languages`: every
+language allowed 1 today. Gates: dedupe 17 candidates, 0 FAIL; `page-checks` 144 pages, 0 FAIL. `lint-facts`
+0 FAIL (also on `dist`). Link graph: 0 orphans. Engine tests pass. Typecheck: the known 5. Compare with the
+build before: 117 pages identical, 9 new, 18 changed (the English Christmas post, nine language guides, eight
+language New Year posts: exactly the expected ones), `/random-bible-verse` identical. The English-leftovers
+audit on the new pages: nothing new.
+
+**Checked live** (Vercel status `success` on `b99a975`, live 01:04 CET): the ten URLs answer 200 with their own
+`<html lang>`, a self canonical and eleven hreflang lines each (en, nine languages, x-default), two-way; the
+sitemap has 144 URLs and lists all ten; all nine language guides link the post; `page-checks --live`: 144
+pages, 0 FAIL; the hub's `lang-live-check.py`: 0 fails; `/random-bible-verse` is the same as before the deploy
+and has no hreflang. The Korean sticky bar line now stands on one line beside the Korean badge. IndexNow `--all`: 200 OK (it covers the
+New Year post's URLs too, which had no ping of their own).
+
+**Where it stops.** Live: nine languages, 80 language pages (home, maker, five guides each; the New Year post
+in eight; the Christmas post in nine), 144 pages in all. Held: the nine generator twins (hand-over section 7).
+No further language unit is planned by this session. Open points 27 to 31 are in the hand-over.

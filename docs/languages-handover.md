@@ -4,6 +4,24 @@ Written 2026-12-07 by the FaithWall language-layer session (journal entry 74). F
 sessions that port this layer to NoteWall and QuranWall. Public repo: no Search Console, Bing or App Store
 numbers here, and sha256 values are shortened to 12 characters.
 
+## 0. Hand-over in short (2026-12-08, the builder session stops here)
+
+- **Live:** nine languages, 80 language pages: the home page, the Bible verse wallpaper maker and five guides
+  in each; the New Year verses post in eight (no Italian); the Christmas verses post in nine. 144 pages in all.
+  Every language page shows Apple's own App Store badge of its language. Details: section 1.
+- **Held:** the nine twins of the random Bible verse generator, built and reviewed, behind the drop watch on
+  `/random-bible-verse`. To switch them on: delete one line in `routes.json` (section 7). The hub decides after
+  the watch closes (2026-12-15 at the latest).
+- **Stop rule (hub decision 2026-12-07, Karol's order):** no more translated posts and no new language pages.
+  A language gets more only when the hub's monthly read shows it brings buyers: 20 US-equivalent clicks in 28
+  days, or 5 installs on its campaign tokens. Nothing that is live is removed, ever. Full decision: hub
+  `reports/who-pays/2026-12.md`.
+- **Prompt lines added:** section 6 (all tagged `[LANG-2026-12-07]` in the six FaithWall task prompts). The
+  autopilot builds a translated post only from a queue item ("translation batch"). No such item is queued, and
+  only the refresh's LANGUAGES step (the hub's guide `languages-refresh-step.md`) would queue one, so the gate
+  above belongs in that guide. Nothing in the prompts starts a translation by itself.
+- **Stays English on purpose:** list in section 2, "Fully localized".
+
 ## 1. What is live
 
 - English stays at the root. Nine languages live under `/<lang>/…`: `es`, `pt` (Brazil), `fr`, `de`, `it`, `ru`,
@@ -16,6 +34,11 @@ numbers here, and sha256 values are shortened to 12 characters.
   (`/blog/new-year-bible-verses-lock-screen`) in eight languages under `/<lang>/blog/…`: es, pt, fr, de, ru,
   zh-hans, pl, ko. No Italian version: the Italian brief shows no New Year phrase. The site now builds 135 pages.
   How to add the next post: section 2, "A translated post". What is next: section 9, point 3.
+- **Second translated post (2026-12-08, commit `b99a975`):** the Christmas verses post
+  (`/blog/christmas-bible-verse-lock-screen-iphone`) in all nine languages, Italian's first post. 12 verses per
+  language from its own Bible. The site now builds 144 pages. It is the last translated post for now (section 0).
+- **Fully localized (2026-12-07, commit `c831688`):** every language page shows Apple's own localized App Store
+  badge; German button words fixed. Section 2, "Fully localized".
 - Live since 2026-12-07 21:13 CET, merge commit `bda2d62`. Checked on the live site: 127 pages, hreflang two-way
   on all 70 pages that have twins, sitemap 127 URLs with 770 alternates, `/random-bible-verse` unchanged.
 - Build: 127 pages plus the 404 page (64 before). `npm run build` takes 8 to 12 seconds on the Mac (4.5 s
@@ -83,7 +106,33 @@ Build:
 5. `check-i18n` fails a post with no `guide`, a path outside `/<lang>/blog/`, a missing file or a missing
    `ui.links` name.
 6. Every text gets a second read by a fresh reader who does not see the English source. Check each product
-   claim against `facts.json`, `site.json` or the app code before it goes in, not after.
+   claim against `facts.json`, `site.json` or the app code before it goes in, not after. Check claims about the
+   verses too ("the shortest of the twelve"): they can be true in one Bible and false in another.
+7. A new post must not reuse the outline, the steps list or sentences of an earlier post of the same language.
+   `dedupe-check` compares the translated posts of one language with each other (copied run of 49 words,
+   shared text 0.15, outline 0.63) and fails the build. Give the post its own outline and link to the guide for
+   the setup steps. The Christmas post failed 32 times before it had its own.
+8. One translated post per language per UTC day (`node scripts/index-governor.mjs --languages` must say
+   allowed 1). `page-checks` fails a `lastmod` in the future, so a post dated tomorrow is merged after 01:00 CET.
+
+**Fully localized** (since `c831688`). A language page must show nothing English that a reader would take for
+untranslated text. The hub's standard and audit script are in its shared notes
+(`fully-localized-standard-2026-12-07.md`, `nw-english-leftovers-audit.py`).
+
+- App Store badge: Apple's own localized artwork per language, `public/badges/app-store/<code>.svg`, byte for
+  byte as Apple's badge service serves it (`tools.applemediaservices.com/api/badges/download-on-the-app-store/white/<locale>`,
+  locales es-es, pt-br, fr-fr, de-de, it-it, ru-ru, zh-cn, pl-pl, ko-kr). Never redraw or edit a badge.
+  `site.json` lists each as `store.badge` with the file's viewBox (`width`, `height`); `AppStoreButton.tsx` and
+  `StickyInstallBar.tsx` scale by height and take the width from the viewBox. Widths at height 40: es, pt, de,
+  it, ru, pl 119.66 (as English); fr 126.52; zh-hans 108.85; ko 129.70. Only the white badge is in the repo:
+  language pages use no black one (open point 31).
+- Stays English on purpose: the names FaithWall, karchi., TikTok, Instagram, Android, iPhone, iOS, App Store;
+  each language's own name in the footer language row; Apple app names in the home page mockup (Mail; "Health"
+  in German); words that are the language's own (Widget; French Guides, Contact, Photos, Notes, Messages, Style,
+  Important; Italian Home; German Text, Gold; Polish Psalm); the legal pages (not translated); `og:image`; the
+  English date inside the lock-screen figure (open point 21).
+- The sticky install bar holds the badge beside one short line. A wider badge leaves less room: keep
+  `stickyBar.line` short (the Korean line lost one character for this) and look at it on a 375 px screen.
 
 App Store links: on a translated page the link goes to that language's storefront with the page's campaign token
 plus the language code. No new base tokens. New tokens that now exist, for each language code
@@ -232,13 +281,13 @@ The watch on the English `/random-bible-verse` (state file `~/.claude/seo-drop-w
 1. **Release the nine generator twins** after the drop watch closes as recovered. Steps in section 7.
 2. **The translated generator has no whole-Bible and no chapter mode.** It needs each language's Bible as a
    site data file (the English page loads the KJV that way). Decide after the first read-out per language.
-3. **One post is translated (New Year verses, eight languages); the other top posts are not.** The page type
-   and the recipe exist (section 2, "A translated post"). The governor gives each language its own budget (caps
-   in `languages.json`: one translated post per language per day, nine over all languages), so the next post can
-   go out from 2026-12-08. Ranking for the next ones, from the per-language briefs: the Christmas verses post
-   (in season until 12-25), then encouraging verses, then the posts each language's Search Console folder shows
-   first. Compare pages (`vs-*`) last; legal pages are not translated. The autopilot's translation batch (task
-   prompt, since 2026-12-07) is the normal way these go out.
+3. **Two posts are translated (New Year verses in eight languages, Christmas verses in nine). No more for now.**
+   Hub decision 2026-12-07 (Karol's order): no more translated posts and no new language pages until a language
+   passes the hub's monthly read: 20 US-equivalent clicks in 28 days, or 5 installs on its campaign tokens
+   (hub `reports/who-pays/2026-12.md`). Nothing live is removed. When a language passes: the recipe is section
+   2, the governor gives it one translated post per day, and the order from the briefs is encouraging verses
+   first, then the posts that language's Search Console folder shows first; compare pages (`vs-*`) last; legal
+   pages are not translated. The autopilot builds a translated post only from a queued translation batch.
 4. **The desktop QR hand-off keeps `web-handoff` in every language.** A token per language there needs a
    decision first: the QR image is built from the base token.
 5. **Chinese and Korean slugs are English.** Revisit when those two folders have search data. A slug change
@@ -301,7 +350,7 @@ The watch on the English `/random-bible-verse` (state file `~/.claude/seo-drop-w
     watched `/random-bible-verse` too. Fix after the drop watch closes: move the date into the markup and
     translate it.
 22. **No Italian New Year post.** The Italian brief has no New Year phrase. Add it when the Italian folder shows
-    the demand; `ui.json` already holds the Italian link name.
+    the demand; `ui.json` already holds the Italian link name. (Italian has the Christmas post since 12-08.)
 23. **Translated posts have no cover image of their own.** They use the site card as `og:image` and show no
     cover. The cover engine makes English covers only (and v2 waits for Karol's OK).
 24. **There is no blog index per language** (`/<lang>/blog`). A post is reached from its guide, from the other
@@ -313,6 +362,20 @@ The watch on the English `/random-bible-verse` (state file `~/.claude/seo-drop-w
 26. **Psalm numbers differ by Bible.** The post names the psalm as the language's own Bible counts it (fr, de:
     Psalm 65:12 and 51:12; ru: 64:12, 89:12, 50:12, 36:5, 31:8). The Polish text adds one line for readers of the
     Biblia Tysiąclecia, which counts two of the psalms one verse later.
+
+27. **The app's Italian Bible has a wrong word in Isaiah 9:6.** The bundled Riveduta file says "un fanciullo ci
+    è stato dato"; the Riveduta says "un figliuolo ci è stato dato". The site corrects it (`bible-fixes.json`).
+    The app's data file needs the same fix by whoever owns the app repo.
+28. **The fill script drops brackets that belong to the verse in the Chinese Union Version.**
+    `scripts/i18n-verses.mjs` `clean()` removes every `（…）`, because most are editor notes. Matthew 1:23 is
+    restored by a listed fix. Mark 5:41, John 1:38 and John 1:41 are cut the same way and are not used on any
+    page yet. Before one of them is quoted: add a listed fix, or teach `clean()` to keep them.
+29. **The Russian Synodal data writes the dash as a spaced hyphen** (" - "). 19 verse lines on live pages show
+    it. It is the data's own form; changing it is a typography choice for all Russian verses at once.
+30. **Small oddities that are faithful to the Bible data:** Polish Isaiah 9:6 ends with ";", German Matthew
+    2,10 has no end mark, French Isaiah 9:1 (Darby) starts lower-case. Left as the data has them.
+31. **No black localized badge in the repo.** `AppStoreButton` with `theme="dark"` shows the English black badge
+    in every language. No language page uses it today. If one ever does, add Apple's black badges the same way.
 
 ## 10. Search words used (words only; the numbers stay in the hub's private folder)
 
