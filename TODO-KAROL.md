@@ -2,6 +2,11 @@
 
 Items the SEO autopilot can't do itself. Newest first. Resolved items are deleted at each weekly refresh, not archived here — the queue and `SEO-STRATEGY.md` carry the history.
 
+## 2026-12-08 (autopilot: p66, the hub's NLT row swap)
+
+- **The hub's ninth app is now Literal Word: Bible & Lexicon (you can reverse it).** `/blog/best-free-bible-app-iphone` no longer ranks Tyndale's NLT Bible App, which is not on the US App Store. You left no line choosing another option, so the default from the 11-09 refresh ran: the slot went to Literal Word, a reader whose App Store listing says it has no ads and works offline, with five word-for-word translations (NASB 1995, LSB, ESV, NKJV, KJV). It does not carry the NLT, and the page says so. The count stays ten, and the title, headings and meta description are unchanged. To reverse it, revert the commit `seo: p66 — hub NLT row swapped for Literal Word`, or write here which option you want instead (drop the row, or another app).
+- **Optional phone check: Literal Word was added from its listing, not installed.** The page says this in the row and in the ranking intro. Two older lines now cover it without a device check: the method paragraph ("every app below was installed fresh on an iPhone", already your open CHECK) and the widget section's line that YouVersion is the only reading app on the list with a verse widget (Literal Word's listing names no widget). If you install it, write one line here (has a widget or not, anything the listing gets wrong).
+
 ## 2026-12-07 (autopilot: p83, the Isaiah 41:10 wallpaper post)
 
 - **Request indexing once the merge gate has deployed it (1 minute).** The new URL is `/blog/isaiah-41-10-wallpaper-iphone`. In Search Console → URL Inspection, click **Request indexing** once.

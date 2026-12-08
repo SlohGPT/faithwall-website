@@ -4,7 +4,7 @@
     "description": "YouVersion is the best free Bible app for iPhone in 2026, ranked against 9 others and checked on what each one does for your Bible reading.",
     "date": "May 30, 2026",
     "datePublished": "2026-05-30T09:00:00.000Z",
-    "dateModified": "2026-11-11T09:00:00.000Z",
+    "dateModified": "2026-12-08T09:00:00.000Z",
     "readTime": "16 min read",
     "image": "/blog-thumbnails/best-free-bible-app-iphone.jpg",
     "imageAttribution": {
@@ -46,7 +46,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Here's the direct answer first: FaithWall ranks first for daily exposure, YouVersion ranks first for reading, and the other eight cover everything from audio to original-language study. Every app below was re-checked against the US App Store in October 2026, and nine of the ten are live there; the exception, Tyndale's NLT Bible App, is not listed, and its row below says so."
+      "text": "Here's the direct answer first: FaithWall ranks first for daily exposure, YouVersion ranks first for reading, and the other eight cover everything from audio to original-language study. Nine of the ten were re-checked against the US App Store in October 2026 and are live there. The ninth entry, Literal Word, was added in December 2026 from its App Store listing and was not part of the original hands-on pass; it takes the slot of an NLT app that is not on the US App Store."
     },
     {
       "type": "ranked-list",
@@ -84,8 +84,8 @@
           "description": "Truly free. Full ESV text, audio, and reading plans straight from the publisher. No ads; an optional subscription unlocks Crossway's wider study library, the ESV Study Bible among it, while the text, audio, and plans stay free — built to keep you inside the ESV, not to cross-sell other translations."
         },
         {
-          "name": "NLT Bible App (Tyndale) — not currently on the App Store",
-          "description": "Not listed on the US App Store as of October 2026. Tyndale House's only Bible-related app there is Filament Bible, which by its own description is not a Bible app but a companion to Filament-enabled print Bibles. The NLT is built for plain-English readability, and you can still read it free inside YouVersion, whose listing names it among its versions."
+          "name": "Literal Word: Bible & Lexicon — free, no ads, offline",
+          "description": "Added in December 2026 from its App Store listing, so it was not part of the original hands-on pass. It takes the slot of an NLT app that turned out not to be on the US App Store, and it is not an NLT option: per its listing (checked December 2026) it carries five word-for-word translations, NASB 1995, LSB, ESV, NKJV, and KJV, with Greek and Hebrew lexicons, notes, and highlights. The listing describes the app as 100% free with no ads, working offline, with free backup and sync. About 64MB, version 4.4.9, for iOS 14 or later. For the NLT itself, YouVersion and Blue Letter Bible both carry it free."
         },
         {
           "name": "Logos Bible App — best if you outgrow the rest",
@@ -108,7 +108,7 @@
     },
     {
       "type": "paragraph",
-      "text": "| App | Approx. size (App Store, Oct 2026) | Offline support |\n|---|---|---|\n| FaithWall | ~126MB, with no reading library to store | The wallpaper you apply stays on your lock screen without a connection |\n| YouVersion | ~182MB | Select text versions downloadable for offline reading; audio Bibles can't be downloaded, per its listing and help center |\n| Olive Tree | ~120MB | Downloaded Bibles and study resources available offline |\n| Bible Gateway | ~104MB | 200+ translations readable in-app; its listing doesn't advertise a dedicated offline mode the way YouVersion or Olive Tree do |\n| Hosanna (formerly Bible.is) | ~139MB | Full text and audio downloadable per language for offline listening |\n| Dwell | ~258MB | Per-book offline downloads, confirmed on Dwell's own help pages |\n| Blue Letter Bible | ~97MB | Select translations downloadable offline, including the free NLT |\n| ESV Bible App | ~36MB | Full ESV text plus the ESV Global Study Bible offline |\n| NLT Bible App | Not listed on the US App Store (Oct 2026) | — |\n| Logos | ~334MB, the largest on this list | Downloaded books and Bibles available offline; size reflects its library depth |"
+      "text": "| App | Approx. size (App Store, Oct 2026) | Offline support |\n|---|---|---|\n| FaithWall | ~126MB, with no reading library to store | The wallpaper you apply stays on your lock screen without a connection |\n| YouVersion | ~182MB | Select text versions downloadable for offline reading; audio Bibles can't be downloaded, per its listing and help center |\n| Olive Tree | ~120MB | Downloaded Bibles and study resources available offline |\n| Bible Gateway | ~104MB | 200+ translations readable in-app; its listing doesn't advertise a dedicated offline mode the way YouVersion or Olive Tree do |\n| Hosanna (formerly Bible.is) | ~139MB | Full text and audio downloadable per language for offline listening |\n| Dwell | ~258MB | Per-book offline downloads, confirmed on Dwell's own help pages |\n| Blue Letter Bible | ~97MB | Select translations downloadable offline, including the free NLT |\n| ESV Bible App | ~36MB | Full ESV text plus the ESV Global Study Bible offline |\n| Literal Word | ~64MB (Dec 2026) | Works offline, per its App Store listing |\n| Logos | ~334MB, the largest on this list | Downloaded books and Bibles available offline; size reflects its library depth |"
     },
     {
       "type": "paragraph",
@@ -183,7 +183,7 @@
     },
     {
       "type": "paragraph",
-      "text": "YouVersion's translation library is the largest on this list — 3,500+ translations including ESV, NIV, KJV, NLT, NASB, and CSB, all free. Bible Gateway matches the major-translation coverage (NIV, KJV, ESV, NKJV, NASB, AMP, MSG, and NLT among 200+) with the same no-paywall model. Blue Letter Bible carries over 30 translations free, including KJV, NKJV, ESV, NIV, both NASB editions, CSB, and the 2015 NLT licensed free from Tyndale House — pairing each with Strong's numbers and interlinear Greek and Hebrew, the deepest free translation-comparison toolkit of the three. Olive Tree includes five major translations free, ESV, NIV, KJV, NKJV, and CSB among them, per its App Store listing, and sells further translations individually or through Bible Study Pack subscriptions. ESV Bible App (Crossway) is a single-translation publisher app by design (Tyndale's NLT Bible App, ranked above, is not on the US App Store as of October 2026): the right pick once you already know which translation you're committed to, not the app to install while you're still deciding between ESV and NIV."
+      "text": "YouVersion's translation library is the largest on this list — 3,500+ translations including ESV, NIV, KJV, NLT, NASB, and CSB, all free. Bible Gateway matches the major-translation coverage (NIV, KJV, ESV, NKJV, NASB, AMP, MSG, and NLT among 200+) with the same no-paywall model. Blue Letter Bible carries over 30 translations free, including KJV, NKJV, ESV, NIV, both NASB editions, CSB, and the 2015 NLT licensed free from Tyndale House — pairing each with Strong's numbers and interlinear Greek and Hebrew, the deepest free translation-comparison toolkit of the three. Olive Tree includes five major translations free, ESV, NIV, KJV, NKJV, and CSB among them, per its App Store listing, and sells further translations individually or through Bible Study Pack subscriptions. Literal Word carries five word-for-word translations free, NASB 1995, LSB, ESV, NKJV, and KJV, per its App Store listing (December 2026); it does not carry the NLT, which stays free inside YouVersion and Blue Letter Bible. ESV Bible App (Crossway) is a single-translation publisher app by design: the right pick once you already know which translation you're committed to, not the app to install while you're still deciding between ESV and NIV."
     },
     {
       "type": "heading",
@@ -352,7 +352,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Every truly-free app on this list — YouVersion, Bible Gateway, Hosanna (formerly Bible.is), Blue Letter Bible, and ESV Bible App — supports offline reading once you've downloaded a translation, though only YouVersion's and Hosanna's App Store listings say so outright. Dwell confirms offline downloads on its own help pages despite its full library sitting behind a subscription. Olive Tree and Logos both work offline for whatever you've already downloaded, though their deeper libraries are priced individually. FaithWall works differently: once you apply a wallpaper, the lock screen itself needs no connection to keep displaying it."
+      "text": "Every truly-free app on this list — YouVersion, Bible Gateway, Hosanna (formerly Bible.is), Blue Letter Bible, and ESV Bible App — supports offline reading once you've downloaded a translation, though of those five only YouVersion's and Hosanna's App Store listings say so outright. Literal Word, added in December 2026, is described as working offline in its own listing. Dwell confirms offline downloads on its own help pages despite its full library sitting behind a subscription. Olive Tree and Logos both work offline for whatever you've already downloaded, though their deeper libraries are priced individually. FaithWall works differently: once you apply a wallpaper, the lock screen itself needs no connection to keep displaying it."
     },
     {
       "type": "heading",
