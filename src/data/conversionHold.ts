@@ -8,21 +8,11 @@
  * Membership is fixed until the read-out: these pages are the comparison group, so never add or
  * remove a slug before p72 runs.
  */
-export const HOLD_BLOG_SLUGS: ReadonlySet<string> = new Set([
-  // hub
-  'best-free-bible-app-iphone',
-  // control posts (comparison group)
-  'hallow-vs-abide',
-  'best-bible-study-app-iphone-2026',
-  'faithwall-vs-pray-com',
-  'bible-verse-widget-iphone',
-  'sermon-notes-iphone-app',
-  'prayer-journal-app-iphone-2026',
-]);
+export const HOLD_BLOG_SLUGS: ReadonlySet<string> = new Set([]);
 
 /** Every pillar page and every compare page is held. */
-export const HOLD_ALL_PILLARS = true;
-export const HOLD_ALL_COMPARE = true;
+export const HOLD_ALL_PILLARS = false;
+export const HOLD_ALL_COMPARE = false;
 
 export type ConversionPageType = 'blog' | 'pillar' | 'compare';
 
