@@ -13,7 +13,6 @@ Items the SEO autopilot can't do itself. Newest first. Resolved items are delete
 
 ## 2026-12-07 (autopilot: p83, the Isaiah 41:10 wallpaper post)
 
-- **Request indexing once the merge gate has deployed it (1 minute).** The new URL is `/blog/isaiah-41-10-wallpaper-iphone`. In Search Console → URL Inspection, click **Request indexing** once.
 - **If you merge or retire `daily-scripture-wallpaper-iphone` (one of the five daily-change posts) or `lock-screen-verses-for-anxiety`, keep the Isaiah 41:10 link.** Both now carry this post's day-one links (each still at 5 links: the maker-gallery link became plain text to make room). Whichever page absorbs them should keep a link to `/blog/isaiah-41-10-wallpaper-iphone`.
 
 ## 2026-12-05 (autopilot: p71, the Bible memorization apps depth-pass)
@@ -29,7 +28,6 @@ Items the SEO autopilot can't do itself. Newest first. Resolved items are delete
 
 - **The control-group read-out is done: release.** Treated posts did not lose Search visibility against the held pages after the install cards shipped; they did a little better on clicks, impressions and position. So the hold ends: p66 (the hub's NLT row swap) runs on 12-08, then p72 releases the hold. Nothing for you to do.
 - **Google's December core update had not started on 12-07.** It is still only a notice on Google's status page.
-- **Request indexing once for `/blog/bible-app-vs-olive-tree`.** It is the only sitemap URL Google still doesn't know (since October). Every other URL is indexed, including the New Year and Jeremiah 29:11 posts, so those two asks are done.
 - **Your Olive Tree call (12-02 item below) can now run.** The read-out is written, so a yes there gets the fold queued at the next refresh.
 - **The App Store rating moved down a tenth.** `facts.json` follows it, so the site shows the current rating after the next deploy. Nothing for you to do.
 - **The hub slipped about a place and lost clicks while it was held.** p85 re-reads it on 12-21 and, if it is still down, does a fact-and-answer pass from 12-22.
@@ -159,7 +157,7 @@ The App Store agreement at the top of the next section still comes first.
 - **5. Were the waitlist testimonials real?** The home page's testimonials, the stock avatars and the newsletter form (which sent nowhere) are gone. If the testimonials came from real people who agreed to be quoted, say so and they come back.
 - **6. Does the setup work on iOS 15?** The listing says iOS 15.0 or later, and the site now says so too, with the widget needing iOS 16. The wallpaper is applied through an Apple Shortcut. Please confirm the Shortcut setup works on iOS 15, or tell us the real minimum for the wallpaper.
 - **7. How long does setup take?** Some posts say "60-second setup", and the home page says "under 2 minutes". Time it once on a fresh install, and the site will use one number everywhere.
-- **8. The sister sites keep their own lists.** QuranWall: retry Request indexing for its four URLs on 11-17, after Google's daily quota stopped it on 11-16. NoteWall: its widget, sale and terms questions. Each repo's TODO-KAROL.md has the details.
+- **8. The sister sites keep their own lists.** NoteWall: its widget, sale and terms questions. Each repo's TODO-KAROL.md has the details.
 
 ## 2026-11-16 (v3 re-aim)
 
@@ -194,7 +192,7 @@ The App Store agreement at the top of the next section still comes first.
 
 - **No correction requests to send. One five-minute check for you instead.** Details are in `outreach/targets.json`, under `summary.accuracy_audit_2026_10_11` and `summary.namesake_check_2026_10_11`.
   - **No third-party page describes FaithWall wrongly, because none mentions it at all.** The two competitor roundups recorded in August as listing it (abbeybible.com, getfaithlock.com) don't list it on a direct read. No reviews, directory listings or App Store mirror pages turned up either. So `outreach/corrections.md` was not needed and was not created.
-  - **The only stale descriptions found are search-engine summaries of our *own* pages.** They still quote copy from before 2026-10-02: a monthly price, "no paywall", themed packs, Focus modes. The live site and main are clean. ChatGPT is the second install source and leans on Bing, so ask it "Is the FaithWall app free?" and "What does FaithWall do?". If it repeats the old claims, request re-indexing in Bing Webmaster Tools (URL submission) and Search Console (URL Inspection) for:
+  - **The only stale descriptions found are search-engine summaries of our *own* pages.** They still quote copy from before 2026-10-02: a monthly price, "no paywall", themed packs, Focus modes. The live site and main are clean. ChatGPT is the second install source and leans on Bing, so ask it "Is the FaithWall app free?" and "What does FaithWall do?". If it repeats the old claims, request re-indexing in Bing Webmaster Tools (URL submission) for:
     - /best-bible-verse-lock-screen-apps
     - /faithwall-vs-hallow
     - /blog/scripture-wallpaper-for-iphone-free

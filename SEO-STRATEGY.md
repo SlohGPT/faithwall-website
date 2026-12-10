@@ -95,7 +95,7 @@ The homepage title/meta and rich-results work shipped and the brand-query findin
   - The other daily slots go to depth-passes, refreshes, CTR tests and consolidation. A daily stream of listicle/comparison URLs is the enforcement-profile pattern (§9) — velocity of *improvement* is safe; velocity of *new thin pages* is not.
 - **Pace: the index governor (v4, 2026-12-06; replaces the cap of 2 a week).** `scripts/index-governor.mjs` checks how many of the posts published 4 to 28 days ago Google has indexed (URL Inspection), and picks a tier:
   - **young:** the site's first post is under 6 weeks old, or there is no Search Console access. At most 1 a day and 4 in any 7 days. The site leaves this tier after two weekly reads in a row at 70% or more.
-  - **hold:** under 50% indexed. No new posts: do depth, refresh or internal-link work, and list the unindexed URLs for Request Indexing.
+  - **hold:** under 50% indexed. No new posts: do depth, refresh or internal-link work, and list the unindexed URLs for Request Indexing (sent by the hub task `seo-indexing-daily`).
   - **slow:** 50-69%. At most 3 in any 7 days.
   - **normal:** 70% or more. 1 a day.
   - **fast:** 85% or more, posts for 90+ days, and 70% or more of the posts 28-56 days old have impressions. 2 a day.
@@ -268,7 +268,7 @@ FAIL blocks a merge. A list item that starts with another app's bold name and ne
 **After every deploy that changes pages (the pinging checklist).**
 1. Wait until the new build is live. Check that the changed URLs answer 200 and an unknown URL answers 404 with noindex.
 2. Run `node scripts/submit-indexnow.mjs --changed <base>`; a site-wide file prints "run --all". IndexNow reaches Bing (which feeds ChatGPT search and Copilot), Yandex, Seznam, Naver and Yep.
-3. Google: nothing automatic. The sitemap ping is retired, and the Indexing API is only for job postings and livestreams. Google reads the sitemap's `lastmod`, so it must stay truthful. For a new URL, Karol clicks Request indexing in Search Console once.
+3. Google: nothing automatic. The sitemap ping is retired, and the Indexing API is only for job postings and livestreams. Google reads the sitemap's `lastmod`, so it must stay truthful. For a new URL, the hub task `seo-indexing-daily` clicks Request indexing in Search Console (every evening); nobody asks Karol.
 4. Mondays: `node scripts/inspect-urls.mjs` (URL Inspection API). Its output stays in the private folder, never in the repo.
 
 **GEO (AI answers).** ChatGPT search leans on Bing's index, so IndexNow plus a truthful sitemap is the main lever. Also:
