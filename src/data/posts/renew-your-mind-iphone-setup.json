@@ -76,11 +76,11 @@
     },
     {
       "type": "paragraph",
-      "text": "Two failure modes kill most renewal-via-phone attempts. First — **you set it once and forget it**. A static verse wallpaper goes invisible by day ten because your brain habituates to anything unchanging (the neuroscience term is *neural adaptation*). The renewal stops because the input stops registering, even though the wallpaper is still there. Renewal requires *rotation*, not a one-time install."
+      "text": "Two failure modes kill most renewal-via-phone attempts. First — **you set it once and forget it**. A static verse wallpaper goes invisible by day ten because your brain habituates to anything unchanging (the neuroscience term is *neural adaptation*). The renewal stops because the input stops registering, even though the wallpaper is still there. Renewal requires *changing the input*, not a one-time install."
     },
     {
       "type": "paragraph",
-      "text": "Second — **the curation work crushes the habit**. Picking the right verse for today's mood requires you to already know the Bible well enough to choose well. The people who'd benefit most from a renewal setup are often the people who can't yet curate it well from a cold start. **FaithWall helps with both problems**: you pick a verse — by book, chapter and verse, or by search — and the widget rotates fresh verses after it so your brain never adapts. You pick the season and the first verse; the widget brings fresh ones after it."
+      "text": "Second — **the curation work crushes the habit**. Picking the right verse for today's mood requires you to already know the Bible well enough to choose well. The people who'd benefit most from a renewal setup are often the people who can't yet curate it well from a cold start. **FaithWall helps with both problems**: you pick a verse — by book, chapter and verse, or by search — and, if you turn on the optional Auto-rotate verses setting (off by default), the widget rotates fresh verses after it so your brain doesn't adapt. You pick the season and the verse; with Auto-rotate verses on, the widget brings fresh ones after it."
     },
     {
       "type": "verse",
@@ -96,7 +96,7 @@
       "type": "steps",
       "items": [
         "**Pick the season.** Name what your mind is fighting right now — anxiety, comparison, fear, lust, anger. This is the theme for the next 30 days.",
-        "**Choose one verse** for your lock screen matched to that season. Add the widget for daily rotation, not just a static wallpaper.",
+        "**Choose one verse** for your lock screen matched to that season. Add the widget (with Auto-rotate verses on if you want daily rotation), not just a static wallpaper.",
         "**Rename your 7am alarm** to a one-line truth that counters the season's lie. (\"He is for you.\" \"Today is not yours to fix.\" \"Be still.\")",
         "**Re-order your home screen dock**: move social to the second screen; put Bible app, weather, and clock in the bottom row.",
         "**Build one Focus mode** — Quiet Time, 6–7am — with a Scripture lock screen distinct from the daily one. Two different inputs for two different moments.",

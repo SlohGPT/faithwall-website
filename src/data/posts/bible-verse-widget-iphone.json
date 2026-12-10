@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Bible Verse Widget iPhone: The Setup That Actually Rotates",
-    "description": "A bible verse widget iphone setup that actually updates itself — lock screen vs home screen widgets, StandBy, and the 60-second FaithWall install.",
+    "description": "A bible verse widget iphone setup with optional auto-rotating verses — lock screen vs home screen widgets, StandBy, and the 60-second FaithWall install.",
     "date": "August 16, 2026",
     "datePublished": "2026-08-16T09:00:00.000Z",
     "dateModified": "2026-11-16T09:00:00.000Z",
@@ -20,7 +20,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Widgets solved the open-the-app problem for weather, calendars, and reminders years ago. A **bible verse widget iphone** setup finally does the same for Scripture — instead of opening an app to check today's verse, it just sits there, on the lock screen or the home screen, always current. FaithWall is the app built specifically for that job: the widget starts with the verse you chose, and with the optional Auto-rotate verses setting turned on it can show a fresh verse on a schedule, no daily swap, no screenshot-and-crop routine."
+      "text": "Widgets solved the open-the-app problem for weather, calendars, and reminders years ago. A **bible verse widget iphone** setup finally does the same for Scripture — instead of opening an app to look up a verse, it just sits there, on the lock screen or the home screen. FaithWall is the app built specifically for that job: the widget starts with the verse you chose, and with the optional Auto-rotate verses setting turned on it can show a fresh verse on a schedule, no daily swap, no screenshot-and-crop routine."
     },
     {
       "type": "paragraph",
@@ -33,13 +33,13 @@
     },
     {
       "type": "paragraph",
-      "text": "A **wallpaper** is a static image you set once and look at until you change it. A **widget** is a small live block of content that can update on its own schedule — today's verse, a streak counter, a date — without you touching the lock screen at all. Wallpapers don't move until you move them; widgets do the moving for you."
+      "text": "A **wallpaper** is a static image you set once and look at until you change it. A **widget** is a small live block of content that can update on its own schedule — a verse, a streak counter, a date — without you touching the lock screen at all. Wallpapers don't move until you move them; widgets do the moving for you."
     },
     {
       "type": "list",
       "items": [
         "**Wallpaper** — best for one anchor verse you want to sit with for a season, full-bleed and unmissable.",
-        "**Lock screen widget** — small, glanceable, lives above or below the clock; best for a daily-rotating verse.",
+        "**Lock screen widget** — small, glanceable, lives above or below the clock; best for a verse you want in a glance.",
         "**Home screen widget** — bigger, sits among your apps; best when you check your home screen more than your lock screen."
       ]
     },
@@ -50,16 +50,16 @@
     },
     {
       "type": "paragraph",
-      "text": "Setting up a rotating verse widget takes five taps."
+      "text": "Setting up a verse widget takes five taps."
     },
     {
       "type": "steps",
       "items": [
         "Download **FaithWall** from the App Store.",
         "Open the app and pick your verse: search, or browse by book, chapter and verse.",
-        "Choose the lock screen widget for daily rotation above the clock, or the home screen widget for a bigger tile.",
+        "Choose the lock screen widget above the clock, or the home screen widget for a bigger tile.",
         "Long-press the screen, tap **+**, search for it, and drop the widget where you'll actually see it.",
-        "Rotation runs on its own from here — change your verse anytime in the app."
+        "Your verse shows in the widget from here — change it anytime in the app, and turn on the optional Auto-rotate verses setting if you want random verses on a schedule."
       ]
     },
     {
@@ -74,19 +74,19 @@
     },
     {
       "type": "paragraph",
-      "text": "Three widgets are worth the real estate: a rotating verse widget, YouVersion's Verse of the Day widget, and Dwell's audio shortcut — and only one of them changes on its own without you opening an app first."
+      "text": "Three widgets are worth the real estate: a verse widget, YouVersion's Verse of the Day widget, and Dwell's audio shortcut — and two of them can show a different verse without you opening an app first."
     },
     {
       "type": "list",
       "items": [
-        "**FaithWall's verse widget** — for the lock screen or home screen, rotating automatically through random Bible verses, starting with the one you pick. The pick if you want a verse that actually changes without you touching it.",
+        "**FaithWall's verse widget** — for the lock screen or home screen, showing the verse you pick, or random Bible verses if you turn on the optional Auto-rotate verses setting (off by default). The pick if you want your own verse, with optional rotation.",
         "**YouVersion's Verse of the Day widget** — home screen only, and it refreshes on the app's own daily cycle rather than starting from a verse you choose. Good if you're already reading in YouVersion and want the same verse to follow you out of the app.",
         "**Dwell's audio widget** — a one-tap shortcut into a listening session, not a text widget at all. It's solving a different job entirely — hearing Scripture, not seeing it — worth pairing with a verse widget, not choosing instead of one."
       ]
     },
     {
       "type": "paragraph",
-      "text": "Want the daily-rotation angle in more depth on the wallpaper side? Our [verse of the day lock screen setup](/blog/verse-of-the-day-lock-screen-iphone) covers that pattern. If you're layering the widget on top of an actual reading plan, the [Bible reading plan widget guide](/blog/bible-reading-plan-widget-iphone) covers the input side — this post is about the standalone verse, not the day's chapter."
+      "text": "Want the one-verse-a-day angle in more depth on the wallpaper side? Our [verse of the day lock screen setup](/blog/verse-of-the-day-lock-screen-iphone) covers that pattern. If you're layering the widget on top of an actual reading plan, the [Bible reading plan widget guide](/blog/bible-reading-plan-widget-iphone) covers the input side — this post is about the standalone verse, not the day's chapter."
     },
     {
       "type": "heading",
@@ -95,7 +95,7 @@
     },
     {
       "type": "paragraph",
-      "text": "StandBy turns a charging iPhone, set sideways, into a small always-on display — and a **scripture widget lock screen** setup is one of the better things to put on it. Prop the phone up overnight or on a desk stand, and a rotating verse sits there in landscape the whole time you're not holding the phone — a second surface most people never think to use for Scripture at all."
+      "text": "StandBy turns a charging iPhone, set sideways, into a small always-on display — and a **scripture widget lock screen** setup is one of the better things to put on it. Prop the phone up overnight or on a desk stand, and a verse sits there in landscape the whole time you're not holding the phone — a second surface most people never think to use for Scripture at all."
     },
     {
       "type": "stat",
@@ -114,7 +114,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Two problems sink most DIY widget attempts. **Curation effort** — picking the right verse for today requires knowing the Bible well enough to choose one, which is exactly the barrier a widget is supposed to remove. **FaithWall solves this**: you pick one verse — by book, chapter and verse, or by search — and the widget brings the rest, so there is no daily choosing. **Rotation breaks by week two** — a widget you manually refresh from a screenshot dies the same way a manual wallpaper does; a widget that rotates verses for you keeps rotating on its own, still fresh a month in, not just on day one."
+      "text": "Two problems sink most DIY widget attempts. **Curation effort** — picking the right verse for today requires knowing the Bible well enough to choose one, which is exactly the barrier a widget is supposed to remove. **FaithWall solves this**: you pick one verse — by book, chapter and verse, or by search — and, if you turn on the optional Auto-rotate verses setting, the widget brings the rest, so there is no daily choosing. **Rotation breaks by week two** — a widget you manually refresh from a screenshot dies the same way a manual wallpaper does; a widget with Auto-rotate verses turned on keeps rotating without you, still fresh a month in, not just on day one."
     },
     {
       "type": "important",
@@ -136,7 +136,7 @@
     },
     {
       "type": "paragraph",
-      "text": "For a **bible verse widget iphone** setup, download FaithWall, pick a verse, then long-press your lock screen or home screen, tap the +, and place the widget — it starts with your verse and then rotates random Bible verses automatically."
+      "text": "For a **bible verse widget iphone** setup, download FaithWall, pick a verse, then long-press your lock screen or home screen, tap the +, and place the widget — it shows your verse, and with the optional Auto-rotate verses setting turned on it shows random Bible verses on a schedule."
     },
     {
       "type": "heading",
@@ -145,7 +145,7 @@
     },
     {
       "type": "paragraph",
-      "text": "A widget that rotates verses on a schedule does — it changes on its own. Widgets built around a screenshot or a manually-saved image don't update at all until you replace them by hand, which is the habit that tends to die first."
+      "text": "A widget that rotates verses on a schedule does. FaithWall's widget shows your chosen verse, and it changes on its own only if you turn on the optional Auto-rotate verses setting (off by default). Widgets built around a screenshot or a manually-saved image don't update at all until you replace them by hand, which is the habit that tends to die first."
     },
     {
       "type": "heading",
@@ -154,7 +154,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Yes. Add the widget in both places — a small one above the lock screen clock and a larger one on the home screen — and both rotate on their own."
+      "text": "Yes. Add the widget in both places — a small one above the lock screen clock and a larger one on the home screen — and both show your verse (and rotate if you turn on Auto-rotate verses)."
     },
     {
       "type": "heading",

@@ -63,14 +63,14 @@
     },
     {
       "type": "paragraph",
-      "text": "Pick the verse you want to pray from in FaithWall, then show it as a full-screen wallpaper or as a lock-screen widget. For prompts, the widget is the better fit. It starts with your verse and then rotates random Bible verses on a timer, so each glance at your phone can bring a different starting point without you changing anything."
+      "text": "Pick the verse you want to pray from in FaithWall, then show it as a full-screen wallpaper or as a lock-screen widget. For prompts, the widget is the better fit. It shows your verse, and with the optional Auto-rotate verses setting turned on (off by default) it then rotates random Bible verses on a timer, so each glance at your phone can bring a different starting point without you changing anything."
     },
     {
       "type": "steps",
       "items": [
         "Download **FaithWall** from the App Store.",
         "Search or browse to one of the verses below, or your own, and pick it. You choose the starting verse, in any of 24 translations.",
-        "Pick the lock-screen widget and set it to rotate every hour, every 8 hours or once a day.",
+        "Pick the lock-screen widget, turn on the optional Auto-rotate verses setting, and set it to rotate every hour, every 8 hours or once a day.",
         "Press and hold your lock screen, tap **Customize**, choose the lock screen, then tap the widget row under the clock and pick the app's widget."
       ]
     },
@@ -206,7 +206,7 @@
     },
     {
       "type": "paragraph",
-      "text": "You don't choose the rest. Your pick is the first verse, and after it the widget works through a queue of about 90 random Bible verses, so you won't see a repeat for roughly 90 days at the daily setting. Run the three questions on whichever verse comes up. If you want one prompt to stay put, use the wallpaper, which stays on your verse until you pick another."
+      "text": "You don't choose the rest. Your pick is the first verse, and with Auto-rotate verses on, after it the widget works through a queue of about 90 random Bible verses, so you won't see a repeat for roughly 90 days at the daily setting. Run the three questions on whichever verse comes up. If you want one prompt to stay put, use the wallpaper, which stays on your verse until you pick another."
     },
     {
       "type": "heading",

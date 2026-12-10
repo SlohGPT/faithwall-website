@@ -79,7 +79,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Here's the mistake people make trying to get both jobs out of one app. They screenshot a verse from Pray.com's Bible reader and set it as their wallpaper by hand. It looks fine for a few days. Then the crop sits wrong behind the clock widget, and by week two they're back to a photo of the dog. An audio-and-reading app was never designed for the lock-screen surface — its images are built to be looked at inside the app, not glanced at for half a second from across a room. That's the exact gap **FaithWall** was built to close: no screenshotting, no manual re-crop, just your chosen verse and a widget that keeps rotating fresh ones on its own."
+      "text": "Here's the mistake people make trying to get both jobs out of one app. They screenshot a verse from Pray.com's Bible reader and set it as their wallpaper by hand. It looks fine for a few days. Then the crop sits wrong behind the clock widget, and by week two they're back to a photo of the dog. An audio-and-reading app was never designed for the lock-screen surface — its images are built to be looked at inside the app, not glanced at for half a second from across a room. That's the exact gap **FaithWall** was built to close: no screenshotting, no manual re-crop, just your chosen verse, and a widget that can bring fresh ones if you turn on the optional Auto-rotate verses setting."
     },
     {
       "type": "tip",

@@ -310,14 +310,14 @@
       "heading": "How can I get a new Bible verse every day without remaking the wallpaper?",
       "paragraphs": [
         "A wallpaper you make by hand stays the same until you rebuild it. FaithWall, an iPhone app, takes over that chore: you choose a verse in the app, and it reaches your lock screen as a full-screen wallpaper or a lock-screen widget, so you stop opening an editor every time you want a different verse.",
-        "You pick the verse yourself, by book, chapter and verse or by search, in 24 translations. From there it gets onto the lock screen one of two ways: as a full-screen wallpaper that an Apple Shortcut applies, or as a lock-screen widget that starts with the verse you picked and then shows random verses hourly, every 8 hours, or daily. Wallpaper backgrounds include 15 Faith Wallpapers, your own photos, gradients, and plain black or gray."
+        "You pick the verse yourself, by book, chapter and verse or by search, in 24 translations. From there it gets onto the lock screen one of two ways: as a full-screen wallpaper that an Apple Shortcut applies and that stays until you pick another verse, or as a lock-screen widget that shows the verse you picked. The optional Auto-rotate verses setting, off by default, makes the widget show random verses instead, hourly, every 8 hours, or daily. Wallpaper backgrounds include 15 Faith Wallpapers, your own photos, gradients, and plain black or gray."
       ],
       "more": "Want to read more first? See the [[daily-scripture-lock-screen|daily Scripture lock screen guide]], or the [[random-verse|random Bible verse generator]] if you need a verse to start with."
     }
   },
   "cta": {
     "heading": "Put a verse on your lock screen without remaking it",
-    "text": "In FaithWall, an iPhone app, you pick the verse yourself, by book, chapter and verse or by search, in 24 translations. It then reaches your lock screen as a full-screen wallpaper applied by an Apple Shortcut, or as a lock-screen widget that starts with the verse you picked and then shows random verses hourly, every 8 hours, or daily.",
+    "text": "In FaithWall, an iPhone app, you pick the verse yourself, by book, chapter and verse or by search, in 24 translations. It then reaches your lock screen as a full-screen wallpaper applied by an Apple Shortcut, or as a lock-screen widget that shows the verse you picked (an optional Auto-rotate verses setting, off by default, makes it show random verses instead, hourly, every 8 hours, or daily).",
     "backgrounds": "Wallpaper backgrounds include 15 Faith Wallpapers, your own photos, gradients, and plain black or gray."
   },
   "faq": {
@@ -345,7 +345,7 @@
       },
       {
         "question": "What is the difference between this maker and FaithWall?",
-        "answer": "This page makes one image that you set by hand. FaithWall is an iPhone app where you pick a verse (by reference or by search, in 24 translations) and it puts the verse on your lock screen as a wallpaper applied by an Apple Shortcut, or as a lock-screen widget that starts with the verse you picked and then shows random verses."
+        "answer": "This page makes one image that you set by hand. FaithWall is an iPhone app where you pick a verse (by reference or by search, in 24 translations) and it puts the verse on your lock screen as a wallpaper applied by an Apple Shortcut, or as a lock-screen widget that shows the verse you picked (an optional Auto-rotate verses setting, off by default, makes it show random verses instead)."
       }
     ]
   },

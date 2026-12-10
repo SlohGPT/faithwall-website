@@ -56,7 +56,7 @@
       "type": "list",
       "items": [
         "**Wallpaper** — best when you want to live with one anchor verse for a season. Think Philippians 4:13 for a hard month, or Psalm 23 during grief.",
-        "**Widget** — best when you want a fresh verse every day. FaithWall's widget starts with your chosen verse, then rotates random Bible verses on the schedule you set — hourly, every 8 hours, or daily.",
+        "**Widget** — best when you want a verse in a small tile, with optional fresh verses. FaithWall's widget shows your chosen verse; if you turn on the optional Auto-rotate verses setting (off by default), it shows random Bible verses instead, hourly, every 8 hours, or daily.",
         "**Switching** — the wallpaper setup and the widget setup are separate. You pick one, and you can change it in Settings (switching clears the saved verse, so pick a verse again)."
       ]
     },

@@ -20,7 +20,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Everyone wants the **verse of the day lock screen iphone** experience — a verse meeting you each morning without you opening an app. The hard part is that most \"verse of the day\" features live inside an app. YouVersion has one. Bible.com email has one. Daily-verse widgets exist. But they all share the same flaw: *you have to open something to see today's verse*. FaithWall puts a verse you chose on the one surface you genuinely can't avoid — the lock screen itself — so you see it without opening anything."
+      "text": "Everyone wants the **verse of the day lock screen iphone** experience — a verse waiting for you whenever you look at your phone, without you opening an app. The hard part is that most \"verse of the day\" features live inside an app. YouVersion has one. Bible.com email has one. Daily-verse widgets exist. But they all share the same flaw: *you have to open something to see the verse*. FaithWall puts a verse you chose on the one surface you genuinely can't avoid — the lock screen itself — so you see it without opening anything."
     },
     {
       "type": "heading",
@@ -107,7 +107,7 @@
       "type": "steps",
       "items": [
         "Download FaithWall from the App Store.",
-        "Pick a verse — on strength, gratitude, anxiety, Psalms or promises. Your chosen verse is your VOTD for the season, and the widget brings fresh ones after it.",
+        "Pick a verse — on strength, gratitude, anxiety, Psalms or promises. Your chosen verse is your VOTD for the season, and in the widget setup, with Auto-rotate verses turned on, the widget brings fresh ones after it.",
         "Choose a wallpaper style — the typography is sized clear of the clock and widgets.",
         "FaithWall applies it through an Apple Shortcut it launches for you — no Camera Roll wallpaper-juggling.",
         "If you turn on the optional Auto-rotate verses setting, the widget rotates on a schedule you set — hourly, every 8 hours or daily. Long-press your lock screen anytime to swap lock screens."
@@ -120,7 +120,7 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Verse ideas for your VOTD rotation"
+      "text": "Verse ideas for your VOTD lock screen"
     },
     {
       "type": "paragraph",

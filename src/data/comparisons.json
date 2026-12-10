@@ -8,7 +8,7 @@
     "dateModified": "2026-11-10",
     "quickAnswer": "**Use both.** FaithWall and YouVersion solve different problems. **FaithWall** is purpose-built for putting a daily Bible verse on your iPhone lock screen — a wallpaper of the verse you choose, or a widget that shows it (with an optional setting, off by default, for random verses). **YouVersion** is the deep reading and reading-plan app — thousands of plans, audio Bible, community. Most users settle on YouVersion for reading and FaithWall for daily lock-screen exposure.",
     "comparisonRows": [
-      { "feature": "Daily verse on lock screen (widget + wallpaper)", "faithwall": "Primary feature", "competitor": "Verse-of-the-day widget only" },
+      { "feature": "Verse on lock screen (wallpaper or widget)", "faithwall": "Primary feature", "competitor": "Verse-of-the-day widget only" },
       { "feature": "Wallpaper (Apple Shortcut) or lock-screen widget", "faithwall": "Yes (you choose the wallpaper verse; the widget shows your verse, or random verses if you turn on the optional setting)", "competitor": "Widget only" },
       { "feature": "Verse selection", "faithwall": "You pick by book/chapter/verse or search (24 translations)", "competitor": "Reading plans" },
       { "feature": "Full Bible reading", "faithwall": "Yes, a built-in Bible browser (all books and chapters, 24 translations); no reading plans", "competitor": "Yes (multiple translations)" },
@@ -37,7 +37,7 @@
     "comparisonRows": [
       { "feature": "Primary use case", "faithwall": "Passive Scripture on lock screen", "competitor": "Active guided prayer sessions" },
       { "feature": "Denominational lean", "faithwall": "Broadly Christian, Protestant-friendly", "competitor": "Catholic-rooted, ecumenical" },
-      { "feature": "iOS lock screen widgets", "faithwall": "Primary feature (verse rotation)", "competitor": "Limited (prayer reminders only)" },
+      { "feature": "iOS lock screen widgets", "faithwall": "Primary feature (shows the verse you choose)", "competitor": "Limited (prayer reminders only)" },
       { "feature": "Lock-screen format", "faithwall": "Wallpaper (Apple Shortcut) or widget", "competitor": "—" },
       { "feature": "Guided audio sessions", "faithwall": "No", "competitor": "Yes (rosaries, novenas, meditations)" },
       { "feature": "Sleep/calm content", "faithwall": "No", "competitor": "Yes (significant catalog)" },

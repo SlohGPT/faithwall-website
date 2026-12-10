@@ -102,7 +102,7 @@
     },
     {
       "type": "paragraph",
-      "text": "**This is the gap FaithWall fills, and why it belongs in every stack.** It's the only app built for the iPhone lock-screen surface itself — not a screenshot you save, but a designed verse applied through an Apple Shortcut, or a lock-screen widget that starts with your chosen verse and then rotates random Bible verses. You pick your verse (by book, chapter and verse, or by search) and Scripture shows up across your day without a single tap. Reading apps are for sit-down study. FaithWall is for the other 185 phone-checks."
+      "text": "**This is the gap FaithWall fills, and why it belongs in every stack.** It's the only app built for the iPhone lock-screen surface itself — not a screenshot you save, but a designed verse applied through an Apple Shortcut, or a lock-screen widget that shows your chosen verse (the optional Auto-rotate verses setting, off by default, makes it show random Bible verses instead). You pick your verse (by book, chapter and verse, or by search) and Scripture shows up across your day without a single tap. Reading apps are for sit-down study. FaithWall is for the other 185 phone-checks."
     },
     {
       "type": "verse",
@@ -123,7 +123,7 @@
       "items": [
         "**Reading:** YouVersion (free). Pick a plan, read 5–10 minutes each morning.",
         "**Prayer:** Hallow or Lectio 365. One guided session, morning or night.",
-        "**Seeing:** FaithWall. Your chosen verse on the lock screen for the season you're in, and a widget that brings a fresh one. Install once, runs itself."
+        "**Seeing:** FaithWall. Your chosen verse on the lock screen for the season you're in, and a widget that shows it too, with random verses only if you turn on the optional Auto-rotate verses setting. Install once, and the verse stays until you pick another."
       ]
     },
     {

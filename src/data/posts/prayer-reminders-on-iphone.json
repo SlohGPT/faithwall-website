@@ -115,7 +115,7 @@
       "type": "list",
       "items": [
         "**Daily prayer focus widget** — surfaces one person, one verse, or one theme each day. The thing you commit to pray for, on the screen you check 186 times.",
-        "**Verse rotation widget** — a different verse each time it rotates, starting with the one you choose and continuing with random Bible verses.",
+        "**Verse rotation widget** — shows the verse you choose, or a different random Bible verse each time it rotates if you turn on FaithWall's optional Auto-rotate verses setting.",
         "**Prayer list widget** — your committed list, alphabetical. Tap to mark prayed."
       ]
     },

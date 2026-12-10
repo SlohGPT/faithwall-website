@@ -2,6 +2,10 @@
 
 Items the SEO autopilot can't do itself. Newest first. Resolved items are deleted at each weekly refresh, not archived here — the queue and `SEO-STRATEGY.md` carry the history.
 
+## 2026-12-10 (autopilot: p78, the widget-rotation wording)
+
+- **Optional, your call: a third title says "rotates".** p78 fixed the opt-in wording in the body of about 25 posts, two pillars, two compare labels and the wallpaper maker, but changed no titles. Besides the two titles in the 2026-11-05 note below, "Bible Verse Widget iPhone: The Setup That Actually Rotates" (`/blog/bible-verse-widget-iphone`) also stays as it is, since the widget does rotate once Auto-rotate verses is on. Write a line here if you want any of the three changed.
+
 ## 2026-12-08 (autopilot: p66, the hub's NLT row swap)
 
 - **The hub's ninth app is now Literal Word: Bible & Lexicon (you can reverse it).** `/blog/best-free-bible-app-iphone` no longer ranks Tyndale's NLT Bible App, which is not on the US App Store. You left no line choosing another option, so the default from the 11-09 refresh ran: the slot went to Literal Word, a reader whose App Store listing says it has no ads and works offline, with five word-for-word translations (NASB 1995, LSB, ESV, NKJV, KJV). It does not carry the NLT, and the page says so. The count stays ten, and the title, headings and meta description are unchanged. To reverse it, revert the commit `seo: p66 — hub NLT row swapped for Literal Word`, or write here which option you want instead (drop the row, or another app).

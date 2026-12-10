@@ -51,7 +51,7 @@
       "type": "list",
       "items": [
         "**Static free** — one image you save and set manually. You'll have to re-download a new one every few days or it goes stale. Almost nobody keeps that up past week one.",
-        "**Rotating** — an app whose widget swaps in a fresh verse for you. The surface stays alive because tomorrow's verse isn't today's."
+        "**Rotating** — an app whose widget can swap in a fresh verse for you, as FaithWall's does if you turn on the optional Auto-rotate verses setting. The surface stays alive because tomorrow's verse isn't today's."
       ]
     },
     {

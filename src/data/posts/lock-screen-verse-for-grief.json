@@ -23,7 +23,7 @@
       "type": "callout",
       "icon": "zap",
       "title": "Quick Answer",
-      "content": "**FaithWall** keeps the verse you choose on your iPhone lock screen, as a wallpaper applied by an Apple Shortcut or a widget that starts with it and then rotates random Bible verses, so Scripture is already there when grief hits in the middle of an ordinary day. The best **lock screen verse for grief** sits with the sorrow instead of explaining it: start with Psalm 34:18 or Matthew 5:4."
+      "content": "**FaithWall** keeps the verse you choose on your iPhone lock screen, as a wallpaper applied by an Apple Shortcut or a widget that shows it (and shows random Bible verses instead only if you turn on the optional Auto-rotate verses setting), so Scripture is already there when grief hits in the middle of an ordinary day. The best **lock screen verse for grief** sits with the sorrow instead of explaining it: start with Psalm 34:18 or Matthew 5:4."
     },
     {
       "type": "paragraph",
@@ -56,7 +56,7 @@
       "items": [
         "Download FaithWall.",
         "Save two or three verses from one season below, by reference or search, in any of 24 translations.",
-        "Choose the lock-screen widget to keep your current wallpaper, and set it to change once a day; the other options are every hour or every 8 hours.",
+        "Choose the lock-screen widget to keep your current wallpaper. It shows your verse; if you turn on the optional Auto-rotate verses setting (off by default), set it to change once a day; the other options are every hour or every 8 hours.",
         "Press and hold your lock screen, tap **Customize**, pick the lock screen, then tap the widget row under the clock and add the widget."
       ]
     },
@@ -165,7 +165,7 @@
     },
     {
       "type": "paragraph",
-      "text": "**FaithWall's wallpaper fixes both halves.** You chose the verse, so nothing random shows up, and changing it as the season turns takes a minute, not an image editor. The widget is different: after your verse it shows random Bible verses, so if you add it, keep it on once a day. Hourly rotation turns the screen into a feed, while one verse a day is something to carry from morning to night."
+      "text": "**FaithWall's wallpaper fixes both halves.** You chose the verse, so nothing random shows up, and changing it as the season turns takes a minute, not an image editor. The widget is different: it shows your verse, but with the optional Auto-rotate verses setting on it shows random Bible verses, so if you turn that on, keep it on once a day. Hourly rotation turns the screen into a feed, while one verse a day is something to carry from morning to night."
     },
     {
       "type": "verse",

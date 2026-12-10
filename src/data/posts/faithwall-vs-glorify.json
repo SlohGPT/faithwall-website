@@ -38,7 +38,7 @@
     },
     {
       "type": "paragraph",
-      "text": "FaithWall does one thing on purpose. It puts daily Scripture on the **iPhone lock screen** — the surface you already see more than any other — and its widget rotates fresh verses automatically, starting with the one you choose. There's no session to start, no streak to protect, no audio to press play on. You pick up your phone to check the time, and a verse is already there. It's the daily-exposure piece an open-the-app devotional can't cover by design."
+      "text": "FaithWall does one thing on purpose. It puts daily Scripture on the **iPhone lock screen** — the surface you already see more than any other — and its widget shows the verse you choose (the optional Auto-rotate verses setting, off by default, makes it show fresh random verses instead). There's no session to start, no streak to protect, no audio to press play on. You pick up your phone to check the time, and a verse is already there. It's the daily-exposure piece an open-the-app devotional can't cover by design."
     },
     {
       "type": "heading",
@@ -89,7 +89,7 @@
       "type": "steps",
       "items": [
         "Install **FaithWall** first and pick a verse; it applies it through an Apple Shortcut.",
-        "Let the widget rotate a fresh verse onto your lock screen automatically; that's your all-day baseline.",
+        "Add the widget, and turn on the optional Auto-rotate verses setting if you want fresh verses on a schedule; that's your all-day baseline.",
         "Add Glorify if you want a guided morning devotional and worship for sit-down time.",
         "Pair both with a **Quiet Time** Focus mode (iOS 16+) so the devotional block stays interruption-free."
       ]
