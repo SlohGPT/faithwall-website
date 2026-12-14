@@ -1,7 +1,7 @@
 {
   "engine_version": "1.2.0",
   "site": "faithwall.app",
-  "updated": "2026-12-07",
+  "updated": "2026-12-14",
   "clusters": [
     {
       "id": "random-bible-verse-generator",
@@ -53,8 +53,6 @@
       "content_type": "tool-page",
       "target_url": "/random-bible-verse",
       "decision": "hold",
-      "hold_reason": "queued as p70 (title and description only) until 2026-12-02",
-      "held_until": "2026-12-02",
       "evidence": [
         {
           "type": "gsc",
@@ -65,10 +63,19 @@
           "type": "autocomplete",
           "fetched": "2026-11-16",
           "note": "Autocomplete adds randomizer, wheel, birthday and translation phrasings to the generator seeds"
+        },
+        {
+          "type": "ads",
+          "fetched": "2026-12-07",
+          "source": "Google Keyword Planner (US, English), pulled by the SEO hub, tools/demand.py",
+          "note": "Band only (Keyword Planner range for the best member of this cluster)."
         }
       ],
       "queue_id": "p70",
-      "notes": "Misspelt and joined-up forms (bibleizer, randombibleverse and others) land here too. NIV, ESV and NKJV are link-only, never embedded. Wheel and birthday ideas wait for after p70 and Karol's copy review."
+      "notes": "Misspelt and joined-up forms (bibleizer, randombibleverse and others) land here too. NIV, ESV and NKJV are link-only, never embedded. Wheel and birthday ideas wait for after p70 and Karol's copy review.",
+      "volume_band": "10k+",
+      "hold_reason": "open drop watch on the page (deadline 2026-12-15); no edits until it closes",
+      "held_until": "2026-12-15"
     },
     {
       "id": "random-bible-chapter",
@@ -107,8 +114,6 @@
       "content_type": "tool-page",
       "target_url": "/random-bible-verse",
       "decision": "hold",
-      "hold_reason": "the tool page is queued as p70 until 2026-12-02",
-      "held_until": "2026-12-02",
       "evidence": [
         {
           "type": "gsc",
@@ -119,10 +124,19 @@
           "type": "autocomplete",
           "fetched": "2026-11-16",
           "note": "The randomizer and chapter generator seeds return chapter, book, story and study phrasings"
+        },
+        {
+          "type": "ads",
+          "fetched": "2026-12-07",
+          "source": "Google Keyword Planner (US, English), pulled by the SEO hub, tools/demand.py",
+          "note": "Band only (Keyword Planner range for the best member of this cluster)."
         }
       ],
       "queue_id": "p70",
-      "notes": "After p70: serve chapter, book and passage picks as a mode on the same tool page, not as a new page."
+      "notes": "After p70: serve chapter, book and passage picks as a mode on the same tool page, not as a new page.",
+      "volume_band": "10k+",
+      "hold_reason": "open drop watch on the page (deadline 2026-12-15); no edits until it closes",
+      "held_until": "2026-12-15"
     },
     {
       "id": "bible-verse-lock-screen-app",
@@ -149,9 +163,7 @@
       "intent": "app-install",
       "content_type": "money-page",
       "target_url": "/best-bible-verse-lock-screen-apps",
-      "decision": "hold",
-      "hold_reason": "p72 control group until 2026-12-02 (conversion-layer read-out)",
-      "held_until": "2026-12-02",
+      "decision": "monitor",
       "aso_handoff": true,
       "evidence": [
         {
@@ -163,9 +175,16 @@
           "type": "autocomplete",
           "fetched": "2026-11-16",
           "note": "The lock screen seed returns app, free and widget phrasings"
+        },
+        {
+          "type": "ads",
+          "fetched": "2026-12-07",
+          "source": "Google Keyword Planner (US, English), pulled by the SEO hub, tools/demand.py",
+          "note": "Band only (Keyword Planner range for the best member of this cluster)."
         }
       ],
-      "notes": "Matches the App Store title, Lock Screen Bible Verse, so the ASO work shares it. Free is recorded as demand only: free to download is the only allowed phrase about FaithWall."
+      "notes": "Matches the App Store title, Lock Screen Bible Verse, so the ASO work shares it. Free is recorded as demand only: free to download is the only allowed phrase about FaithWall. 2026-12-14: hold released 12-09; growing visibility on the first results page.",
+      "volume_band": "100-1k"
     },
     {
       "id": "bible-verse-on-lock-screen",
@@ -193,9 +212,7 @@
       "intent": "how-to",
       "content_type": "pillar",
       "target_url": "/daily-scripture-lock-screen",
-      "decision": "hold",
-      "hold_reason": "p72 control group until 2026-12-02 (conversion-layer read-out)",
-      "held_until": "2026-12-02",
+      "decision": "depth-pass",
       "evidence": [
         {
           "type": "gsc",
@@ -206,9 +223,16 @@
           "type": "autocomplete",
           "fetched": "2026-11-16",
           "note": "The lock screen seed confirms iPhone, wallpaper and free phrasings"
+        },
+        {
+          "type": "ads",
+          "fetched": "2026-12-07",
+          "source": "Google Keyword Planner (US, English), pulled by the SEO hub, tools/demand.py",
+          "note": "Band only (Keyword Planner range for the best member of this cluster)."
         }
       ],
-      "notes": "Android and laptop phrasings from autocomplete are out of scope: the app is iPhone only."
+      "notes": "Android and laptop phrasings from autocomplete are out of scope: the app is iPhone only. 2026-12-14: hold released 12-09; the pillar is softening, next candidate for the weekly depth slot once the release can be read (from 12-23).",
+      "volume_band": "1k-10k"
     },
     {
       "id": "short-bible-verses-for-lock-screen",
@@ -220,9 +244,7 @@
       "intent": "informational",
       "content_type": "blog",
       "target_url": "/blog/short-bible-verses-for-lock-screen",
-      "decision": "hold",
-      "hold_reason": "queued as p63 (consolidation audit) until 2026-12-02",
-      "held_until": "2026-12-02",
+      "decision": "monitor",
       "evidence": [
         {
           "type": "gsc",
@@ -233,10 +255,17 @@
           "type": "gsc",
           "fetched": "2026-11-23",
           "note": "URL Inspection lists the post as indexed now; the pillar still gets the phrase"
+        },
+        {
+          "type": "ads",
+          "fetched": "2026-12-07",
+          "source": "Google Keyword Planner (US, English), pulled by the SEO hub, tools/demand.py",
+          "note": "Band only (Keyword Planner range for the best member of this cluster)."
         }
       ],
-      "queue_id": "p63",
-      "notes": "The §5 lesson case. p63 decides whether the post merges into the pillar."
+      "queue_id": "p79",
+      "notes": "The §5 lesson case. p63 decides whether the post merges into the pillar. 2026-12-14: p79 kept the post live; it earns its first clicks.",
+      "volume_band": "10-100"
     },
     {
       "id": "christian-lock-screen-for-men",
@@ -261,10 +290,17 @@
           "type": "gsc",
           "fetched": "2026-11-20",
           "note": "Indexed the day it was published; first impressions on the post itself"
+        },
+        {
+          "type": "ads",
+          "fetched": "2026-12-07",
+          "source": "Google Keyword Planner (US, English), pulled by the SEO hub, tools/demand.py",
+          "note": "Band only (Keyword Planner range for the best member of this cluster)."
         }
       ],
       "queue_id": "p68",
-      "notes": "Published 2026-11-18 (p68). New-page gate (SEO-STRATEGY §6): read at day 14 and day 42. Cover all three phrasings naturally. KJV text only."
+      "notes": "Published 2026-11-18 (p68). New-page gate (SEO-STRATEGY §6): read at day 14 and day 42. Cover all three phrasings naturally. KJV text only.",
+      "volume_band": "10-100"
     },
     {
       "id": "christian-lock-screen",
@@ -288,9 +324,16 @@
           "type": "autocomplete",
           "fetched": "2026-11-16",
           "note": "The seed returns wallpaper, iPhone, widget and aesthetic phrasings; no page of ours shows for it yet"
+        },
+        {
+          "type": "ads",
+          "fetched": "2026-12-07",
+          "source": "Google Keyword Planner (US, English), pulled by the SEO hub, tools/demand.py",
+          "note": "Band only (Keyword Planner range for the best member of this cluster)."
         }
       ],
-      "notes": "No new URL: the pillar /daily-scripture-lock-screen is the natural owner after the read-out, and p68 covers the men's variant. Laptop phrasings are out of scope."
+      "notes": "No new URL: the pillar /daily-scripture-lock-screen is the natural owner after the read-out, and p68 covers the men's variant. Laptop phrasings are out of scope.",
+      "volume_band": "100-1k"
     },
     {
       "id": "bible-verse-widget",
@@ -313,9 +356,7 @@
       "intent": "app-install",
       "content_type": "blog",
       "target_url": "/blog/bible-verse-widget-iphone",
-      "decision": "hold",
-      "hold_reason": "p72 control group until 2026-12-02 (conversion-layer read-out)",
-      "held_until": "2026-12-02",
+      "decision": "depth-pass",
       "aso_handoff": true,
       "evidence": [
         {
@@ -327,9 +368,16 @@
           "type": "autocomplete",
           "fetched": "2026-11-16",
           "note": "The widget seed returns iPhone, app, free and lock screen phrasings"
+        },
+        {
+          "type": "ads",
+          "fetched": "2026-12-07",
+          "source": "Google Keyword Planner (US, English), pulled by the SEO hub, tools/demand.py",
+          "note": "Band only (Keyword Planner range for the best member of this cluster)."
         }
       ],
-      "notes": "Widget fact: it shows the picked verse, then random verses. Mac, Android and Notion phrasings are out of scope."
+      "notes": "Widget fact: it shows the picked verse; random verses only with the optional Auto-rotate verses setting, off by default. Mac, Android and Notion phrasings are out of scope. 2026-12-14: hold released 12-09; scripture widget phrasings belong on this page, not on a new one. Queue after the 12-23 read.",
+      "volume_band": "1k-10k"
     },
     {
       "id": "bible-verse-wallpaper-maker",
@@ -375,9 +423,16 @@
           "type": "autocomplete",
           "fetched": "2026-11-16",
           "note": "The wallpaper seed returns phone, black, aesthetic and image-quality phrasings"
+        },
+        {
+          "type": "ads",
+          "fetched": "2026-12-07",
+          "source": "Google Keyword Planner (US, English), pulled by the SEO hub, tools/demand.py",
+          "note": "Band only (Keyword Planner range for the best member of this cluster)."
         }
       ],
-      "notes": "After the read-out: style presets people ask for (black, aesthetic) and a short how-to. Check overlap with /blog/scripture-wallpaper-for-iphone-free first. Laptop and desktop phrasings are out of scope."
+      "notes": "After the read-out: style presets people ask for (black, aesthetic) and a short how-to. Check overlap with /blog/scripture-wallpaper-for-iphone-free first. Laptop and desktop phrasings are out of scope.",
+      "volume_band": "10k+"
     },
     {
       "id": "christian-wallpaper-app",
@@ -417,9 +472,17 @@
           "type": "gsc",
           "fetched": "2026-11-20",
           "note": "The draft proposed the phone and iPhone Christian wallpaper phrasings as a new post; the roundup already gets them, so they join this cluster"
+        },
+        {
+          "type": "ads",
+          "fetched": "2026-12-07",
+          "source": "Google Keyword Planner (US, English), pulled by the SEO hub, tools/demand.py",
+          "note": "Band only (Keyword Planner range for the best member of this cluster)."
         }
       ],
-      "notes": "After the read-out: answer the changes-every-day question honestly (the wallpaper shows one picked verse; the widget changes) and Holy Finger only after checking it exists. Link to the maker; don't merge."
+      "notes": "After the read-out: answer the changes-every-day question honestly (the wallpaper shows one picked verse; the widget changes) and Holy Finger only after checking it exists. Link to the maker; don't merge. 2026-12-14: the hold is over; p88 adds real Christian wallpaper apps to the roundup.",
+      "volume_band": "1k-10k",
+      "queue_id": "p88"
     },
     {
       "id": "best-bible-app-for-iphone",
@@ -460,18 +523,23 @@
       "intent": "compare",
       "content_type": "compare",
       "target_url": "/blog/best-free-bible-app-iphone",
-      "decision": "hold",
-      "hold_reason": "p72 control group until 2026-12-02 (conversion-layer read-out); p66, a factual row swap from 2026-12-08, is the only queued change Read-out 2026-12-07: release; the hold ends when p72 runs (after p66, 12-08). p85 re-reads the page from 12-22.",
-      "held_until": "2026-12-02",
+      "decision": "depth-pass",
       "evidence": [
         {
           "type": "gsc",
           "fetched": "2026-11-13",
           "note": "The hub's family; the plain free bible app phrasings sit far down the results"
+        },
+        {
+          "type": "ads",
+          "fetched": "2026-12-07",
+          "source": "Google Keyword Planner (US, English), pulled by the SEO hub, tools/demand.py",
+          "note": "Band only (Keyword Planner range for the best member of this cluster)."
         }
       ],
-      "queue_id": "p66",
-      "notes": "Free is recorded as demand only, never as a claim about FaithWall."
+      "queue_id": "p85",
+      "notes": "Free is recorded as demand only, never as a claim about FaithWall. 2026-12-14: hold released 12-09; p85 waits for the 12-21 re-read.",
+      "volume_band": "10k+"
     },
     {
       "id": "best-christian-app",
@@ -501,9 +569,7 @@
       "intent": "compare",
       "content_type": "compare",
       "target_url": "/christian-app-comparisons",
-      "decision": "hold",
-      "hold_reason": "p72 control group until 2026-12-02 (conversion-layer read-out)",
-      "held_until": "2026-12-02",
+      "decision": "monitor",
       "evidence": [
         {
           "type": "gsc",
@@ -514,9 +580,16 @@
           "type": "autocomplete",
           "fetched": "2026-11-16",
           "note": "The seed returns audience phrasings: kids, young adults, women, men and bible study"
+        },
+        {
+          "type": "ads",
+          "fetched": "2026-12-07",
+          "source": "Google Keyword Planner (US, English), pulled by the SEO hub, tools/demand.py",
+          "note": "Band only (Keyword Planner range for the best member of this cluster)."
         }
       ],
-      "notes": "Audience phrasings are ideas for sections after the read-out. Android and Reddit variants are out of scope."
+      "notes": "Audience phrasings are ideas for sections after the read-out. Android and Reddit variants are out of scope. 2026-12-14: hold released 12-09.",
+      "volume_band": "100-1k"
     },
     {
       "id": "christian-app-questions",
@@ -539,9 +612,16 @@
           "type": "gsc",
           "fetched": "2026-11-13",
           "note": "Long questions in the AI Mode style reach this dated roundup"
+        },
+        {
+          "type": "ads",
+          "fetched": "2026-12-07",
+          "source": "Google Keyword Planner (US, English), pulled by the SEO hub, tools/demand.py",
+          "note": "Band only (Keyword Planner range for the best member of this cluster)."
         }
       ],
-      "notes": "This roundup and /christian-app-comparisons serve the same intent: a consolidation question for the prune-merge audit after the read-out."
+      "notes": "This roundup and /christian-app-comparisons serve the same intent: a consolidation question for the prune-merge audit after the read-out.",
+      "volume_band": "1k-10k"
     },
     {
       "id": "best-prayer-app",
@@ -584,9 +664,16 @@
           "type": "autocomplete",
           "fetched": "2026-11-16",
           "note": "The seed adds catholic, christian and what-is-a-good-prayer-app phrasings"
+        },
+        {
+          "type": "ads",
+          "fetched": "2026-12-07",
+          "source": "Google Keyword Planner (US, English), pulled by the SEO hub, tools/demand.py",
+          "note": "Band only (Keyword Planner range for the best member of this cluster)."
         }
       ],
-      "notes": "After the read-out: the title and description name daily prayer on iPhone, and a short answer covers what makes a good prayer app. Islam and Muslim prayer app phrasings are out of scope."
+      "notes": "After the read-out: the title and description name daily prayer on iPhone, and a short answer covers what makes a good prayer app. Islam and Muslim prayer app phrasings are out of scope.",
+      "volume_band": "1k-10k"
     },
     {
       "id": "prayer-app-alternatives",
@@ -625,17 +712,22 @@
       "intent": "compare",
       "content_type": "blog",
       "target_url": "/blog/hallow-vs-abide",
-      "decision": "hold",
-      "hold_reason": "p72 control group until 2026-12-02 (conversion-layer read-out)",
-      "held_until": "2026-12-02",
+      "decision": "monitor",
       "evidence": [
         {
           "type": "gsc",
           "fetched": "2026-11-13",
           "note": "Hallow vs Abide is split between this post and /faithwall-vs-hallow, both held"
+        },
+        {
+          "type": "ads",
+          "fetched": "2026-12-07",
+          "source": "Google Keyword Planner (US, English), pulled by the SEO hub, tools/demand.py",
+          "note": "Band only (Keyword Planner range for the best member of this cluster)."
         }
       ],
-      "notes": "After the read-out, decide which page owns head-to-head Hallow queries."
+      "notes": "After the read-out, decide which page owns head-to-head Hallow queries. 2026-12-14: hold released 12-09.",
+      "volume_band": "10-100"
     },
     {
       "id": "faithwall-brand",
@@ -656,9 +748,16 @@
           "type": "gsc",
           "fetched": "2026-11-13",
           "note": "Brand queries reach the homepage, the about page and the blog"
+        },
+        {
+          "type": "ads",
+          "fetched": "2026-12-07",
+          "source": "Google Keyword Planner (US, English), pulled by the SEO hub, tools/demand.py",
+          "note": "Band only (Keyword Planner range for the best member of this cluster)."
         }
       ],
-      "notes": "Another, unrelated FaithWall exists. Brand queries are monitored, never answered with a new page."
+      "notes": "Another, unrelated FaithWall exists. Brand queries are monitored, never answered with a new page.",
+      "volume_band": "100-1k"
     },
     {
       "id": "daily-bible-verse-app",
@@ -685,9 +784,16 @@
           "type": "autocomplete",
           "fetched": "2026-11-16",
           "note": "The daily verse app and verse of the day seeds return phrasings that are new to us on the web"
+        },
+        {
+          "type": "ads",
+          "fetched": "2026-12-07",
+          "source": "Google Keyword Planner (US, English), pulled by the SEO hub, tools/demand.py",
+          "note": "Band only (Keyword Planner range for the best member of this cluster)."
         }
       ],
-      "notes": "Phrased like App Store searches, so the ASO work gets them first. The roundup may name them after the read-out. Android, Windows, kids and Apple Watch phrasings are out of scope."
+      "notes": "Phrased like App Store searches, so the ASO work gets them first. The roundup may name them after the read-out. Android, Windows, kids and Apple Watch phrasings are out of scope.",
+      "volume_band": "10k+"
     },
     {
       "id": "bible-memory-app",
@@ -712,9 +818,7 @@
       "intent": "app-install",
       "content_type": "blog",
       "target_url": "/blog/bible-memorization-apps-iphone",
-      "decision": "hold",
-      "hold_reason": "queued as p71 (depth-pass) until 2026-12-02",
-      "held_until": "2026-12-02",
+      "decision": "monitor",
       "evidence": [
         {
           "type": "gsc",
@@ -725,10 +829,17 @@
           "type": "autocomplete",
           "fetched": "2026-11-16",
           "note": "The scripture memory seed returns free, iPhone, review and kids phrasings"
+        },
+        {
+          "type": "ads",
+          "fetched": "2026-12-07",
+          "source": "Google Keyword Planner (US, English), pulled by the SEO hub, tools/demand.py",
+          "note": "Band only (Keyword Planner range for the best member of this cluster)."
         }
       ],
       "queue_id": "p71",
-      "notes": "p71 answers each sub-question in its own passage."
+      "notes": "p71 answers each sub-question in its own passage. 2026-12-14: depth-pass live 12-05; read from 12-26.",
+      "volume_band": "1k-10k"
     },
     {
       "id": "bible-verses-for-anxiety",
@@ -761,9 +872,16 @@
           "type": "gsc",
           "fetched": "2026-11-13",
           "note": "No anxiety query reaches the site yet"
+        },
+        {
+          "type": "ads",
+          "fetched": "2026-12-07",
+          "source": "Google Keyword Planner (US, English), pulled by the SEO hub, tools/demand.py",
+          "note": "Band only (Keyword Planner range for the best member of this cluster)."
         }
       ],
-      "notes": "Large Bible sites own the head term; our angle is the lock screen. After the read-out, a depth pass covers the overthinking, panic and worry phrasings. KJV text only."
+      "notes": "Large Bible sites own the head term; our angle is the lock screen. After the read-out, a depth pass covers the overthinking, panic and worry phrasings. KJV text only.",
+      "volume_band": "10k+"
     },
     {
       "id": "verses-by-feeling",
@@ -799,9 +917,16 @@
           "type": "autocomplete",
           "fetched": "2026-11-16",
           "note": "The when-you-feel and strength seeds return a wide spread of feelings; no page of ours covers them"
+        },
+        {
+          "type": "ads",
+          "fetched": "2026-12-07",
+          "source": "Google Keyword Planner (US, English), pulled by the SEO hub, tools/demand.py",
+          "note": "Band only (Keyword Planner range for the best member of this cluster)."
         }
       ],
-      "notes": "Candidate free tool: pick a feeling, get a KJV verse, set it as a lock screen. Before building: the same demand in a later run, the §5 product-fit line and Karol's copy review. 2026-12-07: the grief post has no visibility past day 14; p86 decides retarget or fold from 12-24."
+      "notes": "Candidate free tool: pick a feeling, get a KJV verse, set it as a lock screen. Needs the §5 product-fit line and Karol's copy review. The grief post has no visibility; p86 decides from 12-24. 2026-12-14: encouragement wallpaper phrasings moved to p87; the plain strength searches stay here.",
+      "volume_band": "10k+"
     },
     {
       "id": "ai-mode-follow-ups",
@@ -850,9 +975,16 @@
           "type": "gsc",
           "fetched": "2026-11-13",
           "note": "Short follow-ups that look typed inside AI Mode conversations; they reach the free bible app hub, the random verse tool and the homepage"
+        },
+        {
+          "type": "ads",
+          "fetched": "2026-12-07",
+          "source": "Google Keyword Planner (US, English), pulled by the SEO hub, tools/demand.py",
+          "note": "Band only (Keyword Planner range for the best member of this cluster)."
         }
       ],
-      "notes": "Not keywords to target. They show which pages AI search already uses. Free questions get facts.json wording only."
+      "notes": "Not keywords to target. They show which pages AI search already uses. Free questions get facts.json wording only.",
+      "volume_band": "10k+"
     },
     {
       "id": "spanish-lock-screen-verses",
@@ -903,10 +1035,17 @@
           "type": "gsc",
           "fetched": "2026-11-20",
           "note": "Indexed the day after publishing; a Christmas wallpaper query already reaches the post"
+        },
+        {
+          "type": "ads",
+          "fetched": "2026-12-07",
+          "source": "Google Keyword Planner (US, English), pulled by the SEO hub, tools/demand.py",
+          "note": "Band only (Keyword Planner range for the best member of this cluster)."
         }
       ],
       "queue_id": "p67",
-      "notes": "Seasonal. Refresh each November before Advent. The desktop phrasing is out of scope."
+      "notes": "Seasonal. Refresh each November before Advent. The desktop phrasing is out of scope.",
+      "volume_band": "100-1k"
     },
     {
       "id": "new-year-bible-verses",
@@ -921,16 +1060,23 @@
       "intent": "informational",
       "content_type": "blog",
       "target_url": "/blog/new-year-bible-verses-lock-screen",
-      "decision": "new-post",
+      "decision": "monitor",
       "evidence": [
         {
           "type": "autocomplete",
           "fetched": "2026-11-23",
           "note": "The New Year seed returns KJV, image and Old Testament phrasings, plus year phrasings"
+        },
+        {
+          "type": "ads",
+          "fetched": "2026-12-07",
+          "source": "Google Keyword Planner (US, English), pulled by the SEO hub, tools/demand.py",
+          "note": "Band only (Keyword Planner range for the best member of this cluster)."
         }
       ],
       "queue_id": "p69",
-      "notes": "Ships from 12-01. Other-language phrasings are out of scope (English only). Year phrasings follow the coming year, so the post names no past year as current."
+      "notes": "Ships from 12-01. Other-language phrasings are out of scope (English only). Year phrasings follow the coming year, so the post names no past year as current. 2026-12-14: post live and indexed.",
+      "volume_band": "1k-10k"
     },
     {
       "id": "psalm-91-wallpaper",
@@ -959,10 +1105,17 @@
           "type": "gsc",
           "fetched": "2026-11-30",
           "note": "Indexed the day after publishing, with first visibility low on the first results page"
+        },
+        {
+          "type": "ads",
+          "fetched": "2026-12-07",
+          "source": "Google Keyword Planner (US, English), pulled by the SEO hub, tools/demand.py",
+          "note": "Band only (Keyword Planner range for the best member of this cluster)."
         }
       ],
       "queue_id": "p80",
-      "notes": "Sibling of the Psalm 23 post. The Android phrasing is out of scope."
+      "notes": "Sibling of the Psalm 23 post. The Android phrasing is out of scope.",
+      "volume_band": "100-1k"
     },
     {
       "id": "bible-verses-for-sleep",
@@ -1001,10 +1154,17 @@
           "type": "gsc",
           "fetched": "2026-11-30",
           "note": "Indexed the day after publishing; no visibility yet"
+        },
+        {
+          "type": "ads",
+          "fetched": "2026-12-07",
+          "source": "Google Keyword Planner (US, English), pulled by the SEO hub, tools/demand.py",
+          "note": "Band only (Keyword Planner range for the best member of this cluster)."
         }
       ],
       "queue_id": "p81",
-      "notes": "Mood content that ends at the lock screen, the last screen before sleep. Sleep paralysis is a medical phrasing: leave it out."
+      "notes": "Mood content that ends at the lock screen, the last screen before sleep. Sleep paralysis is a medical phrasing: leave it out.",
+      "volume_band": "1k-10k"
     },
     {
       "id": "jeremiah-29-11-wallpaper",
@@ -1022,7 +1182,7 @@
       "intent": "informational",
       "content_type": "blog",
       "target_url": "/blog/jeremiah-29-11-wallpaper-iphone",
-      "decision": "new-post",
+      "decision": "monitor",
       "evidence": [
         {
           "type": "gsc",
@@ -1033,10 +1193,17 @@
           "type": "autocomplete",
           "fetched": "2026-11-20",
           "note": "The seed returns iPhone, phone, black, aesthetic and HD phrasings"
+        },
+        {
+          "type": "ads",
+          "fetched": "2026-12-07",
+          "source": "Google Keyword Planner (US, English), pulled by the SEO hub, tools/demand.py",
+          "note": "Band only (Keyword Planner range for the best member of this cluster)."
         }
       ],
       "queue_id": "p82",
-      "notes": "Laptop, desktop and landscape phrasings are out of scope."
+      "notes": "Laptop, desktop and landscape phrasings are out of scope. 2026-12-14: post live and indexed.",
+      "volume_band": "100-1k"
     },
     {
       "id": "isaiah-41-10-wallpaper",
@@ -1054,16 +1221,23 @@
       "intent": "informational",
       "content_type": "blog",
       "target_url": "/blog/isaiah-41-10-wallpaper-iphone",
-      "decision": "new-post",
+      "decision": "monitor",
       "evidence": [
         {
           "type": "autocomplete",
           "fetched": "2026-11-20",
           "note": "The seed returns iPhone, phone, black, aesthetic, pink and HD phrasings"
+        },
+        {
+          "type": "ads",
+          "fetched": "2026-12-07",
+          "source": "Google Keyword Planner (US, English), pulled by the SEO hub, tools/demand.py",
+          "note": "Band only (Keyword Planner range for the best member of this cluster)."
         }
       ],
       "queue_id": "p83",
-      "notes": "The weakest of the four passage posts: drop it first if the earlier ones index slowly. The laptop phrasing is out of scope."
+      "notes": "The weakest of the four passage posts: drop it first if the earlier ones index slowly. The laptop phrasing is out of scope. 2026-12-14: post live and indexed.",
+      "volume_band": "100-1k"
     },
     {
       "id": "lent-bible-verses",
@@ -1094,10 +1268,43 @@
           "type": "autocomplete",
           "fetched": "2026-12-07",
           "note": "The Lent wallpaper seed returns iPhone, phone and aesthetic phrasings; the Ash Wednesday seed returns an images phrasing"
+        },
+        {
+          "type": "ads",
+          "fetched": "2026-12-07",
+          "source": "Google Keyword Planner (US, English), pulled by the SEO hub, tools/demand.py",
+          "note": "Band only (Keyword Planner range for the best member of this cluster)."
         }
       ],
       "queue_id": "p84",
-      "notes": "Ships from 2027-01-06 (Ash Wednesday 2027-02-10). Other languages, computer, iPad and desktop phrasings are out of scope (English only, phone screens only)."
+      "notes": "Ships from 2027-01-06 (Ash Wednesday 2027-02-10). Other languages, computer, iPad and desktop phrasings are out of scope (English only, phone screens only).",
+      "volume_band": "1k-10k"
+    },
+    {
+      "id": "encouraging-bible-verse-wallpaper",
+      "name": "Encouraging Bible verse wallpapers",
+      "head_keyword": "encouraging bible verse wallpaper",
+      "members": [
+        "encouraging bible verse wallpaper",
+        "encouraging bible verses wallpaper iphone",
+        "uplifting bible verse wallpaper",
+        "inspirational bible verse wallpaper",
+        "bible verse for encouragement and strength wallpaper",
+        "bible verses about strength wallpaper iphone"
+      ],
+      "intent": "informational",
+      "content_type": "blog",
+      "target_url": "/blog/encouraging-bible-verse-wallpaper-iphone",
+      "decision": "new-post",
+      "evidence": [
+        {
+          "type": "autocomplete",
+          "fetched": "2026-12-14",
+          "note": "The encouraging and strength wallpaper seeds return iPhone, uplifting and inspirational phrasings; no page of ours ranks for them"
+        }
+      ],
+      "queue_id": "p87",
+      "notes": "Wallpaper phrasings only. Verses must differ from the men's, anxiety, sleep, Isaiah 41:10 and Jeremiah posts."
     }
   ]
 }

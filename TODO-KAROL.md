@@ -2,6 +2,14 @@
 
 Items the SEO autopilot can't do itself. Newest first. Resolved items are deleted at each weekly refresh, not archived here — the queue and `SEO-STRATEGY.md` carry the history.
 
+## 2026-12-14 (weekly refresh)
+
+- **The random-verse generator lost visibility the day after its title changed (12-05).** The shared drop watch decides on 12-15: if the page has not recovered, it puts a rollback of the old title at the top of the queue. Nothing for you to do.
+- **The weekly ChatGPT check could not run: ChatGPT is signed out in your main Chrome window.** Sign in there once, and next week's refresh runs it.
+- **Olive Tree (12-02 item below): still waiting for your yes or no.** The hold on the study page ended on 12-09, so a yes gets the merge queued at the next refresh.
+- **The first campaign read is due now (11-16 evening, item 1).** It needs the Apple agreement accepted first (11-16 night, first item).
+- **Google-change watch: nothing urgent.** Google ran a short spam update on 12-08 and 12-09; the December core update is still only announced. **Still proposed from 10-26 (your call):** Google's generative-AI content guide asks sites to fact-check AI output by hand and suggests telling readers how the content was made. Options: a short, honest "how these pages are made" line on the About page, and/or a weekly spot-check by you of one autopilot page.
+
 ## 2026-12-10 (autopilot: p78, the widget-rotation wording)
 
 - **Optional, your call: a third title says "rotates".** p78 fixed the opt-in wording in the body of about 25 posts, two pillars, two compare labels and the wallpaper maker, but changed no titles. Besides the two titles in the 2026-11-05 note below, "Bible Verse Widget iPhone: The Setup That Actually Rotates" (`/blog/bible-verse-widget-iphone`) also stays as it is, since the widget does rotate once Auto-rotate verses is on. Write a line here if you want any of the three changed.
@@ -21,20 +29,9 @@ Items the SEO autopilot can't do itself. Newest first. Resolved items are delete
 
 ## 2026-12-02 (autopilot: p63, the audit of the four October posts)
 
-- **Fold the Olive Tree post into the Bible study app page after p72? (your call).** `/blog/bible-app-vs-olive-tree` is still unknown to Google, and the hub and `/blog/best-bible-study-app-iphone-2026` already answer reading versus study between them. The audit proposes a permanent redirect into the study page, carrying over the post's at-a-glance table and its "which app is the Bible App" line. The study page is a held control page, so nothing can run before p72. The short-verses, prayer-prompts and grief posts stay: each is indexed and covers something no other page does (the full audit is in p63's close-out notes). Write yes or no here, and the weekly refresh queues or drops the merge.
+- **Fold the Olive Tree post into the Bible study app page? (your call).** `/blog/bible-app-vs-olive-tree` is still unknown to Google, and the hub and `/blog/best-bible-study-app-iphone-2026` already answer reading versus study between them. The audit proposes a permanent redirect into the study page, carrying over the post's at-a-glance table and its "which app is the Bible App" line. The hold on the study page ended on 12-09, so this can run. The short-verses, prayer-prompts and grief posts stay: each is indexed and covers something no other page does (the full audit is in p63's close-out notes). Write yes or no here, and the weekly refresh queues or drops the merge.
 - **Delete the held study-group post?** `bible-study-group-iphone-tools` failed the demand test: nothing on record shows people search its phrase, and FaithWall covers only one of the three jobs it describes. It stays unpublished. If you agree, delete its entry in `src/data/blogPosts.json`, its file `src/data/posts/bible-study-group-iphone-tools.json` and its cover entry in `src/data/blogCovers.json`, or ask a session to. The autopilot never deletes it.
 
-## 2026-12-07 (weekly refresh)
-
-- **The control-group read-out is done: release.** Treated posts did not lose Search visibility against the held pages after the install cards shipped; they did a little better on clicks, impressions and position. So the hold ends: p66 (the hub's NLT row swap) runs on 12-08, then p72 releases the hold. Nothing for you to do.
-- **Google's December core update had not started on 12-07.** It is still only a notice on Google's status page.
-- **Your Olive Tree call (12-02 item below) can now run.** The read-out is written, so a yes there gets the fold queued at the next refresh.
-- **The App Store rating moved down a tenth.** `facts.json` follows it, so the site shows the current rating after the next deploy. Nothing for you to do.
-- **The hub slipped about a place and lost clicks while it was held.** p85 re-reads it on 12-21 and, if it is still down, does a fact-and-answer pass from 12-22.
-- **Brand KPI, for your information:** the one-word "faithwall" query still ranks first; its clicks eased again, and branded share keeps falling because the generator keeps growing. Nothing is credited to outreach.
-- **Generative AI report, read this week in your Chrome:** AI Overviews and AI Mode visibility rose against the week before; the daily-scripture pillar, the generator and the maker lead it. The numbers are in your local report.
-- **Still waiting on you, unchanged:** the Apple agreement (11-16 night, first item), which the first campaign read around 12-15 needs (11-16 evening, item 1).
-- **Google-change watch:** nothing new deprecates or penalizes anything the site does. **Still proposed from 10-26 (your call):** Google's generative-AI content guide asks sites to fact-check AI output by hand and suggests telling readers how the content was made. Options: a short, honest "how these pages are made" line on the About page, and/or a weekly spot-check by you of one autopilot page.
 ## 2026-11-26 (autopilot: p81, the sleep verses post)
 
 - **Keep the sleep link if either linking post is merged or retired.** `lock-screen-verses-for-anxiety` and `psalm-23-wallpaper-iphone` now carry this post's day-one links. Whichever page absorbs one of them should keep a link to `/blog/bible-verses-for-sleep-lock-screen`.
@@ -46,7 +43,6 @@ Items the SEO autopilot can't do itself. Newest first. Resolved items are delete
 ## 2026-11-18 (autopilot: p68, the men's verse wallpaper post)
 
 - **If you merge or retire any of the five daily-change posts (11-17 item 1 below), keep the men's link.** `verse-of-the-day-lock-screen-iphone` and `scripture-wallpaper-for-iphone-free` now carry this post's day-one links. Whichever page absorbs either of them should keep a link to `/blog/christian-lock-screen-for-men`.
-- **One line on the wallpaper maker page to check (not changed, outside p68).** Under the maker's install note, `src/pages/WallpaperMaker.tsx` (about line 241) says the widget "starts with the verse you picked and then shows random verses hourly, every 8 hours, or daily". Random verses only come with the optional Auto-rotate verses setting, which is off by default. Covered (11-23): p78's work list includes this file, so it is fixed after p72. Nothing for you to do.
 
 ## 2026-11-17 (autopilot: p67, the Christmas verses post)
 
@@ -54,11 +50,10 @@ Items the SEO autopilot can't do itself. Newest first. Resolved items are delete
 
 ## 2026-11-17 (research check: owner items)
 
-Checked against primary sources on 2026-11-17. Three small items, only you can do them.
+Checked against primary sources on 2026-11-17. Two small items, only you can do them.
 
 - **1. Bing Webmaster Tools (10 minutes, then monthly).** Verify faithwall.app if it isn't verified yet. Then open AI Performance (public preview since 2026-02-10: citations, cited pages and sample grounding queries) and note the citations once a month.
-- **2. Search Console's Generative AI performance report:** covered. The weekly refresh reads it in your Chrome from 12-07 and keeps the numbers privately.
-- **3. App Store Connect idea, after the 12-02 read-out: custom product pages.** Different App Store page versions for different traffic sources. Don't start before the read-out.
+- **2. App Store Connect idea: custom product pages.** Different App Store page versions for different traffic sources. The read-out it waited for is done; p73 needs your page's ID for its first test.
 
 ## 2026-11-17 (how the wallpaper really updates)
 
@@ -210,8 +205,8 @@ The App Store agreement at the top of the next section still comes first.
 
 ## Still open — needs your access or your decision
 
-- **HIGHEST-VALUE INFO ITEM (2026-08-06, updated 2026-09-24 — now answerable): open the Search Console generative-AI performance report.** Google's help page now says it reached **all** sites by 2026-08-31 (https://support.google.com/webmasters/answer/16908024), so faithwall.app should have it. Two checks, five minutes: (a) Settings → **Search generative AI** should say "Include" (the default). If it says exclude or inherit-from-parent with exclude, we are invisible in AI Overviews and AI Mode. (b) Performance → the generative-AI report. Screenshot or export it for the next refresh. Why it matters: roughly four impressions in five across the site still carry no identifiable query, and the prayer page is visibly being shown for assistant-style full questions at position 1 with no clicks. This report is the only view into that. If it can be exported, the weekly dump should start pulling it.
-- **DECISION (2026-08-17): Google Preferred Sources.** Google extended it into AI Overviews and AI Mode (2026-05-27) and states people are roughly twice as likely to click through to a source they have marked as preferred. Google shipped an official custom button — a script tag plus a `<div google-add-preferred-source-btn></div>` element, auto-localized, with a JS API and a plain deeplink alternative (`https://www.google.com/preferences/source?q=faithwall.app`). Domain-level sites are eligible. Two things needed from you: (a) confirm we appear in Google's source-preferences tool (needs your Search Console/Google account); (b) decide whether we're willing to put a light "add FaithWall as a preferred source" prompt on the site or in the app. That is a brand/UX call, not an SEO one. If yes, the code is about two lines. Given that most of our impressions live in exactly the AI surfaces this operates in, it is still the highest-leverage earned-visibility lever available. **Update 2026-09-24:** Google's Preferred Sources page (updated 2026-09-18) now says a site must be *included* in the Search generative AI setting to show as a preferred source in AI Mode/AI Overviews (https://developers.google.com/search/docs/appearance/preferred-sources). The check in the item above covers this too.
+- **One setting to check (1 minute): Search Console → Settings → "Search generative AI" should say "Include".** If it says exclude, the site is kept out of AI Overviews and AI Mode. The performance report itself is read every week by the refresh, so you no longer need to export it.
+- **DECISION (2026-08-17): Google Preferred Sources.** Google extended it into AI Overviews and AI Mode (2026-05-27) and states people are roughly twice as likely to click through to a source they have marked as preferred. Google shipped an official custom button — a script tag plus a `<div google-add-preferred-source-btn></div>` element, auto-localized, with a JS API and a plain deeplink alternative (`https://www.google.com/preferences/source?q=faithwall.app`). Domain-level sites are eligible. Two things needed from you: (a) confirm we appear in Google's source-preferences tool (needs your Search Console/Google account); (b) decide whether we're willing to put a light "add FaithWall as a preferred source" prompt on the site or in the app. That is a brand/UX call, not an SEO one. If yes, the code is about two lines. Given that most of our impressions live in exactly the AI surfaces this operates in, it is still the highest-leverage earned-visibility lever available. **Update 2026-09-24:** Google's Preferred Sources page (updated 2026-09-18) now says a site must be *included* in the Search generative AI setting to show as a preferred source in AI Mode/AI Overviews (https://developers.google.com/search/docs/appearance/preferred-sources). The check in the item above covers this too. **Update 2026-12-14:** Google now calls these "favorites" and changed the button markup in December, so re-read its documentation before building anything.
 - **PHOTOGRAPHY (2026-08-06): photograph real lock screens of every app on `/best-bible-verse-lock-screen-apps`** (FaithWall, YouVersion, Glorify, Bible Gateway). No competitor in this niche has real device photography — the single biggest trust and differentiation lever on the site's top page (§3 Play 2). Simulator screenshots won't read as authentic. This is also the clean fix for the whole class of problem behind the p21 fabrication incident: the agent cannot produce first-hand device evidence, and your photos are the only thing that can.
 - **DECISION (2026-08-22): owned audience.** The site converts nothing it can keep — no email capture, no community channel. Options: a light email capture ("verse pack of the month"), or leaning on the app itself as the owned channel. Product/brand call, yours. Rented attention should land somewhere we keep.
 - **DATA EXPORT WANTED (2026-08-22): original data study.** The strongest citable asset we could own is aggregate, anonymized app data — most-set verses by month, verse-category popularity by season. Nobody in this niche has published anything like it. If you can export aggregate numbers (no user-level data), a `data-study` queue item turns it into a citable page.
