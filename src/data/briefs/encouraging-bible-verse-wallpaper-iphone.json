@@ -1,0 +1,23 @@
+{
+  "query": "encouraging bible verse wallpaper",
+  "page_types": ["list", "other"],
+  "must_answer": [
+    "Which Bible verses are encouraging enough to keep on a phone background?",
+    "How do you get an encouraging verse onto an iPhone lock screen?"
+  ],
+  "sub_questions": [
+    "Which encouraging verse fits which kind of day?",
+    "How do you set an encouraging verse wallpaper on iPhone?",
+    "How many lines does each verse take under the clock?",
+    "Which longer verses need shortening, and where do you cut them?",
+    "Does an encouraging verse wallpaper stay until you pick another?"
+  ],
+  "gap": "The ranking pages are image galleries with no verse lengths and no iPhone setup. Ours gives twelve KJV verses, each with its word count and the number of lines it takes under the clock, measured in the site's wallpaper maker layout code (fitText in src/lib/wallpaper.ts), sorted shortest first and grouped by the kind of day they are for, with three longer verses cut at a natural break.",
+  "app_fact": "The wallpaper keeps the one verse the user picks until they pick another, applied by an Apple Shortcut; the widget shows random verses only with the optional Auto-rotate verses setting, off by default. The maker reserves the top 35% of the screen for the clock and the bottom 12% for the torch and camera buttons.",
+  "written": "2026-12-15",
+  "sources": [
+    { "url": "https://wallpapers.com/encouraging-bible-verses-pictures", "title": "Encouraging Bible Verses Pictures | Wallpapers.com" },
+    { "url": "https://www.lcbcchurch.com/articles/10-bible-verse-wallpapers-to-encourage-you-today", "title": "10 Bible Verse Wallpapers to Encourage You Today | LCBC Church" },
+    { "url": "https://www.lcbcchurch.com/articles/12-aesthetic-bible-verse-wallpapers-for-daily-encouragement", "title": "12 Aesthetic Bible Verse Wallpapers for Daily Encouragement | LCBC Church" }
+  ]
+}
