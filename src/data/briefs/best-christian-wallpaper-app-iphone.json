@@ -1,0 +1,24 @@
+{
+  "query": "christian wallpaper app",
+  "page_types": ["product", "list", "other"],
+  "must_answer": [
+    "Which Christian wallpaper apps are on the iPhone App Store?",
+    "Which app fits which kind of reader?",
+    "How do you get a Bible verse wallpaper onto the iPhone lock screen?"
+  ],
+  "sub_questions": [
+    "Which Christian wallpaper apps are on the App Store, and what does each do with the verse?",
+    "How do the Christian wallpaper apps compare?",
+    "Do Christian wallpaper apps change the verse automatically?",
+    "Is there a Christian screensaver for iPhone?",
+    "Will a Christian wallpaper app cover up the iPhone clock or widgets?"
+  ],
+  "gap": "The ranking results are single App Store listings and free wallpaper galleries or packs; none compares the Christian wallpaper apps with each other. Ours names four real apps read from their US App Store listings on 2026-12-17 (publisher, rating band, last update, minimum iOS, what each does with the verse) and sorts them by who picks the verse, whether a widget is listed and who each one suits.",
+  "app_fact": "The FaithWall wallpaper keeps the one verse the user picks until they pick another, applied by an Apple Shortcut the app launches; the widget setup is separate and shows random verses only with the optional Auto-rotate verses setting, off by default.",
+  "written": "2026-12-17",
+  "sources": [
+    { "url": "https://apps.apple.com/us/app/id1668115216", "title": "Christian Wallpapers (App Store)" },
+    { "url": "https://www.rokform.com/blogs/rokform-blog/christian-phone-wallpaper", "title": "Christian Phone Wallpaper | Rokform" },
+    { "url": "https://godsfingerprints.co/blogs/blog/free-christian-wallpapers", "title": "Free Christian Wallpapers for your Phone | God's Fingerprints" }
+  ]
+}
