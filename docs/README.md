@@ -2,8 +2,9 @@
 
 Session journal for this repo. One entry per session, append-only, numbered in order (next entry = highest number + 1). Public repo: entries describe search performance qualitatively and never contain raw Search Console numbers. Direction lives in `SEO-STRATEGY.md`, the work order in `src/data/seo-priorities.json`, and human tasks in `TODO-KAROL.md`.
 
-## Status (2026-12-16)
+## Status (2026-12-17)
 
+- **Merge gate 12-17 (entry 85).** p88 landed (`6b81884`, merge): the Christian wallpaper app roundup now names four real App Store apps (facts re-checked against Apple's API), with a rebuilt table and the rotation FAQ. Typecheck, build (145 routes), facts lint, dedupe and page checks clean; live on the second poll; IndexNow 200 OK for 2 URLs; branch deleted. p89 (generator rollback) is eligible from today.
 - **Merge gate 12-16 (entry 84).** No branch to merge. Last bot output 12-15 (p87); today's local autopilot succeeded with nothing due, so the routine is healthy and the queue starved for one day. p88 opens 12-17.
 - **Merge gate 12-15 (entry 83).** p87 landed (`42a4068`, fast-forward): the encouraging Bible verse wallpaper post is live with day-one links from two posts and the pillar's featured list. Typecheck, build (145 routes), facts lint, dedupe and page checks clean; live on the third poll; IndexNow --all 200 OK; branch deleted. p88 opens 12-17.
 - **Merge gate 12-14 (entry 82).** No branch to merge. Last bot output 12-12 (p79); today's local autopilot succeeded with nothing due, so the routine is healthy. p87 (new post) opens 12-15 and p88 on 12-17, so tomorrow's gate should find a branch.
@@ -210,6 +211,7 @@ Session journal for this repo. One entry per session, append-only, numbered in o
 - [74 — Languages layer and wave 1, 2026-12-07](journal/74-languages-layer-wave-1-2026-12-07.md): the multi-language layer (data contract in `src/data/i18n/`, routing, hreflang, tokens per language, engines 1.1.x with sha256) and nine languages live for the home page, the wallpaper maker and the five guides; generator twins held behind the drop watch; second read per language; hand-over in `docs/languages-handover.md`. Part 2 (night of 12-07): footer links to all language homes, the language lines in the six task prompts, and wave 2's first translated post (New Year verses, eight languages, `cae48f4`). Part 2, later that night: the "fully localized" fix round (Apple's badge per language, German button words, `c831688`), the Christmas verses post in nine languages (`b99a975`, 12-08), and the hub's stop rule for languages.
 - [75 — Merge gate, 2026-12-08](journal/75-merge-gate-2026-12-08.md): p66 merged and live, the hub's NLT Bible App row swapped for Literal Word, IndexNow for 2 URLs.
 - [76 — Merge gate, 2026-12-09](journal/76-merge-gate-2026-12-09.md): p72 merged and live, the conversion hold released (12 pages gain install cards), IndexNow for all 144 URLs.
+- [85 — Merge gate, 2026-12-17](journal/85-merge-gate-2026-12-17.md): p88 roundup depth-pass verified, merged, live, IndexNow for 2 URLs; branch deleted; p89 eligible.
 - [84 — Merge gate, 2026-12-16](journal/84-merge-gate-2026-12-16.md): no branch; local autopilot healthy with nothing due; p88 opens 12-17.
 - [83 — Merge gate, 2026-12-15](journal/83-merge-gate-2026-12-15.md): p87 encouraging verse wallpaper post verified, fast-forwarded, live, IndexNow --all 200; branch deleted.
 - [82 — Merge gate, 2026-12-14](journal/82-merge-gate-2026-12-14.md): no branch; local autopilot healthy with nothing due; p87 opens 12-15.
