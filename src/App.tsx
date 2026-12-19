@@ -17,6 +17,7 @@ const Pillar = lazy(() => import('./pages/Pillar'));
 const Compare = lazy(() => import('./pages/Compare'));
 const RandomVerse = lazy(() => import('./pages/RandomVerse'));
 const WallpaperMaker = lazy(() => import('./pages/WallpaperMaker'));
+const VerseOfTheDay = lazy(() => import('./pages/VerseOfTheDay'));
 // Every translated page (src/data/i18n/routes.json) goes through one lazy route component per language prefix.
 const Localized = lazy(() => import('./pages/Localized'));
 
@@ -153,6 +154,14 @@ export default function App() {
           element={
             <Suspense fallback={blogFallback}>
               <WallpaperMaker />
+            </Suspense>
+          }
+        />
+        <Route
+          path="/bible-verse-of-the-day"
+          element={
+            <Suspense fallback={blogFallback}>
+              <VerseOfTheDay />
             </Suspense>
           }
         />

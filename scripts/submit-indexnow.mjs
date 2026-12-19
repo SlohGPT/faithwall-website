@@ -69,6 +69,7 @@ const PAGE_ROUTES = {
   'src/pages/Home.tsx': ['/'],
   'src/pages/RandomVerse.tsx': ['/random-bible-verse'],
   'src/pages/WallpaperMaker.tsx': ['/bible-verse-wallpaper-maker'],
+  'src/pages/VerseOfTheDay.tsx': ['/bible-verse-of-the-day'],
   'src/pages/Blog.tsx': ['/blog'],
   'src/pages/AuthorKarol.tsx': ['/about/karol-billik'],
   'src/pages/PrivacyPolicy.tsx': ['/privacy-policy'],

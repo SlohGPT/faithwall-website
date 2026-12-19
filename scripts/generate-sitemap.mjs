@@ -23,6 +23,7 @@ const STATIC_ROUTES = [
   { path: '/', lastmod: '2026-11-16', changefreq: 'weekly', priority: '1.0' },
   { path: '/random-bible-verse', lastmod: '2026-12-18', changefreq: 'monthly', priority: '0.7' },
   { path: '/bible-verse-wallpaper-maker', lastmod: '2026-11-16', changefreq: 'monthly', priority: '0.8' },
+  { path: '/bible-verse-of-the-day', lastmod: '2026-12-19', changefreq: 'daily', priority: '0.7' },
   { path: '/blog', lastmod: '2026-05-19', changefreq: 'weekly', priority: '0.9' },
   { path: '/about/karol-billik', lastmod: '2026-05-19', changefreq: 'monthly', priority: '0.5' },
   { path: '/privacy-policy', lastmod: '2026-10-02', changefreq: 'monthly', priority: '0.3' },

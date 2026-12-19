@@ -1245,7 +1245,11 @@ export default function WallpaperMaker() {
                   <Link to="/random-bible-verse" className={LINK_CLASS}>
                     random Bible verse generator
                   </Link>{' '}
-                  if you need a verse to start with.
+                  if you need a verse to start with. Or use the{' '}
+                  <Link to="/bible-verse-of-the-day" className={LINK_CLASS}>
+                    Bible verse of the day
+                  </Link>
+                  , a new KJV verse each day.
                 </p>
               )}
             </section>

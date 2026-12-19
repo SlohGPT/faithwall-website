@@ -227,6 +227,21 @@ function midCardIndex(sections: BlogSection[], h2Indexes: number[], illustration
   return -1;
 }
 
+/**
+ * English pages (since 2026-12-19): the mid card sits right after the first answer, in front of the first H2
+ * (the Quick Answer and the intro come before it), unless the section before that H2 is an image or a 'cta'
+ * block is 3 sections away or closer. Then, and on translated pages, the older rule above applies.
+ */
+function answerCardIndex(sections: BlogSection[], h2Indexes: number[], illustrationAt: number | undefined): number {
+  const s = h2Indexes[0];
+  if (s === undefined || s < 1) return midCardIndex(sections, h2Indexes, illustrationAt);
+  const ctaIndexes = sections.flatMap((sec, i) => (sec.type === 'cta' ? [i] : []));
+  if (sections[s - 1]?.type === 'image' || ctaIndexes.some((c) => Math.abs(c - s) <= 3)) {
+    return midCardIndex(sections, h2Indexes, illustrationAt);
+  }
+  return s;
+}
+
 /** The post's own closing block on pages that are not held back: title and description, install line, requirements, rating, badge, QR on desktop. */
 function EndCta({ section, campaign }: { section: Extract<BlogSection, { type: 'cta' }>; campaign: string }) {
   const ui = useCopy('ui', enUi);
@@ -285,7 +300,14 @@ export default function BlogRenderer({ sections, slug, title, pageType, inlineCo
   const midCampaign = isPost ? 'web-blog-mid' : 'web-pillar';
   // Held pages (src/data/conversionHold.ts) keep today's closing block and get no mid-article card.
   const held = !localized && isConversionHeld(pageType, slug);
-  const midAt = held ? -1 : midCardIndex(sections, h2Indexes, illustrationAt);
+  const midAt = held
+    ? -1
+    : localized
+      ? midCardIndex(sections, h2Indexes, illustrationAt)
+      : answerCardIndex(sections, h2Indexes, illustrationAt);
+  // English mid card: the page's own CTA title as the pitch line, so the card speaks to the page's topic.
+  const earlyCard = !localized && midAt === h2Indexes[0];
+  const ctaTitle = sections.find((sec): sec is Extract<BlogSection, { type: 'cta' }> => sec.type === 'cta')?.title;
   // Verses and stats draw as a phone or a chart only with enough reading text around them; the rest render quiet.
   const bigFlex = bigFlexIndexes(
     sections.map((sec): RhythmItem => ({
@@ -500,7 +522,14 @@ export default function BlogRenderer({ sections, slug, title, pageType, inlineCo
           <Fragment key={i}>
             {contents.length > 0 && i === h2Indexes[0] && <PostContents items={contents} variant="inline" />}
             {i === illustrationAt && <PostIllustration slug={slug} title={title} />}
-            {i === midAt && <AppNudge variant="install" placement="mid" campaign={midCampaign} className="!mt-10 mb-10" />}
+            {i === midAt &&
+              (earlyCard ? (
+                <AppNudge variant="install" placement="mid" compact campaign={midCampaign} className="!mt-8 mb-10">
+                  {ctaTitle}
+                </AppNudge>
+              ) : (
+                <AppNudge variant="install" placement="mid" campaign={midCampaign} className="!mt-10 mb-10" />
+              ))}
             {block}
           </Fragment>
         );

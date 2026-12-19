@@ -10,7 +10,7 @@
   "repo_robots_path": "public/robots.txt",
   "priorities_file": "src/data/seo-priorities.json",
   "readonly_json": ["src/data/seo-keywords.json", "src/data/seo-priorities.json"],
-  "tool_pages": ["/random-bible-verse", "/bible-verse-wallpaper-maker"],
+  "tool_pages": ["/random-bible-verse", "/bible-verse-wallpaper-maker", "/bible-verse-of-the-day"],
   "gsc": {
     "property": "sc-domain:faithwall.app",
     "regex_families": [

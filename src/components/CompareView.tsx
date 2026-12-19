@@ -8,6 +8,7 @@ import Footer from './Footer';
 import StickyInstallBar from './StickyInstallBar';
 import Breadcrumbs from './Breadcrumbs';
 import AppStoreButton from './AppStoreButton';
+import AppNudge from './AppNudge';
 import { appStoreUrl } from '../lib/appStore';
 import { BookOpen, Compass, Copy, HelpCircle, Layers, ListChecks, MessageCircleQuestion, Smartphone } from 'lucide-react';
 import SectionIcon from './visual-pages/SectionIcon';
@@ -240,6 +241,11 @@ export default function CompareView({ config }: { config: CompareConfig }) {
               </div>
             </div>
           )}
+
+          {/* Install card right after the first answer (since 2026-12-19); the closing CTA stays. */}
+          <AppNudge variant="install" placement="mid" compact campaign="web-cmp" className="my-10">
+            {config.ctaTitle}
+          </AppNudge>
 
           {/* Logo header */}
           <div className="my-10 grid grid-cols-2 gap-4">

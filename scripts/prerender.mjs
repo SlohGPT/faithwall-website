@@ -18,7 +18,7 @@ const root = join(__dirname, '..');
 const distDir = join(root, 'dist');
 const ssrEntry = join(root, 'dist-ssr', 'entry-server.js');
 
-const STATIC_ROUTES = ['/', '/privacy-policy', '/terms-of-use', '/eula', '/about/karol-billik', '/blog', '/random-bible-verse', '/bible-verse-wallpaper-maker'];
+const STATIC_ROUTES = ['/', '/privacy-policy', '/terms-of-use', '/eula', '/about/karol-billik', '/blog', '/random-bible-verse', '/bible-verse-wallpaper-maker', '/bible-verse-of-the-day'];
 const PILLARS = [
   '/daily-scripture-lock-screen',
   '/prayer-life-iphone',

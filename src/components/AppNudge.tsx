@@ -17,6 +17,8 @@ interface AppNudgeProps {
   variant?: 'card' | 'inline' | 'install';
   /** InstallCard only: where the card sits, written to data-install-card. */
   placement?: 'mid' | 'end' | 'tool';
+  /** InstallCard only: a shorter card (less padding, smaller icon) for spots early in the text. */
+  compact?: boolean;
   /** Optional confirmation label shown above the card text, for example "Saved". */
   confirmation?: string;
   title?: string;
@@ -47,6 +49,7 @@ export default function AppNudge({
   campaign,
   variant = 'card',
   placement = 'tool',
+  compact = false,
   confirmation,
   title,
   children,
@@ -82,16 +85,16 @@ export default function AppNudge({
         aria-label={t.cardLabel}
         data-install-card={placement}
         data-nosnippet=""
-        className={`relative isolate overflow-hidden rounded-3xl border border-brand/25 bg-gradient-to-b from-brand/[0.16] to-brand/[0.04] px-6 py-8 text-center sm:px-10 sm:py-10 ${className}`}
+        className={`relative isolate overflow-hidden rounded-3xl border border-brand/25 bg-gradient-to-b from-brand/[0.16] to-brand/[0.04] text-center ${compact ? 'px-5 py-6 sm:px-8 sm:py-7' : 'px-6 py-8 sm:px-10 sm:py-10'} ${className}`}
       >
         {/* soft glow behind the icon; decorative */}
         <div aria-hidden="true" className="pointer-events-none absolute left-1/2 top-0 -z-10 h-44 w-[30rem] max-w-full -translate-x-1/2 -translate-y-1/3 rounded-full bg-brand/25 blur-3xl" />
         <img
           src="/icon-app-180.png"
           alt=""
-          width={72}
-          height={72}
-          className="mx-auto h-[72px] w-[72px] rounded-[18px] shadow-[0_14px_34px_-10px_rgba(0,0,0,0.7)] ring-1 ring-white/10"
+          width={compact ? 56 : 72}
+          height={compact ? 56 : 72}
+          className={`mx-auto rounded-[18px] shadow-[0_14px_34px_-10px_rgba(0,0,0,0.7)] ring-1 ring-white/10 ${compact ? 'h-14 w-14 rounded-[14px]' : 'h-[72px] w-[72px]'}`}
           loading="lazy"
           decoding="async"
         />
@@ -102,14 +105,14 @@ export default function AppNudge({
                 </p>
               )}
               {title && <p className="mt-4 text-[17px] font-bold leading-snug text-white/90">{title}</p>}
-        <p className="mx-auto mt-5 max-w-[28rem] text-[20px] font-bold leading-snug text-white [text-wrap:balance] sm:text-[22px]">
+        <p className={`mx-auto max-w-[28rem] font-bold leading-snug text-white [text-wrap:balance] ${compact ? 'mt-4 text-[18px] sm:text-[20px]' : 'mt-5 text-[20px] sm:text-[22px]'}`}>
           {children ?? t.pitch}
         </p>
               <p className="mt-2 text-[15px] leading-snug text-white/60 [text-wrap:balance]">{fill(t.requirements, { minIOS: facts.minIOS })}</p>
               <RatingLine className="mt-1 justify-center text-[15px] leading-snug text-white/60" />
               {isAndroid && <p className="mt-1 text-[15px] leading-snug text-white/75">{t.madeForIphone}</p>}
         {/* Apple's badge rules: clear space of at least a quarter of its height (14-16 px) on every side. */}
-        <div className="mt-7 flex justify-center">
+        <div className={`${compact ? 'mt-5' : 'mt-7'} flex justify-center`}>
           <AppStoreButton size="xl" theme="light" href={href} />
         </div>
         <InstallHandoff collapsed className="mt-6" />
