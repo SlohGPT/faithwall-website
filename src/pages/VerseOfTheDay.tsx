@@ -8,6 +8,7 @@ import StickyInstallBar from '../components/StickyInstallBar';
 import Breadcrumbs from '../components/Breadcrumbs';
 import AppNudge from '../components/AppNudge';
 import LockScreenVerse from '../components/LockScreenVerse';
+import VerseEmbedBox from '../components/VerseEmbedBox';
 import votd from '../data/verseOfTheDay.json';
 import facts from '../data/facts.json';
 
@@ -295,6 +296,18 @@ export default function VerseOfTheDay() {
                 </div>
               ))}
             </div>
+          </section>
+
+          <section className="mt-14">
+            <h2 className="text-2xl md:text-3xl font-bold text-white tracking-tight mb-3">
+              Add this to your website
+            </h2>
+            <p className="text-white/75 leading-relaxed mb-5">
+              Show the verse of the day on your church, blog or ministry site. Paste this code where you want
+              the verse. It shows the same verse as this page, changes at midnight in your visitor's time zone,
+              and sets no cookies.
+            </p>
+            <VerseEmbedBox />
           </section>
 
           <section className="prose prose-invert max-w-none mt-14">

@@ -1,5 +1,6 @@
 import { useMemo, useState } from 'react';
 import { Helmet } from 'react-helmet-async';
+import { Link } from 'react-router-dom';
 import { Download, Pencil } from 'lucide-react';
 import gallery from '../data/wallpaperGallery.json';
 import { NS, en, fill, type MakerCopy } from './maker/copy';
@@ -122,7 +123,14 @@ export default function WallpaperGallery() {
       <h2 id="wg-heading" className="text-2xl md:text-3xl font-black text-white mb-3">
         {c.heading}
       </h2>
-      <p className="max-w-3xl text-white/75 leading-relaxed mb-6">{c.intro}</p>
+      <p className="max-w-3xl text-white/75 leading-relaxed mb-3">{c.intro}</p>
+      <p className="max-w-3xl text-white/75 leading-relaxed mb-6">
+        Looking for one verse? The{' '}
+        <Link to="/wallpapers" className="text-brand hover:text-brand-light underline underline-offset-2">
+          Bible verse wallpaper library
+        </Link>{' '}
+        has a page for fifteen popular verses, each with three iPhone styles to download.
+      </p>
 
       <div className="flex flex-wrap gap-2 mb-6" role="group" aria-label={c.filterLabel}>
         <button type="button" className={pill(theme === 'all')} aria-pressed={theme === 'all'} onClick={() => setTheme('all')}>

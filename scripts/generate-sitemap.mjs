@@ -24,6 +24,8 @@ const STATIC_ROUTES = [
   { path: '/random-bible-verse', lastmod: '2026-12-18', changefreq: 'monthly', priority: '0.7' },
   { path: '/bible-verse-wallpaper-maker', lastmod: '2026-11-16', changefreq: 'monthly', priority: '0.8' },
   { path: '/bible-verse-of-the-day', lastmod: '2026-12-19', changefreq: 'daily', priority: '0.7' },
+  { path: '/bible-verse-of-the-day/embed', lastmod: '2026-12-19', changefreq: 'monthly', priority: '0.4' },
+  { path: '/wallpapers', lastmod: '2026-12-19', changefreq: 'monthly', priority: '0.8' },
   { path: '/blog', lastmod: '2026-05-19', changefreq: 'weekly', priority: '0.9' },
   { path: '/about/karol-billik', lastmod: '2026-05-19', changefreq: 'monthly', priority: '0.5' },
   { path: '/privacy-policy', lastmod: '2026-10-02', changefreq: 'monthly', priority: '0.3' },
@@ -57,8 +59,17 @@ const posts = JSON.parse(
 const gallery = JSON.parse(
   readFileSync(join(root, 'src/data/wallpaperGallery.json'), 'utf-8')
 );
+const verseWallpapers = JSON.parse(
+  readFileSync(join(root, 'src/data/verseWallpapers.json'), 'utf-8')
+);
 const IMAGES = {
   '/bible-verse-wallpaper-maker': gallery.map((g) => `${SITE}${g.file}`),
+  // /wallpapers/<slug>: the three JPGs of each verse page (src/data/verseWallpapers.json, written by
+  // scripts/build-verse-wallpapers.mjs). The hub lists the black style of every verse.
+  '/wallpapers': verseWallpapers.verses.map((v) => `${SITE}${v.images[0].file}`),
+  ...Object.fromEntries(
+    verseWallpapers.verses.map((v) => [`/wallpapers/${v.slug}`, v.images.map((i) => `${SITE}${i.file}`)])
+  ),
 };
 
 // No Date-based lastmod: a URL without a known date gets no <lastmod> and a
@@ -102,6 +113,7 @@ const blocks = [
   ...STATIC_ROUTES.map((r) =>
     urlBlock(r.path, r.path === '/blog' ? newestPostDate : r.lastmod, r.changefreq, r.priority)
   ),
+  ...verseWallpapers.verses.map((v) => urlBlock(`/wallpapers/${v.slug}`, '2026-12-19', 'monthly', '0.7')),
   ...PILLARS.map((p) => {
     const pillar = pillarsData[p] || {};
     const lastmod = dateOnly(pillar.dateModified) || dateOnly(pillar.datePublished);

@@ -18,7 +18,7 @@ const root = join(__dirname, '..');
 const distDir = join(root, 'dist');
 const ssrEntry = join(root, 'dist-ssr', 'entry-server.js');
 
-const STATIC_ROUTES = ['/', '/privacy-policy', '/terms-of-use', '/eula', '/about/karol-billik', '/blog', '/random-bible-verse', '/bible-verse-wallpaper-maker', '/bible-verse-of-the-day'];
+const STATIC_ROUTES = ['/', '/privacy-policy', '/terms-of-use', '/eula', '/about/karol-billik', '/blog', '/random-bible-verse', '/bible-verse-wallpaper-maker', '/bible-verse-of-the-day', '/bible-verse-of-the-day/embed', '/wallpapers'];
 const PILLARS = [
   '/daily-scripture-lock-screen',
   '/prayer-life-iphone',
@@ -32,6 +32,8 @@ const COMPARISONS = [
   '/best-bible-verse-lock-screen-apps',
 ];
 
+const VERSE_WALLPAPERS = JSON.parse(readFileSync(join(root, 'src/data/verseWallpapers.json'), 'utf-8')).verses.map((v) => `/wallpapers/${v.slug}`);
+
 const posts = JSON.parse(
   readFileSync(join(root, 'src/data/blogPosts.json'), 'utf-8'),
 ).filter((p) => p.isPublished !== false);
@@ -40,6 +42,7 @@ const routes = [
   ...STATIC_ROUTES,
   ...PILLARS,
   ...COMPARISONS,
+  ...VERSE_WALLPAPERS,
   ...posts.map((p) => `/blog/${p.slug}`),
   // Translated pages that are live (src/data/i18n/routes.json). Held twins are not rendered.
   ...localizedRoutes().map((r) => r.path),

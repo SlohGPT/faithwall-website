@@ -1249,7 +1249,11 @@ export default function WallpaperMaker() {
                   <Link to="/bible-verse-of-the-day" className={LINK_CLASS}>
                     Bible verse of the day
                   </Link>
-                  , a new KJV verse each day.
+                  , a new KJV verse each day. Or browse ready-made{' '}
+                  <Link to="/wallpapers" className={LINK_CLASS}>
+                    Bible verse wallpapers
+                  </Link>
+                  , one page per verse.
                 </p>
               )}
             </section>

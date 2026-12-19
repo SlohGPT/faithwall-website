@@ -11,7 +11,7 @@
  *
  * Usage: node scripts/build-verse-of-the-day.mjs
  */
-import { readFileSync, writeFileSync } from 'node:fs';
+import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -95,3 +95,52 @@ const out = {
 };
 writeFileSync(path.join(ROOT, 'src/data/verseOfTheDay.json'), JSON.stringify(out, null, 2) + '\n');
 console.log(`verseOfTheDay.json: ${verses.length} verses`);
+
+// The embed: one static page other sites put in an iframe (docs: /bible-verse-of-the-day/embed). It carries the
+// same list and the same day rule as the page, inline, so it makes no request after it loads: no fetch, no font,
+// no cookie, no analytics. ?theme=dark switches colours. Written here so the list and the embed never differ.
+const esc = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+const first = verses[0];
+const data = JSON.stringify({ epoch: EPOCH, verses: verses.map((v) => [v.reference, v.text]) }).replace(/</g, '\\u003c');
+const embed = `<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Bible verse of the day (KJV)</title>
+<link rel="canonical" href="https://faithwall.app/bible-verse-of-the-day">
+<style>
+html,body{margin:0;height:100%}
+body{font-family:Georgia,"Times New Roman",serif;background:#fff;color:#1a1a1a;box-sizing:border-box;padding:16px 18px;display:flex;flex-direction:column;justify-content:center;overflow:hidden}
+body.dark{background:#111;color:#f2f2f2}
+.label{font:600 11px/1.2 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;letter-spacing:.08em;text-transform:uppercase;opacity:.6;margin:0 0 8px}
+.text{font-size:17px;line-height:1.45;margin:0}
+.ref{font:600 13px/1.3 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;margin:8px 0 0}
+.credit{font:12px/1.3 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;margin:10px 0 0;opacity:.65}
+.credit a{color:inherit}
+</style>
+</head>
+<body>
+<p class="label" id="d">Verse of the day</p>
+<p class="text" id="t">${esc(first.text)}</p>
+<p class="ref" id="r">${esc(first.reference)} (KJV)</p>
+<p class="credit">Daily verse by <a href="https://faithwall.app/bible-verse-of-the-day" target="_blank" rel="nofollow noopener">FaithWall</a></p>
+<script>
+(function(){
+var D=${data};
+if(/[?&]theme=dark/.test(location.search))document.body.className='dark';
+var n=new Date(),p=function(x){return x<10?'0'+x:''+x};
+var e=D.epoch.split('-'),days=Math.round((Date.UTC(n.getFullYear(),n.getMonth(),n.getDate())-Date.UTC(+e[0],e[1]-1,+e[2]))/864e5);
+var L=D.verses.length,v=D.verses[((days%L)+L)%L];
+document.getElementById('t').textContent=v[1];
+document.getElementById('r').textContent=v[0]+' (KJV)';
+try{document.getElementById('d').textContent='Verse of the day \\u00b7 '+n.toLocaleDateString('en-US',{month:'long',day:'numeric'});}catch(x){}
+})();
+</script>
+</body>
+</html>
+`;
+mkdirSync(path.join(ROOT, 'public/embed'), { recursive: true });
+writeFileSync(path.join(ROOT, 'public/embed/verse-of-the-day.html'), embed);
+console.log(`public/embed/verse-of-the-day.html: ${(embed.length / 1024).toFixed(1)} KB`);

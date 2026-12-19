@@ -70,6 +70,8 @@ const PAGE_ROUTES = {
   'src/pages/RandomVerse.tsx': ['/random-bible-verse'],
   'src/pages/WallpaperMaker.tsx': ['/bible-verse-wallpaper-maker'],
   'src/pages/VerseOfTheDay.tsx': ['/bible-verse-of-the-day'],
+  'src/pages/VerseOfTheDayEmbed.tsx': ['/bible-verse-of-the-day/embed'],
+  'src/pages/WallpaperHub.tsx': ['/wallpapers'],
   'src/pages/Blog.tsx': ['/blog'],
   'src/pages/AuthorKarol.tsx': ['/about/karol-billik'],
   'src/pages/PrivacyPolicy.tsx': ['/privacy-policy'],
@@ -78,6 +80,8 @@ const PAGE_ROUTES = {
 };
 // Templates that render many URLs: a change there touches every post / pillar / compare page.
 const TEMPLATE_PAGES = new Set(['src/pages/BlogPost.tsx', 'src/pages/Pillar.tsx', 'src/pages/Compare.tsx']);
+// The /wallpapers library (hub + one page per verse, from src/data/verseWallpapers.json).
+const VERSE_WALLPAPER_FILES = new Set(['src/data/verseWallpapers.json', 'src/pages/VerseWallpaper.tsx', 'src/lib/verseWallpapers.ts']);
 // Not indexed, nothing to submit.
 const NO_URL_PAGES = new Set(['src/pages/NotFound.tsx']);
 // Always site-wide.
@@ -168,6 +172,10 @@ function changedUrls(base) {
       const strip = (o) => (o ? { ...o, rating: undefined } : o);
       const before = jsonAt(base, f);
       if (!before || !same(strip(before), strip(readJson(f)))) siteWide.push(f);
+    } else if (VERSE_WALLPAPER_FILES.has(f)) {
+      // The /wallpapers library: its data file, page template and helper change every verse page and the hub.
+      urls.add('/wallpapers');
+      for (const v of readJson('src/data/verseWallpapers.json').verses) urls.add(`/wallpapers/${v.slug}`);
     } else if (SITE_WIDE_FILES.has(f)) {
       siteWide.push(f);
     } else if (NO_URL_PAGES.has(f)) {

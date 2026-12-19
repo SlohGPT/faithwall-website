@@ -559,7 +559,9 @@ function runDist() {
   const DIST = join(ROOT, 'dist');
   if (!existsSync(DIST)) { fail('dist-missing', 'dist/', 'dist/ does not exist: run `npm run build` first'); return; }
 
-  const htmlFiles = walk(DIST).filter((f) => f.endsWith('.html'));
+  // dist/embed/ holds frames other sites put in an iframe (public/embed, docs at /bible-verse-of-the-day/embed): noindex,
+  // no site chrome, no WebSite node, no app link. They are not site pages, so the page rules below skip them.
+  const htmlFiles = walk(DIST).filter((f) => f.endsWith('.html') && !rel(f).startsWith('dist/embed/'));
   const apps = []; // { file, node }
   const mid = new Map(); // file -> count of data-install-card="mid"
   let linkCount = 0;
