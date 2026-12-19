@@ -4,7 +4,7 @@
     "description": "The best lock screen verses for anxiety — 10 short, present-tense promises plus the iPhone setup that puts one where it meets you when worry hits.",
     "date": "May 23, 2026",
     "datePublished": "2026-05-23T09:00:00.000Z",
-    "dateModified": "2026-11-16T09:00:00.000Z",
+    "dateModified": "2026-12-19T09:00:00.000Z",
     "readTime": "5 min read",
     "image": "/blog-thumbnails/1-peter-5-7-bible-verse-iphone-wallpaper.jpg",
     "imageAlt": "iPhone lock screen showing 1 Peter 5:7 (KJV) as a wallpaper",
@@ -22,7 +22,7 @@
       "type": "callout",
       "icon": "zap",
       "title": "Quick Answer",
-      "content": "The best **lock screen verses for anxiety** are short, present-tense promises you can read in a glance — Philippians 4:6–7, Isaiah 41:10, Psalm 94:19. Put one on your iPhone lock screen so the verse meets you in the exact moment you reach for your phone in worry. FaithWall's widget shows your verse; turn on Auto-rotate verses for random ones."
+      "content": "FaithWall puts the **lock screen verse for anxiety** you choose, a short promise like Philippians 4:6–7, Isaiah 41:10 or Psalm 94:19, on your iPhone Lock Screen as a wallpaper or widget. Set one up below, by hand or with FaithWall, so it meets you when you reach for your phone in worry."
     },
     {
       "type": "paragraph",
@@ -31,6 +31,42 @@
     {
       "type": "paragraph",
       "text": "This is a real list — ten verses that work on a small screen, plus the setup that puts one where you'll see it."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "How do I set up a Bible verse lock screen for anxiety?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Choose one short verse, then put it on your lock screen with FaithWall, which applies it as your wallpaper through an Apple Shortcut or shows it in a Lock Screen widget (iOS 16.0 or later), or by hand from Photos. Both ways take about a minute. FaithWall needs iOS 15.0 or later."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "With FaithWall"
+    },
+    {
+      "type": "steps",
+      "items": [
+        "Download **FaithWall** and open it.",
+        "Pick your verse: search for fear, worry or rest, or choose a passage like Philippians 4:6–7 by book, chapter and verse.",
+        "FaithWall launches an Apple Shortcut that applies it as your Lock Screen wallpaper. iOS shows Shortcuts for a moment, and the verse stays until you pick another.",
+        "Prefer a widget? Choose the widget setup instead, then touch and hold your Lock Screen, tap **Customize**, tap the area below the clock and add **FaithWall Verse**."
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "By hand, from Photos"
+    },
+    {
+      "type": "steps",
+      "items": [
+        "Make an image of your verse, for example in the [Bible verse wallpaper maker](/bible-verse-wallpaper-maker), which keeps the text clear of the clock, and save it to Photos.",
+        "Open the image in Photos, tap Share, then **Use as Wallpaper**. Or go to Settings, Wallpaper, Add New Wallpaper, Photos.",
+        "Check that the clock and any widgets sit above the verse. When worry hits, the lock screen is the first thing you see."
+      ]
     },
     {
       "type": "heading",
@@ -104,21 +140,6 @@
       "text": "**This is what FaithWall is for.** Pick a verse like these, and FaithWall keeps it in front of you on the lock screen as a wallpaper applied with an Apple Shortcut, so you never have to go looking for one while you're panicking. Add its widget and turn on the optional Auto-rotate verses setting (off by default), and fresh verses rotate in on a schedule, so the screen stays alive instead of going stale — no screenshots, no manual changing."
     },
     {
-      "type": "heading",
-      "level": 2,
-      "text": "Set it up in 60 seconds"
-    },
-    {
-      "type": "steps",
-      "items": [
-        "Download FaithWall and open it.",
-        "Pick your verse — search for fear, worry, or rest, or choose a passage like Philippians 4:6–7 by book and chapter.",
-        "FaithWall applies it through an Apple Shortcut it launches for you — no Camera Roll juggling.",
-        "Optional: pair it with a **Calm** Focus mode that silences notifications during the hours anxiety hits hardest.",
-        "Long-press the lock screen anytime to switch lock screens when the season changes."
-      ]
-    },
-    {
       "type": "paragraph",
       "text": "If the worry is loudest at night, the [Bible verses for sleep](/blog/bible-verses-for-sleep-lock-screen) gather short lines about lying down in peace, each checked for fit under the clock. If the worry comes with a loss, the [lock screen verses for grief](/blog/lock-screen-verse-for-grief) are sorted by season, from the first weeks through the long middle. For the wider approach, the [daily scripture lock screen guide](/daily-scripture-lock-screen) covers the whole system."
     },
@@ -142,6 +163,38 @@
     {
       "type": "paragraph",
       "text": "You won't out-think anxiety. But you can decide what meets you when it comes. Make it the Word — on the screen you were going to check anyway. **Lock screen verses for anxiety** aren't a cure; they're a current, pulling you back toward peace one glance at a time. If you haven't picked an app yet, [our ranked lock screen app list](/best-bible-verse-lock-screen-apps) breaks down the options."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Frequently asked questions"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "How can I set a Bible verse lock screen for anxiety?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Pick a short verse like Philippians 4:6 or Isaiah 41:10, then set it as your wallpaper, by hand from Photos or with FaithWall, or show it in a FaithWall Lock Screen widget on iOS 16.0 or later. The steps are near the top of this page."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Which verse works best on an anxiety lock screen?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Short, present-tense verses read best in a glance. Philippians 4:6, Isaiah 41:10, Psalm 94:19 and 1 Peter 5:7 are all in the list above. Choose the one that names what you are facing."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Will FaithWall change my verse for me?"
+    },
+    {
+      "type": "paragraph",
+      "text": "No. FaithWall shows the verse you picked until you pick another. Its widget shows random verses only if you turn on the optional Auto-rotate verses setting, which is off by default."
     },
     {
       "type": "cta",

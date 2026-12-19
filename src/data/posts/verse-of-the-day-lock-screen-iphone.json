@@ -4,7 +4,7 @@
     "description": "A verse of the day lock screen iphone setup that puts a verse you chose where you'll actually see it — on the wallpaper, not buried inside an app you have to open.",
     "date": "June 3, 2026",
     "datePublished": "2026-06-03T09:00:00.000Z",
-    "dateModified": "2026-11-16T09:00:00.000Z",
+    "dateModified": "2026-12-19T09:00:00.000Z",
     "readTime": "6 min read",
     "image": "/blog-thumbnails/psalm-119-18-bible-verse-iphone-wallpaper.jpg",
     "imageAlt": "iPhone lock screen showing Psalm 119:18 (KJV) as a wallpaper",
@@ -16,11 +16,24 @@
       "type": "callout",
       "icon": "zap",
       "title": "Quick Answer",
-      "content": "A **verse of the day lock screen iphone** setup puts a verse directly on your wallpaper — not inside an app you have to open. The fix: install FaithWall and pick a verse; it stays on your lock screen until you pick another. In the separate widget setup, the widget shows the verse you picked; if you turn on the optional Auto-rotate verses setting, it then shows random Bible verses every hour, every 8 hours or once a day. 60-second setup."
+      "content": "FaithWall puts a new verse on your Lock Screen when you pick one: the app launches an Apple Shortcut that applies it as your wallpaper, and it stays until you pick another. For a **verse of the day on your lock screen** that changes daily, use the widget and turn on the optional Auto-rotate verses setting (off by default)."
     },
     {
       "type": "paragraph",
       "text": "Everyone wants the **verse of the day lock screen iphone** experience — a verse waiting for you whenever you look at your phone, without you opening an app. The hard part is that most \"verse of the day\" features live inside an app. YouVersion has one. Bible.com email has one. Daily-verse widgets exist. But they all share the same flaw: *you have to open something to see the verse*. FaithWall puts a verse you chose on the one surface you genuinely can't avoid — the lock screen itself — so you see it without opening anything."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "How does a new verse get on my iPhone lock screen?"
+    },
+    {
+      "type": "paragraph",
+      "text": "You pick the verse in FaithWall, by book, chapter and verse or by search, and the app does the rest: it launches an Apple Shortcut that applies the wallpaper, or its widget shows the verse you picked. FaithWall never chooses a verse for you; the only exception is the optional Auto-rotate verses setting, off by default, which makes the widget show random verses."
+    },
+    {
+      "type": "paragraph",
+      "text": "| Setup | How a new verse gets there | It changes when | Needs |\n|---|---|---|---|\n| Wallpaper | You pick a verse; the app launches an Apple Shortcut that applies it | You pick another verse | iOS 15.0 or later |\n| Lock Screen widget | The widget shows the verse you picked | You pick another verse; with Auto-rotate verses on, hourly, every 8 hours or daily | iOS 16.0 or later |"
     },
     {
       "type": "heading",
@@ -188,6 +201,24 @@
     {
       "type": "paragraph",
       "text": "FaithWall offers 24 translations, so you can choose wording suited to short, legible lock-screen text. If you need a specific study translation for deeper reading, pair FaithWall with a full Bible app like YouVersion for that half of the job."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Is there an app that shows a new Bible verse on my lock screen every day?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Yes, in one setup. FaithWall's widget shows random Bible verses on your Lock Screen hourly, every 8 hours or daily if you turn on the optional Auto-rotate verses setting (off by default), and you do not pick those verses. Without it, FaithWall shows the one verse you picked, as a wallpaper or in the widget, until you pick another."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "What is the best app for daily scripture reminders on iPhone?"
+    },
+    {
+      "type": "paragraph",
+      "text": "It depends on the kind of reminder. For a verse you see each time you check your phone, FaithWall (our app) keeps your chosen verse on the Lock Screen. For a banner at a set time, YouVersion's verse-of-the-day notification is the in-app option. [Our ranked lock screen app list](/best-bible-verse-lock-screen-apps) compares them."
     },
     {
       "type": "cta",

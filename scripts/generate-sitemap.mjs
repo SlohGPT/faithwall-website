@@ -22,7 +22,7 @@ const SITE = 'https://faithwall.app';
 const STATIC_ROUTES = [
   { path: '/', lastmod: '2026-11-16', changefreq: 'weekly', priority: '1.0' },
   { path: '/random-bible-verse', lastmod: '2026-12-18', changefreq: 'monthly', priority: '0.7' },
-  { path: '/bible-verse-wallpaper-maker', lastmod: '2026-11-16', changefreq: 'monthly', priority: '0.8' },
+  { path: '/bible-verse-wallpaper-maker', lastmod: '2026-12-19', changefreq: 'monthly', priority: '0.8' },
   { path: '/bible-verse-of-the-day', lastmod: '2026-12-19', changefreq: 'daily', priority: '0.7' },
   { path: '/bible-verse-of-the-day/embed', lastmod: '2026-12-19', changefreq: 'monthly', priority: '0.4' },
   { path: '/wallpapers', lastmod: '2026-12-19', changefreq: 'monthly', priority: '0.8' },

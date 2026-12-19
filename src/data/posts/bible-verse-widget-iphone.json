@@ -4,7 +4,7 @@
     "description": "A bible verse widget iphone setup with optional auto-rotating verses — lock screen vs home screen widgets, StandBy, and the 60-second FaithWall install.",
     "date": "August 16, 2026",
     "datePublished": "2026-08-16T09:00:00.000Z",
-    "dateModified": "2026-11-16T09:00:00.000Z",
+    "dateModified": "2026-12-19T09:00:00.000Z",
     "readTime": "6 min read",
     "image": "/blog-thumbnails/isaiah-26-3-bible-verse-iphone-wallpaper.jpg",
     "imageAlt": "iPhone lock screen showing Isaiah 26:3 (KJV) as a wallpaper",
@@ -16,7 +16,7 @@
       "type": "callout",
       "icon": "zap",
       "title": "Quick Answer",
-      "content": "The best **bible verse widget iphone** setup is FaithWall's: install the app, pick a verse, and add the widget — it shows your verse, and the optional Auto-rotate verses setting (off by default) adds random Bible verses, on the lock screen or the home screen, in under 60 seconds."
+      "content": "FaithWall adds a **Bible verse widget** to your iPhone: a rectangular or inline Lock Screen widget (iOS 16.0 or later) or a Home Screen widget that shows the verse you picked. To add it, pick a verse in the app, touch and hold your Lock Screen, tap Customize, tap the area below the clock, and add FaithWall Verse."
     },
     {
       "type": "paragraph",
@@ -25,6 +25,29 @@
     {
       "type": "paragraph",
       "text": "Haven't picked a lock screen app yet? [Our ranked lock screen app list](/best-bible-verse-lock-screen-apps) compares the wallpaper apps broadly — this post is about the widget format specifically, and how to get it right."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "How do I add a Bible verse widget to my iPhone lock screen?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Install FaithWall, pick your verse, then add its widget from the Lock Screen editor: five steps, on iOS 16.0 or later for the Lock Screen. The Home Screen widget (small or medium) also runs on iOS 15.0, the app's minimum, because only the Lock Screen widgets need iOS 16. Add it in either place, or both."
+    },
+    {
+      "type": "steps",
+      "items": [
+        "Download **FaithWall** from the App Store and open it.",
+        "Pick your verse: search, or browse by book, chapter and verse, in any of the 24 translations (KJV is one of them), and choose the widget setup.",
+        "On your Lock Screen, touch and hold the empty wallpaper area until **Customize** appears, then tap it.",
+        "Tap the widget area below the clock, scroll to **FaithWall**, and add **FaithWall Verse**. The app also suggests adding **FaithWall Logo**, which shows the verse reference beside it.",
+        "Tap **Done**. Your verse shows in the widget; change it anytime in the app. For a Home Screen widget, touch and hold the Home Screen, tap **+**, search for FaithWall and pick a size."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "| Widget | Where it goes | Shows | Needs |\n|---|---|---|---|\n| Rectangular | Lock Screen, below the clock | Your verse, up to four lines | iOS 16.0 or later |\n| Inline | Lock Screen, above the clock | Your verse on one line, with a small cross | iOS 16.0 or later |\n| Small | Home Screen | Your verse | iOS 15.0 or later |\n| Medium | Home Screen | Your verse | iOS 15.0 or later |"
     },
     {
       "type": "heading",
@@ -41,25 +64,6 @@
         "**Wallpaper** — best for one anchor verse you want to sit with for a season, full-bleed and unmissable.",
         "**Lock screen widget** — small, glanceable, lives above or below the clock; best for a verse you want in a glance.",
         "**Home screen widget** — bigger, sits among your apps; best when you check your home screen more than your lock screen."
-      ]
-    },
-    {
-      "type": "heading",
-      "level": 2,
-      "text": "The 60-second FaithWall widget setup"
-    },
-    {
-      "type": "paragraph",
-      "text": "Setting up a verse widget takes five taps."
-    },
-    {
-      "type": "steps",
-      "items": [
-        "Download **FaithWall** from the App Store.",
-        "Open the app and pick your verse: search, or browse by book, chapter and verse.",
-        "Choose the lock screen widget above the clock, or the home screen widget for a bigger tile.",
-        "Long-press the screen, tap **+**, search for it, and drop the widget where you'll actually see it.",
-        "Your verse shows in the widget from here — change it anytime in the app, and turn on the optional Auto-rotate verses setting if you want random verses on a schedule."
       ]
     },
     {
@@ -136,7 +140,7 @@
     },
     {
       "type": "paragraph",
-      "text": "For a **bible verse widget iphone** setup, download FaithWall, pick a verse, then long-press your lock screen or home screen, tap the +, and place the widget — it shows your verse, and with the optional Auto-rotate verses setting turned on it shows random Bible verses on a schedule."
+      "text": "For a **bible verse widget iphone** setup, download FaithWall, pick a verse, then touch and hold your Lock Screen, tap Customize, tap the widget area below the clock, and add FaithWall Verse (Lock Screen widgets need iOS 16.0 or later). For the Home Screen, touch and hold, tap the +, search for FaithWall and pick a size. The widget shows your verse; with the optional Auto-rotate verses setting turned on it shows random Bible verses on a schedule."
     },
     {
       "type": "heading",
@@ -164,6 +168,24 @@
     {
       "type": "paragraph",
       "text": "A wallpaper is the full background image, set once until you change it. A widget is a small live tile layered on top that can update on its own — FaithWall offers them as two separate setups: a wallpaper for one anchor verse, or a widget for a verse in a small tile (the optional Auto-rotate verses setting adds rotation)."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "What is the best Bible verse widget app for iPhone?"
+    },
+    {
+      "type": "paragraph",
+      "text": "If you want your own verse in a Lock Screen or Home Screen widget, FaithWall: you pick the verse by book, chapter and verse or by search, and the widget shows it. FaithWall is our app, so weigh that; [the ranked lock screen app list](/best-bible-verse-lock-screen-apps) shows how it compares with YouVersion, Glorify and Bible Gateway."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Is there a KJV Bible verse widget for iPhone?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Yes. The King James Version is one of FaithWall's 24 translations, so the widget can show your verse in KJV wording: choose KJV, pick the verse, and add the widget. It shows the verse you picked, and random verses only if you turn on the optional Auto-rotate verses setting (off by default)."
     },
     {
       "type": "cta",
