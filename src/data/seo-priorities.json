@@ -330,6 +330,65 @@
       "reason": "Added 2026-12-19 by the local autopilot (step 1d case 3: the governor allowed one new post and no queued new-post item was eligible before 2027-01-06). SEO-STRATEGY \u00a75 demand test: (a) demand: the December demand brief lists the Philippians 4:13 wallpaper phrase as an unserved gap with a Keyword Planner band and iPhone and KJV wallpaper variants, and a Search Console query for a Philippians 4:13 iPhone wallpaper already reaches the maker page; (b) no page of ours targets or ranks for it: the verse appears only as a list line in four posts and the pillar, and the maker's gallery holds one image of it with no URL of its own; (c) product fit: the query ends at an iPhone lock-screen wallpaper FaithWall and the site's maker both make; (d) information gain: the verse read with verses 11 and 12 (contentment, not winning), and the verse and its context measured with the maker's fitText (10 words and 3 lines alone, 68 words and 13 lines with shrunken type for 4:11-13), with a named-author pick of what to set first and next. The SERP spot-check found galleries, wallpaper apps and case shops with the verse as a slogan and no URL of ours, so no overlap with an existing page. Day-one links: /blog/christian-lock-screen-for-men and /blog/daily-scripture-wallpaper-iphone, both indexed (URL Inspection 2026-12-14).",
       "notes": "EXECUTED (local autopilot): new post /blog/philippians-4-13-wallpaper-iphone, outline shape B (the wording choice first, then setup, context, the line counts, the pick, where this gets hard, questions). SERP brief src/data/briefs/philippians-4-13-wallpaper-iphone.json. Line counts measured 2026-12-19 by running drawWallpaper/fitText from src/lib/wallpaper.ts in headless Chrome (Pure black style, 1179x2556 and 1290x2796, same counts on both): 4:13 3 lines, 4:11 second half 3, 4:19 4, 4:12 8, 4:12-13 10, 4:11-13 13 with the type shrunk to 72 of 83 px. Statistic: YouVersion 2026 Verse of the Year announcement (2026-12-02), Philippians 4:6 in the global top three; a different figure from the one the Isaiah post cites from the same announcement. Cover Philippians 4:13, layout right (neighbours left, number, fan), palette charcoal-orange, badge 10 KJV words, with variants. Day-one links: /blog/christian-lock-screen-for-men (its bible-verse-lock-screen-iphone link replaced, that page keeps six other in-links) and /blog/daily-scripture-wallpaper-iphone (its verse-of-the-day link sentence replaced; that post keeps three in-links), link-only edits, no dateModified bumps. Pillar featured updated, keyword added to seo-keywords.json. Device-less run: no first-person device claims; the two effort signals are the measured line counts and the named-author pick.",
       "completed": "2026-12-19"
+    },
+    {
+      "id": "p91",
+      "rank": 61,
+      "type": "depth-pass",
+      "status": "pending",
+      "cluster": "app-comparisons",
+      "cluster_id": "bible-verse-lock-screen-app",
+      "target_url": "/best-bible-verse-lock-screen-apps",
+      "target_keyword": "best bible lock screen app",
+      "reason": "ChatGPT answer page (2026-12-19). Asked: \"Best Bible lock screen app 2026\", \"Best Bible verse widget app for iPhone\". FaithWall was not named in either; ChatGPT read other apps' own pages and App Store pages.",
+      "notes": "CHATGPT ANSWER PAGE (hub decision 2026-12-19, hub reports/geo/2026-12-19-chatgpt-pages.md). The ChatGPT probe of 2026-12-19 asked: \"Best Bible lock screen app 2026\", \"Best Bible verse widget app for iPhone\". Result: FaithWall was not named in either; ChatGPT read other apps' own pages and App Store pages. That probe is the demand evidence. Page shape that ChatGPT reads: the first two sentences answer the question and name FaithWall with one plain fact; headings worded like the question; plain checkable facts (iOS version, what it does, what it does not); numbered steps or an at-a-glance table; a short FAQ with the other phrasings; a true \"Last updated\" date. Open with a two-sentence answer, add a visible \"Last updated\" date, add widget support (Lock Screen widget) as a column or row in the existing table, and a short FAQ with both questions. The site already compares apps: keep the FaithWall disclosure and add no new roundup URL. No price wording. Every product claim from src/data/facts.json and the app code. CLAUDE.md / SEO-STRATEGY.md win over this note. After merge the gate sends IndexNow as usual."
+    },
+    {
+      "id": "p92",
+      "rank": 61,
+      "type": "depth-pass",
+      "status": "pending",
+      "cluster": "daily-scripture-lock-screen",
+      "cluster_id": "bible-verse-widget",
+      "target_url": "/blog/bible-verse-widget-iphone",
+      "target_keyword": "bible verse widget iphone",
+      "reason": "ChatGPT answer page (2026-12-19). Asked: \"Best Bible verse widget app for iPhone\", \"Best KJV verse of the day widget for iPhone\", \"How do I add a Bible verse widget to my iPhone lock screen?\". FaithWall was not named; one rival's widget page was read for the KJV question.",
+      "notes": "CHATGPT ANSWER PAGE (hub decision 2026-12-19, hub reports/geo/2026-12-19-chatgpt-pages.md). The ChatGPT probe of 2026-12-19 asked: \"Best Bible verse widget app for iPhone\", \"Best KJV verse of the day widget for iPhone\", \"How do I add a Bible verse widget to my iPhone lock screen?\". Result: FaithWall was not named; one rival's widget page was read for the KJV question. That probe is the demand evidence. Page shape that ChatGPT reads: the first two sentences answer the question and name FaithWall with one plain fact; headings worded like the question; plain checkable facts (iOS version, what it does, what it does not); numbered steps or an at-a-glance table; a short FAQ with the other phrasings; a true \"Last updated\" date. First lines: what widget FaithWall adds, on which iOS, and how to add it in numbered steps. Name the KJV only if the app code has it. The site already compares apps: keep the FaithWall disclosure and add no new roundup URL. No price wording. Every product claim from src/data/facts.json and the app code. CLAUDE.md / SEO-STRATEGY.md win over this note. After merge the gate sends IndexNow as usual."
+    },
+    {
+      "id": "p93",
+      "rank": 61,
+      "type": "depth-pass",
+      "status": "pending",
+      "cluster": "verse-wallpapers",
+      "cluster_id": "bible-verse-wallpaper-maker",
+      "target_url": "/bible-verse-wallpaper-maker",
+      "target_keyword": "bible verse wallpaper app",
+      "reason": "ChatGPT answer page (2026-12-19). Asked: \"How do I put my favorite Bible verse as my iPhone wallpaper?\", \"Is there an app to make Bible verse wallpapers?\", \"Best Bible verse wallpaper app for iPhone\". FaithWall was not named; the how-to answer leaned on Apple support pages.",
+      "notes": "CHATGPT ANSWER PAGE (hub decision 2026-12-19, hub reports/geo/2026-12-19-chatgpt-pages.md). The ChatGPT probe of 2026-12-19 asked: \"How do I put my favorite Bible verse as my iPhone wallpaper?\", \"Is there an app to make Bible verse wallpapers?\", \"Best Bible verse wallpaper app for iPhone\". Result: FaithWall was not named; the how-to answer leaned on Apple support pages. That probe is the demand evidence. Page shape that ChatGPT reads: the first two sentences answer the question and name FaithWall with one plain fact; headings worded like the question; plain checkable facts (iOS version, what it does, what it does not); numbered steps or an at-a-glance table; a short FAQ with the other phrasings; a true \"Last updated\" date. Put the steps to make your own verse the wallpaper right under the H1, then the app. Skip while a drop watch is open on this page (DROP CHECK). The site already compares apps: keep the FaithWall disclosure and add no new roundup URL. No price wording. Every product claim from src/data/facts.json and the app code. CLAUDE.md / SEO-STRATEGY.md win over this note. After merge the gate sends IndexNow as usual."
+    },
+    {
+      "id": "p94",
+      "rank": 61,
+      "type": "depth-pass",
+      "status": "pending",
+      "cluster": "daily-scripture-lock-screen",
+      "target_url": "/blog/verse-of-the-day-lock-screen-iphone",
+      "target_keyword": "bible verse of the day lock screen",
+      "reason": "ChatGPT answer page (2026-12-19). Asked: \"Is there an app that shows a new Bible verse on my lock screen every day?\", \"Best app for daily scripture reminders on iPhone\". FaithWall was not named.",
+      "notes": "CHATGPT ANSWER PAGE (hub decision 2026-12-19, hub reports/geo/2026-12-19-chatgpt-pages.md). The ChatGPT probe of 2026-12-19 asked: \"Is there an app that shows a new Bible verse on my lock screen every day?\", \"Best app for daily scripture reminders on iPhone\". Result: FaithWall was not named. That probe is the demand evidence. Page shape that ChatGPT reads: the first two sentences answer the question and name FaithWall with one plain fact; headings worded like the question; plain checkable facts (iOS version, what it does, what it does not); numbered steps or an at-a-glance table; a short FAQ with the other phrasings; a true \"Last updated\" date. Answer in the first two sentences how a new verse gets to the Lock Screen with FaithWall, exactly as the app does it (never say it picks verses for you). The site already compares apps: keep the FaithWall disclosure and add no new roundup URL. No price wording. Every product claim from src/data/facts.json and the app code. CLAUDE.md / SEO-STRATEGY.md win over this note. After merge the gate sends IndexNow as usual."
+    },
+    {
+      "id": "p95",
+      "rank": 61,
+      "type": "depth-pass",
+      "status": "pending",
+      "cluster": "daily-scripture-lock-screen",
+      "cluster_id": "bible-verses-for-anxiety",
+      "target_url": "/blog/lock-screen-verses-for-anxiety",
+      "target_keyword": "bible verse lock screen for anxiety",
+      "reason": "ChatGPT answer page (2026-12-19). Asked: \"Bible verse lock screen for anxiety, how can I set one up?\". FaithWall was not named; only Apple support pages were read.",
+      "notes": "CHATGPT ANSWER PAGE (hub decision 2026-12-19, hub reports/geo/2026-12-19-chatgpt-pages.md). The ChatGPT probe of 2026-12-19 asked: \"Bible verse lock screen for anxiety, how can I set one up?\". Result: FaithWall was not named; only Apple support pages were read. That probe is the demand evidence. Page shape that ChatGPT reads: the first two sentences answer the question and name FaithWall with one plain fact; headings worded like the question; plain checkable facts (iOS version, what it does, what it does not); numbered steps or an at-a-glance table; a short FAQ with the other phrasings; a true \"Last updated\" date. Add a short \"How to set it up\" block near the top with numbered steps (by hand and with FaithWall), then the verses. The site already compares apps: keep the FaithWall disclosure and add no new roundup URL. No price wording. Every product claim from src/data/facts.json and the app code. CLAUDE.md / SEO-STRATEGY.md win over this note. After merge the gate sends IndexNow as usual."
     }
   ],
   "done": [
