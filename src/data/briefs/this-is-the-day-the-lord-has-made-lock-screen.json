@@ -1,0 +1,40 @@
+{
+  "query": "this is the day the lord has made",
+  "page_types": [
+    "help",
+    "guide",
+    "list"
+  ],
+  "must_answer": [
+    "where the line comes from (Psalm 118:24)",
+    "what the verse means in its psalm",
+    "how the wording differs between translations"
+  ],
+  "sub_questions": [
+    "Why read this is the day the Lord has made first thing in the morning?",
+    "How do you set Psalm 118:24 as your iPhone lock screen?",
+    "What does this is the day the Lord has made mean in Psalm 118?",
+    "Is it has made or hath made, and how much of the passage fits?"
+  ],
+  "gap": "The ranking pages are verse lookups, topical verse lists, devotional explainers and hymn indexes. None of them deals with the phone the line is read on first thing in the morning. Ours measures the verse and its context with the site's wallpaper maker layout code (17 KJV words and 3 lines for 118:24, 28 words and 5 lines for 118:23-24, 42 words and 9 lines for 118:22-24, the same on both iPhone sizes), sets out the KJV, NKJV, ESV and NIV wordings side by side, and gives a named-author pick of what to set first and next.",
+  "app_fact": "FaithWall sets one whole verse the user picks (search or the built-in Bible browser, KJV or any of 24 translations) as the lock-screen wallpaper through an Apple Shortcut, and it stays until the user picks another; the widget shows random verses only with the optional Auto-rotate verses setting, off by default.",
+  "written": "2026-12-20",
+  "sources": [
+    {
+      "url": "https://www.biblegateway.com/verse/en/Psalm%20118:24",
+      "title": "Psalm 118:24, Bible Gateway"
+    },
+    {
+      "url": "https://www.christianity.com/wiki/god/what-does-it-mean-today-is-the-day-the-lord-has-made.html",
+      "title": "What Does it Mean 'Today Is the Day the Lord Has Made'?"
+    },
+    {
+      "url": "https://www.biblestudytools.com/topical-verses/this-is-the-day-the-lord-has-made",
+      "title": "This is the Day the Lord Has Made, Bible Study Tools"
+    },
+    {
+      "url": "https://www.reviews.org/mobile/cell-phone-addiction/",
+      "title": "2026 Cell Phone Usage Stats, Reviews.org"
+    }
+  ]
+}

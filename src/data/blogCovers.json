@@ -763,6 +763,23 @@
       "text": "I can do all things through Christ which strengtheneth me.",
       "file": "/blog-thumbnails/philippians-4-13-bible-verse-iphone-wallpaper.jpg",
       "alt": "iPhone lock screen showing Philippians 4:13 (KJV) as a wallpaper"
+    },
+    {
+      "slug": "this-is-the-day-the-lord-has-made-lock-screen",
+      "ref": "Psalm 118:1",
+      "palette": "sunrise",
+      "hook": "Read it before you *unlock*",
+      "tag": "Psalm 118",
+      "icon": "Sun",
+      "badge": "4 translations compared",
+      "layout": "fan",
+      "fan": [
+        "Psalm 118:24",
+        "Psalm 90:14"
+      ],
+      "text": "O give thanks unto the Lord; for he is good: because his mercy endureth for ever.",
+      "file": "/blog-thumbnails/psalm-118-1-bible-verse-iphone-wallpaper.jpg",
+      "alt": "iPhone lock screen showing Psalm 118:1 (KJV) as a wallpaper"
     }
   ]
 }
