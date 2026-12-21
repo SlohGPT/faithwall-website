@@ -2,13 +2,13 @@
 
 Items the SEO autopilot can't do itself. Newest first. Resolved items are deleted at each weekly refresh, not archived here — the queue and `SEO-STRATEGY.md` carry the history.
 
-## 2026-12-14 (weekly refresh)
+## 2026-12-21 (weekly refresh)
 
-- **The random-verse generator lost visibility the day after its title changed (12-05).** The shared drop watch decides on 12-15: if the page has not recovered, it puts a rollback of the old title at the top of the queue. Nothing for you to do.
-- **The weekly ChatGPT check could not run: ChatGPT is signed out in your main Chrome window.** Sign in there once, and next week's refresh runs it.
-- **Olive Tree (12-02 item below): still waiting for your yes or no.** The hold on the study page ended on 12-09, so a yes gets the merge queued at the next refresh.
-- **The first campaign read is due now (11-16 evening, item 1).** It needs the Apple agreement accepted first (11-16 night, first item).
-- **Google-change watch: nothing urgent.** Google ran a short spam update on 12-08 and 12-09; the December core update is still only announced. **Still proposed from 10-26 (your call):** Google's generative-AI content guide asks sites to fact-check AI output by hand and suggests telling readers how the content was made. Options: a short, honest "how these pages are made" line on the About page, and/or a weekly spot-check by you of one autopilot page.
+- **The weekly ChatGPT check ran again (thanks for signing in).** For "a good Christian wallpaper app for iPhone" ChatGPT now names FaithWall first. For "an iPhone app that shows a Bible verse on my lock screen" it no longer names FaithWall (last week: third). Nothing for you to do; the refresh keeps watching it.
+- **The random-verse generator's old title is back (p89, 12-18).** The shared drop watch now follows the rollback and decides on 12-29. Nothing for you to do.
+- **Olive Tree (12-02 item below): still waiting for your yes or no.** A yes gets the merge queued at the next refresh.
+- **The first campaign read is due (11-16 evening, item 1).** It needs the Apple agreement accepted first (11-16 night, first item).
+- **Google-change watch: nothing urgent.** Google's December core update finished on 12-18, and Google has announced a January 2027 core update that weighs freshness for longer questions. **Still proposed from 10-26 (your call):** Google's generative-AI content guide asks sites to fact-check AI output by hand and suggests telling readers how the content was made. Options: a short, honest "how these pages are made" line on the About page, and/or a weekly spot-check by you of one autopilot page.
 
 ## 2026-12-10 (autopilot: p78, the widget-rotation wording)
 
@@ -124,7 +124,6 @@ The App Store agreement at the top of the next section still comes first.
 
 - **First: accept Apple's updated agreement in App Store Connect (2 minutes, only you can).** Since about 11-11 Apple's analytics API answers every request with `REQUIRED_AGREEMENTS_MISSING_OR_EXPIRED`, so the App Store data our sessions read stops at 11-11. Only the Account Holder can fix it: App Store Connect → Business (Agreements, Tax, and Banking) → review and accept the pending agreement. Until then the 12-15 campaign read (item 1 below), the control-group read-out and the other-language decision all work from data frozen at 11-11. It covers all three apps, because they share one developer account.
 - **Other languages: for now, English only on all three sites, with one test to watch on QuranWall.** You asked whether to publish blogs in other languages for the countries where the apps' customers are.
-  - **FaithWall: no Portuguese site yet.** A Brazilian customer brings in much less than a US one, mostly because App Store prices there are lower. A Portuguese page would need many times the clicks of an English page to pay for itself. Google barely shows this site in Brazil, while the App Store already reaches Brazil through the Portuguese listing. p77 looks again from 2027-01-15.
   - **QuranWall: Turkey is its biggest market.** A 3-page Turkish test is decided from 12-15. It goes ahead if its English pages are indexed, you have found a Turkish reviewer, and you have picked a quote policy (Diyanet's written permission, or pages that cite verse references only). Details are in QuranWall's TODO-KAROL.md.
   - **NoteWall stays English.** Most of its money comes from English-speaking countries.
   - The next two items are what to do about Brazil and the Bible texts instead.
