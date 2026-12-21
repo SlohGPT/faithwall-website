@@ -294,5 +294,9 @@
   {
     "keyword": "this is the day the lord has made",
     "cluster": "daily-scripture-lock-screen"
+  },
+  {
+    "keyword": "love the lord your god with all your heart",
+    "cluster": "daily-scripture-lock-screen"
   }
 ]

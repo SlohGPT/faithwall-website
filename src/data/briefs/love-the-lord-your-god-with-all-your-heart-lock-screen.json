@@ -1,0 +1,39 @@
+{
+  "query": "love the lord your god with all your heart",
+  "page_types": [
+    "help",
+    "guide"
+  ],
+  "must_answer": [
+    "where the command is in the Bible (Deuteronomy 6:5, Matthew 22:37, Mark 12:30, Luke 10:27)",
+    "why Jesus called it the first and greatest commandment",
+    "what heart, soul, mind and strength mean together"
+  ],
+  "sub_questions": [
+    "Why does Deuteronomy 6 tell you to keep these words in sight?",
+    "Which verse says love the Lord your God with all your heart?",
+    "How many lines does each version take on a lock screen?",
+    "How do you set the greatest commandment as your iPhone lock screen?"
+  ],
+  "gap": "The ranking pages are verse lookups and devotional explainers on what heart, soul, mind and strength mean. None of them reads verses 6 to 9, where the passage itself says to keep these words in front of you morning and evening, and none deals with the phone where that now happens. Ours sets the four versions side by side (which ones say mind, might or strength, and who speaks in each), measures each with the site's wallpaper maker layout code (22 KJV words and 5 lines for Deuteronomy 6:5, 25 words and 5 lines for Matthew 22:37, 32 words and 7 lines for Mark 12:30, 35 words and 7 lines for Luke 10:27, the same on both iPhone sizes) and gives a named-author pick of what to set first and next.",
+  "app_fact": "FaithWall sets one whole verse the user picks (search or the built-in Bible browser, KJV or any of 24 translations) as the lock-screen wallpaper through an Apple Shortcut, and it stays until the user picks another; the widget shows random verses only with the optional Auto-rotate verses setting, off by default.",
+  "written": "2026-12-21",
+  "sources": [
+    {
+      "url": "https://www.biblegateway.com/verse/en/Deuteronomy%206:5",
+      "title": "Deuteronomy 6:5, Bible Gateway"
+    },
+    {
+      "url": "https://www.crosswalk.com/faith/bible-study/what-does-love-the-lord-with-all-your-heart-mean-in-the-bible.html",
+      "title": "What Does 'Love the Lord with All Your Heart' Mean in the Bible?, Crosswalk"
+    },
+    {
+      "url": "https://www.christianity.com/wiki/bible/how-do-we-love-the-lord-with-all-our-hearts-souls-and-minds.html",
+      "title": "How Do We Love the Lord with All Our Hearts, Souls, and Minds?, Christianity.com"
+    },
+    {
+      "url": "https://www.biblegateway.com/learn/bible-verses/top-verses-2026-year-in-review/",
+      "title": "Bible Gateway Top 100 Verses and Year in Review 2026"
+    }
+  ]
+}
