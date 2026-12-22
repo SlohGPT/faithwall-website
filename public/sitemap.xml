@@ -177,7 +177,7 @@
   </url>
   <url>
     <loc>https://faithwall.app/blog</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -535,7 +535,13 @@
   </url>
   <url>
     <loc>https://faithwall.app/blog/love-the-lord-your-god-with-all-your-heart-lock-screen</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://faithwall.app/blog/the-joy-of-the-lord-is-my-strength-lock-screen</loc>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>

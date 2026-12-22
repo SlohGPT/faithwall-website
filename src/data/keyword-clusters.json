@@ -1,7 +1,7 @@
 {
   "engine_version": "1.2.0",
   "site": "faithwall.app",
-  "updated": "2026-12-14",
+  "updated": "2026-12-21",
   "clusters": [
     {
       "id": "random-bible-verse-generator",
@@ -231,7 +231,7 @@
           "note": "Band only (Keyword Planner range for the best member of this cluster)."
         }
       ],
-      "notes": "Android and laptop phrasings from autocomplete are out of scope: the app is iPhone only. 2026-12-14: hold released 12-09; the pillar is softening, next candidate for the weekly depth slot once the release can be read (from 12-23).",
+      "notes": "Android and laptop phrasings are out of scope: the app is iPhone only. 2026-12-21: the pillar lost generic phrasings from mid-December as the short-verses post gained some; drop doctor MIXED, no edits before 12-24. The 12-28 refresh decides: depth-pass or a clearer split.",
       "volume_band": "1k-10k"
     },
     {
@@ -264,7 +264,7 @@
         }
       ],
       "queue_id": "p79",
-      "notes": "The §5 lesson case. p63 decides whether the post merges into the pillar. 2026-12-14: p79 kept the post live; it earns its first clicks.",
+      "notes": "The §5 lesson case. p79 kept the post live. 2026-12-21: it takes the short-verses phrase near the top and shows for some generic lock-screen phrasings the pillar used to hold; watch the overlap (see bible-verse-on-lock-screen).",
       "volume_band": "10-100"
     },
     {
@@ -356,7 +356,7 @@
       "intent": "app-install",
       "content_type": "blog",
       "target_url": "/blog/bible-verse-widget-iphone",
-      "decision": "depth-pass",
+      "decision": "monitor",
       "aso_handoff": true,
       "evidence": [
         {
@@ -376,7 +376,7 @@
           "note": "Band only (Keyword Planner range for the best member of this cluster)."
         }
       ],
-      "notes": "Widget fact: it shows the picked verse; random verses only with the optional Auto-rotate verses setting, off by default. Mac, Android and Notion phrasings are out of scope. 2026-12-14: hold released 12-09; scripture widget phrasings belong on this page, not on a new one. Queue after the 12-23 read.",
+      "notes": "Widget fact: it shows the picked verse; random verses only with the optional Auto-rotate verses setting, off by default. Mac, Android and Notion phrasings are out of scope. 2026-12-21: p92 (12-19) was the depth-pass; read it from 01-04.",
       "volume_band": "1k-10k"
     },
     {
@@ -461,7 +461,7 @@
       "intent": "compare",
       "content_type": "blog",
       "target_url": "/blog/best-christian-wallpaper-app-iphone",
-      "decision": "depth-pass",
+      "decision": "monitor",
       "evidence": [
         {
           "type": "gsc",
@@ -480,7 +480,7 @@
           "note": "Band only (Keyword Planner range for the best member of this cluster)."
         }
       ],
-      "notes": "After the read-out: answer the changes-every-day question honestly (the wallpaper shows one picked verse; the widget changes) and Holy Finger only after checking it exists. Link to the maker; don't merge. 2026-12-14: the hold is over; p88 adds real Christian wallpaper apps to the roundup.",
+      "notes": "Answer the changes-every-day question honestly (the wallpaper shows one picked verse; the widget changes). Link to the maker; don't merge. 2026-12-21: p88 (live 12-17) added real Christian wallpaper apps; too early to read.",
       "volume_band": "1k-10k",
       "queue_id": "p88"
     },
@@ -653,7 +653,7 @@
       "intent": "compare",
       "content_type": "blog",
       "target_url": "/blog/best-prayer-app-for-iphone",
-      "decision": "ctr-fix",
+      "decision": "depth-pass",
       "evidence": [
         {
           "type": "gsc",
@@ -672,8 +672,9 @@
           "note": "Band only (Keyword Planner range for the best member of this cluster)."
         }
       ],
-      "notes": "After the read-out: the title and description name daily prayer on iPhone, and a short answer covers what makes a good prayer app. Islam and Muslim prayer app phrasings are out of scope.",
-      "volume_band": "1k-10k"
+      "notes": "Islam and Muslim prayer app phrasings are out of scope. 2026-12-21: visibility grew while its position slipped; p100 is a depth-pass from 12-29 (facts, a two-sentence answer, a daily-prayer-habit section). The title stays.",
+      "volume_band": "1k-10k",
+      "queue_id": "p100"
     },
     {
       "id": "prayer-app-alternatives",
