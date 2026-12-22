@@ -4,7 +4,7 @@ Items the SEO autopilot can't do itself. Newest first. Resolved items are delete
 
 ## 2026-12-22 (autopilot: p102, and yesterday's unmerged post)
 
-- **Yesterday's post is finished but not live.** `/blog/love-the-lord-your-god-with-all-your-heart-lock-screen` sits on `claude/local-autopilot-20261221`. It passed every check, but the gate stopped on a conflict in `seo-keywords.json` (journal 93) and wrote no `GATE-FAILED` line, so the autopilot's rules told today's run to leave it alone. To land it: merge main into the branch, keep both sides' entries in every list file, and give its queue item a free id (p100 is taken on main). Or add a `GATE-FAILED ... (branch claude/local-autopilot-20261221)` note to a queue item and the next run finishes it.
+- **The 12-21 post ships on 12-23.** The branch was repaired by hand on 12-22 (journal 95) and is queued as p103. Nothing for you to do.
 
 ## 2026-12-21 (weekly refresh)
 
