@@ -2,6 +2,10 @@
 
 Items the SEO autopilot can't do itself. Newest first. Resolved items are deleted at each weekly refresh, not archived here — the queue and `SEO-STRATEGY.md` carry the history.
 
+## 2026-12-22 (autopilot: p102, and yesterday's unmerged post)
+
+- **Yesterday's post is finished but not live.** `/blog/love-the-lord-your-god-with-all-your-heart-lock-screen` sits on `claude/local-autopilot-20261221`. It passed every check, but the gate stopped on a conflict in `seo-keywords.json` (journal 93) and wrote no `GATE-FAILED` line, so the autopilot's rules told today's run to leave it alone. To land it: merge main into the branch, keep both sides' entries in every list file, and give its queue item a free id (p100 is taken on main). Or add a `GATE-FAILED ... (branch claude/local-autopilot-20261221)` note to a queue item and the next run finishes it.
+
 ## 2026-12-21 (weekly refresh)
 
 - **The weekly ChatGPT check ran again (thanks for signing in).** For "a good Christian wallpaper app for iPhone" ChatGPT now names FaithWall first. For "an iPhone app that shows a Bible verse on my lock screen" it no longer names FaithWall (last week: third). Nothing for you to do; the refresh keeps watching it.

@@ -1,0 +1,39 @@
+{
+  "query": "the joy of the lord is my strength",
+  "page_types": [
+    "guide",
+    "help"
+  ],
+  "must_answer": [
+    "Where is the joy of the Lord is my strength in the Bible?",
+    "What does the joy of the Lord is my strength mean?"
+  ],
+  "sub_questions": [
+    "Does the verse say my strength or your strength?",
+    "Why were the people weeping in Nehemiah 8?",
+    "What does strength mean in Nehemiah 8:10?",
+    "How do you put the joy of the Lord on your lock screen?",
+    "How much of Nehemiah 8:10 fits under the clock?"
+  ],
+  "gap": "The explainers title the page my strength without saying the verse reads your strength; we say so, point to Psalm 28:7 as the verse that does say my strength with rejoicing, and give measured line counts for the whole 46-word verse and three cuts of it on an iPhone lock screen",
+  "app_fact": "The app sets one whole verse with its reference as the wallpaper and it stays until the user picks another; line counts come from drawWallpaper/fitText in src/lib/wallpaper.ts",
+  "written": "2026-12-22",
+  "sources": [
+    {
+      "url": "https://www.crosswalk.com/faith/bible-study/what-does-it-mean-the-joy-of-the-lord-is-my-strength.html",
+      "title": "What Does 'The Joy of the Lord Is My Strength' Mean? (Nehemiah 8:10)"
+    },
+    {
+      "url": "https://www.christianity.com/wiki/christian-life/what-does-it-mean-the-joy-of-the-lord-is-my-strength.html",
+      "title": "What Does 'The Joy of the Lord Is My Strength' Mean? (Nehemiah 8:10)"
+    },
+    {
+      "url": "https://biblehub.com/nehemiah/8-10.htm",
+      "title": "Nehemiah 8:10"
+    },
+    {
+      "url": "https://wellbeing.hmc.ox.ac.uk/news/u-s-moves-up-in-world-happiness-rankings/",
+      "title": "U.S. Moves Up In World Happiness Rankings"
+    }
+  ]
+}
