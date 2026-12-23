@@ -4,14 +4,14 @@ Items the SEO autopilot can't do itself. Newest first. Resolved items are delete
 
 ## 2026-12-22 (autopilot: p102, and yesterday's unmerged post)
 
-- **Yesterday's post is finished but not live.** `/blog/love-the-lord-your-god-with-all-your-heart-lock-screen` sits on `claude/local-autopilot-20261221`. It passed every check, but the gate stopped on a conflict in `seo-keywords.json` (journal 93) and wrote no `GATE-FAILED` line, so the autopilot's rules told today's run to leave it alone. To land it: merge main into the branch, keep both sides' entries in every list file, and give its queue item a free id (p100 is taken on main). Or add a `GATE-FAILED ... (branch claude/local-autopilot-20261221)` note to a queue item and the next run finishes it.
+- **The 12-21 post ships on 12-23.** The branch was repaired by hand on 12-22 (journal 95) and is queued as p103. Nothing for you to do.
 
 ## 2026-12-21 (weekly refresh)
 
 - **The weekly ChatGPT check ran again (thanks for signing in).** For "a good Christian wallpaper app for iPhone" ChatGPT now names FaithWall first. For "an iPhone app that shows a Bible verse on my lock screen" it no longer names FaithWall (last week: third). Nothing for you to do; the refresh keeps watching it.
 - **The random-verse generator's old title is back (p89, 12-18).** The shared drop watch now follows the rollback and decides on 12-29. Nothing for you to do.
-- **Olive Tree (12-02 item below): still waiting for your yes or no.** A yes gets the merge queued at the next refresh.
-- **The first campaign read is due (11-16 evening, item 1).** It needs the Apple agreement accepted first (11-16 night, first item).
+- **Olive Tree (12-02 item below).** **Decided 2026-12-22: yes** (the SEO hub decided it after Karol's "everything up to you"). The next weekly refresh queues the merge as the 12-02 audit proposed. Nothing for you to do.
+- **The first campaign read is due (11-16 evening, item 1).** The Apple agreement is no longer in the way (accepted 11-16).
 - **Google-change watch: nothing urgent.** Google's December core update finished on 12-18, and Google has announced a January 2027 core update that weighs freshness for longer questions. **Still proposed from 10-26 (your call):** Google's generative-AI content guide asks sites to fact-check AI output by hand and suggests telling readers how the content was made. Options: a short, honest "how these pages are made" line on the About page, and/or a weekly spot-check by you of one autopilot page.
 
 ## 2026-12-10 (autopilot: p78, the widget-rotation wording)
@@ -33,7 +33,7 @@ Items the SEO autopilot can't do itself. Newest first. Resolved items are delete
 
 ## 2026-12-02 (autopilot: p63, the audit of the four October posts)
 
-- **Fold the Olive Tree post into the Bible study app page? (your call).** `/blog/bible-app-vs-olive-tree` is still unknown to Google, and the hub and `/blog/best-bible-study-app-iphone-2026` already answer reading versus study between them. The audit proposes a permanent redirect into the study page, carrying over the post's at-a-glance table and its "which app is the Bible App" line. The hold on the study page ended on 12-09, so this can run. The short-verses, prayer-prompts and grief posts stay: each is indexed and covers something no other page does (the full audit is in p63's close-out notes). Write yes or no here, and the weekly refresh queues or drops the merge.
+- **Fold the Olive Tree post into the Bible study app page (decided: yes).** `/blog/bible-app-vs-olive-tree` is still unknown to Google, and the hub and `/blog/best-bible-study-app-iphone-2026` already answer reading versus study between them. The audit proposes a permanent redirect into the study page, carrying over the post's at-a-glance table and its "which app is the Bible App" line. The hold on the study page ended on 12-09, so this can run. The short-verses, prayer-prompts and grief posts stay: each is indexed and covers something no other page does (the full audit is in p63's close-out notes). **Decided 2026-12-22: yes** (the SEO hub decided it after Karol's "everything up to you"). The next weekly refresh queues the merge as the 12-02 audit proposed. Nothing for you to do.
 - **Delete the held study-group post?** `bible-study-group-iphone-tools` failed the demand test: nothing on record shows people search its phrase, and FaithWall covers only one of the three jobs it describes. It stays unpublished. If you agree, delete its entry in `src/data/blogPosts.json`, its file `src/data/posts/bible-study-group-iphone-tools.json` and its cover entry in `src/data/blogCovers.json`, or ask a session to. The autopilot never deletes it.
 
 ## 2026-11-26 (autopilot: p81, the sleep verses post)
@@ -96,7 +96,6 @@ Checked against the app's source code: two answers to the evening list's item 3,
 
 ## 2026-11-16 late night (keyword research tool)
 
-The App Store agreement at the top of the next section still comes first.
 
 - **New: a free keyword research tool, the same on all three sites.** You asked for a free keyword researcher we could use through MCP or an API. No free tool gives real search volumes. The open-source "keyword researchers" either scrape Google, which breaks Google's terms, or resell Keyword Planner data. No MCP server offers keyword ideas either, Google's own Ads MCP server included. So this session built a small script, `scripts/keyword-research.mjs`, that uses only free, allowed sources:
   - Search Console: what people already find us for.
@@ -124,9 +123,8 @@ The App Store agreement at the top of the next section still comes first.
 - **8. Optional (1 minute): make the Search Console key file readable only by you.** The tool's check shows it is readable by other accounts on this Mac. It is not in git (checked). Run `chmod 600` on `scripts/service-account-key.json` in the karchi folder.
 - **QuranWall's list gets one item from this work:** before any QuranWall tool or mood page, name a Quran translation whose licence allows commercial website use (or choose Arabic only with a link out), and name a reviewer for meanings. Its session adds this to its own TODO-KAROL.md.
 
-## 2026-11-16 night (the first item blocks the campaign read)
+## 2026-11-16 night
 
-- **First: accept Apple's updated agreement in App Store Connect (2 minutes, only you can).** Since about 11-11 Apple's analytics API answers every request with `REQUIRED_AGREEMENTS_MISSING_OR_EXPIRED`, so the App Store data our sessions read stops at 11-11. Only the Account Holder can fix it: App Store Connect → Business (Agreements, Tax, and Banking) → review and accept the pending agreement. Until then the 12-15 campaign read (item 1 below), the control-group read-out and the other-language decision all work from data frozen at 11-11. It covers all three apps, because they share one developer account.
 - **Other languages: for now, English only on all three sites, with one test to watch on QuranWall.** You asked whether to publish blogs in other languages for the countries where the apps' customers are.
   - **QuranWall: Turkey is its biggest market.** A 3-page Turkish test is decided from 12-15. It goes ahead if its English pages are indexed, you have found a Turkish reviewer, and you have picked a quote policy (Diyanet's written permission, or pages that cite verse references only). Details are in QuranWall's TODO-KAROL.md.
   - **NoteWall stays English.** Most of its money comes from English-speaking countries.
