@@ -2,8 +2,9 @@
 
 Session journal for this repo. One entry per session, append-only, numbered in order (next entry = highest number + 1). Public repo: entries describe search performance qualitatively and never contain raw Search Console numbers. Direction lives in `SEO-STRATEGY.md`, the work order in `src/data/seo-priorities.json`, and human tasks in `TODO-KAROL.md`.
 
-## Status (2026-12-23)
+## Status (2026-12-24)
 
+- **Merge gate 12-24 (entry 97).** p104 landed (`8f16114`, fast-forward): new post `/blog/bible-verses-for-athletes-lock-screen` with day-one links from two posts and the top spot in the pillar's featured list. One fix round: the NFHS survey date was wrong (released 2026-08-27, not 12-21). All gates 0 FAIL, live on the third poll, IndexNow --all 200 OK, branch deleted. p85 (hub refresh) is still waiting; its go-ahead line expires after 12-28.
 - **Merge gate 12-23 (entry 96).** p103 landed (`dc9f56f`, fast-forward): the once-stuck post `/blog/love-the-lord-your-god-with-all-your-heart-lock-screen` (Deuteronomy 6:5) with day-one links from two posts and the top spot in the pillar's featured list. All gates 0 FAIL, live on the third poll, IndexNow --all 200 OK, branch deleted, none left unmerged. p85 (hub refresh) is still waiting; its go-ahead line expires after 12-28.
 - **Stuck post repaired, gate rule widened (entry 95).** The 12-21 post's branch is merged with main (`e8e872a`) and queued as p103 with a `GATE-FAILED` line, so the 12-23 autopilot finishes it. The gate now resolves the list files itself and leaves a marker when it cannot.
 - **Merge gate 12-22 (entry 94).** p102 landed (`7221234`, fast-forward): new post `/blog/the-joy-of-the-lord-is-my-strength-lock-screen` (Nehemiah 8:10) with day-one links from two posts and the top spot in the pillar's featured list. All gates 0 FAIL, live on the fourth poll, IndexNow --all 200 OK, branch deleted. The 12-21 post is still unmerged and now conflicts in six list files; it needs a rule change or a marker. p85 (hub refresh) was due but a new post took the day; its go-ahead line expires after 12-28.
@@ -228,6 +229,7 @@ Session journal for this repo. One entry per session, append-only, numbered in o
 - [88 — Install path on the top pages, verse-of-the-day tool, 2026-12-19](journal/88-installs-early-cards-and-verse-of-the-day-2026-12-19.md): early compact install card after the first answer (posts, pillars, compare pages), topic-matched CTA titles, new `/bible-verse-of-the-day`.
 - [89 — Verse wallpaper library and embeddable verse of the day, 2026-12-19](journal/89-wallpaper-library-and-verse-embed-2026-12-19.md): `/wallpapers` hub, 15 verse pages with 3 styles each, image sitemap, `web-maker` cards; embed frame + docs page; §6 `wallpaper-page` type, p96–p98 queued.
 - [90 — ChatGPT answer pages p91–p95, 2026-12-19](journal/90-chatgpt-answer-pages-p91-p95-2026-12-19.md): question-first openings, question headings, tables/FAQs, true dates on five pages; executed ahead of the queue on hub order.
+- [97 — Merge gate, 2026-12-24](journal/97-merge-gate-2026-12-24.md): p104 athletes post, survey date fixed, merged, live, IndexNow --all.
 - [96 — Merge gate, 2026-12-23](journal/96-merge-gate-2026-12-23.md): p103 Deuteronomy 6:5 post verified, merged, live, IndexNow --all.
 - [95 — Stuck post and gate rule, 2026-12-22](journal/95-stuck-post-and-gate-rule-2026-12-22.md): the 12-21 branch repaired and queued as p103; the gate's conflict rule now covers the list files.
 - [94 — Merge gate, 2026-12-22](journal/94-merge-gate-2026-12-22.md): p102 Nehemiah 8:10 post verified, merged, live, IndexNow --all; the 12-21 branch still blocked by list-file conflicts.
