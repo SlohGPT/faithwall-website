@@ -1,0 +1,43 @@
+{
+  "query": "bible verses for athletes",
+  "page_types": [
+    "list",
+    "guide"
+  ],
+  "must_answer": [
+    "which Bible verses suit athletes, with the references and the words",
+    "which verse to read before a game",
+    "what Paul meant by the race, the prize and the crown"
+  ],
+  "sub_questions": [
+    "Which Bible verse fits before a game, and which after a loss?",
+    "How do you put an athlete's verse on your lock screen?",
+    "Which verses about competing are too long for a lock screen?",
+    "What did Paul mean by the prize and the crown?"
+  ],
+  "gap": "The ranking pages are lists of 7 to 160 verses in mixed modern translations, sorted by theme or not at all. None deals with where an athlete would see the verse on the day, how long each one is, or what the race verses say in context. Ours sorts by moment (before a game, training, after a loss, after a win, team), measures each verse with the site's wallpaper maker layout code (Proverbs 21:31 15 KJV words and 3 lines, 2 Timothy 4:7 16 words and 3 lines, Hebrews 12:1 42 words and 9 lines), says which are too long for a glance, reads 1 Corinthians 9:25, 2 Timothy 2:5 and Philippians 4:13 in place, and gives a named-author order for a season.",
+  "app_fact": "FaithWall sets one whole verse the user picks (search or the built-in Bible browser, any of 24 translations) as the lock-screen wallpaper through an Apple Shortcut, and it stays until the user picks another.",
+  "written": "2026-12-24",
+  "sources": [
+    {
+      "url": "https://www.concordia.edu/blog/bible-verses-for-athletes.html",
+      "title": "Bible Verses for Athletes, Concordia University"
+    },
+    {
+      "url": "https://www.aol.com/lifestyle/45-best-bible-verses-athletes-121000797.html",
+      "title": "45 Best Bible Verses for Athletes, Parade via AOL"
+    },
+    {
+      "url": "https://www.crosswalk.com/faith/bible-study/motivating-sports-bible-verses-for-athletes.html",
+      "title": "Motivating Sports Bible Verses for Athletes, Crosswalk"
+    },
+    {
+      "url": "https://stpaulcenter.com/posts/7-inspiring-bible-verses-for-athletes",
+      "title": "7 Inspiring Bible Verses for Athletes, St. Paul Center"
+    },
+    {
+      "url": "https://nfhs.org/stories/led-by-girls-flag-football-and-girls-wrestling-high-school-sports-participation-increases-for-fifth-consecutive-year",
+      "title": "High School Sports Participation Increases for Fifth Consecutive Year, NFHS"
+    }
+  ]
+}
