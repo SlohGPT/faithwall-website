@@ -340,18 +340,6 @@
       }
     },
     {
-      "slug": "lock-screen-verse-for-grief",
-      "ref": "Psalm 34:18",
-      "palette": "charcoal-orange",
-      "hook": "Verses for the *hardest* days",
-      "tag": "Grief",
-      "icon": "Heart",
-      "text": "The Lord is nigh unto them that are of a broken heart; and saveth such as be of a contrite spirit.",
-      "file": "/blog-thumbnails/psalm-34-18-bible-verse-iphone-wallpaper.jpg",
-      "alt": "iPhone lock screen showing Psalm 34:18 (KJV) as a wallpaper",
-      "layout": "left"
-    },
-    {
       "slug": "lock-screen-verses-for-anxiety",
       "ref": "1 Peter 5:7",
       "palette": "black-ember",

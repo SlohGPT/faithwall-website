@@ -4,8 +4,8 @@
     "description": "The best lock screen verses for anxiety — 10 short, present-tense promises plus the iPhone setup that puts one where it meets you when worry hits.",
     "date": "May 23, 2026",
     "datePublished": "2026-05-23T09:00:00.000Z",
-    "dateModified": "2026-12-19T09:00:00.000Z",
-    "readTime": "5 min read",
+    "dateModified": "2026-12-25T09:00:00.000Z",
+    "readTime": "6 min read",
     "image": "/blog-thumbnails/1-peter-5-7-bible-verse-iphone-wallpaper.jpg",
     "imageAlt": "iPhone lock screen showing 1 Peter 5:7 (KJV) as a wallpaper",
     "keywords": [
@@ -141,7 +141,34 @@
     },
     {
       "type": "paragraph",
-      "text": "If the worry is loudest at night, the [Bible verses for sleep](/blog/bible-verses-for-sleep-lock-screen) gather short lines about lying down in peace, each checked for fit under the clock. If the worry comes with a loss, the [lock screen verses for grief](/blog/lock-screen-verse-for-grief) are sorted by season, from the first weeks through the long middle. For the wider approach, the [daily scripture lock screen guide](/daily-scripture-lock-screen) covers the whole system."
+      "text": "If the worry is loudest at night, the [Bible verses for sleep](/blog/bible-verses-for-sleep-lock-screen) gather short lines about lying down in peace, each checked for fit under the clock. If the worry comes with a loss, the verses for grief just below are sorted by season. For the wider approach, the [daily scripture lock screen guide](/daily-scripture-lock-screen) covers the whole system."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Which verses fit when worry comes with grief?"
+    },
+    {
+      "type": "paragraph",
+      "text": "These 13 King James (KJV) verses run from the first weeks of a loss, through the long middle, to the hope that comes later. Pick one or two for where you are now. To keep a photo of the person you miss, show the verse in a Lock Screen widget (iOS 16.0 or later) instead of a new wallpaper, and save the longest ones for a full-screen wallpaper."
+    },
+    {
+      "type": "list",
+      "items": [
+        "**Psalm 34:18** (first weeks) — \"The Lord is nigh unto them that are of a broken heart; and saveth such as be of a contrite spirit.\"",
+        "**John 11:35** (first weeks) — \"Jesus wept.\"",
+        "**Psalm 56:8** (first weeks) — \"Thou tellest my wanderings: put thou my tears into thy bottle: are they not in thy book?\"",
+        "**Psalm 13:1** (first weeks) — \"How long wilt thou forget me, O Lord? for ever? how long wilt thou hide thy face from me?\"",
+        "**Psalm 62:8** (first weeks) — \"Trust in him at all times; ye people, pour out your heart before him: God is a refuge for us. Selah.\"",
+        "**Matthew 5:4** (the long middle) — \"Blessed are they that mourn: for they shall be comforted.\"",
+        "**Psalm 147:3** (the long middle) — \"He healeth the broken in heart, and bindeth up their wounds.\"",
+        "**Psalm 46:1** (the long middle) — \"God is our refuge and strength, a very present help in trouble.\"",
+        "**Psalm 23:4** (the long middle) — \"Yea, though I walk through the valley of the shadow of death, I will fear no evil: for thou art with me; thy rod and thy staff they comfort me.\"",
+        "**Lamentations 3:23** (later) — \"They are new every morning: great is thy faithfulness.\"",
+        "**Psalm 30:5** (later) — \"For his anger endureth but a moment; in his favour is life: weeping may endure for a night, but joy cometh in the morning.\"",
+        "**1 Thessalonians 4:13** (later) — \"But I would not have you to be ignorant, brethren, concerning them which are asleep, that ye sorrow not, even as others which have no hope.\"",
+        "**Revelation 21:4** (later) — \"And God shall wipe away all tears from their eyes; and there shall be no more death, neither sorrow, nor crying, neither shall there be any more pain: for the former things are passed away.\""
+      ]
     },
     {
       "type": "heading",

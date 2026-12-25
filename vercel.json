@@ -101,6 +101,11 @@
       "permanent": true
     },
     {
+      "source": "/blog/lock-screen-verse-for-grief",
+      "destination": "/blog/lock-screen-verses-for-anxiety",
+      "permanent": true
+    },
+    {
       "source": "/blog-thumbnails/1-corinthians-16-13-bible-verse-iphone-lock-screen.jpg",
       "destination": "/blog-thumbnails/1-corinthians-16-13-bible-verse-iphone-wallpaper.jpg",
       "permanent": true

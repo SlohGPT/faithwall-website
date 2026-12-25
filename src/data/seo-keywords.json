@@ -35,7 +35,8 @@
   },
   {
     "keyword": "lock screen verse for grief",
-    "cluster": "daily-scripture-lock-screen"
+    "cluster": "daily-scripture-lock-screen",
+    "blocked": true
   },
   {
     "keyword": "encouraging bible verses for phone background",
