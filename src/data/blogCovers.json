@@ -820,6 +820,23 @@
       "text": "I have fought a good fight, I have finished my course, I have kept the faith:",
       "file": "/blog-thumbnails/2-timothy-4-7-bible-verse-iphone-wallpaper.jpg",
       "alt": "iPhone lock screen showing 2 Timothy 4:7 (KJV) as a wallpaper"
+    },
+    {
+      "slug": "better-is-one-day-in-your-courts-lock-screen",
+      "ref": "Psalm 84:12",
+      "palette": "dusk",
+      "hook": "Glad to stand at the *door*",
+      "tag": "Psalm 84",
+      "icon": "DoorOpen",
+      "layout": "left",
+      "float": {
+        "icon": "CalendarDays",
+        "title": "Sunday, 10:00 AM",
+        "text": "Church"
+      },
+      "text": "O Lord of hosts, blessed is the man that trusteth in thee.",
+      "file": "/blog-thumbnails/psalm-84-12-bible-verse-iphone-wallpaper.jpg",
+      "alt": "iPhone lock screen showing Psalm 84:12 (KJV) as a wallpaper"
     }
   ]
 }

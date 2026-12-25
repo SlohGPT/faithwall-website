@@ -1,0 +1,44 @@
+{
+  "query": "better is one day in your courts",
+  "page_types": [
+    "guide",
+    "help",
+    "other"
+  ],
+  "must_answer": [
+    "which verse the line comes from and what it says in full",
+    "what the courts are",
+    "why the psalmist would choose to be a doorkeeper"
+  ],
+  "sub_questions": [
+    "Which translation says better is one day in your courts?",
+    "How much of Psalm 84:10 fits on a lock screen?",
+    "Who was the doorkeeper in Psalm 84?",
+    "How do you set Psalm 84:10 as your iPhone lock screen?"
+  ],
+  "gap": "The ranking pages are verse lookups and devotional explainers. None says that the familiar wording is the NIV's while the KJV, NKJV and ESV open with 'For a day', so a reader who searches a King James app for the phrase finds nothing. None deals with length or with keeping the verse in view. Ours gives the wording by translation, measures the verse and its two sentences with the site's wallpaper maker layout code (31 KJV words and 6 lines whole, 11 words and 2 lines for the first sentence, 20 words and 4 lines for the doorkeeper sentence), ties the doorkeeper to the gate duty of Korah's family in 1 Chronicles 9:19, and gives a named-author pick.",
+  "app_fact": "FaithWall finds a verse by reference or in its built-in Bible browser, in any of 24 translations, and sets the one the user picks as the lock-screen wallpaper through an Apple Shortcut; it stays until the user picks another.",
+  "written": "2026-12-25",
+  "sources": [
+    {
+      "url": "https://www.biblegateway.com/verse/en/Psalm%2084:10",
+      "title": "Psalm 84:10 in all English translations, Bible Gateway"
+    },
+    {
+      "url": "https://crosswalk.com/faith/bible-study/better-is-one-day-in-your-courts-meaning.html",
+      "title": "Better Is One Day in Your Courts meaning, Crosswalk"
+    },
+    {
+      "url": "https://christianity.com/wiki/heaven-and-hell/what-does-better-is-one-day-in-your-courts-really-mean.html",
+      "title": "What Does 'Better Is One Day in Your Courts' Really Mean?, Christianity.com"
+    },
+    {
+      "url": "https://biblehub.com/q/What_does_Psalm_84_10_mean.htm",
+      "title": "What does Psalm 84:10 mean?, Bible Hub"
+    },
+    {
+      "url": "https://news.gallup.com/poll/702572/americans-religious-engagement-holds-lower-levels.aspx",
+      "title": "Americans' Religious Engagement Holds at Lower Levels, Gallup"
+    }
+  ]
+}
