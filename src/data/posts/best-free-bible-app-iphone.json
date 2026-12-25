@@ -4,7 +4,7 @@
     "description": "YouVersion is the best free Bible app for iPhone in 2026, ranked against 9 others and checked on what each one does for your Bible reading.",
     "date": "May 30, 2026",
     "datePublished": "2026-05-30T09:00:00.000Z",
-    "dateModified": "2026-12-25T09:00:00.000Z",
+    "dateModified": "2026-12-25T16:09:00.000Z",
     "readTime": "16 min read",
     "image": "/blog-thumbnails/best-free-bible-app-iphone.jpg",
     "imageAttribution": {
@@ -61,27 +61,27 @@
         },
         {
           "name": "Olive Tree Bible App — best for deeper reading",
-          "description": "The base app includes free translations, ESV, NIV, NLT, NKJV, CSB and KJV among them, and a Verse of the Day widget for the Home Screen, per its App Store listing; more translations and commentaries come from the Olive Tree store. Faster cross-reference tap-through than YouVersion. For: readers who want to study, not just read."
+          "description": "The base app includes free translations, ESV, NIV, NLT, NKJV, CSB and KJV among them, and a Verse of the Day widget for the Home Screen, per its App Store listing; further translations and commentaries are sold individually from the Olive Tree store or through Bible Study Pack subscriptions. Faster cross-reference tap-through than YouVersion. For: readers who want to study, not just read."
         },
         {
           "name": "Bible Gateway — best if you already use the website",
-          "description": "Free to read: 200+ translations, reading plans and audio Bibles in 15+ languages. Its App Store listing says the app was completely rebuilt for spring 2026 with an all-new design, and indicates ads in the standard app. For: people who already use the Bible Gateway website."
+          "description": "Free to read: 200+ translations, reading plans and audio Bibles in 15+ languages. Its App Store listing says the app was completely rebuilt for spring 2026 with an all-new design, and indicates ads in the standard app. Bible Gateway Plus, its paid upgrade, removes the ads and adds 60+ study tools. For: people who already use the Bible Gateway website."
         },
         {
           "name": "Hosanna, formerly Bible.is (Faith Comes By Hearing) — best free audio",
-          "description": "Free and nonprofit-built, with no third-party ads per its App Store listing. Faith Comes By Hearing is retiring the Bible.is app in favor of Hosanna as of September 2026: offline downloads stay, under a new name. Full audio and text Bibles with dramatized casts in many languages remain the deepest free audio library on this list. For: listeners who want whole audio Bibles, in English or another language."
+          "description": "Truly free and nonprofit-built: no subscriptions, no paywalls and no third-party ads, per its App Store listing. Faith Comes By Hearing is retiring the Bible.is app in favor of Hosanna as of September 2026: offline downloads stay, under a new name. Full audio and text Bibles with dramatized casts in many languages remain the deepest free audio library on this list. For: listeners who want whole audio Bibles, in English or another language."
         },
         {
-          "name": "Dwell Audio Bible — best listening experience",
-          "description": "Built for listening: 20+ voice recordings in 14 translations, background music, a sleep mode, passage playlists and offline downloads, per its App Store listing. Not one of the free picks on this list. For: people whose main Bible time is audio."
+          "name": "Dwell Audio Bible — best paid listening experience",
+          "description": "Built for listening: 20+ voice recordings in 14 translations, background music, a sleep mode, passage playlists and offline downloads, per its App Store listing. After a 7-day free trial the full library is behind a subscription ($9.99 a month or $59.99 a year on the US App Store, 25 December 2026). Not one of the free picks on this list, but worth the cost if audio is your primary Bible time. For: people whose main Bible time is audio."
         },
         {
           "name": "Blue Letter Bible — best free study tools",
-          "description": "Truly free, donation-funded. Strong's numbers, interlinear Greek and Hebrew, and a commentary library. The deepest free study toolkit here, at the cost of a dated interface. For: students who want Hebrew and Greek tools."
+          "description": "Truly free, donation-funded. Strong's numbers, interlinear Greek and Hebrew, and a commentary library with no paywall anywhere in the app. The deepest free study toolkit here, at the cost of a dated interface. For: students who want Hebrew and Greek tools."
         },
         {
           "name": "ESV Bible App (Crossway) — best single-translation app",
-          "description": "Free. The full ESV text, audio and reading plans straight from the publisher, with the ESV Global Study Bible included per its App Store listing. Built to keep you inside the ESV, not to cross-sell other translations. For: readers who have settled on the ESV."
+          "description": "Free. The full ESV text, audio and reading plans straight from the publisher, with the ESV Global Study Bible included per its App Store listing. A subscription unlocks Crossway's wider study library, the ESV Study Bible among it, while the text, audio and plans stay free. Built to keep you inside the ESV, not to cross-sell other translations. For: readers who have settled on the ESV."
         },
         {
           "name": "Literal Word: Bible & Lexicon — free, no ads, offline",
@@ -89,13 +89,13 @@
         },
         {
           "name": "Logos Bible App — best if you outgrow the rest",
-          "description": "The steepest curve and the deepest library on this list. Its App Store listing names over 40 free Bibles and books to start with; the wider library goes well beyond that. For: serious students and sermon prep, once you have outgrown everything above."
+          "description": "The steepest curve and the deepest library on this list. Freemium: over 40 free Bibles and books to start with, per its App Store listing, but the resource packs and the Logos Plus and Premium subscriptions that make it worth it add up fast. For: serious students and sermon prep, once you have outgrown everything above."
         }
       ]
     },
     {
       "type": "paragraph",
-      "text": "What separates these ten is mostly depth: study tools, audio and how many translations each one carries. For plain daily reading, any of the free picks will do, so choose by the job you want done."
+      "text": "What separates these ten is mostly depth: study tools, audio and how many translations each one carries. Notice the pattern: where Olive Tree, Bible Gateway, Logos and the ESV Bible app charge, it is for extras such as more books, study tools or no ads, not for plain reading. Olive Tree still lets you read ESV and NIV free, among others, and Logos still gives you a free library to start with. Dwell works differently, with a 7-day trial and then a subscription for the full library. For plain daily reading, any of the free picks will do, so choose by the job you want done."
     },
     {
       "type": "heading",
@@ -112,7 +112,7 @@
     },
     {
       "type": "paragraph",
-      "text": "One correction worth flagging here: **Bible.is**, ranked above and referenced throughout this page's audio coverage, is being retired by Faith Comes By Hearing in favor of a new app called **Hosanna**, per the organization's own site as of September 2026. Hosanna is free with no third-party ads and keeps offline downloads, per its listing. The old Bible.is app was still on the US App Store on 25 December 2026, but Hosanna is the one to install, so every Bible.is mention on this page also names it."
+      "text": "One correction worth flagging here: **Bible.is**, ranked above and referenced throughout this page's audio coverage, is being retired by Faith Comes By Hearing in favor of a new app called **Hosanna**, per the organization's own site as of September 2026. Hosanna keeps the free model, with no subscriptions, no paywalls, no third-party ads and offline downloads, per its listing. The old Bible.is app was still on the US App Store on 25 December 2026, but Hosanna is the one to install, so every Bible.is mention on this page also names it."
     },
     {
       "type": "heading",
@@ -121,7 +121,7 @@
     },
     {
       "type": "paragraph",
-      "text": "YouVersion earns the top reading spot for one reason: it's free, and it's the app people actually keep. It carries 3,500+ translations in 2,300+ languages, thousands of free reading plans and audio Bibles for select versions. The interface isn't the prettiest on iPhone and the social features can feel cluttered, but for free, it's an honest 9 out of 10 — and there's a reason nearly every Christian phone already has it installed."
+      "text": "YouVersion earns the top reading spot for one reason: it's genuinely free without a hidden paywall, and it's the app people actually keep. It carries 3,500+ translations in 2,300+ languages, thousands of free reading plans and audio Bibles for select versions. The interface isn't the prettiest on iPhone and the social features can feel cluttered, but for free, it's an honest 9 out of 10 — and there's a reason nearly every Christian phone already has it installed."
     },
     {
       "type": "stat",
@@ -136,7 +136,7 @@
     },
     {
       "type": "paragraph",
-      "text": "For listening rather than reading, four apps stand out: Hosanna (Faith Comes By Hearing's successor to Bible.is) has the deepest free, fully dramatized narration; YouVersion bundles free audio into the same app as its #2 reading pick above; Dwell is built specifically for listening; and Crossway's ESV Bible App pairs named-voice narration with optional background music."
+      "text": "For listening rather than reading, four apps stand out: Hosanna (Faith Comes By Hearing's successor to Bible.is) has the deepest free, fully dramatized narration; YouVersion bundles free audio into the same app as its #2 reading pick above; Dwell is the subscription app built specifically for listening; and Crossway's free ESV Bible App pairs named-voice narration with optional background music."
     },
     {
       "type": "ranked-list",
@@ -147,11 +147,11 @@
         },
         {
           "name": "YouVersion (Bible.com) — best free audio bundled with reading",
-          "description": "Audio sits inside the same app as the #2 reading pick above. Per YouVersion's own App Store listing (re-read December 2026) and iOS help article (checked October 2026), audio Bibles can't be downloaded for offline listening, so they need a connection, and not every one of its 3,500+ translations includes an audio recording."
+          "description": "Audio sits inside the same app as the #2 reading pick above, with no separate purchase. Per YouVersion's own App Store listing (re-read December 2026) and iOS help article (checked October 2026), audio Bibles can't be downloaded for offline listening, so they need a connection, and not every one of its 3,500+ translations includes an audio recording."
         },
         {
-          "name": "Dwell Audio Bible — best listening-only experience",
-          "description": "Built specifically for listening: 20+ voice recordings across 14 translations and offline downloads, per the app's own App Store listing. Not one of the free picks."
+          "name": "Dwell Audio Bible — best paid listening-only experience",
+          "description": "Subscription required for the full library: Dwell's own pricing page lists the single-user plan at $9.99 a month or $59.99 a year, after a 7-day free trial (checked 25 December 2026). Built specifically for listening: 20+ voice recordings across 14 translations and offline downloads, per the app's own App Store listing. Not one of the free picks."
         },
         {
           "name": "ESV Bible App (Crossway) — best free single-translation audio",
@@ -183,7 +183,7 @@
     },
     {
       "type": "paragraph",
-      "text": "YouVersion's translation library is the largest on this list — 3,500+ translations including ESV, NIV, KJV, NLT, NASB, and CSB, all free. Bible Gateway matches the major-translation coverage (NIV, KJV, ESV, NKJV, NASB, AMP, MSG, and NLT among 200+) all free to read. Blue Letter Bible carries over 30 translations free, including KJV, NKJV, ESV, NIV, both NASB editions, CSB, and the 2015 NLT licensed free from Tyndale House — pairing each with Strong's numbers and interlinear Greek and Hebrew, the deepest free translation-comparison toolkit of the three. Olive Tree includes free translations, ESV, NIV, NLT, NKJV, CSB and KJV among them, per its App Store listing, and adds others such as NASB and NRSV from its store. Literal Word carries five word-for-word translations free, NASB 1995, LSB, ESV, NKJV, and KJV, per its App Store listing (December 2026); it does not carry the NLT, which stays free inside YouVersion and Blue Letter Bible. ESV Bible App (Crossway) is a single-translation publisher app by design: the right pick once you already know which translation you're committed to, not the app to install while you're still deciding between ESV and NIV."
+      "text": "YouVersion's translation library is the largest on this list — 3,500+ translations including ESV, NIV, KJV, NLT, NASB, and CSB, all free. Bible Gateway matches the major-translation coverage (NIV, KJV, ESV, NKJV, NASB, AMP, MSG, and NLT among 200+) all free to read. Blue Letter Bible carries over 30 translations free, including KJV, NKJV, ESV, NIV, both NASB editions, CSB, and the 2015 NLT licensed free from Tyndale House — pairing each with Strong's numbers and interlinear Greek and Hebrew, the deepest free translation-comparison toolkit of the three. Olive Tree includes free translations, ESV, NIV, NLT, NKJV, CSB and KJV among them, per its App Store listing, and sells others such as NASB and NRSV from its store, individually or through Bible Study Pack subscriptions. Literal Word carries five word-for-word translations free, NASB 1995, LSB, ESV, NKJV, and KJV, per its App Store listing (December 2026); it does not carry the NLT, which stays free inside YouVersion and Blue Letter Bible. ESV Bible App (Crossway) is a single-translation publisher app by design: the right pick once you already know which translation you're committed to, not the app to install while you're still deciding between ESV and NIV."
     },
     {
       "type": "heading",
@@ -224,11 +224,11 @@
         },
         {
           "name": "Olive Tree — best for study depth in 2026",
-          "description": "In 2026 the base app's free translations include the NLT alongside ESV and NIV, its listing names a Home Screen Verse of the Day widget, and its faster cross-reference tap-through still edges out YouVersion for anyone studying rather than just reading."
+          "description": "Freemium in 2026: the base app's free translations include the NLT alongside ESV and NIV, its listing names a Home Screen Verse of the Day widget, and its faster cross-reference tap-through still edges out YouVersion for anyone studying rather than just reading."
         },
         {
-          "name": "Dwell — best listening experience in 2026",
-          "description": "Built specifically for listening rather than reading — music beds, a sleep mode and passage playlists a reading app does not replicate."
+          "name": "Dwell — best paid listening experience in 2026",
+          "description": "Subscription-based in 2026, built specifically for listening rather than reading — music beds, a sleep mode and passage playlists a reading app does not replicate."
         }
       ]
     },
@@ -289,7 +289,7 @@
     },
     {
       "type": "paragraph",
-      "text": "YouVersion (Bible.com) is the best free Bible app for iPhone for most people — 3,500+ translations, thousands of free reading plans and audio. Bible Gateway, Hosanna (formerly Bible.is), and Blue Letter Bible are also free."
+      "text": "YouVersion (Bible.com) is the best free Bible app for iPhone for most people — 3,500+ translations, thousands of free reading plans and audio, and no paywall. Hosanna (formerly Bible.is) and Blue Letter Bible are also truly free with no gated content. Bible Gateway is free to read, with a paid Plus upgrade that removes ads and adds study tools."
     },
     {
       "type": "heading",
@@ -298,7 +298,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Hosanna, the Faith Comes By Hearing app that replaced Bible.is as of September 2026, is the best free audio Bible app for iPhone — truly free, nonprofit-funded, with fully dramatized narration across 2,000+ languages and whole-Bible offline downloads. YouVersion is a close second since its audio is bundled free into the same app as its reading experience; Dwell is the strongest option if you want an app built only for listening."
+      "text": "Hosanna, the Faith Comes By Hearing app that replaced Bible.is as of September 2026, is the best free audio Bible app for iPhone — truly free, nonprofit-funded, with fully dramatized narration across 2,000+ languages and whole-Bible offline downloads. YouVersion is a close second since its audio is bundled free into the same app as its reading experience; Dwell is the strongest option if you're willing to pay for an app built only for listening."
     },
     {
       "type": "heading",
@@ -307,7 +307,7 @@
     },
     {
       "type": "paragraph",
-      "text": "For sit-down reading, YouVersion still wins: it covers what most readers need. Logos adds real depth for serious students, so it's worth adding once you've outgrown the apps above it on this list."
+      "text": "For sit-down reading, YouVersion still wins even against paid apps: what it gives free covers what most readers need. Logos adds real depth for serious students, but its resource packs and subscriptions add up fast, so it's worth adding only once you've outgrown the free picks."
     },
     {
       "type": "heading",
@@ -321,11 +321,11 @@
     {
       "type": "heading",
       "level": 3,
-      "text": "Is YouVersion really free?"
+      "text": "Is YouVersion really free, or does it have hidden costs?"
     },
     {
       "type": "paragraph",
-      "text": "Yes. Life.Church's own App Store listing calls it the free YouVersion Bible App, and it names the translations, reading plans and audio Bibles described above as part of it."
+      "text": "YouVersion is truly free with no hidden paywall. Life.Church's own App Store listing calls it the free YouVersion Bible App, names the translations, reading plans and audio Bibles described above as part of it, and shows no in-app purchases (checked 25 December 2026)."
     },
     {
       "type": "heading",
@@ -370,7 +370,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Going by their App Store listings on 25 December 2026, YouVersion (for select versions), Olive Tree, Hosanna, Dwell and Literal Word say they work offline once content is downloaded. The listings for Bible Gateway, Blue Letter Bible, ESV Bible and Logos do not say so, so check inside the app before you rely on it. FaithWall works differently: once you apply a wallpaper, the lock screen itself needs no connection to keep displaying it."
+      "text": "Going by their App Store listings on 25 December 2026, YouVersion (for select versions), Olive Tree, Hosanna, Dwell and Literal Word say they work offline once content is downloaded; Dwell's full library needs its subscription, and Olive Tree sells its deeper library separately. The listings for Bible Gateway, Blue Letter Bible, ESV Bible and Logos do not say they work offline, so check inside the app before you rely on it. FaithWall works differently: once you apply a wallpaper, the lock screen itself needs no connection to keep displaying it."
     },
     {
       "type": "heading",
@@ -379,7 +379,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Bible.is, the free audio Bible app from Faith Comes By Hearing, is being retired as of September 2026 in favor of Hosanna, the organization's newer unified app. Per Faith Comes By Hearing's own site, Hosanna is free with no ads and keeps offline downloads across 2,000+ languages — existing Bible.is users are being directed to move over rather than losing free access. The Bible.is app was still on the US App Store on 25 December 2026."
+      "text": "Bible.is, the free audio Bible app from Faith Comes By Hearing, is being retired as of September 2026 in favor of Hosanna, the organization's newer unified app. Hosanna keeps the same free, no-subscription model: its App Store listing says no subscriptions, no paywalls and no third-party ads. Per Faith Comes By Hearing's own site, it keeps offline downloads across 2,000+ languages, and existing Bible.is users are being directed to move over rather than losing free access. The Bible.is app was still on the US App Store on 25 December 2026."
     },
     {
       "type": "paragraph",
