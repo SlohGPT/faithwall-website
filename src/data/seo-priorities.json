@@ -169,6 +169,17 @@
       "notes": "Data only: no page, listing or code changes, and no figures in this public repo. Local run only: it reads the ASO repo (a sibling folder, ../ASO). The cloud routine can't, so it skips and the status stays pending. Read two things. (a) The newest country-value table in the ASO repo's docs/journal (the successor of 04-audit-record/07-country-value-for-web-languages.md). It is a go-signal if a new Brazilian customer is worth at least about a quarter of a US one. (b) The ASO repo's Portuguese (Brazil) keyword data after the 12-14 refresh. It is a go-signal if demand for lock-screen verse phrases is large enough to clear that file's click break-even. No go-signal: write one qualitative line in the journal and re-date this item 90 days. Go-signal: do not build anything. Write one TODO-KAROL.md line asking Karol to approve the pilot, and leave this item pending until he answers. The pilot is the 3-page spec in ~/.claude/faithwall-gsc/research-2026-11-16/i18n/00-synthesis.md. It needs p72 done, a paid native reviewer, and BLIVRE cleared and credited in the app first. Spanish and the other languages are not re-checked (SEO-STRATEGY \u00a711, Languages)."
     },
     {
+      "id": "p106",
+      "rank": 57,
+      "type": "refresh",
+      "target_url": "none (data-only decision item for /random-bible-verse)",
+      "cluster": null,
+      "status": "pending",
+      "not_before": "2027-01-08",
+      "reason": "The random verse generator lost its page 1 place on 2026-12-19, the day after p89 put its old title back (commit f13a751). The SEO hub compared every change on this page with its visibility on 2026-12-25: all four times its text, title or template changed while it was doing well (10-12, 11-17, 12-04, 12-18) it fell within one to three days, and the first three falls healed without an edit in 3 to 10 days. The page itself is healthy (indexable, right canonical, crawled) and no other page of ours took its searches. That points to Google re-judging the page after each edit. It is a pattern, not proof.",
+      "notes": "Data only: no page change. Do NOT undo f13a751 (it was already the undo of p70): a third title change would start the same fall again. No title, meta, H1, body or template edit on /random-bible-verse before 2027-01-08; site-wide template changes should leave this page out where that is easy. On 2027-01-08 read the page's exact URL by day. Back on page 1 for the head phrase: close this item with that note. Still down: compare the page with the current top results for 'random bible verse' and 'random bible verse generator' and queue ONE edit that holds every change together, never a series of small ones. SEO-STRATEGY keeps this page as a feeder, not a target, so it never outranks install-intent work. Qualitative notes only in this repo."
+    },
+    {
       "id": "p73",
       "rank": 56,
       "type": "refresh",
