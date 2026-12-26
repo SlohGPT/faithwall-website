@@ -2,8 +2,9 @@
 
 Session journal for this repo. One entry per session, append-only, numbered in order (next entry = highest number + 1). Public repo: entries describe search performance qualitatively and never contain raw Search Console numbers. Direction lives in `SEO-STRATEGY.md`, the work order in `src/data/seo-priorities.json`, and human tasks in `TODO-KAROL.md`.
 
-## Status (2026-12-25)
+## Status (2026-12-26)
 
+- **Merge gate 12-26 (entry 100).** p108 landed (`97b3670`, fast-forward): new post `/blog/bible-verses-about-fasting-lock-screen` with day-one links from two posts and the top spot in the pillar's featured list. One fix round: Daniel 1:12 was counted as a verse that names a fast. All gates 0 FAIL, line counts re-measured, live on the fourth poll, IndexNow --all 200 OK, branch deleted, none left unmerged.
 - **Overdue items run (entry 99).** p85 landed (`1e56729`): the hub's listing facts re-read on the US App Store, stale ones fixed. Corrected the same evening: what the OTHER apps give free, sell or keep behind a subscription is back (the price rule covers FaithWall only), and so is the grief help text on the anxiety post. p86 landed (`a31e3af`): the grief post is folded into `/blog/lock-screen-verses-for-anxiety` and the old URL answers 308. `/random-bible-verse` stays untouched until 2027-01-08 (p106). Open: label the non-King James quotes on the two touched posts (p107, not before 2027-01-08).
 - **Merge gate 12-25 (entry 98).** p105 landed (`7b11edb`, fast-forward): new post `/blog/better-is-one-day-in-your-courts-lock-screen` (Psalm 84:10) with day-one links from two posts and the top spot in the pillar's featured list. No fix round, all gates 0 FAIL, line counts re-measured, live on the third poll, IndexNow --all 200 OK, branch deleted. p85 and p86 are due but wait behind the "new post first" order; their go-ahead lines lapse after 12-28.
 - **Merge gate 12-24 (entry 97).** p104 landed (`8f16114`, fast-forward): new post `/blog/bible-verses-for-athletes-lock-screen` with day-one links from two posts and the top spot in the pillar's featured list. One fix round: the NFHS survey date was wrong (released 2026-08-27, not 12-21). All gates 0 FAIL, live on the third poll, IndexNow --all 200 OK, branch deleted. p85 (hub refresh) is still waiting; its go-ahead line expires after 12-28.
@@ -234,6 +235,7 @@ Session journal for this repo. One entry per session, append-only, numbered in o
 - [97 — Merge gate, 2026-12-24](journal/97-merge-gate-2026-12-24.md): p104 athletes post, survey date fixed, merged, live, IndexNow --all.
 - [98 — Merge gate, 2026-12-25](journal/98-merge-gate-2026-12-25.md): p105 Psalm 84:10 post, no fixes needed, merged, live, IndexNow --all.
 - [99 — Overdue items p85 and p86, 2026-12-25](journal/99-overdue-p85-p86-2026-12-25.md): hub listing re-read, grief post folded into the anxiety post with a 308, why the verse page waits.
+- [100 — Merge gate, 2026-12-26](journal/100-merge-gate-2026-12-26.md): p108 fasting post, one verse claim fixed, merged, live, IndexNow --all.
 - [96 — Merge gate, 2026-12-23](journal/96-merge-gate-2026-12-23.md): p103 Deuteronomy 6:5 post verified, merged, live, IndexNow --all.
 - [95 — Stuck post and gate rule, 2026-12-22](journal/95-stuck-post-and-gate-rule-2026-12-22.md): the 12-21 branch repaired and queued as p103; the gate's conflict rule now covers the list files.
 - [94 — Merge gate, 2026-12-22](journal/94-merge-gate-2026-12-22.md): p102 Nehemiah 8:10 post verified, merged, live, IndexNow --all; the 12-21 branch still blocked by list-file conflicts.
