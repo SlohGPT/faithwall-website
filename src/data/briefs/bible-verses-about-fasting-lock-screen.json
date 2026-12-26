@@ -1,0 +1,43 @@
+{
+  "query": "bible verses about fasting",
+  "page_types": [
+    "list",
+    "guide"
+  ],
+  "must_answer": [
+    "which verses speak about fasting and what they say",
+    "why people in the Bible fasted",
+    "what Jesus taught about how to fast"
+  ],
+  "sub_questions": [
+    "Which Bible verses about fasting fit on a lock screen?",
+    "Does your Bible say prayer and fasting?",
+    "Which verses suit a 21-day fast?",
+    "How do you put a fasting verse on your iPhone?"
+  ],
+  "gap": "The ranking pages are long verse lists (15 to 100 verses) with no sense of length or use. None warns that Mark 9:29 and Matthew 17:21 lose the word fasting in the NIV and ESV text, and none deals with keeping a verse in view during a fast. Ours measures 12 KJV verses with the site's wallpaper maker layout code, names the passage that is too long (Matthew 6:16-18, 74 words, 13 lines), explains the translation difference, squares a visible verse with fasting in secret, and gives a named-author order for a 21-day fast.",
+  "app_fact": "FaithWall finds a verse by reference in any of 24 translations and sets the one the user picks as the lock-screen wallpaper through an Apple Shortcut; it stays until the user picks another.",
+  "written": "2026-12-26",
+  "sources": [
+    {
+      "url": "https://www.biblestudytools.com/topical-verses/bible-verses-about-fasting/",
+      "title": "Bible Verses About Fasting, Bible Study Tools"
+    },
+    {
+      "url": "https://guideposts.org/articles/prayer/bible-resources/bible-verses/encouraging-bible-verses/10-inspiring-bible-verses-for-fasting/",
+      "title": "15 Inspiring Bible Verses for Fasting, Guideposts"
+    },
+    {
+      "url": "https://www.biblegateway.com/verse/en/Mark%209:29",
+      "title": "Mark 9:29 in all English translations, Bible Gateway"
+    },
+    {
+      "url": "https://www.foursquare.org/events/21-days-of-prayer/",
+      "title": "21 Days of Prayer + Fasting, The Foursquare Church"
+    },
+    {
+      "url": "https://www.pewresearch.org/religion/2026/10/28/religion-remains-stable-in-the-us-with-mixed-signals-for-young-adults/",
+      "title": "Religion remains stable in the US, Pew Research Center"
+    }
+  ]
+}
