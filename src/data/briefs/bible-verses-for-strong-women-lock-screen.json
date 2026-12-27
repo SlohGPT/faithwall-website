@@ -1,0 +1,43 @@
+{
+  "query": "bible verses for strong women",
+  "page_types": [
+    "list",
+    "guide"
+  ],
+  "must_answer": [
+    "which verses speak to or about strong women",
+    "what Proverbs 31 says about strength",
+    "what women in the Bible said and did"
+  ],
+  "sub_questions": [
+    "What did the strong women of the Bible say?",
+    "What does Proverbs 31 say about a strong woman?",
+    "Is \"God is within her, she will not fall\" about a woman?",
+    "Does Esther 4:14 fit on a lock screen?"
+  ],
+  "gap": "The ranking pages are long lists (20 to 92 verses) that mix general strength verses with verses about women. The ones read quote Psalm 46:5 without saying that \"her\" is the city of God, and none deals with length or a lock screen. Ours keeps to verses spoken by a woman or about one, measures 12 KJV verses with the site's wallpaper maker layout code, explains Psalm 46:5 from the verse before it, ties \"virtuous\" to the word used of Gideon, trims Esther 4:14, and gives named-author picks by situation.",
+  "app_fact": "FaithWall finds a verse by reference in any of 24 translations and sets the one the user picks as the lock-screen wallpaper through an Apple Shortcut; it stays until the user picks another.",
+  "written": "2026-12-27",
+  "sources": [
+    {
+      "url": "https://www.openbible.info/topics/strong_women",
+      "title": "92 Bible Verses about Strong Women, OpenBible.info"
+    },
+    {
+      "url": "https://www.crosswalk.com/faith/women/encouraging-bible-verses-about-strong-women-role-models.html",
+      "title": "Encouraging Bible Verses about Strong Women Role Models, Crosswalk"
+    },
+    {
+      "url": "https://www.biblegateway.com/verse/en/Psalm%2046:5",
+      "title": "Psalm 46:5 in all English translations, Bible Gateway"
+    },
+    {
+      "url": "https://biblehub.com/hebrew/2428.htm",
+      "title": "Strong's Hebrew 2428, chayil, Bible Hub"
+    },
+    {
+      "url": "https://www.biblegateway.com/learn/bible-verses/top-verses-2026-year-in-review/",
+      "title": "Top 100 Verses and Year in Review 2026, Bible Gateway"
+    }
+  ]
+}
