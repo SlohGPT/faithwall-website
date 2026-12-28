@@ -91,14 +91,14 @@
       "type": "list",
       "items": [
         "Deuteronomy 6:5 (22 KJV words): five lines.",
-        "Matthew 22:37 (25 words): five lines, six in Bold sans. It opens \"Jesus said unto him\", because the app sets whole verses.",
+        "Matthew 22:37 (25 words): five lines, six in Bold sans. It opens \"Jesus said unto him\", because search brings in whole verses.",
         "Mark 12:30 (32 words): seven lines.",
         "Luke 10:27 (35 words): seven lines, eight in Bold sans."
       ]
     },
     {
       "type": "paragraph",
-      "text": "Five lines leave room around the words; seven still fit without shrinking but fill much more of the space. Inside the app a wallpaper holds a single verse, so for a pair such as Matthew 22:37-38 (seven lines) or 22:37-39 (ten), type the passage into this site's [Bible verse wallpaper maker](/bible-verse-wallpaper-maker), a free web tool that takes any text you enter."
+      "text": "Five lines leave room around the words; seven still fit without shrinking but fill much more of the space. Search in the app brings in a single verse, so for a pair such as Matthew 22:37-38 (seven lines) or 22:37-39 (ten), type the passage into this site's [Bible verse wallpaper maker](/bible-verse-wallpaper-maker), a free web tool that takes any text you enter."
     },
     {
       "type": "heading",
@@ -114,7 +114,7 @@
       "items": [
         "Download FaithWall.",
         "When it asks how to show your verse, go with the wallpaper option rather than the widget.",
-        "Set your translation (KJV or any of the 24 on offer), then type Deuteronomy 6:5 or Mark 12:30 into search, or go to the chapter in the app's Bible and select the verse.",
+        "Set your translation (KJV or any of the 34 on offer), then type Deuteronomy 6:5 or Mark 12:30 into search, or go to the chapter in the app's Bible and select the verse.",
         "Let Shortcuts run when it flashes up: that step writes the image to your lock screen. For another font, colour or background later, use Update Wallpaper Now in the app's Settings."
       ]
     },
@@ -124,7 +124,7 @@
     },
     {
       "type": "tip",
-      "content": "Prefer a widget? It shows the verse you picked, and Auto-rotate verses, a setting that starts switched off, can swap in random verses. The [Bible verse widget guide](/blog/bible-verse-widget-iphone) compares the two setups."
+      "content": "Prefer a widget? It shows the verse you picked, and Auto-rotate verses, an optional setting, can swap in well-loved verses. The [Bible verse widget guide](/blog/bible-verse-widget-iphone) compares the two setups."
     },
     {
       "type": "heading",
@@ -166,7 +166,7 @@
       "type": "list",
       "items": [
         "**Is it heart, soul and mind, or heart, soul and strength?** Both are in the Bible: Matthew 22:37 says mind, Deuteronomy 6:5 says might or strength, and Mark 12:30 and Luke 10:27 have all four.",
-        "**Does the wallpaper switch to other verses?** No. It holds the verse you chose until you choose another; random verses appear only in the widget setup, and only after you turn on Auto-rotate verses.",
+        "**Does the wallpaper switch to other verses?** No. It holds the verse you chose until you choose another; other verses appear only in the widget, and only after you turn on Auto-rotate verses.",
         "**Can both great commandments fit on one wallpaper?** Luke 10:27 holds both in one verse, seven lines in the King James, a public-domain translation in the US."
       ]
     },

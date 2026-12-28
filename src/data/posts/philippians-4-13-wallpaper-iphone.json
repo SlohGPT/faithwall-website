@@ -39,7 +39,7 @@
     },
     {
       "type": "paragraph",
-      "text": "KJV is one of the 24 translations in the app, so choose the wording before you choose the background. A wallpaper verse stays put until you pick another one, which makes this the one decision worth slowing down for."
+      "text": "KJV is one of the 34 translations in the app, so choose the wording before you choose the background. A wallpaper verse stays put until you pick another one, which makes this the one decision worth slowing down for."
     },
     {
       "type": "heading",
@@ -55,7 +55,7 @@
       "items": [
         "Download FaithWall.",
         "Choose the wallpaper setup, not the widget setup.",
-        "Search for Philippians 4:13, or open Philippians 4 in the built-in Bible browser and tap verse 13. Pick KJV or another of the 24 translations first. Shortcuts shows for a moment while the image is applied.",
+        "Search for Philippians 4:13, or open Philippians 4 in the built-in Bible browser and tap verse 13. Pick KJV or another of the 34 translations first. Shortcuts shows for a moment while the image is applied.",
         "To change the font, colour or background later, tap Update Wallpaper Now in Settings."
       ]
     },
@@ -130,7 +130,7 @@
     },
     {
       "type": "paragraph",
-      "text": "The app sets whole verses, so the half of verse 11 is a job for the web maker. Inside the app, Philippians 4:19 is the short companion at four lines, and it comes near the end of the same thank-you letter."
+      "text": "Search in the app brings in whole verses, so for the half of verse 11 shorten the text there or use the web maker. Inside the app, Philippians 4:19 is the short companion at four lines, and it comes near the end of the same thank-you letter."
     },
     {
       "type": "verse",
@@ -159,7 +159,7 @@
       "type": "list",
       "items": [
         "**Which translation is quoted here?** The King James Version, which is in the public domain in the United States. Check any downloaded image against the translation it names.",
-        "**Will the verse change on its own?** No. The wallpaper keeps the verse you picked. The app's separate widget setup shows random verses only if you turn on Auto-rotate verses, which is off by default.",
+        "**Will the verse change on its own?** No. The wallpaper keeps the verse you picked. The app's separate widget setup moves on to other verses only if you turn on Auto-rotate verses.",
         "**Is there a laptop version?** The maker can save the same verse in a 4K desktop size."
       ]
     },

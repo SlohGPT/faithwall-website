@@ -309,14 +309,14 @@
       "heading": "Como troco de versículo sem refazer o papel de parede toda vez?",
       "paragraphs": [
         "Um papel de parede feito à mão não muda até você fazer outro. O FaithWall, um app para iPhone, poupa esse trabalho: você escolhe um versículo no app e ele chega à sua tela de bloqueio como papel de parede em tela cheia ou como widget, então não precisa abrir um editor toda vez que quiser outro versículo.",
-        "Quem escolhe o versículo é você, por livro, capítulo e versículo ou pela busca, em 24 traduções. Depois ele chega à tela de bloqueio de um destes dois jeitos: como papel de parede em tela cheia, aplicado por um atalho da Apple, ou como widget da tela de bloqueio que mostra o versículo que você escolheu; se você ativar o ajuste opcional “Rotacionar versículos automaticamente”, o widget passa a mostrar versículos aleatórios a cada hora, a cada 8 horas ou todo dia. Para o fundo, você pode usar os 15 Papéis de parede de fé, suas próprias fotos, degradês ou uma cor lisa, preta ou cinza."
+        "Quem escolhe o versículo é você, por livro, capítulo e versículo ou pela busca, em 34 traduções. Depois ele chega à tela de bloqueio de um destes dois jeitos: como papel de parede em tela cheia, aplicado por um atalho da Apple, ou como widget da tela de bloqueio que mostra o versículo que você escolheu; se você ativar o ajuste opcional “Rotacionar versículos automaticamente”, o widget passa a mostrar versículos bem conhecidos a cada hora, a cada 8 horas ou todo dia. Para o fundo, você pode usar os 15 Papéis de parede de fé, suas próprias fotos, degradês ou uma cor lisa, preta ou cinza."
       ],
       "more": "Quer ler mais antes? Veja o [[daily-scripture-lock-screen|guia do versículo do dia na tela de bloqueio]], ou o [[random-verse|gerador de versículos bíblicos aleatórios]], se precisar de um versículo para começar."
     }
   },
   "cta": {
     "heading": "Coloque um versículo na tela de bloqueio sem refazer a imagem",
-    "text": "No FaithWall, um app para iPhone, quem escolhe o versículo é você, por livro, capítulo e versículo ou pela busca, em 24 traduções. Ele chega à sua tela de bloqueio como papel de parede em tela cheia, aplicado com um atalho da Apple, ou como widget da tela de bloqueio que mostra esse versículo; com o ajuste opcional “Rotacionar versículos automaticamente”, o widget mostra versículos aleatórios a cada hora, a cada 8 horas ou todo dia.",
+    "text": "No FaithWall, um app para iPhone, quem escolhe o versículo é você, por livro, capítulo e versículo ou pela busca, em 34 traduções. Ele chega à sua tela de bloqueio como papel de parede em tela cheia, aplicado com um atalho da Apple, ou como widget da tela de bloqueio que mostra esse versículo; com o ajuste opcional “Rotacionar versículos automaticamente”, o widget mostra versículos bem conhecidos a cada hora, a cada 8 horas ou todo dia.",
     "backgrounds": "Para o fundo, você pode usar os 15 Papéis de parede de fé, suas próprias fotos, degradês ou uma cor lisa, preta ou cinza."
   },
   "faq": {
@@ -344,7 +344,7 @@
       },
       {
         "question": "Qual é a diferença entre este criador e o FaithWall?",
-        "answer": "Esta página faz uma imagem que você mesmo coloca como papel de parede. O FaithWall é um app para iPhone em que você escolhe um versículo (pela referência ou pela busca, em 24 traduções) e o app o coloca na sua tela de bloqueio como papel de parede aplicado com um atalho da Apple, ou como widget da tela de bloqueio que mostra esse versículo (ou versículos aleatórios, se você ativar o ajuste opcional “Rotacionar versículos automaticamente”)."
+        "answer": "Esta página faz uma imagem que você mesmo coloca como papel de parede. O FaithWall é um app para iPhone em que você escolhe um versículo (pela referência ou pela busca, em 34 traduções) e o app o coloca na sua tela de bloqueio como papel de parede aplicado com um atalho da Apple, ou como widget da tela de bloqueio que mostra esse versículo (ou versículos bem conhecidos, se você ativar o ajuste opcional “Rotacionar versículos automaticamente”)."
       }
     ]
   },

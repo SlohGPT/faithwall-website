@@ -16,7 +16,7 @@
       "type": "callout",
       "icon": "zap",
       "title": "Quick Answer",
-      "content": "FaithWall puts a new verse on your Lock Screen when you pick one: the app launches an Apple Shortcut that applies it as your wallpaper, and it stays until you pick another. For a **verse of the day on your lock screen** that changes daily, use the widget and turn on the optional Auto-rotate verses setting (off by default)."
+      "content": "FaithWall puts a new verse on your Lock Screen when you pick one: the app launches an Apple Shortcut that applies it as your wallpaper, and it stays until you pick another. For a **verse of the day on your lock screen** that changes daily, use the widget and turn on the optional Auto-rotate verses setting."
     },
     {
       "type": "paragraph",
@@ -29,7 +29,7 @@
     },
     {
       "type": "paragraph",
-      "text": "You pick the verse in FaithWall, by book, chapter and verse or by search, and the app does the rest: it launches an Apple Shortcut that applies the wallpaper, or its widget shows the verse you picked. FaithWall never chooses a verse for you; the only exception is the optional Auto-rotate verses setting, off by default, which makes the widget show random verses."
+      "text": "You pick the verse in FaithWall, by book, chapter and verse or by search, and the app does the rest: it launches an Apple Shortcut that applies the wallpaper, or its widget shows the verse you picked. FaithWall never chooses a verse for you; the only exception is the optional Auto-rotate verses setting, which makes the widget show well-loved verses."
     },
     {
       "type": "paragraph",
@@ -191,7 +191,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Only if you choose the widget setup and turn on the optional Auto-rotate verses setting. Then the widget shows random Bible verses on the schedule you set, starting with your verse — no manual screenshot-and-save routine, which is the step that makes most DIY verse-of-the-day setups fall apart by week two."
+      "text": "Only if you choose the widget setup and turn on the optional Auto-rotate verses setting. Then the widget shows well-loved Bible verses on the schedule you set, starting with your verse — no manual screenshot-and-save routine, which is the step that makes most DIY verse-of-the-day setups fall apart by week two."
     },
     {
       "type": "heading",
@@ -200,7 +200,7 @@
     },
     {
       "type": "paragraph",
-      "text": "FaithWall offers 24 translations, so you can choose wording suited to short, legible lock-screen text. If you need a specific study translation for deeper reading, pair FaithWall with a full Bible app like YouVersion for that half of the job."
+      "text": "FaithWall offers 34 translations, so you can choose wording suited to short, legible lock-screen text. If you need a specific study translation for deeper reading, pair FaithWall with a full Bible app like YouVersion for that half of the job."
     },
     {
       "type": "heading",
@@ -209,7 +209,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Yes, in one setup. FaithWall's widget shows random Bible verses on your Lock Screen hourly, every 8 hours or daily if you turn on the optional Auto-rotate verses setting (off by default), and you do not pick those verses. Without it, FaithWall shows the one verse you picked, as a wallpaper or in the widget, until you pick another."
+      "text": "Yes, in one setup. FaithWall's widget shows well-loved Bible verses on your Lock Screen hourly, every 8 hours or daily if you turn on the optional Auto-rotate verses setting, and you do not pick those verses. Without it, FaithWall shows the one verse you picked, as a wallpaper or in the widget, until you pick another."
     },
     {
       "type": "heading",

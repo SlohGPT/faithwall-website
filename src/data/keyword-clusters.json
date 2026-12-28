@@ -386,7 +386,7 @@
           "note": "Band only (Keyword Planner range for the best member of this cluster)."
         }
       ],
-      "notes": "Widget fact: it shows the picked verse; random verses only with the optional Auto-rotate verses setting, off by default. Mac, Android and Notion phrasings are out of scope. 2026-12-21: p92 (12-19) was the depth-pass; read it from 01-04.",
+      "notes": "Widget fact: it shows the picked verse; other verses from the app's list only with the optional Auto-rotate verses setting. Mac, Android and Notion phrasings are out of scope. 2026-12-21: p92 (12-19) was the depth-pass; read it from 01-04.",
       "volume_band": "1k-10k"
     },
     {

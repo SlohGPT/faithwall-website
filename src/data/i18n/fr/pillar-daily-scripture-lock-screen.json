@@ -9,7 +9,7 @@
       "type": "callout",
       "icon": "zap",
       "title": "En bref",
-      "content": "Mettre un **verset du jour sur l’écran verrouillé**, c’est configurer l’écran verrouillé de son iPhone (en fond d’écran ou avec un widget) pour y voir un verset biblique à chaque regard. **FaithWall est une app iPhone conçue pour cela** : tu choisis toi-même ton verset, et l’app l’applique en fond d’écran (via un raccourci Apple) ou l’affiche dans un widget d’écran verrouillé. Le fond d’écran reste jusqu’à ce que tu choisisses un autre verset ; le widget, lui, peut afficher des versets au hasard si tu actives le réglage facultatif « Rotation automatique des versets »."
+      "content": "Mettre un **verset du jour sur l’écran verrouillé**, c’est configurer l’écran verrouillé de son iPhone (en fond d’écran ou avec un widget) pour y voir un verset biblique à chaque regard. **FaithWall est une app iPhone conçue pour cela** : tu choisis toi-même ton verset, et l’app l’applique en fond d’écran (via un raccourci Apple) ou l’affiche dans un widget d’écran verrouillé. Le fond d’écran reste jusqu’à ce que tu choisisses un autre verset ; le widget, lui, peut afficher des versets bien connus si tu actives le réglage facultatif « Rotation automatique des versets »."
     },
     {
       "type": "heading",
@@ -31,7 +31,7 @@
     },
     {
       "type": "tip",
-      "content": "Le **fond d’écran** convient à un verset d’ancrage avec lequel tu veux vivre un moment : il occupe tout l’écran verrouillé et reste en place jusqu’à ce que tu en choisisses un autre. Le **widget** est plus discret : il affiche le verset que tu as choisi, et si tu actives « Rotation automatique des versets » (désactivé par défaut), il montre à la place des versets bibliques au hasard, chaque heure, toutes les 8 heures ou chaque jour. Ce sont deux configurations au choix dans l’app : l’une ou l’autre, pas les deux à la fois."
+      "content": "Le **fond d’écran** convient à un verset d’ancrage avec lequel tu veux vivre un moment : il occupe tout l’écran verrouillé et reste en place jusqu’à ce que tu en choisisses un autre. Le **widget** est plus discret : il affiche le verset que tu as choisi, et si tu actives « Rotation automatique des versets », il montre à la place des versets bibliques bien connus, chaque heure, toutes les 8 heures ou chaque jour. Ce sont deux configurations au choix dans l’app : l’une ou l’autre, pas les deux à la fois."
     },
     {
       "type": "heading",
@@ -46,7 +46,7 @@
       "type": "steps",
       "items": [
         "Télécharge FaithWall sur l’App Store (iPhone, iOS 15.0 ou version ultérieure).",
-        "Ouvre l’app et choisis ton verset : par recherche, ou par livre, chapitre et verset, dans 24 traductions.",
+        "Ouvre l’app et choisis ton verset : par recherche, ou par livre, chapitre et verset, dans 34 traductions.",
         "Choisis ta configuration : fond d’écran plein écran, ou widget d’écran verrouillé (iOS 16 ou version ultérieure).",
         "En mode fond d’écran, FaithWall lance le raccourci Apple qui l’applique ; iOS affiche l’app Raccourcis un instant, c’est normal.",
         "En mode widget, touche longuement ton écran verrouillé, choisis Personnaliser, puis ajoute le widget FaithWall.",
@@ -150,7 +150,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Oui, avec le widget. Le fond d’écran, lui, ne change pas : il reste jusqu’à ce que tu choisisses un autre verset. Le widget affiche le verset que tu as choisi ; si tu actives le réglage facultatif **Rotation automatique des versets** (désactivé par défaut), il affiche à la place des versets bibliques au hasard, chaque heure, toutes les 8 heures ou chaque jour. Ces versets-là, ce n’est pas toi qui les choisis. Si tu veux une parole nouvelle chaque jour plutôt qu’un verset d’ancrage, prends la configuration widget et active ce réglage."
+      "text": "Oui, avec le widget. Le fond d’écran, lui, ne change pas : il reste jusqu’à ce que tu choisisses un autre verset. Le widget affiche le verset que tu as choisi ; si tu actives le réglage facultatif **Rotation automatique des versets**, il affiche à la place des versets bibliques bien connus, chaque heure, toutes les 8 heures ou chaque jour. Ces versets-là, ce n’est pas toi qui les choisis. Si tu veux une parole nouvelle chaque jour plutôt qu’un verset d’ancrage, prends la configuration widget et active ce réglage."
     },
     {
       "type": "heading",
@@ -168,7 +168,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Le fond d’écran est l’image de fond tout entière : parfait pour un verset que tu veux garder devant toi pendant toute une période. Le widget est un petit élément posé sur l’écran verrouillé (ou sur l’écran d’accueil, en petit et moyen format) qui affiche ton verset, et des versets au hasard si tu actives la rotation. Dans FaithWall, tu choisis l’une ou l’autre configuration, et tu peux en changer dans l’app."
+      "text": "Le fond d’écran est l’image de fond tout entière : parfait pour un verset que tu veux garder devant toi pendant toute une période. Le widget est un petit élément posé sur l’écran verrouillé (ou sur l’écran d’accueil, en petit et moyen format) qui affiche ton verset, et des versets bien connus si tu actives la rotation. Dans FaithWall, tu choisis l’une ou l’autre configuration, et tu peux en changer dans l’app."
     },
     {
       "type": "heading",

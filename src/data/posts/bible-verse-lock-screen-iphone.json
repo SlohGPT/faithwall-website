@@ -16,7 +16,7 @@
       "type": "callout",
       "icon": "zap",
       "title": "Quick Answer",
-      "content": "To set a **bible verse lock screen on iPhone**, install FaithWall and pick a verse. FaithWall hands it to an Apple Shortcut that sets it as your lock-screen wallpaper — done in under 60 seconds. The widget setup is separate: the widget shows the verse you picked; if you turn on the optional Auto-rotate verses setting, it then shows random Bible verses every hour, every 8 hours or once a day. Wallpaper setup for one verse that stays until you pick another; widget setup for a verse in a small widget."
+      "content": "To set a **bible verse lock screen on iPhone**, install FaithWall and pick a verse. FaithWall hands it to an Apple Shortcut that sets it as your lock-screen wallpaper — done in under 60 seconds. The widget setup is separate: the widget shows the verse you picked; if you turn on the optional Auto-rotate verses setting, it then shows well-loved Bible verses every hour, every 8 hours or once a day. Wallpaper setup for one verse that stays until you pick another; widget setup for a verse in a small widget."
     },
     {
       "type": "paragraph",
@@ -56,7 +56,7 @@
       "type": "list",
       "items": [
         "**Wallpaper** — best when you want to live with one anchor verse for a season. Think Philippians 4:13 for a hard month, or Psalm 23 during grief.",
-        "**Widget** — best when you want a verse in a small tile, with optional fresh verses. FaithWall's widget shows your chosen verse; if you turn on the optional Auto-rotate verses setting (off by default), it shows random Bible verses instead, hourly, every 8 hours, or daily.",
+        "**Widget** — best when you want a verse in a small tile, with optional fresh verses. FaithWall's widget shows your chosen verse; if you turn on the optional Auto-rotate verses setting, it shows well-loved Bible verses instead, hourly, every 8 hours, or daily.",
         "**Switching** — the wallpaper setup and the widget setup are separate. You pick one, and you can change it in Settings (switching clears the saved verse, so pick a verse again)."
       ]
     },

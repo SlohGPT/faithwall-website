@@ -309,14 +309,14 @@
       "heading": "Comment avoir un nouveau verset chaque jour sans refaire le fond d’écran ?",
       "paragraphs": [
         "Un fond d’écran fait à la main reste le même jusqu’à ce que tu le refasses. FaithWall, une app iPhone, t’évite cette corvée : tu choisis un verset dans l’app, et il arrive sur ton écran verrouillé en fond d’écran plein écran ou dans un widget d’écran verrouillé. Plus besoin d’ouvrir un éditeur chaque fois que tu veux un autre verset.",
-        "Tu choisis toi-même le verset, par livre, chapitre et verset ou par recherche, dans 24 traductions. Il rejoint ensuite l’écran verrouillé de l’une de ces deux façons : en fond d’écran plein écran, appliqué par un raccourci Apple, qui reste en place jusqu’à ce que tu choisisses un autre verset ; ou dans un widget d’écran verrouillé qui affiche ton verset. Un réglage facultatif du widget, « Rotation automatique des versets », désactivé par défaut, lui fait afficher à la place des versets au hasard, chaque heure, toutes les 8 heures ou chaque jour. Côté fonds, l’app propose 15 Fonds de foi, tes propres photos, des dégradés, et du noir ou du gris unis."
+        "Tu choisis toi-même le verset, par livre, chapitre et verset ou par recherche, dans 34 traductions. Il rejoint ensuite l’écran verrouillé de l’une de ces deux façons : en fond d’écran plein écran, appliqué par un raccourci Apple, qui reste en place jusqu’à ce que tu choisisses un autre verset ; ou dans un widget d’écran verrouillé qui affiche ton verset. Un réglage facultatif du widget, « Rotation automatique des versets », lui fait afficher à la place des versets bien connus, chaque heure, toutes les 8 heures ou chaque jour. Côté fonds, l’app propose 15 Fonds de foi, tes propres photos, des dégradés, et du noir ou du gris unis."
       ],
       "more": "Envie d’en savoir plus avant ? Lis le [[daily-scripture-lock-screen|guide du verset sur l’écran verrouillé]], ou passe par le [[random-verse|générateur de versets bibliques au hasard]] s’il te faut un verset pour commencer."
     }
   },
   "cta": {
     "heading": "Mets un verset sur ton écran verrouillé sans refaire l’image à la main",
-    "text": "Dans FaithWall, une app iPhone, tu choisis toi-même le verset, par livre, chapitre et verset ou par recherche, dans 24 traductions. Il arrive ensuite sur ton écran verrouillé en fond d’écran plein écran appliqué par un raccourci Apple, ou dans un widget d’écran verrouillé qui affiche ce verset (un réglage facultatif, désactivé par défaut, lui fait afficher à la place des versets au hasard, chaque heure, toutes les 8 heures ou chaque jour).",
+    "text": "Dans FaithWall, une app iPhone, tu choisis toi-même le verset, par livre, chapitre et verset ou par recherche, dans 34 traductions. Il arrive ensuite sur ton écran verrouillé en fond d’écran plein écran appliqué par un raccourci Apple, ou dans un widget d’écran verrouillé qui affiche ce verset (un réglage facultatif lui fait afficher à la place des versets bien connus, chaque heure, toutes les 8 heures ou chaque jour).",
     "backgrounds": "Côté fonds d’écran : 15 Fonds de foi, tes propres photos, des dégradés, et du noir ou du gris unis."
   },
   "faq": {
@@ -344,7 +344,7 @@
       },
       {
         "question": "Quelle est la différence entre ce créateur et FaithWall ?",
-        "answer": "Cette page crée une image que tu définis toi-même comme fond d’écran. FaithWall est une app iPhone : tu y choisis un verset (par référence ou par recherche, dans 24 traductions) et elle le met sur ton écran verrouillé, en fond d’écran appliqué par un raccourci Apple ou dans un widget d’écran verrouillé qui affiche ce verset (un réglage facultatif, désactivé par défaut, lui fait afficher des versets au hasard à la place)."
+        "answer": "Cette page crée une image que tu définis toi-même comme fond d’écran. FaithWall est une app iPhone : tu y choisis un verset (par référence ou par recherche, dans 34 traductions) et elle le met sur ton écran verrouillé, en fond d’écran appliqué par un raccourci Apple ou dans un widget d’écran verrouillé qui affiche ce verset (un réglage facultatif lui fait afficher des versets bien connus à la place)."
       }
     ]
   },

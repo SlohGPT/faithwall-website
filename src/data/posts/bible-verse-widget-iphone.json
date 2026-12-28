@@ -39,7 +39,7 @@
       "type": "steps",
       "items": [
         "Download **FaithWall** from the App Store and open it.",
-        "Pick your verse: search, or browse by book, chapter and verse, in any of the 24 translations (KJV is one of them), and choose the widget setup.",
+        "Pick your verse: search, or browse by book, chapter and verse, in any of the 34 translations (KJV is one of them), and choose the widget setup.",
         "On your Lock Screen, touch and hold the empty wallpaper area until **Customize** appears, then tap it.",
         "Tap the widget area below the clock, scroll to **FaithWall**, and add **FaithWall Verse**. The app also suggests adding **FaithWall Logo**, which shows the verse reference beside it.",
         "Tap **Done**. Your verse shows in the widget; change it anytime in the app. For a Home Screen widget, touch and hold the Home Screen, tap **+**, search for FaithWall and pick a size."
@@ -83,7 +83,7 @@
     {
       "type": "list",
       "items": [
-        "**FaithWall's verse widget** — for the lock screen or home screen, showing the verse you pick, or random Bible verses if you turn on the optional Auto-rotate verses setting (off by default). The pick if you want your own verse, with optional rotation.",
+        "**FaithWall's verse widget** — for the lock screen or home screen, showing the verse you pick, or well-loved Bible verses if you turn on the optional Auto-rotate verses setting. The pick if you want your own verse, with optional rotation.",
         "**YouVersion's Verse of the Day widget** — home screen only, and it refreshes on the app's own daily cycle rather than starting from a verse you choose. Good if you're already reading in YouVersion and want the same verse to follow you out of the app.",
         "**Dwell's audio widget** — a one-tap shortcut into a listening session, not a text widget at all. It's solving a different job entirely — hearing Scripture, not seeing it — worth pairing with a verse widget, not choosing instead of one."
       ]
@@ -140,7 +140,7 @@
     },
     {
       "type": "paragraph",
-      "text": "For a **bible verse widget iphone** setup, download FaithWall, pick a verse, then touch and hold your Lock Screen, tap Customize, tap the widget area below the clock, and add FaithWall Verse (Lock Screen widgets need iOS 16.0 or later). For the Home Screen, touch and hold, tap the +, search for FaithWall and pick a size. The widget shows your verse; with the optional Auto-rotate verses setting turned on it shows random Bible verses on a schedule."
+      "text": "For a **bible verse widget iphone** setup, download FaithWall, pick a verse, then touch and hold your Lock Screen, tap Customize, tap the widget area below the clock, and add FaithWall Verse (Lock Screen widgets need iOS 16.0 or later). For the Home Screen, touch and hold, tap the +, search for FaithWall and pick a size. The widget shows your verse; with the optional Auto-rotate verses setting turned on it shows well-loved Bible verses on a schedule."
     },
     {
       "type": "heading",
@@ -149,7 +149,7 @@
     },
     {
       "type": "paragraph",
-      "text": "A widget that rotates verses on a schedule does. FaithWall's widget shows your chosen verse, and it changes on its own only if you turn on the optional Auto-rotate verses setting (off by default). Widgets built around a screenshot or a manually-saved image don't update at all until you replace them by hand, which is the habit that tends to die first."
+      "text": "A widget that rotates verses on a schedule does. FaithWall's widget shows your chosen verse, and it changes on its own only if you turn on the optional Auto-rotate verses setting. Widgets built around a screenshot or a manually-saved image don't update at all until you replace them by hand, which is the habit that tends to die first."
     },
     {
       "type": "heading",
@@ -185,12 +185,12 @@
     },
     {
       "type": "paragraph",
-      "text": "Yes. The King James Version is one of FaithWall's 24 translations, so the widget can show your verse in KJV wording: choose KJV, pick the verse, and add the widget. It shows the verse you picked, and random verses only if you turn on the optional Auto-rotate verses setting (off by default)."
+      "text": "Yes. The King James Version is one of FaithWall's 34 translations, so the widget can show your verse in KJV wording: choose KJV, pick the verse, and add the widget. It shows the verse you picked, and well-loved verses only if you turn on the optional Auto-rotate verses setting."
     },
     {
       "type": "cta",
       "title": "Get the widget with optional rotation",
-      "description": "FaithWall's widget shows the verse you picked on your lock screen or home screen, and cycles fresh verses if you turn on the optional Auto-rotate verses setting (off by default). 60-second setup.",
+      "description": "FaithWall's widget shows the verse you picked on your lock screen or home screen, and cycles fresh verses if you turn on the optional Auto-rotate verses setting. 60-second setup.",
       "buttonText": "Download FaithWall",
       "buttonUrl": "https://apps.apple.com/us/app/lock-screen-bible-verse/id6756815070"
     }

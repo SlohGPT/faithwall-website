@@ -37,7 +37,7 @@
       "type": "list",
       "items": [
         "**Sfondo:** il versetto occupa tutta la schermata di blocco e resta lì finché non ne scegli un altro. Non ruota. È la scelta giusta per un versetto àncora, con cui vuoi vivere per un periodo.",
-        "**Widget:** un riquadro piccolo sulla schermata di blocco (iOS 16 o versioni successive) o sulla schermata Home che mostra il versetto che hai scelto. Ha un’impostazione facoltativa, «Ruota i versetti automaticamente», disattivata di default: se la attivi, il widget passa a mostrare versetti biblici a caso ogni ora, ogni 8 ore o ogni giorno."
+        "**Widget:** un riquadro piccolo sulla schermata di blocco (iOS 16 o versioni successive) o sulla schermata Home che mostra il versetto che hai scelto. Ha un’impostazione facoltativa, «Ruota i versetti automaticamente»: se la attivi, il widget passa a mostrare versetti biblici molto noti ogni ora, ogni 8 ore o ogni giorno."
       ]
     },
     {
@@ -57,7 +57,7 @@
       "type": "steps",
       "items": [
         "Scarica FaithWall dall’App Store.",
-        "Apri l’app e scegli il tuo versetto: usa la ricerca oppure sfoglia la Bibbia per libro, capitolo e versetto, tra 24 traduzioni.",
+        "Apri l’app e scegli il tuo versetto: usa la ricerca oppure sfoglia la Bibbia per libro, capitolo e versetto, tra 34 traduzioni.",
         "Scegli la configurazione: sfondo a tutto schermo oppure widget.",
         "Se hai scelto lo sfondo, FaithWall avvia il comando rapido di Apple che lo applica; iOS mostra per un attimo l’app Comandi e poi torna indietro.",
         "Quando vuoi un altro versetto, apri l’app e scegline uno nuovo."
@@ -141,7 +141,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Sì, con la configurazione a widget. Lo sfondo resta fisso finché non scegli un altro versetto. Il widget mostra il versetto che hai scelto e, se attivi l’impostazione facoltativa **Ruota i versetti automaticamente** (disattivata di default), passa a mostrare versetti biblici a caso ogni ora, ogni 8 ore o ogni giorno. Se vuoi un versetto diverso ogni giorno, invece di un versetto àncora per un periodo, scegli il widget e attiva questa impostazione."
+      "text": "Sì, con la configurazione a widget. Lo sfondo resta fisso finché non scegli un altro versetto. Il widget mostra il versetto che hai scelto e, se attivi l’impostazione facoltativa **Ruota i versetti automaticamente**, passa a mostrare versetti biblici molto noti ogni ora, ogni 8 ore o ogni giorno. Se vuoi un versetto diverso ogni giorno, invece di un versetto àncora per un periodo, scegli il widget e attiva questa impostazione."
     },
     {
       "type": "heading",
@@ -159,7 +159,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Lo sfondo è l’intera immagine della schermata di blocco: ideale per un versetto con cui vuoi restare per un periodo. Il widget è un elemento piccolo che mostra il tuo versetto e che, con la rotazione attiva, mostra versetti a caso. FaithWall offre entrambe le configurazioni: ne scegli una nell’app e puoi passare dall’una all’altra dalle impostazioni dell’app."
+      "text": "Lo sfondo è l’intera immagine della schermata di blocco: ideale per un versetto con cui vuoi restare per un periodo. Il widget è un elemento piccolo che mostra il tuo versetto e che, con la rotazione attiva, mostra versetti molto noti. FaithWall offre entrambe le configurazioni: ne scegli una nell’app e puoi passare dall’una all’altra dalle impostazioni dell’app."
     },
     {
       "type": "heading",
@@ -168,7 +168,7 @@
     },
     {
       "type": "paragraph",
-      "text": "FaithWall è nata proprio per questo: sfondi e widget pensati per la schermata di blocco, una configurazione a sfondo applicata tramite l’app Comandi e una a widget che mostra il versetto che hai scelto (e, se attivi l’impostazione facoltativa «Ruota i versetti automaticamente», versetti biblici a caso). Se cerchi anche un’app per leggere tutta la Bibbia o per pregare, guarda il nostro [[christian-app-comparisons|confronto tra app cristiane]]."
+      "text": "FaithWall è nata proprio per questo: sfondi e widget pensati per la schermata di blocco, una configurazione a sfondo applicata tramite l’app Comandi e una a widget che mostra il versetto che hai scelto (e, se attivi l’impostazione facoltativa «Ruota i versetti automaticamente», versetti biblici molto noti). Se cerchi anche un’app per leggere tutta la Bibbia o per pregare, guarda il nostro [[christian-app-comparisons|confronto tra app cristiane]]."
     },
     {
       "type": "cta",

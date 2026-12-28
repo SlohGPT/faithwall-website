@@ -13,7 +13,7 @@
     "Which part of Isaiah 41:10 should you set?"
   ],
   "gap": "None of the ranking pages counts the verse or checks it against the clock. We measured the 37-word KJV verse with the site's own wallpaper layout code (8 lines at full size), split it at its semicolons into three screens of 3, 2 and 4 lines, and give a named-author pick of which part to set, with Isaiah 41:13 (20 words, 4 lines) as the short sibling.",
-  "app_fact": "FaithWall sets one whole verse the user picks (search or the built-in Bible browser, KJV or any of 24 translations) as the lock-screen wallpaper through an Apple Shortcut, and it stays until the user picks another; the widget rotates only with the optional Auto-rotate verses setting, off by default.",
+  "app_fact": "FaithWall sets one whole verse the user picks (search or the built-in Bible browser, KJV or any of 34 translations) as the lock-screen wallpaper through an Apple Shortcut, and it stays until the user picks another; the widget rotates only with the optional Auto-rotate verses setting.",
   "written": "2026-12-07",
   "sources": [
     { "url": "https://stilldaretohope.gumroad.com/l/rlroa", "title": "FREE Bible Verse Wallpaper: Isaiah 41:10" },

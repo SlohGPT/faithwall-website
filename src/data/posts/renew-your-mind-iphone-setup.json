@@ -80,7 +80,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Second — **the curation work crushes the habit**. Picking the right verse for today's mood requires you to already know the Bible well enough to choose well. The people who'd benefit most from a renewal setup are often the people who can't yet curate it well from a cold start. **FaithWall helps with both problems**: you pick a verse — by book, chapter and verse, or by search — and, if you turn on the optional Auto-rotate verses setting (off by default), the widget rotates fresh verses after it so your brain doesn't adapt. You pick the season and the verse; with Auto-rotate verses on, the widget brings fresh ones after it."
+      "text": "Second — **the curation work crushes the habit**. Picking the right verse for today's mood requires you to already know the Bible well enough to choose well. The people who'd benefit most from a renewal setup are often the people who can't yet curate it well from a cold start. **FaithWall helps with both problems**: you pick a verse — by book, chapter and verse, or by search — and, if you turn on the optional Auto-rotate verses setting, the widget rotates fresh verses after it so your brain doesn't adapt. You pick the season and the verse; with Auto-rotate verses on, the widget brings fresh ones after it."
     },
     {
       "type": "verse",
@@ -127,7 +127,7 @@
     {
       "type": "cta",
       "title": "Put Scripture in the slot your mind keeps returning to",
-      "description": "FaithWall puts a verse you choose, matched to the season your mind is fighting, on your lock screen, and its widget shows that verse, with random verses hourly, every 8 hours or daily only if you turn on the optional Auto-rotate verses setting (off by default).",
+      "description": "FaithWall puts a verse you choose, matched to the season your mind is fighting, on your lock screen, and its widget shows that verse, with well-loved verses hourly, every 8 hours or daily only if you turn on the optional Auto-rotate verses setting.",
       "buttonText": "Download FaithWall",
       "buttonUrl": "https://apps.apple.com/us/app/lock-screen-bible-verse/id6756815070"
     }

@@ -97,7 +97,7 @@
       "items": [
         "Download FaithWall.",
         "Choose the wallpaper setup, not the widget setup.",
-        "Search a reference such as Psalm 121:2, or open the chapter in the built-in Bible browser and tap the verse. KJV is one of 24 translations.",
+        "Search a reference such as Psalm 121:2, or open the chapter in the built-in Bible browser and tap the verse. KJV is one of 34 translations.",
         "The app runs an Apple Shortcut that applies the wallpaper, and iOS shows Shortcuts for a moment.",
         "For a new background, font or colour, use Update Wallpaper Now in Settings. For a new verse, pick it the same way."
       ]
@@ -165,7 +165,7 @@
     },
     {
       "type": "paragraph",
-      "text": "**Does an encouraging Bible verse wallpaper stay until you pick another?** Yes: the wallpaper keeps your verse until you choose a new one. The separate widget setup has an optional Auto-rotate verses setting, off by default, that shows random Bible verses instead of one you chose."
+      "text": "**Does an encouraging Bible verse wallpaper stay until you pick another?** Yes: the wallpaper keeps your verse until you choose a new one. The separate widget setup has an optional Auto-rotate verses setting that shows well-loved Bible verses instead of one you chose."
     },
     {
       "type": "paragraph",

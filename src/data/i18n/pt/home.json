@@ -83,7 +83,7 @@
       },
       "widget": {
         "title": "Um widget com o seu versículo",
-        "text": "No iOS 16 ou posterior, adicione um widget à tela de início ou à tela de bloqueio. Ele mostra o versículo que você escolheu; se você ativar a rotação, passa a mostrar versículos aleatórios a cada hora, a cada 8 horas ou todo dia."
+        "text": "No iOS 16 ou posterior, adicione um widget à tela de início ou à tela de bloqueio. Ele mostra o versículo que você escolheu; se você ativar a rotação, passa a mostrar versículos bem conhecidos a cada hora, a cada 8 horas ou todo dia."
       },
       "reminders": {
         "title": "Lembretes diários",
@@ -164,13 +164,13 @@
       {
         "$id": "what-is",
         "q": "O que é o FaithWall?",
-        "a": "O FaithWall é um app para iPhone, com download gratuito, que coloca na sua tela de bloqueio o versículo bíblico que você escolhe: como papel de parede, ou em um widget da tela de bloqueio que mostra esse versículo (o ajuste opcional “Rotacionar versículos automaticamente”, desativado por padrão, faz o widget mostrar versículos aleatórios no lugar dele). Ele funciona no iOS {minIOS} ou posterior; o widget da tela de bloqueio exige o iOS 16 ou posterior."
+        "a": "O FaithWall é um app para iPhone, com download gratuito, que coloca na sua tela de bloqueio o versículo bíblico que você escolhe: como papel de parede, ou em um widget da tela de bloqueio que mostra esse versículo (o ajuste opcional “Rotacionar versículos automaticamente” faz o widget mostrar versículos bem conhecidos no lugar dele). Ele funciona no iOS {minIOS} ou posterior; o widget da tela de bloqueio exige o iOS 16 ou posterior."
       },
       {
         "$id": "how-it-works",
         "$visual": "setup",
         "q": "Como o FaithWall funciona?",
-        "a": "Quem escolhe o versículo é você, por livro, capítulo e versículo ou pela busca, em {translations} traduções. Depois você decide como quer vê-lo: como papel de parede em tela cheia na tela de bloqueio, aplicado com um atalho da Apple, ou como um widget compacto na tela de bloqueio que mostra o versículo escolhido (o ajuste opcional “Rotacionar versículos automaticamente”, desativado por padrão, faz o widget mostrar versículos aleatórios, que mudam a cada hora, a cada 8 horas ou uma vez por dia). O FaithWall traz uma Bíblia para você percorrer todos os livros e capítulos e encontrar seu versículo, mas foi pensado para a tela de bloqueio, não para o estudo."
+        "a": "Quem escolhe o versículo é você, por livro, capítulo e versículo ou pela busca, em {translations} traduções. Depois você decide como quer vê-lo: como papel de parede em tela cheia na tela de bloqueio, aplicado com um atalho da Apple, ou como um widget compacto na tela de bloqueio que mostra o versículo escolhido (o ajuste opcional “Rotacionar versículos automaticamente” faz o widget mostrar versículos bem conhecidos, que mudam a cada hora, a cada 8 horas ou uma vez por dia). O FaithWall traz uma Bíblia para você percorrer todos os livros e capítulos e encontrar seu versículo, mas foi pensado para a tela de bloqueio, não para o estudo."
       },
       {
         "$id": "which-iphones",

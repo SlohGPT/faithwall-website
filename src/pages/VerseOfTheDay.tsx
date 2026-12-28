@@ -269,8 +269,8 @@ export default function VerseOfTheDay() {
                 later.
               </li>
               <li>
-                Optional: the setting Auto-rotate verses is off by default. If you turn it on, the widget shows a
-                new random verse every hour, every 8 hours or once a day. The wallpaper does not change on its own.
+                Optional: if you turn on the setting Auto-rotate verses, the widget shows a new verse from the
+                app's own list of 365 every hour, every 8 hours or once a day. The wallpaper does not change on its own.
               </li>
             </ol>
             <p>

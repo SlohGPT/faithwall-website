@@ -62,7 +62,7 @@
         "**Saintly** (TAG ALONG K, LLC) — biblical and Christian art rather than verses: a library of traditional paintings by well-known Christian artists, set as a wallpaper or Lock Screen. Its widgets show the saint of the day and feast days. Rated about 4.9 from roughly 70 ratings; updated November 2026; its listing asks for iOS 16 or later.",
         "**Luma: Bible Verse Wallpapers** (Ruilin Wang) — ties the wallpaper to a Bible reading plan. Its listing says the Lock Screen and Home Screen wallpaper moves to the next passage as you go through the plan, through iOS Shortcuts, with your own photos, AI-made backgrounds or a favorite-verses mode as options. Rated about 4.6 from a small number of ratings (around 20); updated October 2026; its listing asks for iOS 16 or later.",
         "**Pinterest, Google Images and Canva** — no wallpaper app needed. You save or design one image and set it by hand, and a design made on a desktop canvas often crops badly around the clock.",
-        "**FaithWall** — our app. You pick the verse yourself, by book, chapter and verse or by search, and choose one of two setups: a full-screen wallpaper the app applies through an Apple Shortcut, which keeps your verse until you pick another, or a widget that shows your verse and shows random verses only if you switch on Auto-rotate verses."
+        "**FaithWall** — our app. You pick the verse yourself, by book, chapter and verse or by search, and choose one of two setups: a full-screen wallpaper the app applies through an Apple Shortcut, which keeps your verse until you pick another, or a widget that shows your verse and moves on to other verses only if you switch on Auto-rotate verses."
       ]
     },
     {
@@ -190,7 +190,7 @@
     },
     {
       "type": "paragraph",
-      "text": "The FaithWall wallpaper stays on the verse you picked until you pick another. Its widget can show random verses when you switch on the optional Auto-rotate verses setting, which is off by default."
+      "text": "The FaithWall wallpaper stays on the verse you picked until you pick another. Its widget can show well-loved verses when you switch on the optional Auto-rotate verses setting."
     },
     {
       "type": "heading",

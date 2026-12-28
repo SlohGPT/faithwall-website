@@ -83,7 +83,7 @@
       },
       "widget": {
         "title": "Ein Widget, das deinen Vers zeigt",
-        "text": "Ab iOS 16 kannst du ein Widget zum Sperrbildschirm oder Home-Bildschirm hinzufügen: Es zeigt den Vers, den du gewählt hast. Schaltest du „Verse automatisch wechseln“ ein, zeigt es stattdessen zufällige Verse, jede Stunde, alle 8 Stunden oder täglich."
+        "text": "Ab iOS 16 kannst du ein Widget zum Sperrbildschirm oder Home-Bildschirm hinzufügen: Es zeigt den Vers, den du gewählt hast. Schaltest du „Verse automatisch wechseln“ ein, zeigt es stattdessen bekannte Verse, jede Stunde, alle 8 Stunden oder täglich."
       },
       "reminders": {
         "title": "Tägliche Vers-Erinnerungen",
@@ -164,13 +164,13 @@
       {
         "$id": "what-is",
         "q": "Was ist FaithWall?",
-        "a": "FaithWall ist eine iPhone-App zum kostenlosen Download, die einen Bibelvers deiner Wahl auf deinen Sperrbildschirm bringt: als Hintergrundbild oder in einem Sperrbildschirm-Widget, das den gewählten Vers zeigt (die optionale Einstellung „Verse automatisch wechseln“, standardmäßig aus, lässt es stattdessen zufällige Verse zeigen). Die App lässt sich ab iOS {minIOS} installieren; das Sperrbildschirm-Widget braucht iOS 16 oder neuer."
+        "a": "FaithWall ist eine iPhone-App zum kostenlosen Download, die einen Bibelvers deiner Wahl auf deinen Sperrbildschirm bringt: als Hintergrundbild oder in einem Sperrbildschirm-Widget, das den gewählten Vers zeigt (die optionale Einstellung „Verse automatisch wechseln“ lässt es stattdessen bekannte Verse zeigen). Die App lässt sich ab iOS {minIOS} installieren; das Sperrbildschirm-Widget braucht iOS 16 oder neuer."
       },
       {
         "$id": "how-it-works",
         "$visual": "setup",
         "q": "Wie funktioniert FaithWall?",
-        "a": "Du wählst deinen Vers selbst, nach Buch, Kapitel und Vers oder über die Suche, in {translations} Übersetzungen. Dann entscheidest du, wie er erscheint: als bildschirmfüllendes Hintergrundbild für den Sperrbildschirm, das ein Apple-Kurzbefehl festlegt, oder in einem kompakten Sperrbildschirm-Widget, das den gewählten Vers zeigt (die optionale Einstellung „Verse automatisch wechseln“, standardmäßig aus, lässt es stattdessen zufällige Verse zeigen, stündlich, alle 8 Stunden oder einmal täglich). In FaithWall kannst du durch die ganze Bibel blättern (alle Bücher und Kapitel), um deinen Vers zu finden; gebaut ist die App aber für den Sperrbildschirm, nicht fürs Bibelstudium."
+        "a": "Du wählst deinen Vers selbst, nach Buch, Kapitel und Vers oder über die Suche, in {translations} Übersetzungen. Dann entscheidest du, wie er erscheint: als bildschirmfüllendes Hintergrundbild für den Sperrbildschirm, das ein Apple-Kurzbefehl festlegt, oder in einem kompakten Sperrbildschirm-Widget, das den gewählten Vers zeigt (die optionale Einstellung „Verse automatisch wechseln“ lässt es stattdessen bekannte Verse zeigen, stündlich, alle 8 Stunden oder einmal täglich). In FaithWall kannst du durch die ganze Bibel blättern (alle Bücher und Kapitel), um deinen Vers zu finden; gebaut ist die App aber für den Sperrbildschirm, nicht fürs Bibelstudium."
       },
       {
         "$id": "which-iphones",

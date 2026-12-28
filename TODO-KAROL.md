@@ -2,6 +2,10 @@
 
 Items the SEO autopilot can't do itself. Newest first. Resolved items are deleted at each weekly refresh, not archived here — the queue and `SEO-STRATEGY.md` carry the history.
 
+## 2026-12-28 (app facts check, journal 105)
+
+- **DECISION: the legal pages.** The EULA says the widget "then shows random verses", and the privacy policy and terms call it a "rotating" widget. The app now uses its own list of 365 verses. The privacy policy also has a paragraph about an "offer wall", which the app does not have, and does not name the statistics service the app uses. Say yes and the next session corrects these lines.
+
 ## 2026-12-28 (weekly refresh)
 
 - **English pages show less in Google since 12-18/19.** It happened as Google's December core update finished. The site is technically healthy, Search Console lists no manual action or security issue, and the sister sites are normal. Waiting is the plan; nothing is rolled back. The random-verse generator fell the most, and its drop watch decides on 12-29.

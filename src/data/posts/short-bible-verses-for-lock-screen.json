@@ -60,8 +60,8 @@
       "type": "steps",
       "items": [
         "Download FaithWall.",
-        "Pick your verse by reference or search, in any of 24 translations. Choose one from the list below.",
-        "Choose a full-screen wallpaper applied by an Apple Shortcut, or a lock-screen widget that shows your verse (with the optional Auto-rotate verses setting on, it rotates random Bible verses every hour, every 8 hours or once a day).",
+        "Pick your verse by reference or search, in any of 34 translations. Choose one from the list below.",
+        "Choose a full-screen wallpaper applied by an Apple Shortcut, or a lock-screen widget that shows your verse (with the optional Auto-rotate verses setting on, it rotates well-loved Bible verses every hour, every 8 hours or once a day).",
         "For the widget, press and hold your lock screen, tap **Customize**, choose the lock screen, then tap the widget row under the clock and pick the app's widget."
       ]
     },
@@ -199,7 +199,7 @@
     },
     {
       "type": "paragraph",
-      "text": "**FaithWall's widget can fix that.** Pick a verse from this list, and the widget shows it; if you turn on the optional Auto-rotate verses setting (off by default), it then moves on to random Bible verses on the schedule you set, so you just stop staring past the same line for a month. Need something for a hard season? The [encouraging Bible verse wallpaper list](/blog/encouraging-bible-verse-wallpaper-iphone) counts the lines each verse takes under the clock."
+      "text": "**FaithWall's widget can fix that.** Pick a verse from this list, and the widget shows it; if you turn on the optional Auto-rotate verses setting, it then moves on to well-loved Bible verses on the schedule you set, so you just stop staring past the same line for a month. Need something for a hard season? The [encouraging Bible verse wallpaper list](/blog/encouraging-bible-verse-wallpaper-iphone) counts the lines each verse takes under the clock."
     },
     {
       "type": "verse",
@@ -213,7 +213,7 @@
     {
       "type": "cta",
       "title": "Keep your short verses moving",
-      "description": "Choose a verse from this list, and FaithWall puts it on your lock screen as a wallpaper, or shows it in a widget (the optional Auto-rotate verses setting then shows random Bible verses).",
+      "description": "Choose a verse from this list, and FaithWall puts it on your lock screen as a wallpaper, or shows it in a widget (the optional Auto-rotate verses setting then shows well-loved Bible verses).",
       "buttonText": "Download FaithWall",
       "buttonUrl": "https://apps.apple.com/us/app/lock-screen-bible-verse/id6756815070"
     }

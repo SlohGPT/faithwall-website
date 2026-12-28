@@ -83,7 +83,7 @@
       },
       "widget": {
         "title": "Un widget qui affiche ton verset",
-        "text": "Sous iOS 16 ou version ultérieure, ajoute un widget à l’écran verrouillé ou à l’écran d’accueil : il affiche le verset que tu as choisi. Si tu actives « Rotation automatique des versets », il montre à la place des versets au hasard, chaque heure, toutes les 8 heures ou chaque jour."
+        "text": "Sous iOS 16 ou version ultérieure, ajoute un widget à l’écran verrouillé ou à l’écran d’accueil : il affiche le verset que tu as choisi. Si tu actives « Rotation automatique des versets », il montre à la place des versets bien connus, chaque heure, toutes les 8 heures ou chaque jour."
       },
       "reminders": {
         "title": "Rappels quotidiens",
@@ -164,13 +164,13 @@
       {
         "$id": "what-is",
         "q": "Qu’est-ce que FaithWall ?",
-        "a": "FaithWall est une app iPhone, à télécharger gratuitement, qui met un verset biblique que tu choisis sur ton écran verrouillé, en fond d’écran ou dans un widget d’écran verrouillé qui affiche le verset choisi (un réglage facultatif, « Rotation automatique des versets », désactivé par défaut, lui fait afficher des versets au hasard à la place). Elle s’installe sous iOS {minIOS} ou version ultérieure ; le widget d’écran verrouillé demande iOS 16 ou version ultérieure."
+        "a": "FaithWall est une app iPhone, à télécharger gratuitement, qui met un verset biblique que tu choisis sur ton écran verrouillé, en fond d’écran ou dans un widget d’écran verrouillé qui affiche le verset choisi (un réglage facultatif, « Rotation automatique des versets », lui fait afficher des versets bien connus à la place). Elle s’installe sous iOS {minIOS} ou version ultérieure ; le widget d’écran verrouillé demande iOS 16 ou version ultérieure."
       },
       {
         "$id": "how-it-works",
         "$visual": "setup",
         "q": "Comment fonctionne FaithWall ?",
-        "a": "Tu choisis toi-même ton verset, par livre, chapitre et verset ou par recherche, dans {translations} traductions. Puis tu choisis comment l’afficher : en fond d’écran qui occupe tout l’écran verrouillé, appliqué par un raccourci Apple, ou dans un widget compact d’écran verrouillé qui affiche le verset choisi (un réglage facultatif, « Rotation automatique des versets », désactivé par défaut, lui fait afficher des versets au hasard à la place, toutes les heures, toutes les 8 heures ou une fois par jour). FaithWall permet de parcourir toute la Bible (tous les livres et chapitres) pour trouver ton verset, mais l’app est pensée pour l’écran verrouillé, pas pour l’étude."
+        "a": "Tu choisis toi-même ton verset, par livre, chapitre et verset ou par recherche, dans {translations} traductions. Puis tu choisis comment l’afficher : en fond d’écran qui occupe tout l’écran verrouillé, appliqué par un raccourci Apple, ou dans un widget compact d’écran verrouillé qui affiche le verset choisi (un réglage facultatif, « Rotation automatique des versets », lui fait afficher des versets bien connus à la place, toutes les heures, toutes les 8 heures ou une fois par jour). FaithWall permet de parcourir toute la Bible (tous les livres et chapitres) pour trouver ton verset, mais l’app est pensée pour l’écran verrouillé, pas pour l’étude."
       },
       {
         "$id": "which-iphones",

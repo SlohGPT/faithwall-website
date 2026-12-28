@@ -16,7 +16,7 @@
       "type": "callout",
       "icon": "zap",
       "title": "Quick Answer",
-      "content": "A **rotating bible verse wallpaper iphone** setup needs three pieces: a verse you chose, a way to bring fresh verses onto the lock screen on a schedule, and an app that handles the rotation. FaithWall covers it — pick your verse, and its lock-screen widget shows it; turn on the optional Auto-rotate verses setting (off by default) and it shows random Bible verses instead, hourly, every 8 hours or daily, without you touching anything. A wallpaper can't rotate by itself: it keeps your verse until you pick another."
+      "content": "A **rotating bible verse wallpaper iphone** setup needs three pieces: a verse you chose, a way to bring fresh verses onto the lock screen on a schedule, and an app that handles the rotation. FaithWall covers it — pick your verse, and its lock-screen widget shows it; turn on the optional Auto-rotate verses setting and it shows well-loved Bible verses instead, hourly, every 8 hours or daily, without you touching anything. A wallpaper can't rotate by itself: it keeps your verse until you pick another."
     },
     {
       "type": "paragraph",
@@ -110,7 +110,7 @@
         "Download FaithWall from the App Store.",
         "Pick a verse matched to your season — strength, gratitude, anxiety, Psalms, promises — by search or by book, chapter and verse.",
         "Choose a wallpaper style (the type is sized for the lock-screen surface — clock and widgets won't crash the verse).",
-        "FaithWall applies the wallpaper through an Apple Shortcut it launches for you. Or switch to the widget setup: it starts with your verse, and if you turn on the optional Auto-rotate verses setting it then rotates random Bible verses on the schedule you set.",
+        "FaithWall applies the wallpaper through an Apple Shortcut it launches for you. Or switch to the widget setup: it starts with your verse, and if you turn on the optional Auto-rotate verses setting it then rotates well-loved Bible verses on the schedule you set.",
         "To change the verse or style later, pick a new verse in the app or tap Update Wallpaper Now in Settings. With the widget setup and Auto-rotate verses turned on, the widget rotates on the schedule you set."
       ]
     },

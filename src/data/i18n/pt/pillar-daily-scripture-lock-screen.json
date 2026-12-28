@@ -37,7 +37,7 @@
       "type": "list",
       "items": [
         "**Papel de parede:** o versículo ocupa a tela de bloqueio inteira e fica ali até você escolher outro. Não há rotação. É o melhor para um versículo âncora, com o qual você quer conviver por uma temporada.",
-        "**Widget:** um quadro pequeno na tela de bloqueio (iOS 16 ou posterior) ou na tela de início que mostra o versículo que você escolheu. Ele tem um ajuste opcional, “Rotacionar versículos automaticamente”, desativado por padrão: se você ativar, o widget passa a mostrar versículos bíblicos aleatórios a cada hora, a cada 8 horas ou todo dia."
+        "**Widget:** um quadro pequeno na tela de bloqueio (iOS 16 ou posterior) ou na tela de início que mostra o versículo que você escolheu. Ele tem um ajuste opcional, “Rotacionar versículos automaticamente”: se você ativar, o widget passa a mostrar versículos bíblicos bem conhecidos a cada hora, a cada 8 horas ou todo dia."
       ]
     },
     {
@@ -57,7 +57,7 @@
       "type": "steps",
       "items": [
         "Baixe o FaithWall na App Store.",
-        "Abra o app e escolha seu versículo: use a busca ou percorra a Bíblia por livro, capítulo e versículo, em 24 traduções.",
+        "Abra o app e escolha seu versículo: use a busca ou percorra a Bíblia por livro, capítulo e versículo, em 34 traduções.",
         "Escolha a configuração: papel de parede em tela cheia ou widget.",
         "Se você escolheu o papel de parede, o FaithWall inicia o atalho da Apple que o aplica; o iOS mostra o app Atalhos por um instante e volta.",
         "Quando quiser outro versículo, abra o app e escolha um novo."
@@ -141,7 +141,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Sim, com a configuração de widget. O papel de parede fica fixo até você escolher outro versículo. O widget mostra o versículo que você escolheu e, se você ativar o ajuste opcional **Rotacionar versículos automaticamente** (desativado por padrão), passa a mostrar versículos bíblicos aleatórios a cada hora, a cada 8 horas ou todo dia. Se você quer Escrituras diferentes a cada dia, em vez de um versículo âncora para uma temporada, escolha o widget e ative esse ajuste."
+      "text": "Sim, com a configuração de widget. O papel de parede fica fixo até você escolher outro versículo. O widget mostra o versículo que você escolheu e, se você ativar o ajuste opcional **Rotacionar versículos automaticamente**, passa a mostrar versículos bíblicos bem conhecidos a cada hora, a cada 8 horas ou todo dia. Se você quer Escrituras diferentes a cada dia, em vez de um versículo âncora para uma temporada, escolha o widget e ative esse ajuste."
     },
     {
       "type": "heading",
@@ -159,7 +159,7 @@
     },
     {
       "type": "paragraph",
-      "text": "O papel de parede é a imagem inteira da tela de bloqueio: ideal para um versículo com o qual você quer ficar por uma temporada. O widget é um elemento pequeno que mostra seu versículo e que, com a rotação ativada, mostra versículos aleatórios. O FaithWall oferece as duas configurações; você escolhe uma no app e pode alterar o modo de configuração nos ajustes dele."
+      "text": "O papel de parede é a imagem inteira da tela de bloqueio: ideal para um versículo com o qual você quer ficar por uma temporada. O widget é um elemento pequeno que mostra seu versículo e que, com a rotação ativada, mostra versículos bem conhecidos. O FaithWall oferece as duas configurações; você escolhe uma no app e pode alterar o modo de configuração nos ajustes dele."
     },
     {
       "type": "heading",
@@ -168,7 +168,7 @@
     },
     {
       "type": "paragraph",
-      "text": "O FaithWall foi feito especificamente para isso: papéis de parede e widgets pensados para a tela de bloqueio, uma configuração de papel de parede aplicada pelo app Atalhos e outra de widget que mostra o versículo que você escolheu (e, se você ativar o ajuste opcional Rotacionar versículos automaticamente, versículos bíblicos aleatórios). Se você também procura um app para ler a Bíblia inteira ou para orar, veja nosso [[christian-app-comparisons|comparativo de apps cristãos]]."
+      "text": "O FaithWall foi feito especificamente para isso: papéis de parede e widgets pensados para a tela de bloqueio, uma configuração de papel de parede aplicada pelo app Atalhos e outra de widget que mostra o versículo que você escolheu (e, se você ativar o ajuste opcional Rotacionar versículos automaticamente, versículos bíblicos bem conhecidos). Se você também procura um app para ler a Bíblia inteira ou para orar, veja nosso [[christian-app-comparisons|comparativo de apps cristãos]]."
     },
     {
       "type": "cta",

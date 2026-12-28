@@ -97,15 +97,15 @@ const rules = [
   ['price-or-trial', /\bFaith ?Wall\b[^.]{0,120}(?:\$\s?\d|€\s?\d|£\s?\d|\b\d+[- ]days?\s+(?:free\s+)?trial|\bfree trial\b|\b\d+\s+days?\s+free\b|\bper (?:week|month|year)\b|\/(?:wk|week|mo|month|yr|year)\b)/i, null],
   ['ios16-as-min', /\b(?:Faith ?Wall|the app)\b[^.]{0,100}\biOS\s?16(?:\.0)?(?:\+|\s+or\s+(?:later|newer|higher)|\s+and\s+(?:later|newer|up))|\b(?:requires?|needs?|minimum|min\.?)\s+(?:iOS\s*)?16(?:\.0)?\b|Platform\W{1,8}iOS 16|Minimum iOS\W{1,8}16|operatingSystem"?\W{1,6}iOS 16|^[-*\s]*iOS 16(?:\.0)?(?:\+|\s+or later|\s+and later)?\s*$/i, null, /widget|Glorify|Hallow|Focus|competitor/i],
   ['picks-for-you', /\b(?:Faith ?Wall|the app|it)\b[^.]{0,40}\b(?:picks|chooses|selects|curates|recommends|suggests|finds|matches)\b[^.]{0,25}\b(?:verses?|scriptures?|passages?)\b[^.]{0,15}\bfor you\b|\bverses?\s+(?:picked|chosen|selected|curated)\s+for\s+you\b|\bpersonali[sz]ed\s+(?:verses?|scripture)\b/i, null],
-  ['unverified-feature', /\bFaith ?Wall\b[^.]{0,80}\b(?:no account (?:required|needed)|on-?device|offline|verse packs?|wallpaper packs?|themed packs?|ad-?free|no ads|Focus modes?\b)/i, null, /\bnever\b|\bno\b.{0,6}\bFocus|\blink\b/i],
-  // bare (no brand needed): "No accounts required" / "without creating an account" is an unverified feature claim
+  ['unverified-feature', /\bFaith ?Wall\b[^.]{0,80}\b(?:on-?device|offline|verse packs?|wallpaper packs?|themed packs?|ad-?free|no ads|Focus modes?\b)/i, null, /\bnever\b|\boffline\b[^.]{0,40}\bonce\b|\bonce\b[^.]{0,60}\boffline\b|\bno\b.{0,6}\bFocus|\blink\b/i],
   // wrong: FaithWall has a Bible browser with full chapter text (BibleExplorerView / VerseListView), so it is not "not a Bible reader"
   ['bible-reader-denial', /\b(?:Faith ?Wall|it|this app|the app)\s+(?:is(?:n'?t|\s+not|\s+no)|was(?:n'?t|\s+not)|(?:is\s+)?not|can'?t\s+be\s+used\s+as)\s+(?:really\s+|actually\s+)?(?:a|an)?\s*(?:full\s+|real\s+|proper\s+)?Bible(?:[- ]read(?:er|ing(?:\s+app)?)|\s+app)\b|(?:^|[-*(:;.—–]\s*|\bNo \()\s*not a (?:full\s+)?Bible(?:[- ]read(?:er|ing app)|\s+app)\b/i, null],
   // wrong, brandless (CTA titles, headings): a lock screen or wallpaper that refreshes/changes itself, or on a timer
   ['wallpaper-automatic', /\b(?:lock[- ]?screen|wallpaper)s?\b[^.;]{0,30}\b(?:refresh|update|change|renew|rotate)(?:s|es|d)?\s+(?:itself|by itself|on its own)\b|\b(?:lock[- ]?screen|wallpaper)s?\s+(?:that|which)\s+(?:refreshes|updates|changes|renews|rotates)\s+(?:automatically|daily|every\s+(?:day|morning|night|hour)|each\s+(?:day|morning|night)|overnight)\b|\bself-(?:updating|refreshing|changing)\s+(?:lock[- ]?screen|wallpaper)\b/i, null, OTHER_APPS_RE],
   // wrong: the app has no 'Set Lock Screen' button in normal use (it runs the Shortcut itself after a pick or edit)
   ['no-set-lockscreen-button', /\b(?:tap|press|hit|click|choose|select)\s+(?:the\s+)?["“'*]*Set Lock Screen\b/i, null],
-  ['no-account-bare', /\bno (?:user )?accounts?\b[^.]{0,30}\b(?:required|needed|necessary)\b|\bwithout (?:creating |signing up for |making )?an account\b/i, null],
+  // wrong since app 2.4: the rotating widget uses the app's own list of 365 verses, never random ones, and is not "off by default"
+  ['widget-random', /\b(?:Faith ?Wall|Auto-rotate|widget set-?up)\b[^.]{0,220}(?:\brandom\s+(?:Bible\s+)?verses?\b(?!\s+generator)|\boff by default\b)/i, null, /\b(?:generator|web page|this page)\b/i],
 ];
 
 // A sentence that states the ban itself ("never write ...") is not a violation.
@@ -119,9 +119,10 @@ const SKIPKEYS = new Set(['keywords', 'slug', 'image', 'url', 'href', 'id', 'ima
 // A list item about another app ("**Fighter Verses** — ... verses chosen for you") that never names
 // FaithWall can't make a FaithWall claim through a bare phrase, so the bare-phrase rules skip it.
 const OTHER_APP_ITEM = /^\s*(?:[-*]\s+)?\*\*(?!Faith ?Wall\b)[^*]{2,60}\*\*/;
-const BARE_RULES = new Set(['picks-for-you', 'rotate-own-set', 'no-account-bare', 'bible-reader-denial', 'wallpaper-automatic']);
+const BARE_RULES = new Set(['picks-for-you', 'rotate-own-set', 'bible-reader-denial', 'wallpaper-automatic']);
 
-// Widget rotation is an optional setting, off by default (SettingsView widgetRotationEnabled = false).
+// Widget rotation is an optional setting the widget set-up asks about; it moves through the app's own list of 365 verses
+// (app 2.4 and newer), so the rule 'widget-random' below fails "random verses" about FaithWall's widget.
 // A sentence about FaithWall's widget that says it rotates or shows random/fresh verses needs an opt-in
 // qualifier in the same sentence. WARN in --all, FAIL on added lines in --diff.
 const WIDGET_ROTATION = /\bwidgets?\b[^.]{0,140}\b(?:rotat\w*|auto-?rotat\w*|(?:will\s+)?change\w*\s+(?:to\s+)?(?:a\s+)?(?:different|new)\s+verse|(?:shows?|displays?|cycles? through|changes? to)\s+(?:random|fresh|new|different)\s+(?:Bible\s+)?verses?|random\s+(?:Bible\s+)?verses?|fresh\s+verses?)\b|\b(?:rotat\w*|random\s+(?:Bible\s+)?verses?|fresh\s+verses?)\b[^.]{0,100}\bwidgets?\b|\b(?:rotat\w*|cycl\w*|brings?|delivers?|pushes|swaps?)\b[^.;]{0,50}\b(?:itself|on its own|by itself|automatically)\b|\b(?:auto-?rotat\w*|rotates?)\s+(?:automatically|fresh|random|new|different)\b|\b(?:brings?|cycles?|delivers?|pushes)\s+(?:a\s+)?(?:fresh|new|random|different)\s+verses?\b|^[|\s]*Rotates automatically\b|\|\s*Rotates automatically\s*\|/i;
@@ -731,8 +732,8 @@ function selfTest() {
     ['FaithWall offers 40 translations of the Bible.', 'count-mismatch', true],
     ['The FaithWall interface comes in 12 languages.', 'count-mismatch', true],
     ['- Pick your own verse in 20 translations', 'count-mismatch', true, true],
-    ['FaithWall offers 24 translations and a 10-language interface in 10 languages.', 'count-mismatch', false],
-    ['YouVersion has 2,000 translations; FaithWall has 24 translations.', 'count-mismatch', false],
+    ['FaithWall offers 34 translations and a 10-language interface in 10 languages.', 'count-mismatch', false],
+    ['YouVersion has 2,000 translations; FaithWall has 34 translations.', 'count-mismatch', false],
     ['The Bible has been translated into 3,000 languages.', 'count-mismatch', false],
     ['FaithWall quotes the KJV, one of 500 translations of the Bible.', 'count-mismatch', false],
     ['- App interface in 10 languages', 'count-mismatch', false, true],

@@ -9,7 +9,7 @@
       "type": "callout",
       "icon": "zap",
       "title": "Kurz gesagt",
-      "content": "Ein **Bibelvers auf dem Sperrbildschirm** heißt: Du richtest den Sperrbildschirm deines iPhones so ein (als Hintergrundbild oder mit einem Widget), dass du bei jedem Blick einen Bibelvers siehst. **FaithWall ist eine iPhone-App, die genau dafür gebaut ist**: Du wählst deinen Vers selbst, und die App legt ihn per Apple-Kurzbefehl als Hintergrundbild fest oder zeigt ihn in einem Sperrbildschirm-Widget. Das Hintergrundbild bleibt, bis du einen anderen Vers wählst; das Widget kann zufällige Verse zeigen, wenn du die optionale Einstellung „Verse automatisch wechseln“ einschaltest."
+      "content": "Ein **Bibelvers auf dem Sperrbildschirm** heißt: Du richtest den Sperrbildschirm deines iPhones so ein (als Hintergrundbild oder mit einem Widget), dass du bei jedem Blick einen Bibelvers siehst. **FaithWall ist eine iPhone-App, die genau dafür gebaut ist**: Du wählst deinen Vers selbst, und die App legt ihn per Apple-Kurzbefehl als Hintergrundbild fest oder zeigt ihn in einem Sperrbildschirm-Widget. Das Hintergrundbild bleibt, bis du einen anderen Vers wählst; das Widget kann bekannte Verse zeigen, wenn du die optionale Einstellung „Verse automatisch wechseln“ einschaltest."
     },
     {
       "type": "heading",
@@ -31,7 +31,7 @@
     },
     {
       "type": "tip",
-      "content": "Das **Hintergrundbild** passt zu einem Ankervers, mit dem du eine Weile leben willst: Es füllt den ganzen Sperrbildschirm und bleibt, bis du einen anderen Vers wählst. Das **Widget** ist dezenter: Es zeigt den Vers, den du gewählt hast, und wenn du „Verse automatisch wechseln“ einschaltest (standardmäßig aus), zeigt es stattdessen zufällige Bibelverse, stündlich, alle 8 Stunden oder täglich. In der App wählst du eine der beiden Varianten, nicht beide zugleich."
+      "content": "Das **Hintergrundbild** passt zu einem Ankervers, mit dem du eine Weile leben willst: Es füllt den ganzen Sperrbildschirm und bleibt, bis du einen anderen Vers wählst. Das **Widget** ist dezenter: Es zeigt den Vers, den du gewählt hast, und wenn du „Verse automatisch wechseln“ einschaltest, zeigt es stattdessen bekannte Bibelverse, stündlich, alle 8 Stunden oder täglich. In der App wählst du, womit du anfängst."
     },
     {
       "type": "heading",
@@ -46,7 +46,7 @@
       "type": "steps",
       "items": [
         "Lade FaithWall im App Store (iPhone, iOS 15.0 oder neuer).",
-        "Öffne die App und wähle deinen Vers: über die Suche oder nach Buch, Kapitel und Vers, in 24 Übersetzungen.",
+        "Öffne die App und wähle deinen Vers: über die Suche oder nach Buch, Kapitel und Vers, in 34 Übersetzungen.",
         "Wähle deine Variante: bildschirmfüllendes Hintergrundbild oder Sperrbildschirm-Widget (ab iOS 16).",
         "Beim Hintergrundbild startet FaithWall den Apple-Kurzbefehl, der es festlegt; iOS zeigt dabei kurz die Kurzbefehle-App, das ist normal.",
         "Beim Widget hältst du den Sperrbildschirm gedrückt, tippst auf Anpassen und fügst das FaithWall-Widget hinzu.",
@@ -150,7 +150,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Ja, mit dem Widget. Das Hintergrundbild wechselt nicht: Es bleibt, bis du einen anderen Vers wählst. Das Widget zeigt den Vers, den du gewählt hast; schaltest du die optionale Einstellung **Verse automatisch wechseln** ein (standardmäßig aus), zeigt es stattdessen zufällige Bibelverse, stündlich, alle 8 Stunden oder täglich. Diese Verse suchst du nicht selbst aus. Wenn du lieber jeden Tag ein neues Wort als einen Ankervers möchtest, nimm die Widget-Variante und schalte diese Einstellung ein."
+      "text": "Ja, mit dem Widget. Das Hintergrundbild wechselt nicht: Es bleibt, bis du einen anderen Vers wählst. Das Widget zeigt den Vers, den du gewählt hast; schaltest du die optionale Einstellung **Verse automatisch wechseln** ein, zeigt es stattdessen bekannte Bibelverse, stündlich, alle 8 Stunden oder täglich. Diese Verse suchst du nicht selbst aus. Wenn du lieber jeden Tag ein neues Wort als einen Ankervers möchtest, nimm die Widget-Variante und schalte diese Einstellung ein."
     },
     {
       "type": "heading",
@@ -168,7 +168,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Das Hintergrundbild füllt den ganzen Sperrbildschirm: ideal für einen Vers, den du eine Zeit lang vor Augen haben willst. Das Widget ist ein kleines Element auf dem Sperrbildschirm (oder auf dem Home-Bildschirm, in klein und mittel), das deinen Vers zeigt, und zufällige Verse, wenn du den Wechsel einschaltest. In FaithWall wählst du eine der beiden Varianten und kannst sie in der App ändern."
+      "text": "Das Hintergrundbild füllt den ganzen Sperrbildschirm: ideal für einen Vers, den du eine Zeit lang vor Augen haben willst. Das Widget ist ein kleines Element auf dem Sperrbildschirm (oder auf dem Home-Bildschirm, in klein und mittel), das deinen Vers zeigt, und bekannte Verse, wenn du den Wechsel einschaltest. In FaithWall wählst du eine der beiden Varianten und kannst sie in der App ändern."
     },
     {
       "type": "heading",

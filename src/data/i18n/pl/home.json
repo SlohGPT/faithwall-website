@@ -83,7 +83,7 @@
       },
       "widget": {
         "title": "Widżet, który pokazuje twój werset",
-        "text": "Od iOS 16 możesz dodać widżet do ekranu blokady lub ekranu początkowego: pokazuje wybrany przez ciebie werset. Jeśli włączysz „Automatycznie zmieniaj wersety”, zamiast niego pokazuje losowe wersety: co godzinę, co 8 godzin lub raz dziennie."
+        "text": "Od iOS 16 możesz dodać widżet do ekranu blokady lub ekranu początkowego: pokazuje wybrany przez ciebie werset. Jeśli włączysz „Automatycznie zmieniaj wersety”, zamiast niego pokazuje dobrze znane wersety: co godzinę, co 8 godzin lub raz dziennie."
       },
       "reminders": {
         "title": "Codzienne przypomnienia o wersecie",
@@ -164,13 +164,13 @@
       {
         "$id": "what-is",
         "q": "Czym jest FaithWall?",
-        "a": "FaithWall to aplikacja na iPhone’a do pobrania za darmo, która umieszcza wybrany przez ciebie werset biblijny na ekranie blokady: jako tapetę albo w widżecie ekranu blokady, który pokazuje wybrany werset (opcjonalne ustawienie „Automatycznie zmieniaj wersety”, domyślnie wyłączone, sprawia, że widżet pokazuje zamiast niego losowe wersety). Aplikację zainstalujesz na iOS {minIOS} lub nowszym; widżet ekranu blokady wymaga iOS 16 lub nowszego."
+        "a": "FaithWall to aplikacja na iPhone’a do pobrania za darmo, która umieszcza wybrany przez ciebie werset biblijny na ekranie blokady: jako tapetę albo w widżecie ekranu blokady, który pokazuje wybrany werset (opcjonalne ustawienie „Automatycznie zmieniaj wersety” sprawia, że widżet pokazuje zamiast niego dobrze znane wersety). Aplikację zainstalujesz na iOS {minIOS} lub nowszym; widżet ekranu blokady wymaga iOS 16 lub nowszego."
       },
       {
         "$id": "how-it-works",
         "$visual": "setup",
         "q": "Jak działa FaithWall?",
-        "a": "Werset wybierasz samodzielnie: według księgi, rozdziału i wersetu albo przez wyszukiwanie, w {translations} przekładach. Potem decydujesz, jak ma się pojawić: jako pełnoekranowa tapeta ekranu blokady, którą ustawia skrót Apple, albo w kompaktowym widżecie ekranu blokady, który pokazuje wybrany werset (opcjonalne ustawienie „Automatycznie zmieniaj wersety”, domyślnie wyłączone, sprawia, że widżet pokazuje zamiast niego losowe wersety: co godzinę, co 8 godzin lub raz dziennie). W FaithWall jest wbudowana przeglądarka Biblii (wszystkie księgi i rozdziały), która pomaga znaleźć werset, ale aplikacja powstała z myślą o ekranie blokady, a nie o studium Biblii."
+        "a": "Werset wybierasz samodzielnie: według księgi, rozdziału i wersetu albo przez wyszukiwanie, w {translations} przekładach. Potem decydujesz, jak ma się pojawić: jako pełnoekranowa tapeta ekranu blokady, którą ustawia skrót Apple, albo w kompaktowym widżecie ekranu blokady, który pokazuje wybrany werset (opcjonalne ustawienie „Automatycznie zmieniaj wersety” sprawia, że widżet pokazuje zamiast niego dobrze znane wersety: co godzinę, co 8 godzin lub raz dziennie). W FaithWall jest wbudowana przeglądarka Biblii (wszystkie księgi i rozdziały), która pomaga znaleźć werset, ale aplikacja powstała z myślą o ekranie blokady, a nie o studium Biblii."
       },
       {
         "$id": "which-iphones",

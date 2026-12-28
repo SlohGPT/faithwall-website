@@ -514,6 +514,17 @@
       "reason": "Added 2026-12-28 by the local autopilot (step 1d case 3: the governor allowed a new post and no queued new-post item is eligible before 2027-01-06). SEO-STRATEGY \u00a75 demand test: (a) demand: the December demand data lists the phrase as an unserved gap, with several close morning-verse variants; (b) no page of ours targets it: the two morning routine posts own routines, not verses, and no pillar, cluster, wallpaper page or queue item covers morning verses; (c) product fit: the lock screen is what people read when they reach for the alarm, which ends at the wallpaper FaithWall makes; (d) information gain: only verses that name the morning, 12 KJV verses measured by lines under the clock, our own count of the word in the KJV text, the trouble behind six of them, the KJV word prevent, and a named-author pick to send. SERP spot-check: verse lists, no URL of ours. Day-one links: /blog/morning-prayer-routine-iphone and /blog/bible-verses-for-sleep-lock-screen, both indexed (URL Inspection 2026-12-28).",
       "notes": "EXECUTED (local autopilot): new post /blog/good-morning-bible-verses-lock-screen, outline: verses by fit, setup the night before, the word count, the hard nights, one to send, old words. SERP brief src/data/briefs/good-morning-bible-verses-lock-screen.json. Line counts measured 2026-12-28 by running drawWallpaper from src/lib/wallpaper.ts in headless Chrome (Pure black, Bold sans, Cream paper; 1179x2556 and 1290x2796; both positions); the post quotes the Pure black counts. Statistic: Reviews.org 2026, 49.5% sleep with their phone at night, read at the source; the 84.6% waking figure was left out because the Psalm 118:24 post carries it. NIV and ESV wording read on Bible Gateway; the Focus line read in Apple's iPhone User Guide. Cover Psalm 5:3, layout right, palette sunrise, with variants. Day-one links: both posts were at the link cap, so the prayer-alarms link and the Psalm 91 link were unwrapped (each keeps other inbound links); link-only edits, no dateModified bumps. Pillar featured updated, keyword added to seo-keywords.json. Device-less run: no first-person device claims.",
       "completed": "2026-12-28"
+    },
+    {
+      "id": "p112",
+      "rank": 58,
+      "type": "refresh",
+      "target_url": "/random-bible-verse and its language versions",
+      "cluster": null,
+      "status": "pending",
+      "not_before": "2027-01-08",
+      "reason": "Two sentences on the page still describe the app's widget as it was before app 2.4 (random verses, a setting that starts off). Every other page was corrected on 2026-12-28 (journal 105).",
+      "notes": "NOT BEFORE 2027-01-08 and only after p106 has decided that the page may be edited; if p106 extends the freeze, move this date with it. Field-scoped edits only, no title, heading, layout or date change. Files: src/pages/RandomVerse.tsx, src/data/i18n/en/random-verse.json and src/data/i18n/<lang>/random-verse.json (sections[4].paragraphs[0] and faq[1].answer). New wording: an optional setting makes the widget move through the app's own list of well-loved verses. Use the words of each language's home.json, which are already corrected. Do all languages in one commit. Done when lint-facts --all shows 0 FAIL."
     }
   ],
   "done": [

@@ -100,7 +100,7 @@ const ENGLISH_FAQ: { question: string; answer: ReactNode }[] = [
     question: 'What is the best Bible verse wallpaper app for iPhone?',
     answer: (
       <>
-        FaithWall is our app, so weigh that. It is built for the lock screen: you pick the verse, in 24 translations, and it
+        FaithWall is our app, so weigh that. It is built for the lock screen: you pick the verse, in 34 translations, and it
         applies it as your wallpaper through an Apple Shortcut. To compare it with other apps, see the{' '}
         <Link to="/best-bible-verse-lock-screen-apps" className={LINK_CLASS}>
           best Bible verse lock screen apps
@@ -641,7 +641,7 @@ export default function WallpaperMaker() {
                 <p className="mt-3 text-sm text-white/65">Last updated {PAGE_UPDATED.label}</p>
                 <p className="mt-5 text-lg text-white/80 leading-relaxed">
                   To put your own Bible verse on your iPhone wallpaper, make the image with the maker below and set it from
-                  Photos in four steps. FaithWall, an iPhone app, does the same from a verse you pick, in 24 translations, by
+                  Photos in four steps. FaithWall, an iPhone app, does the same from a verse you pick, in 34 translations, by
                   launching an Apple Shortcut that applies it as your lock screen wallpaper.
                 </p>
                 <h2 className="mt-6 text-2xl md:text-3xl font-bold text-white tracking-tight mb-4">

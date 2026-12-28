@@ -309,14 +309,14 @@
       "heading": "Come cambio versetto senza rifare lo sfondo ogni volta?",
       "paragraphs": [
         "Uno sfondo fatto a mano resta uguale finché non ne crei un altro. FaithWall, un’app per iPhone, ti toglie questo lavoro: scegli un versetto nell’app e lo ritrovi sulla schermata di blocco come sfondo a tutto schermo o come widget, senza aprire un editor ogni volta che vuoi un versetto diverso.",
-        "Il versetto lo scegli tu, per libro, capitolo e versetto oppure con la ricerca, tra 24 traduzioni. Da lì arriva sulla schermata di blocco in uno di questi due modi: come sfondo a tutto schermo applicato da un comando rapido di Apple, oppure come widget della schermata di blocco che mostra il versetto che hai scelto; se attivi l’impostazione facoltativa «Ruota i versetti automaticamente», il widget passa a mostrare versetti a caso ogni ora, ogni 8 ore o ogni giorno. Per lo sfondo puoi usare i 15 Sfondi di fede, le tue foto, le sfumature o una tinta unita nera o grigia."
+        "Il versetto lo scegli tu, per libro, capitolo e versetto oppure con la ricerca, tra 34 traduzioni. Da lì arriva sulla schermata di blocco in uno di questi due modi: come sfondo a tutto schermo applicato da un comando rapido di Apple, oppure come widget della schermata di blocco che mostra il versetto che hai scelto; se attivi l’impostazione facoltativa «Ruota i versetti automaticamente», il widget passa a mostrare versetti molto noti ogni ora, ogni 8 ore o ogni giorno. Per lo sfondo puoi usare i 15 Sfondi di fede, le tue foto, le sfumature o una tinta unita nera o grigia."
       ],
       "more": "Vuoi saperne di più, prima? Leggi la [[daily-scripture-lock-screen|guida al versetto del giorno sulla schermata di blocco]], oppure apri il [[random-verse|generatore di versetti biblici casuali]] se ti serve un versetto da cui partire."
     }
   },
   "cta": {
     "heading": "Metti un versetto sulla schermata di blocco senza rifare l’immagine",
-    "text": "In FaithWall, un’app per iPhone, il versetto lo scegli tu, per libro, capitolo e versetto oppure con la ricerca, tra 24 traduzioni. Arriva sulla tua schermata di blocco come sfondo a tutto schermo applicato da un comando rapido di Apple, oppure come widget della schermata di blocco che mostra quel versetto; con l’impostazione facoltativa «Ruota i versetti automaticamente» il widget mostra versetti a caso ogni ora, ogni 8 ore o ogni giorno.",
+    "text": "In FaithWall, un’app per iPhone, il versetto lo scegli tu, per libro, capitolo e versetto oppure con la ricerca, tra 34 traduzioni. Arriva sulla tua schermata di blocco come sfondo a tutto schermo applicato da un comando rapido di Apple, oppure come widget della schermata di blocco che mostra quel versetto; con l’impostazione facoltativa «Ruota i versetti automaticamente» il widget mostra versetti molto noti ogni ora, ogni 8 ore o ogni giorno.",
     "backgrounds": "Per lo sfondo puoi usare i 15 Sfondi di fede, le tue foto, le sfumature o una tinta unita nera o grigia."
   },
   "faq": {
@@ -344,7 +344,7 @@
       },
       {
         "question": "Che differenza c’è tra questo strumento e FaithWall?",
-        "answer": "Questa pagina crea una sola immagine, che poi imposti a mano. FaithWall è un’app per iPhone in cui scegli un versetto (per riferimento o con la ricerca, tra 24 traduzioni) e l’app lo mette sulla tua schermata di blocco come sfondo applicato da un comando rapido di Apple, oppure come widget della schermata di blocco che mostra quel versetto (o versetti a caso, se attivi l’impostazione facoltativa «Ruota i versetti automaticamente»)."
+        "answer": "Questa pagina crea una sola immagine, che poi imposti a mano. FaithWall è un’app per iPhone in cui scegli un versetto (per riferimento o con la ricerca, tra 34 traduzioni) e l’app lo mette sulla tua schermata di blocco come sfondo applicato da un comando rapido di Apple, oppure come widget della schermata di blocco che mostra quel versetto (o versetti molto noti, se attivi l’impostazione facoltativa «Ruota i versetti automaticamente»)."
       }
     ]
   },

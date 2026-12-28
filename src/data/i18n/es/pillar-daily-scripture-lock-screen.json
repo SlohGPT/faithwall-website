@@ -37,7 +37,7 @@
       "type": "list",
       "items": [
         "**Fondo de pantalla:** el versículo ocupa toda la pantalla de bloqueo y se queda ahí hasta que eliges otro. No rota. Es lo mejor para un versículo ancla con el que quieres convivir una temporada.",
-        "**Widget:** un recuadro pequeño en la pantalla de bloqueo (iOS 16 o posterior) o en la pantalla de inicio que muestra el versículo que elegiste. Tiene un ajuste opcional, «Rotar versículos automáticamente», desactivado de forma predeterminada: si lo activas, el widget pasa a mostrar versículos bíblicos al azar cada hora, cada 8 horas o cada día."
+        "**Widget:** un recuadro pequeño en la pantalla de bloqueo (iOS 16 o posterior) o en la pantalla de inicio que muestra el versículo que elegiste. Tiene un ajuste opcional, «Rotar versículos automáticamente»: si lo activas, el widget pasa a mostrar versículos bíblicos muy conocidos cada hora, cada 8 horas o cada día."
       ]
     },
     {
@@ -57,7 +57,7 @@
       "type": "steps",
       "items": [
         "Descarga FaithWall desde el App Store.",
-        "Abre la app y elige tu versículo: búscalo o recorre la Biblia por libro, capítulo y versículo, en 24 traducciones.",
+        "Abre la app y elige tu versículo: búscalo o recorre la Biblia por libro, capítulo y versículo, en 34 traducciones.",
         "Elige la configuración: fondo a pantalla completa o widget.",
         "Si elegiste el fondo, FaithWall inicia el atajo de Apple que lo aplica; iOS muestra la app Atajos un momento y vuelve.",
         "Cuando quieras otro versículo, abre la app y elige uno nuevo."
@@ -141,7 +141,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Sí, con la configuración de widget. El fondo de pantalla se queda fijo hasta que eliges otro versículo. El widget muestra el versículo que elegiste y, si activas el ajuste opcional **Rotar versículos automáticamente** (desactivado de forma predeterminada), pasa a mostrar versículos bíblicos al azar cada hora, cada 8 horas o cada día. Si quieres Escritura distinta cada día en vez de un versículo ancla para una temporada, elige el widget y activa ese ajuste."
+      "text": "Sí, con la configuración de widget. El fondo de pantalla se queda fijo hasta que eliges otro versículo. El widget muestra el versículo que elegiste y, si activas el ajuste opcional **Rotar versículos automáticamente**, pasa a mostrar versículos bíblicos muy conocidos cada hora, cada 8 horas o cada día. Si quieres Escritura distinta cada día en vez de un versículo ancla para una temporada, elige el widget y activa ese ajuste."
     },
     {
       "type": "heading",
@@ -159,7 +159,7 @@
     },
     {
       "type": "paragraph",
-      "text": "El fondo de pantalla es la imagen completa de la pantalla de bloqueo: ideal para un versículo con el que quieres quedarte una temporada. El widget es un elemento pequeño que muestra tu versículo y que, con la rotación activada, muestra versículos al azar. FaithWall ofrece las dos configuraciones; eliges una en la app y puedes cambiar el modo de configuración en sus ajustes."
+      "text": "El fondo de pantalla es la imagen completa de la pantalla de bloqueo: ideal para un versículo con el que quieres quedarte una temporada. El widget es un elemento pequeño que muestra tu versículo y que, con la rotación activada, muestra versículos muy conocidos. FaithWall ofrece las dos configuraciones; eliges una en la app y puedes cambiar el modo de configuración en sus ajustes."
     },
     {
       "type": "heading",
@@ -168,7 +168,7 @@
     },
     {
       "type": "paragraph",
-      "text": "FaithWall está hecha específicamente para esto: fondos y widgets pensados para la pantalla de bloqueo, una configuración de fondo de pantalla que se aplica con Atajos y otra de widget que muestra el versículo que elegiste (y, si activas el ajuste opcional Rotar versículos automáticamente, versículos bíblicos al azar). Si además buscas una app para leer la Biblia completa o para orar, mira nuestra [[christian-app-comparisons|comparativa de apps cristianas]]."
+      "text": "FaithWall está hecha específicamente para esto: fondos y widgets pensados para la pantalla de bloqueo, una configuración de fondo de pantalla que se aplica con Atajos y otra de widget que muestra el versículo que elegiste (y, si activas el ajuste opcional Rotar versículos automáticamente, versículos bíblicos muy conocidos). Si además buscas una app para leer la Biblia completa o para orar, mira nuestra [[christian-app-comparisons|comparativa de apps cristianas]]."
     },
     {
       "type": "cta",

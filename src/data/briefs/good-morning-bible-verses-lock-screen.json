@@ -15,7 +15,7 @@
     "Which Bible verse should you send with a good morning text?"
   ],
   "gap": "The ranking pages are lists of 10 to 100 verses. The ones read give no note on the fall of Jerusalem behind Lamentations 3, one lists Genesis 1 time markers as good morning verses, and none deals with length or a lock screen. Ours keeps to 12 KJV verses that use the word morning, measures them with the site's wallpaper maker layout code, counts the word across the whole KJV text, shows the trouble behind six of them from their own chapters, explains the KJV word prevent, and gives a named-author pick to send and to avoid.",
-  "app_fact": "FaithWall finds a verse by reference in any of 24 translations and sets the one the user picks as the lock-screen wallpaper through an Apple Shortcut; it stays until the user picks another.",
+  "app_fact": "FaithWall finds a verse by reference in any of 34 translations and sets the one the user picks as the lock-screen wallpaper through an Apple Shortcut; it stays until the user picks another.",
   "written": "2026-12-28",
   "sources": [
     {

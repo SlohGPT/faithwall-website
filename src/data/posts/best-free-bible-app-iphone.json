@@ -53,7 +53,7 @@
       "items": [
         {
           "name": "FaithWall — the daily-exposure layer",
-          "description": "The companion to pair with the reading apps below. It has a built-in Bible browser for finding your verse, but it is built for the lock screen, not for study: a verse you pick, on your lock screen as a wallpaper, or a widget that shows that verse (an optional setting, off by default, makes it show random verses instead). Ranked first here because it's our app and this is the category it owns; for sit-down reading, see #2 below. For: someone who reads in another app and wants one chosen verse in view all day."
+          "description": "The companion to pair with the reading apps below. It has a built-in Bible browser for finding your verse, but it is built for the lock screen, not for study: a verse you pick, on your lock screen as a wallpaper, or a widget that shows that verse (an optional setting makes it show well-loved verses instead). Ranked first here because it's our app and this is the category it owns; for sit-down reading, see #2 below. For: someone who reads in another app and wants one chosen verse in view all day."
         },
         {
           "name": "YouVersion (Bible.com) — best free reading app",
@@ -196,7 +196,7 @@
     },
     {
       "type": "paragraph",
-      "text": "YouVersion ships a Verse of the Day home-screen and lock-screen widget, refreshed once daily from inside the app's own widget gallery. Olive Tree's App Store listing names a Verse of the Day widget for the Home Screen. The listings for Bible Gateway, Hosanna, Dwell, Blue Letter Bible, ESV Bible, Literal Word and Logos, read on 25 December 2026, do not mention a widget. FaithWall keeps a verse visible between the times you have one of these apps open: a verse you pick yourself, and a separate widget setup that shows that verse and, if you turn on the optional Auto-rotate verses setting, can rotate random verses as often as hourly. It isn't a competitor to YouVersion's reading features. For the full comparison of lock-screen-specific apps, including three near-identical copycats worth telling apart, see our [ranked lock-screen app comparison](/best-bible-verse-lock-screen-apps)."
+      "text": "YouVersion ships a Verse of the Day home-screen and lock-screen widget, refreshed once daily from inside the app's own widget gallery. Olive Tree's App Store listing names a Verse of the Day widget for the Home Screen. The listings for Bible Gateway, Hosanna, Dwell, Blue Letter Bible, ESV Bible, Literal Word and Logos, read on 25 December 2026, do not mention a widget. FaithWall keeps a verse visible between the times you have one of these apps open: a verse you pick yourself, and a separate widget setup that shows that verse and, if you turn on the optional Auto-rotate verses setting, can rotate well-loved verses as often as hourly. It isn't a competitor to YouVersion's reading features. For the full comparison of lock-screen-specific apps, including three near-identical copycats worth telling apart, see our [ranked lock-screen app comparison](/best-bible-verse-lock-screen-apps)."
     },
     {
       "type": "heading",
@@ -243,7 +243,7 @@
     },
     {
       "type": "paragraph",
-      "text": "This is where a Bible *reader* app and a Bible *exposure* app are two different products, doing two different jobs. YouVersion — or Olive Tree, or Bible Gateway — is for sit-down reading. **FaithWall is the lock-screen layer that keeps a verse you picked in front of you between readings** — sets up in about 60 seconds: in the wallpaper setup you pick one verse and it stays until you pick another; in the separate widget setup the widget shows that verse, and if you turn on Auto-rotate verses it then shows random Bible verses. Most thoughtful Christian phone setups end up running both."
+      "text": "This is where a Bible *reader* app and a Bible *exposure* app are two different products, doing two different jobs. YouVersion — or Olive Tree, or Bible Gateway — is for sit-down reading. **FaithWall is the lock-screen layer that keeps a verse you picked in front of you between readings** — sets up in about 60 seconds: in the wallpaper setup you pick one verse and it stays until you pick another; in the separate widget setup the widget shows that verse, and if you turn on Auto-rotate verses it then shows well-loved Bible verses. Most thoughtful Christian phone setups end up running both."
     },
     {
       "type": "paragraph",
