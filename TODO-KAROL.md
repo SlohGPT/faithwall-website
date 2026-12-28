@@ -4,7 +4,7 @@ Items the SEO autopilot can't do itself. Newest first. Resolved items are delete
 
 ## 2026-12-28 (app facts check, journal 105)
 
-- **DONE 2026-12-28: the widget lines on the legal pages** are corrected (you left it to the session). The privacy policy no longer has the "offer wall" paragraph (the app has no ads). **Still your decision:** the sentence that names the statistics service; the session gave you the wording in the chat.
+- **DONE 2026-12-28: the widget lines on the legal pages** are corrected (you left it to the session). The privacy policy no longer has the "offer wall" paragraph (the app has no ads). It also names Mixpanel now, with the wording you approved.
 
 ## 2026-12-28 (weekly refresh)
 

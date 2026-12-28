@@ -142,6 +142,7 @@ export default function PrivacyPolicy() {
                     <p>We may need to share your personal information in the following situations:</p>
                     <ul>
                         <li><strong>Business Transfers.</strong> We may share or transfer your information in connection with, or during negotiations of, any merger, sale of company assets, financing, or acquisition of all or a portion of our business to another company.</li>
+                        <li><strong>Usage statistics.</strong> We use Mixpanel to understand how the app is used. It receives usage and device information, and some answers from the first set-up, such as your age range. App versions before 2.6 also send which suggested verse you tap, and may send the first verse or text you put on your Lock Screen (up to 140 characters). The data goes to servers in the European Union. You may find their privacy notice here: <a href="https://mixpanel.com/legal/privacy-policy" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline">https://mixpanel.com/legal/privacy-policy</a>.</li>
                     </ul>
 
                     <h3>5. HOW LONG DO WE KEEP YOUR INFORMATION?</h3>
