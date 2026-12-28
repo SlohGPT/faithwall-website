@@ -29,7 +29,7 @@
     },
     {
       "type": "paragraph",
-      "text": "You pick the verse in FaithWall, by book, chapter and verse or by search, and the app does the rest: it launches an Apple Shortcut that applies the wallpaper, or its widget shows the verse you picked. FaithWall never chooses a verse for you; the only exception is the optional Auto-rotate verses setting, which makes the widget show well-loved verses."
+      "text": "You pick the verse in FaithWall, by book, chapter and verse or by search, and the app does the rest: it launches an Apple Shortcut that applies the wallpaper, or its widget shows the verse you picked. FaithWall changes your verse by itself only when you switch that on: the daily verse for the wallpaper on iOS 27, or Auto-rotate verses for the widget."
     },
     {
       "type": "paragraph",

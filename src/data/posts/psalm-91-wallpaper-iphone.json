@@ -40,8 +40,8 @@
       "type": "steps",
       "items": [
         "Download FaithWall.",
-        "Choose the wallpaper setup.",
-        "Find Psalm 91 with search or the built-in Bible browser (Psalms, chapter 91), in KJV or any of the 34 translations, and pick your verse. The app then runs an Apple Shortcut that applies it, and iOS shows Shortcuts for a moment.",
+        "Find Psalm 91 with search or the built-in Bible browser (Psalms, chapter 91), in KJV or any of the 34 translations, and pick your verse.",
+        "When the app asks “Your verse: big or small?”, take the wallpaper. Add the shortcut it shows you, which applies the verse. iOS shows Shortcuts for a moment.",
         "For a different background or text style, tap Update Wallpaper Now in Settings. The verse stays until you pick another."
       ]
     },

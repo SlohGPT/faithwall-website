@@ -71,9 +71,9 @@
       "type": "steps",
       "items": [
         "Download FaithWall.",
-        "Choose the wallpaper setup.",
-        "Find the verse by reference, such as Psalm 5:3, in the translation you read.",
-        "Pick it. The app runs an Apple Shortcut that applies the wallpaper, and the verse stays until you choose another."
+        "Find the verse by reference, such as Psalm 5:3, in the translation you read, and pick it.",
+        "Choose the wallpaper when the app asks big or small.",
+        "Add the shortcut the app offers. It applies the wallpaper, and the verse stays until you choose another."
       ]
     },
     {

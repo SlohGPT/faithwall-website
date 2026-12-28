@@ -113,9 +113,9 @@
       "type": "steps",
       "items": [
         "Download FaithWall.",
-        "When it asks how to show your verse, go with the wallpaper option rather than the widget.",
         "Set your translation (KJV or any of the 34 on offer), then type Deuteronomy 6:5 or Mark 12:30 into search, or go to the chapter in the app's Bible and select the verse.",
-        "Let Shortcuts run when it flashes up: that step writes the image to your lock screen. For another font, colour or background later, use Update Wallpaper Now in the app's Settings."
+        "When it asks “Your verse: big or small?”, go with the wallpaper option rather than the widget.",
+        "Add the shortcut, and let Shortcuts run when it flashes up: that step writes the image to your lock screen. For another font, colour or background later, use Update Wallpaper Now in the app's Settings."
       ]
     },
     {

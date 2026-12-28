@@ -55,8 +55,8 @@
       "type": "steps",
       "items": [
         "Download FaithWall.",
-        "Choose the wallpaper setup. The widget is a separate setup.",
-        "Pick one of the 34 translations, then search for Nehemiah 8:10 or Psalm 28:7 and tap the verse. Shortcuts opens for a moment while the image is applied.",
+        "Pick one of the 34 translations, then search for Nehemiah 8:10 or Psalm 28:7 and tap the verse.",
+        "At “Your verse: big or small?”, choose the wallpaper. The widget is a separate setup. Add the shortcut, and Shortcuts opens for a moment while the image is applied.",
         "To restyle it later, change the font, colour or background in Settings and tap Update Wallpaper Now."
       ]
     },

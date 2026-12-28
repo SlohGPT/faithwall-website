@@ -96,9 +96,9 @@
       "type": "steps",
       "items": [
         "Download FaithWall.",
-        "Choose the wallpaper setup, not the widget setup.",
         "Search a reference such as Psalm 121:2, or open the chapter in the built-in Bible browser and tap the verse. KJV is one of 34 translations.",
-        "The app runs an Apple Shortcut that applies the wallpaper, and iOS shows Shortcuts for a moment.",
+        "At “Your verse: big or small?”, choose the wallpaper, not the widget.",
+        "Add the shortcut as the app shows you. It applies the wallpaper, and iOS shows Shortcuts for a moment.",
         "For a new background, font or colour, use Update Wallpaper Now in Settings. For a new verse, pick it the same way."
       ]
     },
