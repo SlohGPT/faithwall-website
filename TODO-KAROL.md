@@ -2,17 +2,15 @@
 
 Items the SEO autopilot can't do itself. Newest first. Resolved items are deleted at each weekly refresh, not archived here — the queue and `SEO-STRATEGY.md` carry the history.
 
-## 2026-12-22 (autopilot: p102, and yesterday's unmerged post)
+## 2026-12-28 (weekly refresh)
 
-- **The 12-21 post ships on 12-23.** The branch was repaired by hand on 12-22 (journal 95) and is queued as p103. Nothing for you to do.
-
-## 2026-12-21 (weekly refresh)
-
-- **The weekly ChatGPT check ran again (thanks for signing in).** For "a good Christian wallpaper app for iPhone" ChatGPT now names FaithWall first. For "an iPhone app that shows a Bible verse on my lock screen" it no longer names FaithWall (last week: third). Nothing for you to do; the refresh keeps watching it.
-- **The random-verse generator's old title is back (p89, 12-18).** The shared drop watch now follows the rollback and decides on 12-29. Nothing for you to do.
-- **Olive Tree (12-02 item below).** **Decided 2026-12-22: yes** (the SEO hub decided it after Karol's "everything up to you"). The next weekly refresh queues the merge as the 12-02 audit proposed. Nothing for you to do.
+- **English pages show less in Google since 12-18/19.** It happened as Google's December core update finished. The site is technically healthy, Search Console lists no manual action or security issue, and the sister sites are normal. Waiting is the plan; nothing is rolled back. The random-verse generator fell the most, and its drop watch decides on 12-29.
+- **DECISION: a pause for daily new posts?** The daily run writes a new post every day because you asked for that on 12-18. The newest posts get indexed, but almost none is seen yet, and due repairs wait behind them (the prayer roundup, p100, and the Olive Tree merge, p111). Google's own advice is to improve what is there first. Suggestion: improvements only until the January core update is over. Say yes and the next session changes the daily prompt.
+- **p96, p97 and p98 are on hold** (15 more single-verse wallpaper pages), because your Google limits of 12-27 rule them out. The 15 live pages stay.
+- **The Olive Tree merge is queued (p111).** Nothing for you to do.
+- **DECISION: read Google's AI report by API?** Since 12-09 Google offers the AI Overviews and AI Mode numbers through the Search Console API. The refresh prompt still forbids that and reads the page in Chrome. Say yes and the next session switches it.
 - **The first campaign read is due (11-16 evening, item 1).** The Apple agreement is no longer in the way (accepted 11-16).
-- **Google-change watch: nothing urgent.** Google's December core update finished on 12-18, and Google has announced a January 2027 core update that weighs freshness for longer questions. **Still proposed from 10-26 (your call):** Google's generative-AI content guide asks sites to fact-check AI output by hand and suggests telling readers how the content was made. Options: a short, honest "how these pages are made" line on the About page, and/or a weekly spot-check by you of one autopilot page.
+- **Google-change watch: nothing urgent.** A January 2027 core update is announced without a date. **Still proposed from 10-26 (your call):** Google's generative-AI content guide asks sites to fact-check AI output by hand and suggests telling readers how the content was made. Options: a short, honest "how these pages are made" line on the About page, and/or a weekly spot-check by you of one autopilot page.
 
 ## 2026-12-10 (autopilot: p78, the widget-rotation wording)
 
@@ -33,7 +31,6 @@ Items the SEO autopilot can't do itself. Newest first. Resolved items are delete
 
 ## 2026-12-02 (autopilot: p63, the audit of the four October posts)
 
-- **Fold the Olive Tree post into the Bible study app page (decided: yes).** `/blog/bible-app-vs-olive-tree` is still unknown to Google, and the hub and `/blog/best-bible-study-app-iphone-2026` already answer reading versus study between them. The audit proposes a permanent redirect into the study page, carrying over the post's at-a-glance table and its "which app is the Bible App" line. The hold on the study page ended on 12-09, so this can run. The short-verses, prayer-prompts and grief posts stay: each is indexed and covers something no other page does (the full audit is in p63's close-out notes). **Decided 2026-12-22: yes** (the SEO hub decided it after Karol's "everything up to you"). The next weekly refresh queues the merge as the 12-02 audit proposed. Nothing for you to do.
 - **Delete the held study-group post?** `bible-study-group-iphone-tools` failed the demand test: nothing on record shows people search its phrase, and FaithWall covers only one of the three jobs it describes. It stays unpublished. If you agree, delete its entry in `src/data/blogPosts.json`, its file `src/data/posts/bible-study-group-iphone-tools.json` and its cover entry in `src/data/blogCovers.json`, or ask a session to. The autopilot never deletes it.
 
 ## 2026-11-26 (autopilot: p81, the sleep verses post)
@@ -111,7 +108,6 @@ Checked against the app's source code: two answers to the evening list's item 3,
   4. Save the key to a file outside every repo: `~/.claude/secrets/bing-wmt.key`, readable only by you (`chmod 600`). Don't paste it into chat.
 
   The next session then makes three test calls to see what the real responses look like, and only then wires Bing into the tool. Bing's AI Performance report, in the same dashboard, shows how often Copilot cites each site. It has no API yet, so glance at it once a month.
-- **3. Search Console's AI report (5 minutes).** Google now reports how often each page shows in its AI features (AI Overviews and AI Mode). It shows impressions only: no queries, no clicks. Open each of the three properties and tell the next session whether the report appears. An empty report is normal at our size.
 - **4. Cloudflare AI Crawl Control: done for faithwall.app on 11-17 (journal 42).** QuranWall's and NoteWall's check waits on item 1. On all three sites ChatGPT's search crawler (OAI-SearchBot) and ChatGPT-User must never be blocked: ChatGPT's iPhone app is the biggest single App Store referrer for all three apps. The weekly refresh runs `geo-probe` and puts a blocked search bot on this list.
 - **5. Optional (5 minutes): apply for the Google Trends API alpha.** It gives relative interest over time, not volumes. It's a small pilot, so don't wait for it. Scraping Trends (pytrends) is off-limits.
 - **6. Later, not now: paid search volumes.** If the free data can't decide between topics after about 4 weeks, there are two options:

@@ -1,7 +1,7 @@
 {
   "engine_version": "1.2.0",
   "site": "faithwall.app",
-  "updated": "2026-12-21",
+  "updated": "2026-12-28",
   "clusters": [
     {
       "id": "random-bible-verse-generator",
@@ -72,7 +72,7 @@
         }
       ],
       "queue_id": "p70",
-      "notes": "Misspelt and joined-up forms (bibleizer, randombibleverse and others) land here too. NIV, ESV and NKJV are link-only, never embedded. Wheel and birthday ideas wait for after p70 and Karol's copy review.",
+      "notes": "Misspelt and joined-up forms (bibleizer, randombibleverse and others) land here too. NIV, ESV and NKJV are link-only, never embedded. Wheel and birthday ideas wait for Karol's copy review. 2026-12-28: down since the title rollback; drop watch decides 12-29, p106 reads it. No edits.",
       "volume_band": "10k+",
       "hold_reason": "open drop watch on the page (deadline 2026-12-15); no edits until it closes",
       "held_until": "2026-12-15"
@@ -212,7 +212,7 @@
       "intent": "how-to",
       "content_type": "pillar",
       "target_url": "/daily-scripture-lock-screen",
-      "decision": "depth-pass",
+      "decision": "monitor",
       "evidence": [
         {
           "type": "gsc",
@@ -229,9 +229,14 @@
           "fetched": "2026-12-07",
           "source": "Google Keyword Planner (US, English), pulled by the SEO hub, tools/demand.py",
           "note": "Band only (Keyword Planner range for the best member of this cluster)."
+        },
+        {
+          "type": "gsc",
+          "fetched": "2026-12-28",
+          "note": "The short-verses post now shows for the head phrase ahead of the pillar"
         }
       ],
-      "notes": "Android and laptop phrasings are out of scope: the app is iPhone only. 2026-12-21: the pillar lost generic phrasings from mid-December as the short-verses post gained some; drop doctor MIXED, no edits before 12-24. The 12-28 refresh decides: depth-pass or a clearer split.",
+      "notes": "Android and laptop phrasings are out of scope: the app is iPhone only. 2026-12-28: no edit and no split now; the pillar fell with the site at the end of the core update, and the short-verses post gained. Re-read at the 2027-01-11 refresh.",
       "volume_band": "1k-10k"
     },
     {
@@ -261,10 +266,15 @@
           "fetched": "2026-12-07",
           "source": "Google Keyword Planner (US, English), pulled by the SEO hub, tools/demand.py",
           "note": "Band only (Keyword Planner range for the best member of this cluster)."
+        },
+        {
+          "type": "gsc",
+          "fetched": "2026-12-28",
+          "note": "The post itself now holds the phrase, high in the results"
         }
       ],
       "queue_id": "p79",
-      "notes": "The §5 lesson case. p79 kept the post live. 2026-12-21: it takes the short-verses phrase near the top and shows for some generic lock-screen phrasings the pillar used to hold; watch the overlap (see bible-verse-on-lock-screen).",
+      "notes": "The §5 lesson case. p79 kept the post live. 2026-12-28: it holds its own phrase near the top and overlaps with the pillar on generic phrasings; re-read at the 2027-01-11 refresh.",
       "volume_band": "10-100"
     },
     {
@@ -523,7 +533,7 @@
       "intent": "compare",
       "content_type": "compare",
       "target_url": "/blog/best-free-bible-app-iphone",
-      "decision": "depth-pass",
+      "decision": "monitor",
       "evidence": [
         {
           "type": "gsc",
@@ -538,7 +548,7 @@
         }
       ],
       "queue_id": "p85",
-      "notes": "Free is recorded as demand only, never as a claim about FaithWall. 2026-12-14: hold released 12-09; p85 waits for the 12-21 re-read.",
+      "notes": "Free is recorded as demand only, never as a claim about FaithWall. 2026-12-28: p85 ran on 12-25; the hub held best in the December step down. The Olive Tree post merges into the study-app page (p111).",
       "volume_band": "10k+"
     },
     {
@@ -926,7 +936,7 @@
           "note": "Band only (Keyword Planner range for the best member of this cluster)."
         }
       ],
-      "notes": "Candidate free tool: pick a feeling, get a KJV verse, set it as a lock screen. Needs the §5 product-fit line and Karol's copy review. The grief post has no visibility; p86 decides from 12-24. 2026-12-14: encouragement wallpaper phrasings moved to p87; the plain strength searches stay here.",
+      "notes": "Candidate free tool: pick a feeling, get a KJV verse, set it as a lock screen. Needs the §5 product-fit line and Karol's copy review. 2026-12-14: encouragement wallpaper phrasings moved to p87; the plain strength searches stay here. p86 folded the grief post into the anxiety post.",
       "volume_band": "10k+"
     },
     {
@@ -1296,7 +1306,7 @@
       "intent": "informational",
       "content_type": "blog",
       "target_url": "/blog/encouraging-bible-verse-wallpaper-iphone",
-      "decision": "new-post",
+      "decision": "monitor",
       "evidence": [
         {
           "type": "autocomplete",
@@ -1305,7 +1315,7 @@
         }
       ],
       "queue_id": "p87",
-      "notes": "Wallpaper phrasings only. Verses must differ from the men's, anxiety, sleep, Isaiah 41:10 and Jeremiah posts."
+      "notes": "Wallpaper phrasings only. Verses must differ from the men's, anxiety, sleep, Isaiah 41:10 and Jeremiah posts. 2026-12-28: p87 is live since 12-15 and not indexed yet; gate on 2027-01-05."
     }
   ]
 }
