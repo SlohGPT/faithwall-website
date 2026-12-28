@@ -141,4 +141,4 @@ Typecheck 0 errors, 171 of 171 pages built, lint-facts 0 FAIL on the change, eng
 
 ## Added the same day: legal pages
 
-Karol left the open question to the session. The three outdated descriptions of the widget (privacy policy, terms, EULA) now say what the app does, and the "Last updated" dates moved. The offer wall paragraph and the unnamed statistics service stay open in `TODO-KAROL.md`.
+Karol left the open question to the session. The three outdated descriptions of the widget (privacy policy, terms, EULA) now say what the app does, and the "Last updated" dates moved. Later the same day the offer wall paragraph was removed as well: the released code has no ad software. The statistics service is still not named; the wording waits for Karol.
