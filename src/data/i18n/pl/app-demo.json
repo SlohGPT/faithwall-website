@@ -1,0 +1,184 @@
+{
+  "$note": "The drawn FaithWall 3.0 (src/components/app-demo). words = the app's own strings (lproj), verses = the language's Bible (i18n-verses.mjs fill), lists = the five suggestions of VersesFor.swift. section = the site's own words.",
+  "section": {
+    "eyebrow": "Wypróbuj",
+    "title": "Zmień swój werset",
+    "accent": "trzema dotknięciami",
+    "text": "Tak to działa w aplikacji. Wybierz, jak się czujesz, dotknij wersetu, a potem „Wybieram to”.",
+    "onlyInApp": "Ta część jest w aplikacji.",
+    "again": "Zmień werset"
+  },
+  "words": {
+    "home": "Główny",
+    "settings": "Ustawienia",
+    "back": "Wstecz",
+    "close": "Zamknij",
+    "change": "Zmień swój werset",
+    "changeHome": "Zmień swój werset",
+    "tapOne": "Dotknij jednego albo przeszukaj całą Biblię.",
+    "example": "Jan 3:16 lub słowo",
+    "wellLoved": "Lubiane",
+    "howAreYou": "Jak się dziś czujesz?",
+    "allBooks": "Wszystkie księgi",
+    "writeOwn": "Napisz własny",
+    "textStyle": "Styl tekstu",
+    "classic": "Classic",
+    "editText": "Edytuj tekst wersetu",
+    "makeItMine": "Wybieram to",
+    "isSet": "Gotowe. Przesuń od góry w dół i zobacz.",
+    "onLock": "Na ekranie blokady",
+    "onLockToday": "Na ekranie blokady · Dzisiaj",
+    "group": "Narysowana aplikacja FaithWall. Możesz jej użyć.",
+    "reference": "Odniesienie",
+    "verseText": "Tekst wersetu",
+    "refExample": "np. Jan 3:16",
+    "typeHere": "Wpisz tutaj swój ulubiony werset...",
+    "version": "UBG",
+    "continue": "Dalej",
+    "cancel": "Anuluj",
+    "done": "Gotowe"
+  },
+  "start": {
+    "$v": "19:23:1",
+    "ref": "Psalm 23:1",
+    "text": "Pan jest moim pasterzem, niczego mi nie zabraknie."
+  },
+  "often": [
+    {
+      "$v": "50:4:13",
+      "ref": "Filipian 4:13",
+      "text": "Wszystko mogę w Chrystusie, który mnie umacnia."
+    },
+    {
+      "$v": "24:29:11",
+      "ref": "Jeremiasza 29:11",
+      "text": "Gdyż ja znam myśli, które mam o was, mówi Pan: myśli o pokoju, a nie o utrapieniu, aby zapewnić wam koniec, jakiego oczekujecie."
+    }
+  ],
+  "lists": [
+    {
+      "emoji": "😟",
+      "title": "Gdy czuję lęk",
+      "verses": [
+        {
+          "$v": "60:5:7",
+          "ref": "I Piotra 5:7",
+          "text": "Wszystkie wasze troski przerzućcie na niego, gdyż on troszczy się o was."
+        },
+        {
+          "$v": "50:4:6",
+          "ref": "Filipian 4:6",
+          "text": "Nie troszczcie się o nic, ale we wszystkim przez modlitwę i prośbę z dziękczynieniem niech wasze pragnienia będą znane Bogu."
+        },
+        {
+          "$v": "43:14:27",
+          "ref": "Jana 14:27",
+          "text": "Pokój zostawiam wam, mój pokój daję wam; daję wam nie tak, jak daje świat. Niech się nie trwoży wasze serce ani się nie lęka."
+        },
+        {
+          "$v": "23:41:10",
+          "ref": "Izajasza 41:10",
+          "text": "Nie bój się, bo ja jestem z tobą. Nie lękaj się, bo ja jestem twoim Bogiem. Umocnię cię, wspomogę cię i podeprę cię prawicą swojej sprawiedliwości."
+        },
+        {
+          "$v": "40:11:28",
+          "ref": "Mateusza 11:28",
+          "text": "Przyjdźcie do mnie wszyscy, którzy jesteście spracowani i obciążeni, a ja wam dam odpoczynek."
+        }
+      ]
+    },
+    {
+      "emoji": "🌤",
+      "title": "Nadzieja w trudnym czasie",
+      "verses": [
+        {
+          "$v": "19:34:18",
+          "ref": "Psalm 34:18",
+          "text": "Bliski jest Pan skruszonym w sercu i wybawia złamanych na duchu."
+        },
+        {
+          "$v": "25:3:22",
+          "ref": "Lamentacje 3:22",
+          "text": "To wielkie miłosierdzie Pana, że nie zginęliśmy, gdyż nie ustaje jego litość."
+        },
+        {
+          "$v": "45:15:13",
+          "ref": "Rzymian 15:13",
+          "text": "A Bóg nadziei niech was napełni wszelką radością i pokojem w wierze, abyście obfitowali w nadzieję przez moc Ducha Świętego."
+        },
+        {
+          "$v": "19:23:4",
+          "ref": "Psalm 23:4",
+          "text": "Choćbym nawet chodził doliną cienia śmierci, zła się nie ulęknę, bo ty jesteś ze mną; twoja laska i kij pocieszają mnie."
+        },
+        {
+          "$v": "43:16:33",
+          "ref": "Jana 16:33",
+          "text": "To wam powiedziałem, abyście mieli pokój we mnie. Na świecie będziecie mieć ucisk, ale ufajcie, ja zwyciężyłem świat."
+        }
+      ]
+    },
+    {
+      "emoji": "🧡",
+      "title": "Bóg jest blisko",
+      "verses": [
+        {
+          "$v": "19:145:18",
+          "ref": "Psalm 145:18",
+          "text": "Bliski jest Pan wszystkim, którzy go wzywają; wszystkim, którzy go wzywają w prawdzie."
+        },
+        {
+          "$v": "5:31:8",
+          "ref": "Powtórzonego Prawa 31:8",
+          "text": "A sam Pan pójdzie przed tobą, on będzie z tobą, nie porzuci cię ani cię nie opuści. Nie bój się ani się nie lękaj."
+        },
+        {
+          "$v": "36:3:17",
+          "ref": "Sofoniasza 3:17",
+          "text": "Pan, twój Bóg, pośród ciebie jest potężny; on cię zbawi i rozraduje się wielce nad tobą; będzie się cieszyć ze swojej miłości wobec ciebie i rozweseli się nad tobą ze śpiewaniem, mówiąc:"
+        },
+        {
+          "$v": "45:8:39",
+          "ref": "Rzymian 8:39",
+          "text": "Ani wysokość, ani głębokość, ani żadne inne stworzenie nie będzie mogło nas odłączyć od miłości Boga, która jest w Jezusie Chrystusie, naszym Panu."
+        },
+        {
+          "$v": "58:4:16",
+          "ref": "Hebrajczyków 4:16",
+          "text": "Przystąpmy więc z ufnością do tronu łaski, abyśmy dostąpili miłosierdzia i znaleźli łaskę ku pomocy w stosownej chwili."
+        }
+      ]
+    },
+    {
+      "emoji": "💪",
+      "title": "Siła",
+      "verses": [
+        {
+          "$v": "23:41:10",
+          "ref": "Izajasza 41:10",
+          "text": "Nie bój się, bo ja jestem z tobą. Nie lękaj się, bo ja jestem twoim Bogiem. Umocnię cię, wspomogę cię i podeprę cię prawicą swojej sprawiedliwości."
+        },
+        {
+          "$v": "23:40:31",
+          "ref": "Izajasza 40:31",
+          "text": "Ale ci, którzy oczekują Pana, nabiorą nowych sił; wzbiją się na skrzydłach jak orły, będą biec, a się nie zmęczą, będą chodzić, a nie ustaną."
+        },
+        {
+          "$v": "6:1:9",
+          "ref": "Jozuego 1:9",
+          "text": "Czyż ci nie nakazałem? Wzmocnij się i bądź mężny. Nie lękaj się i nie przerażaj, gdyż Pan, twój Bóg, jest z tobą, dokądkolwiek pójdziesz."
+        },
+        {
+          "$v": "19:46:10",
+          "ref": "Psalm 46:10",
+          "text": "Uspokójcie się i uznajcie, że ja jestem Bogiem; będę wywyższony wśród narodów, będę wywyższony na ziemi."
+        },
+        {
+          "$v": "49:6:10",
+          "ref": "Efezjan 6:10",
+          "text": "W końcu, moi bracia, umacniajcie się w Panu i w potędze jego mocy."
+        }
+      ]
+    }
+  ]
+}

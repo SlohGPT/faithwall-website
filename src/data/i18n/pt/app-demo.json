@@ -1,0 +1,184 @@
+{
+  "$note": "The drawn FaithWall 3.0 (src/components/app-demo). words = the app's own strings (lproj), verses = the language's Bible (i18n-verses.mjs fill), lists = the five suggestions of VersesFor.swift. section = the site's own words.",
+  "section": {
+    "eyebrow": "Experimente",
+    "title": "Troque seu versículo",
+    "accent": "em três toques",
+    "text": "É assim que funciona no app. Escolha como você está, toque em um versículo e depois em “Quero esse”.",
+    "onlyInApp": "Esta parte está no app.",
+    "again": "Trocar o versículo"
+  },
+  "words": {
+    "home": "Início",
+    "settings": "Ajustes",
+    "back": "Voltar",
+    "close": "Fechar",
+    "change": "Troque seu versículo",
+    "changeHome": "Troque seu versículo",
+    "tapOne": "Toque em um ou procure na Bíblia inteira.",
+    "example": "João 3:16 ou uma palavra",
+    "wellLoved": "Muito amados",
+    "howAreYou": "Como você está hoje?",
+    "allBooks": "Todos os livros",
+    "writeOwn": "Escrever o meu",
+    "textStyle": "Estilo do Texto",
+    "classic": "Classic",
+    "editText": "Editar texto do versículo",
+    "makeItMine": "Quero esse",
+    "isSet": "Pronto. Deslize de cima para baixo e veja.",
+    "onLock": "Na sua Tela Bloqueada",
+    "onLockToday": "Na sua Tela Bloqueada · Hoje",
+    "group": "O app FaithWall, desenhado. Você pode usá-lo.",
+    "reference": "Referência",
+    "verseText": "Texto do versículo",
+    "refExample": "ex.: João 3:16",
+    "typeHere": "Digite seu versículo favorito aqui...",
+    "version": "Bíblia Livre",
+    "continue": "Continuar",
+    "cancel": "Cancelar",
+    "done": "Concluir"
+  },
+  "start": {
+    "$v": "19:23:1",
+    "ref": "Salmo 23:1",
+    "text": "O SENHOR é meu pastor, nada me faltará."
+  },
+  "often": [
+    {
+      "$v": "50:4:13",
+      "ref": "Filipenses 4:13",
+      "text": "Posso todas as coisas naquele que me fortalece."
+    },
+    {
+      "$v": "24:29:11",
+      "ref": "Jeremias 29:11",
+      "text": "Porque eu sei os pensamentos que penso quanto a vós, diz o SENHOR, pensamentos de paz, e não de mal, para vos dar um futuro com esperança."
+    }
+  ],
+  "lists": [
+    {
+      "emoji": "😟",
+      "title": "Quando bate a ansiedade",
+      "verses": [
+        {
+          "$v": "60:5:7",
+          "ref": "1 Pedro 5:7",
+          "text": "lançando sobre ele toda a vossa ansiedade; porque ele tem cuidado de vós."
+        },
+        {
+          "$v": "50:4:6",
+          "ref": "Filipenses 4:6",
+          "text": "Não estejais ansiosos por coisa alguma; mas em tudo, por meio de orações e súplicas com ações de gratidão, sejam os vossos pedidos conhecidos por Deus;"
+        },
+        {
+          "$v": "43:14:27",
+          "ref": "João 14:27",
+          "text": "A paz vos deixo, minha paz vos dou; vou dá-la a vós, não como o mundo a dá. Não se perturbe vosso coração, nem se atemorize."
+        },
+        {
+          "$v": "23:41:10",
+          "ref": "Isaías 41:10",
+          "text": "Não temas, porque eu estou contigo; não te assombres, porque eu sou teu Deus. Eu te fortaleço, te ajudo, e te sustento com a minha mão direita de justiça."
+        },
+        {
+          "$v": "40:11:28",
+          "ref": "Mateus 11:28",
+          "text": "Vinde a mim todos vós que estais cansados e sobrecarregados, e eu vos farei descansar."
+        }
+      ]
+    },
+    {
+      "emoji": "🌤",
+      "title": "Esperança em tempos difíceis",
+      "verses": [
+        {
+          "$v": "19:34:18",
+          "ref": "Salmo 34:18",
+          "text": "O SENHOR está perto daqueles que estão com o coração partido, e salva os aflitos de espírito."
+        },
+        {
+          "$v": "25:3:22",
+          "ref": "Lamentações 3:22",
+          "text": "É pelas bondades do SENHOR que não somos consumidos, porque suas misericórdias não têm fim."
+        },
+        {
+          "$v": "45:15:13",
+          "ref": "Romanos 15:13",
+          "text": "O Deus da esperança vos encha de toda alegria e paz na fé, para que abundeis em esperança no poder do Espírito Santo."
+        },
+        {
+          "$v": "19:23:4",
+          "ref": "Salmo 23:4",
+          "text": "Ainda que eu venha a andar pelo vale da sombra da morte, não temerei mal algum, porque tu estás comigo; tua vara e teu cajado me consolam."
+        },
+        {
+          "$v": "43:16:33",
+          "ref": "João 16:33",
+          "text": "Estas coisas tenho vos dito para que tenhais paz em mim; no mundo tereis aflição; mas tende bom ânimo; eu venci o mundo."
+        }
+      ]
+    },
+    {
+      "emoji": "🧡",
+      "title": "Deus está perto",
+      "verses": [
+        {
+          "$v": "19:145:18",
+          "ref": "Salmo 145:18",
+          "text": "O SENHOR está perto de todos os que o chamam; de todos os que clamam a ele sinceramente."
+        },
+        {
+          "$v": "5:31:8",
+          "ref": "Deuteronômio 31:8",
+          "text": "E o SENHOR é o que vai diante de ti; ele será contigo, não te deixará, nem te desamparará; não temas, nem te intimides."
+        },
+        {
+          "$v": "36:3:17",
+          "ref": "Sofonias 3:17",
+          "text": "O SENHOR está no meio de ti, guerreiro que salva; ele terá prazer em ti com alegria; ele te aquietará em seu amor, se encherá de alegria por causa de ti com júbilo."
+        },
+        {
+          "$v": "45:8:39",
+          "ref": "Romanos 8:39",
+          "text": "nem altura, nem profundeza, nem qualquer outra criatura poderá nos separar do amor de Deus, que está em Cristo Jesus, nosso Senhor."
+        },
+        {
+          "$v": "58:4:16",
+          "ref": "Hebreus 4:16",
+          "text": "Portanto, acheguemo-nos com confiança ao trono da graça, para que possamos receber misericórdia e encontrar graça para sermos socorridos no tempo adequado."
+        }
+      ]
+    },
+    {
+      "emoji": "💪",
+      "title": "Força",
+      "verses": [
+        {
+          "$v": "23:41:10",
+          "ref": "Isaías 41:10",
+          "text": "Não temas, porque eu estou contigo; não te assombres, porque eu sou teu Deus. Eu te fortaleço, te ajudo, e te sustento com a minha mão direita de justiça."
+        },
+        {
+          "$v": "23:40:31",
+          "ref": "Isaías 40:31",
+          "text": "Mas os que confiam no SENHOR renovarão as forças, subirão com asas como águias; correrão, e não se cansarão; caminharão, e não se fatigarão."
+        },
+        {
+          "$v": "6:1:9",
+          "ref": "Josué 1:9",
+          "text": "Olha que te mando que te esforces e sejas valente: não temas nem desmaies, porque o SENHOR teu Deus será contigo onde quer que fores."
+        },
+        {
+          "$v": "19:46:10",
+          "ref": "Salmo 46:10",
+          "text": "Ficai quietos, e sabei que eu sou Deus; eu serei exaltado entre as nações; serei exaltado sobre a terra."
+        },
+        {
+          "$v": "49:6:10",
+          "ref": "Efésios 6:10",
+          "text": "Por fim, fortalecei-vos no Senhor e na força do seu poder."
+        }
+      ]
+    }
+  ]
+}

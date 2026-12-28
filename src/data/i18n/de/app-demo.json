@@ -1,0 +1,185 @@
+{
+  "$note": "The drawn FaithWall 3.0 (src/components/app-demo). words = the app's own strings (lproj), verses = the language's Bible (i18n-verses.mjs fill), lists = the five suggestions of VersesFor.swift. section = the site's own words.",
+  "section": {
+    "eyebrow": "Ausprobieren",
+    "title": "Vers ändern",
+    "accent": "mit drei Mal Tippen",
+    "text": "So geht es in der App. Wähle, wie es dir geht, tippe auf einen Vers und dann auf „Das nehme ich“.",
+    "onlyInApp": "Dieser Teil ist in der App.",
+    "again": "Vers ändern"
+  },
+  "words": {
+    "home": "Start",
+    "settings": "Einstellungen",
+    "back": "Zurück",
+    "close": "Schließen",
+    "change": "Vers ändern",
+    "changeHome": "Ändere deinen Bibelvers",
+    "tapOne": "Tippe einen an oder durchsuche die ganze Bibel.",
+    "example": "Johannes 3:16 oder ein Wort",
+    "wellLoved": "Beliebt",
+    "howAreYou": "Wie geht es dir heute?",
+    "allBooks": "Alle Bücher",
+    "writeOwn": "Selbst schreiben",
+    "textStyle": "Textstil",
+    "classic": "Classic",
+    "editText": "Verstext bearbeiten",
+    "makeItMine": "Das nehme ich",
+    "isSet": "Fertig. Wisch von oben nach unten und schau.",
+    "onLock": "Auf deinem Sperrbildschirm",
+    "onLockToday": "Auf deinem Sperrbildschirm · Heute",
+    "group": "Die FaithWall-App, gezeichnet. Du kannst sie benutzen.",
+    "reference": "Stellenangabe",
+    "verseText": "Verstext",
+    "refExample": "z. B. Johannes 3:16",
+    "typeHere": "Schreib hier deinen Lieblingsvers...",
+    "version": "Schlachter",
+    "continue": "Weiter",
+    "cancel": "Abbrechen",
+    "done": "Fertig"
+  },
+  "start": {
+    "$v": "19:23:1",
+    "ref": "Psalm 23,1",
+    "text": "Ein Psalm Davids. Der HERR ist mein Hirte; mir wird nichts mangeln."
+  },
+  "often": [
+    {
+      "$v": "50:4:13",
+      "$native": "23:40:29",
+      "ref": "Jesaja 40,29",
+      "text": "Er gibt dem Müden Kraft und Stärke genug dem Unvermögenden."
+    },
+    {
+      "$v": "24:29:11",
+      "ref": "Jeremia 29,11",
+      "text": "Denn ich weiß, was für Gedanken ich über euch habe, spricht der HERR, Gedanken des Friedens und nicht des Leides, euch eine Zukunft und eine Hoffnung zu geben."
+    }
+  ],
+  "lists": [
+    {
+      "emoji": "😟",
+      "title": "Bei Angst und Sorge",
+      "verses": [
+        {
+          "$v": "60:5:7",
+          "ref": "1. Petrus 5,7",
+          "text": "Alle eure Sorge werfet auf ihn; denn er sorgt für euch!"
+        },
+        {
+          "$v": "50:4:6",
+          "ref": "Philipper 4,6",
+          "text": "Sorget um nichts; sondern in allem lasset durch Gebet und Flehen mit Danksagung eure Anliegen vor Gott kundwerden."
+        },
+        {
+          "$v": "43:14:27",
+          "ref": "Johannes 14,27",
+          "text": "Frieden hinterlasse ich euch, meinen Frieden gebe ich euch. Nicht wie die Welt gibt, gebe ich euch; euer Herz errege sich nicht und verzage nicht!"
+        },
+        {
+          "$v": "23:41:10",
+          "ref": "Jesaja 41,10",
+          "text": "fürchte dich nicht; denn ich bin mit dir; sei nicht ängstlich, denn ich bin dein Gott; ich stärke dich, ich helfe dir auch, ich erhalte dich durch die rechte Hand meiner Gerechtigkeit."
+        },
+        {
+          "$v": "40:11:28",
+          "ref": "Matthäus 11,28",
+          "text": "Kommet her zu mir alle, die ihr mühselig und beladen seid, so will ich euch erquicken!"
+        }
+      ]
+    },
+    {
+      "emoji": "🌤",
+      "title": "Hoffnung in schwerer Zeit",
+      "verses": [
+        {
+          "$v": "19:34:18",
+          "ref": "Psalm 34,19",
+          "text": "Der HERR ist nahe denen, die zerbrochenen Herzens sind, und hilft denen, deren Geist zerschlagen ist."
+        },
+        {
+          "$v": "25:3:22",
+          "ref": "Klagelieder 3,22",
+          "text": "Gnadenbeweise des HERRN sind's, daß wir nicht gänzlich aufgerieben wurden, denn seine Barmherzigkeit ist nicht zu Ende;"
+        },
+        {
+          "$v": "45:15:13",
+          "ref": "Römer 15,13",
+          "text": "Der Gott der Hoffnung aber erfülle euch mit aller Freude und mit Frieden im Glauben, daß ihr überströmet an Hoffnung, in der Kraft des heiligen Geistes!"
+        },
+        {
+          "$v": "19:23:4",
+          "ref": "Psalm 23,4",
+          "text": "Und ob ich schon wanderte im finstern Todestal, fürchte ich kein Unglück; denn du bist bei mir, dein Stecken und dein Stab, die trösten mich!"
+        },
+        {
+          "$v": "43:16:33",
+          "ref": "Johannes 16,33",
+          "text": "Solches habe ich zu euch geredet, auf daß ihr in mir Frieden habet. In der Welt habt ihr Trübsal; aber seid getrost, ich habe die Welt überwunden!"
+        }
+      ]
+    },
+    {
+      "emoji": "🧡",
+      "title": "Gott ist nah",
+      "verses": [
+        {
+          "$v": "19:145:18",
+          "ref": "Psalm 145,18",
+          "text": "Der HERR ist nahe allen, die ihn anrufen, allen, die ihn in Wahrheit anrufen;"
+        },
+        {
+          "$v": "5:31:8",
+          "ref": "5. Mose 31,8",
+          "text": "Der HERR aber, der selbst vor dir hergeht, wird mit dir sein und wird die Hand nicht von dir abziehen, noch dich verlassen; fürchte dich nicht und erschrick nicht!"
+        },
+        {
+          "$v": "36:3:17",
+          "ref": "Zephanja 3,17",
+          "text": "Der HERR, dein Gott, ist in deiner Mitte, ein Held, der helfen kann; er wird sich über dich freuen mit Wonne, er wird schweigen in seiner Liebe, er wird über dir jubelnd frohlocken."
+        },
+        {
+          "$v": "45:8:39",
+          "ref": "Römer 8,39",
+          "text": "weder Hohes noch Tiefes, noch irgend ein anderes Geschöpf uns zu scheiden vermag von der Liebe Gottes, die in Christus Jesus ist, unsrem Herrn!"
+        },
+        {
+          "$v": "58:4:16",
+          "ref": "Hebräer 4,16",
+          "text": "So lasset uns nun mit Freimütigkeit hinzutreten zum Thron der Gnade, damit wir Barmherzigkeit erlangen und Gnade finden zu rechtzeitiger Hilfe!"
+        }
+      ]
+    },
+    {
+      "emoji": "💪",
+      "title": "Kraft",
+      "verses": [
+        {
+          "$v": "23:41:10",
+          "ref": "Jesaja 41,10",
+          "text": "fürchte dich nicht; denn ich bin mit dir; sei nicht ängstlich, denn ich bin dein Gott; ich stärke dich, ich helfe dir auch, ich erhalte dich durch die rechte Hand meiner Gerechtigkeit."
+        },
+        {
+          "$v": "23:40:31",
+          "ref": "Jesaja 40,31",
+          "text": "die aber auf den HERRN harren, kriegen neue Kraft, daß sie auffahren mit Flügeln wie Adler, daß sie laufen und nicht matt werden, daß sie wandeln und nicht müde werden."
+        },
+        {
+          "$v": "6:1:9",
+          "ref": "Josua 1,9",
+          "text": "Habe ich dir nicht geboten, daß du stark und fest sein sollst? Sei unerschrocken und unverzagt; denn der HERR, dein Gott, ist mit dir überall, wohin du gehst."
+        },
+        {
+          "$v": "19:46:10",
+          "ref": "Psalm 46,11",
+          "text": "Seid stille und erkennet, daß ich Gott bin; ich will erhaben sein unter den Völkern, ich will erhaben sein auf Erden."
+        },
+        {
+          "$v": "49:6:10",
+          "ref": "Epheser 6,10",
+          "text": "Im übrigen, meine Brüder, erstarket im Herrn und in der Macht seiner Stärke."
+        }
+      ]
+    }
+  ]
+}

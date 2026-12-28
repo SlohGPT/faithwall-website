@@ -18,8 +18,8 @@
 .fwd-change span{flex:1}
 .fwd-change svg:last-child{opacity:.7}
 .fwd-tabs{display:flex;justify-content:space-evenly;border-top:max(.5px,calc(.5*var(--p))) solid rgba(60,60,67,.29);padding:calc(8*var(--p)) 0 calc(34*var(--p));color:#8e8e93;font-size:calc(12*var(--p))}
-.fwd-tabs span{display:flex;flex-direction:column;align-items:center;gap:calc(4*var(--p))}
-.fwd-tabs .is-on{color:var(--accent)}
+.fwd-tabs>*{display:flex;flex-direction:column;align-items:center;gap:calc(4*var(--p))}
+.fwd-tabs>.is-on{color:var(--accent)}
 
 .fwd-dim{position:absolute;inset:0;background:rgba(0,0,0,.2);opacity:0;pointer-events:none;transition:opacity .35s}
 .fwd-dim.is-up{opacity:1}
@@ -34,9 +34,10 @@
 .fwd .fwd-icon{flex:none;display:grid;place-items:center;width:calc(44*var(--p));height:calc(44*var(--p));color:var(--accent)}
 .fwd .fwd-icon-dark{color:#000}
 .fwd-search{display:flex;gap:calc(8*var(--p));margin-top:calc(10*var(--p))}
-.fwd-field,.fwd-version{display:flex;align-items:center;min-height:calc(48*var(--p));padding:0 calc(12*var(--p));border-radius:calc(14*var(--p));background:#fff}
-.fwd-field{flex:1;gap:calc(8*var(--p));color:rgba(60,60,67,.45)}
-.fwd-version{gap:calc(6*var(--p));font-family:var(--round);font-weight:700;font-size:calc(16*var(--p));color:var(--accent)}
+.fwd .fwd-field,.fwd .fwd-version{display:flex;align-items:center;min-height:calc(48*var(--p));padding:0 calc(12*var(--p));border-radius:calc(14*var(--p));background:#fff}
+.fwd-field span{overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+.fwd .fwd-field{flex:1;min-width:0;gap:calc(8*var(--p));color:rgba(60,60,67,.45)}
+.fwd .fwd-version{white-space:nowrap;gap:calc(6*var(--p));font-family:var(--round);font-weight:700;font-size:calc(16*var(--p));color:var(--accent)}
 
 .fwd-scroll{flex:1;min-height:0;overflow-y:auto;scrollbar-width:none;display:flex;flex-direction:column;gap:calc(10*var(--p));padding:calc(2*var(--p)) calc(18*var(--p)) calc(40*var(--p))}
 .fwd-scroll::-webkit-scrollbar{display:none}
@@ -50,7 +51,7 @@
 .fwd-group{border-radius:calc(18*var(--p));background:#fff;overflow:hidden}
 .fwd-scroll .fwd-group{margin-top:calc(4*var(--p))}
 .fwd-group>i{display:block;height:max(.5px,calc(.5*var(--p)));margin-left:calc(56*var(--p));background:rgba(60,60,67,.29)}
-.fwd-row{display:flex;align-items:center;gap:calc(12*var(--p));min-height:calc(56*var(--p));padding:0 calc(14*var(--p))}
+.fwd .fwd-row{display:flex;width:100%;align-items:center;gap:calc(12*var(--p));min-height:calc(56*var(--p));padding:0 calc(14*var(--p))}
 .fwd-row-emoji{width:calc(30*var(--p));text-align:center;font-size:calc(23*var(--p));line-height:1}
 .fwd-row-title{flex:1;font-family:var(--round);font-weight:600}
 .fwd-row-value{font-size:calc(16*var(--p));color:var(--grey)}
@@ -59,6 +60,7 @@
 .fwd-bar{display:flex;align-items:center;gap:calc(4*var(--p));padding:calc(16*var(--p)) calc(8*var(--p)) calc(8*var(--p))}
 .fwd-bar-title{flex:1;text-align:center;font-family:var(--round);font-weight:600}
 .fwd-picked{flex:1;min-height:0;display:flex;flex-direction:column;gap:calc(12*var(--p));padding:0 calc(18*var(--p)) calc(12*var(--p))}
+.fwd .fwd-main:disabled{opacity:.4;cursor:default}
 .fwd .fwd-main{flex:none;min-height:calc(56*var(--p));margin:0 calc(18*var(--p)) calc(46*var(--p));border-radius:calc(20*var(--p));background:var(--accent);color:#fff;text-align:center;font-family:var(--round);font-weight:600}
 .fwd-shore{background:linear-gradient(#4a4570,#8a4a68 40%,#d8584a 50%,#7a3040 75%,#2a1428)}
 .fwd-pic{position:relative;width:calc(222*var(--p));aspect-ratio:1290/2796;margin:0 auto;overflow:hidden;border-radius:calc(28*var(--p));container-type:inline-size}
@@ -78,3 +80,30 @@
 @keyframes fwd-show{from{opacity:0}}
 @keyframes fwd-hide{to{opacity:0}}
 @media (prefers-reduced-motion:reduce){.fwd-in,.fwd-out,.fwd-page{animation-duration:.01s;animation-delay:0s}.fwd-dim,.fwd-sheet,.fwd-sheet.is-up{transition:none}}
+
+/* typing. 16 px is the smallest size iOS does not zoom into, so the fields never go under it */
+.fwd-fields{flex:1;min-height:0;overflow-y:auto;display:flex;flex-direction:column;gap:calc(8*var(--p));padding:0 calc(18*var(--p)) calc(20*var(--p))}
+.fwd-input{appearance:none;width:100%;border:0;margin:0;padding:calc(14*var(--p));border-radius:calc(14*var(--p));background:#fff;color:#000;font:inherit;font-size:max(16px,calc(17*var(--p)));outline-offset:0}
+.fwd-input:focus-visible{outline:2px solid var(--accent)}
+.fwd-input::placeholder{color:rgba(60,60,67,.45);opacity:1}
+.fwd-area{display:block;flex:none;height:calc(168*var(--p));resize:none}
+.fwd-editbar{padding:calc(16*var(--p)) calc(18*var(--p));gap:calc(8*var(--p))}
+.fwd-editbar button{min-height:calc(44*var(--p));color:var(--accent)}
+.fwd-editbar button:disabled{opacity:.4}
+
+/* the stage: both iPhones side by side; on a phone they share one place and "Make It Mine" brings the Lock Screen */
+.fwd-stage{display:grid;width:min(80vw,20.5rem);margin:2.5rem auto 0}
+.fwd-stage>*{min-width:0}
+.fwd-under{display:grid;justify-items:center;align-items:center;min-height:3.25rem;margin-top:1rem;text-align:center;color:rgba(255,255,255,.7)}
+.fwd-under>*{grid-area:1/1}
+.fwd-under button{min-height:2.75rem;padding:0 1rem;font-weight:600;color:#eea36b}
+@media (max-width:767.98px){
+  .fwd-stage>*{grid-area:1/1;transition:opacity .5s,visibility 0s}
+  .fwd-stage[data-front=app] .fwd-stage-lock,.fwd-stage[data-front=lock] .fwd-stage-app{opacity:0;visibility:hidden;transition:opacity .5s,visibility 0s .5s}
+  .fwd-under[data-front=app] button,.fwd-under[data-front=lock] p{visibility:hidden}
+}
+@media (min-width:768px){
+  .fwd-stage{grid-template-columns:1fr 1fr;gap:clamp(1.5rem,4vw,3.5rem);width:min(100%,43rem);margin-top:3.5rem}
+  .fwd-under button{display:none}
+}
+@media (prefers-reduced-motion:reduce){.fwd-stage>*{transition:none!important}}

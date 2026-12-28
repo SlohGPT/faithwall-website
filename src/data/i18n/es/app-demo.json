@@ -1,0 +1,184 @@
+{
+  "$note": "The drawn FaithWall 3.0 (src/components/app-demo). words = the app's own strings (lproj), verses = the language's Bible (i18n-verses.mjs fill), lists = the five suggestions of VersesFor.swift. section = the site's own words.",
+  "section": {
+    "eyebrow": "Pruébalo",
+    "title": "Cambia tu versículo",
+    "accent": "en tres toques",
+    "text": "Así funciona en la app. Elige cómo te sientes, toca un versículo y luego «Lo quiero».",
+    "onlyInApp": "Esta parte está en la app.",
+    "again": "Cambiar el versículo"
+  },
+  "words": {
+    "home": "Inicio",
+    "settings": "Ajustes",
+    "back": "Atrás",
+    "close": "Cerrar",
+    "change": "Cambia tu versículo",
+    "changeHome": "Cambia tu versículo",
+    "tapOne": "Toca uno o busca en toda la Biblia.",
+    "example": "Juan 3:16 o una palabra",
+    "wellLoved": "Muy queridos",
+    "howAreYou": "¿Cómo estás hoy?",
+    "allBooks": "Todos los libros",
+    "writeOwn": "Escribir el mío",
+    "textStyle": "Estilo de texto",
+    "classic": "Classic",
+    "editText": "Editar texto del versículo",
+    "makeItMine": "Lo quiero",
+    "isSet": "Listo. Desliza desde arriba y mira.",
+    "onLock": "En tu pantalla de bloqueo",
+    "onLockToday": "En tu pantalla de bloqueo · Hoy",
+    "group": "La app FaithWall, dibujada. Puedes usarla.",
+    "reference": "Referencia",
+    "verseText": "Texto del versículo",
+    "refExample": "p. ej. Juan 3:16",
+    "typeHere": "Escribe aquí tu versículo favorito...",
+    "version": "RV1909",
+    "continue": "Continuar",
+    "cancel": "Cancelar",
+    "done": "Listo"
+  },
+  "start": {
+    "$v": "19:23:1",
+    "ref": "Salmo 23:1",
+    "text": "Salmo de David. Jehová es mi pastor; nada me faltará."
+  },
+  "often": [
+    {
+      "$v": "50:4:13",
+      "ref": "Filipenses 4:13",
+      "text": "Todo lo puedo en Cristo que me fortalece."
+    },
+    {
+      "$v": "24:29:11",
+      "ref": "Jeremías 29:11",
+      "text": "Porque yo sé los pensamientos que tengo acerca de vosotros, dice Jehová, pensamientos de paz, y no de mal, para daros el fin que esperáis."
+    }
+  ],
+  "lists": [
+    {
+      "emoji": "😟",
+      "title": "Cuando siento ansiedad",
+      "verses": [
+        {
+          "$v": "60:5:7",
+          "ref": "1 Pedro 5:7",
+          "text": "Echando toda vuestra solicitud en él, porque él tiene cuidado de vosotros."
+        },
+        {
+          "$v": "50:4:6",
+          "ref": "Filipenses 4:6",
+          "text": "Por nada estéis afanosos; sino sean notorias vuestras peticiones delante de Dios en toda oración y ruego, con hacimiento de gracias."
+        },
+        {
+          "$v": "43:14:27",
+          "ref": "Juan 14:27",
+          "text": "La paz os dejo, mi paz os doy: no como el mundo la da, yo os la doy. No se turbe vuestro corazón, ni tenga miedo."
+        },
+        {
+          "$v": "23:41:10",
+          "ref": "Isaías 41:10",
+          "text": "No temas, que yo soy contigo; no desmayes, que yo soy tu Dios que te esfuerzo: siempre te ayudaré, siempre te sustentaré con la diestra de mi justicia."
+        },
+        {
+          "$v": "40:11:28",
+          "ref": "Mateo 11:28",
+          "text": "Venid á mí todos los que estáis trabajados y cargados, que yo os haré descansar."
+        }
+      ]
+    },
+    {
+      "emoji": "🌤",
+      "title": "Esperanza en tiempos difíciles",
+      "verses": [
+        {
+          "$v": "19:34:18",
+          "ref": "Salmo 34:18",
+          "text": "Cercano está Jehová á los quebrantados de corazón; y salvará á los contritos de espíritu."
+        },
+        {
+          "$v": "25:3:22",
+          "ref": "Lamentaciones 3:22",
+          "text": "Es por la misericordia de Jehová que no somos consumidos, porque nunca decayeron sus misericordias."
+        },
+        {
+          "$v": "45:15:13",
+          "ref": "Romanos 15:13",
+          "text": "Y el Dios de esperanza os llene de todo gozo y paz creyendo, para que abundéis en esperanza por la virtud del Espíritu Santo."
+        },
+        {
+          "$v": "19:23:4",
+          "ref": "Salmo 23:4",
+          "text": "Aunque ande en valle de sombra de muerte, no temeré mal alguno; porque tú estarás conmigo: tu vara y tu cayado me infundirán aliento."
+        },
+        {
+          "$v": "43:16:33",
+          "ref": "Juan 16:33",
+          "text": "Estas cosas os he hablado, para que en mí tengáis paz. En el mundo tendréis aflicción: mas confiad, yo he vencido al mundo."
+        }
+      ]
+    },
+    {
+      "emoji": "🧡",
+      "title": "Dios está cerca",
+      "verses": [
+        {
+          "$v": "19:145:18",
+          "ref": "Salmo 145:18",
+          "text": "Cercano está Jehová á todos los que le invocan, á todos los que le invocan de veras."
+        },
+        {
+          "$v": "5:31:8",
+          "ref": "Deuteronomio 31:8",
+          "text": "Y Jehová es el que va delante de ti; él será contigo, no te dejará, ni te desamparará; no temas, ni te intimides."
+        },
+        {
+          "$v": "36:3:17",
+          "ref": "Sofonías 3:17",
+          "text": "Jehová en medio de ti, poderoso, él salvará; gozaráse sobre ti con alegría, callará de amor, se regocijará sobre ti con cantar."
+        },
+        {
+          "$v": "45:8:39",
+          "ref": "Romanos 8:39",
+          "text": "Ni lo alto, ni lo bajo, ni ninguna criatura nos podrá apartar del amor de Dios, que es en Cristo Jesús Señor nuestro."
+        },
+        {
+          "$v": "58:4:16",
+          "ref": "Hebreos 4:16",
+          "text": "Lleguémonos pues confiadamente al trono de la gracia, para alcanzar misericordia, y hallar gracia para el oportuno socorro."
+        }
+      ]
+    },
+    {
+      "emoji": "💪",
+      "title": "Fortaleza",
+      "verses": [
+        {
+          "$v": "23:41:10",
+          "ref": "Isaías 41:10",
+          "text": "No temas, que yo soy contigo; no desmayes, que yo soy tu Dios que te esfuerzo: siempre te ayudaré, siempre te sustentaré con la diestra de mi justicia."
+        },
+        {
+          "$v": "23:40:31",
+          "ref": "Isaías 40:31",
+          "text": "Mas los que esperan á Jehová tendrán nuevas fuerzas; levantarán las alas como águilas; correrán, y no se cansarán; caminarán, y no se fatigarán."
+        },
+        {
+          "$v": "6:1:9",
+          "ref": "Josué 1:9",
+          "text": "Mira que te mando que te esfuerces y seas valiente: no temas ni desmayes, porque Jehová tu Dios será contigo en donde quiera que fueres."
+        },
+        {
+          "$v": "19:46:10",
+          "ref": "Salmo 46:10",
+          "text": "Estad quietos, y conoced que yo soy Dios: ensalzado he de ser entre las gentes, ensalzado seré en la tierra."
+        },
+        {
+          "$v": "49:6:10",
+          "ref": "Efesios 6:10",
+          "text": "Por lo demás, hermanos míos, confortaos en el Señor, y en la potencia de su fortaleza."
+        }
+      ]
+    }
+  ]
+}

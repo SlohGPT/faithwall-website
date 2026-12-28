@@ -1,0 +1,184 @@
+{
+  "$note": "The drawn FaithWall 3.0 (src/components/app-demo). words = the app's own strings (lproj), verses = the language's Bible (i18n-verses.mjs fill), lists = the five suggestions of VersesFor.swift. section = the site's own words.",
+  "section": {
+    "eyebrow": "Try it",
+    "title": "Change your verse",
+    "accent": "in three taps",
+    "text": "This is how it works in the app. Pick how you feel, tap a verse, then Make It Mine.",
+    "onlyInApp": "This part is in the app.",
+    "again": "Change the verse"
+  },
+  "words": {
+    "home": "Home",
+    "settings": "Settings",
+    "back": "Back",
+    "close": "Close",
+    "change": "Change your verse",
+    "changeHome": "Change your Bible verse",
+    "tapOne": "Tap one, or search the whole Bible.",
+    "example": "John 3:16, or a word",
+    "wellLoved": "Well-loved",
+    "howAreYou": "How are you today?",
+    "allBooks": "All books",
+    "writeOwn": "Write my own",
+    "textStyle": "Text Style",
+    "classic": "Classic",
+    "editText": "Edit Verse Text",
+    "makeItMine": "Make It Mine",
+    "isSet": "It is set. Swipe down from the top and look.",
+    "onLock": "On your Lock Screen",
+    "onLockToday": "On your Lock Screen · Today",
+    "group": "The FaithWall app, drawn. You can use it.",
+    "reference": "Reference",
+    "verseText": "Verse Text",
+    "refExample": "e.g. John 3:16",
+    "typeHere": "Type your favorite verse here...",
+    "version": "KJV",
+    "continue": "Continue",
+    "cancel": "Cancel",
+    "done": "Done"
+  },
+  "start": {
+    "$v": "19:23:1",
+    "ref": "Psalm 23:1",
+    "text": "The LORD is my shepherd; I shall not want."
+  },
+  "often": [
+    {
+      "$v": "50:4:13",
+      "ref": "Philippians 4:13",
+      "text": "I can do all things through Christ which strengtheneth me."
+    },
+    {
+      "$v": "24:29:11",
+      "ref": "Jeremiah 29:11",
+      "text": "For I know the thoughts that I think toward you, saith the LORD, thoughts of peace, and not of evil, to give you an expected end."
+    }
+  ],
+  "lists": [
+    {
+      "emoji": "😟",
+      "title": "When I'm anxious",
+      "verses": [
+        {
+          "$v": "60:5:7",
+          "ref": "1 Peter 5:7",
+          "text": "Casting all your care upon him; for he careth for you."
+        },
+        {
+          "$v": "50:4:6",
+          "ref": "Philippians 4:6",
+          "text": "Be careful for nothing; but in every thing by prayer and supplication with thanksgiving let your requests be made known unto God."
+        },
+        {
+          "$v": "43:14:27",
+          "ref": "John 14:27",
+          "text": "Peace I leave with you, my peace I give unto you: not as the world giveth, give I unto you. Let not your heart be troubled, neither let it be afraid."
+        },
+        {
+          "$v": "23:41:10",
+          "ref": "Isaiah 41:10",
+          "text": "Fear thou not; for I am with thee: be not dismayed; for I am thy God: I will strengthen thee; yea, I will help thee; yea, I will uphold thee with the right hand of my righteousness."
+        },
+        {
+          "$v": "40:11:28",
+          "ref": "Matthew 11:28",
+          "text": "Come unto me, all ye that labour and are heavy laden, and I will give you rest."
+        }
+      ]
+    },
+    {
+      "emoji": "🌤",
+      "title": "Hope in a hard season",
+      "verses": [
+        {
+          "$v": "19:34:18",
+          "ref": "Psalm 34:18",
+          "text": "The LORD is nigh unto them that are of a broken heart; and saveth such as be of a contrite spirit."
+        },
+        {
+          "$v": "25:3:22",
+          "ref": "Lamentations 3:22",
+          "text": "It is of the LORD’s mercies that we are not consumed, because his compassions fail not."
+        },
+        {
+          "$v": "45:15:13",
+          "ref": "Romans 15:13",
+          "text": "Now the God of hope fill you with all joy and peace in believing, that ye may abound in hope, through the power of the Holy Ghost."
+        },
+        {
+          "$v": "19:23:4",
+          "ref": "Psalm 23:4",
+          "text": "Yea, though I walk through the valley of the shadow of death, I will fear no evil: for thou art with me; thy rod and thy staff they comfort me."
+        },
+        {
+          "$v": "43:16:33",
+          "ref": "John 16:33",
+          "text": "These things I have spoken unto you, that in me ye might have peace. In the world ye shall have tribulation: but be of good cheer; I have overcome the world."
+        }
+      ]
+    },
+    {
+      "emoji": "🧡",
+      "title": "God is near",
+      "verses": [
+        {
+          "$v": "19:145:18",
+          "ref": "Psalm 145:18",
+          "text": "The LORD is nigh unto all them that call upon him, to all that call upon him in truth."
+        },
+        {
+          "$v": "5:31:8",
+          "ref": "Deuteronomy 31:8",
+          "text": "And the LORD, he it is that doth go before thee; he will be with thee, he will not fail thee, neither forsake thee: fear not, neither be dismayed."
+        },
+        {
+          "$v": "36:3:17",
+          "ref": "Zephaniah 3:17",
+          "text": "The LORD thy God in the midst of thee is mighty; he will save, he will rejoice over thee with joy; he will rest in his love, he will joy over thee with singing."
+        },
+        {
+          "$v": "45:8:39",
+          "ref": "Romans 8:39",
+          "text": "Nor height, nor depth, nor any other creature, shall be able to separate us from the love of God, which is in Christ Jesus our Lord."
+        },
+        {
+          "$v": "58:4:16",
+          "ref": "Hebrews 4:16",
+          "text": "Let us therefore come boldly unto the throne of grace, that we may obtain mercy, and find grace to help in time of need."
+        }
+      ]
+    },
+    {
+      "emoji": "💪",
+      "title": "Strength",
+      "verses": [
+        {
+          "$v": "23:41:10",
+          "ref": "Isaiah 41:10",
+          "text": "Fear thou not; for I am with thee: be not dismayed; for I am thy God: I will strengthen thee; yea, I will help thee; yea, I will uphold thee with the right hand of my righteousness."
+        },
+        {
+          "$v": "23:40:31",
+          "ref": "Isaiah 40:31",
+          "text": "But they that wait upon the LORD shall renew their strength; they shall mount up with wings as eagles; they shall run, and not be weary; and they shall walk, and not faint."
+        },
+        {
+          "$v": "6:1:9",
+          "ref": "Joshua 1:9",
+          "text": "Have not I commanded thee? Be strong and of a good courage; be not afraid, neither be thou dismayed: for the LORD thy God is with thee whithersoever thou goest."
+        },
+        {
+          "$v": "19:46:10",
+          "ref": "Psalm 46:10",
+          "text": "Be still, and know that I am God: I will be exalted among the heathen, I will be exalted in the earth."
+        },
+        {
+          "$v": "49:6:10",
+          "ref": "Ephesians 6:10",
+          "text": "Finally, my brethren, be strong in the Lord, and in the power of his might."
+        }
+      ]
+    }
+  ]
+}

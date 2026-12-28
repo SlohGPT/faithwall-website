@@ -4,6 +4,7 @@
  */
 export const APP_PHOTOS = {
   'three-crosses': { file: 'three-crosses', name: 'Three Crosses' },
+  'evening-shore': { file: 'evening-shore', name: 'Evening Shore' },
   'evening-prayer': { file: 'evening-prayer', name: 'Evening Prayer' },
   steadfast: { file: 'steadfast', name: 'Steadfast' },
   'unto-the-hills': { file: 'unto-the-hills', name: 'Unto the Hills' },

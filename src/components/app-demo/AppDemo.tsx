@@ -1,7 +1,9 @@
-import { useCallback, useEffect, useRef, useState, type ReactNode } from 'react';
+import { useState, type ReactNode } from 'react';
 import DeviceMockup from '../DeviceMockup';
-import copy from '../../data/appDemo/en.json';
+import en from '../../data/i18n/en/app-demo.json';
+import { useCopy } from '../../i18n/LangContext';
 import { useLockDate } from '../showcase/utils';
+import type { AppDemoState, DemoVerse, Page } from './useAppDemo';
 import './app-demo.css';
 
 /**
@@ -9,41 +11,11 @@ import './app-demo.css';
  * and the Lock Screen it lands on. No screenshots. Modelled on the app's code (CalmVersePage, CalmVerseBrowse, CalmParts,
  * CalmVersePicked, ContentView, MainTabView, WallpaperRenderer, app commit 7f65848): the same words, order, sizes in
  * points (`--p` = 1 pt on a 393 pt wide iPhone), corners and colours. When a screen changes in the app, change it here too.
- * The words and verses are in src/data/appDemo.
+ * The words are the app's own strings in each language, the verses come from that language's Bible (i18n/<lang>/app-demo.json).
+ * What only the app can do (search, all books, text style, settings) answers a tap with one line under the phones.
  */
-export interface DemoVerse {
-  ref: string;
-  text: string;
-}
-type Page = { name: 'home' } | { name: 'choose' } | { name: 'list'; list: number } | { name: 'picked'; verse: DemoVerse; from: Page };
-
-const t = copy.words;
 const SHORE = '/app/photos/evening-shore.webp';
-
-export function useAppDemo() {
-  const [verse, setVerse] = useState<DemoVerse>(copy.start);
-  const [page, setPage] = useState<Page>({ name: 'choose' });
-  const [justSet, setJustSet] = useState(false);
-  // On a phone-sized page the two iPhones share one place; this says which one is in front.
-  const [front, setFront] = useState<'app' | 'lock'>('app');
-  const timer = useRef<number>();
-  useEffect(() => () => window.clearTimeout(timer.current), []);
-
-  const save = useCallback((v: DemoVerse) => {
-    setVerse(v);
-    setJustSet(true);
-    setPage({ name: 'home' });
-    window.clearTimeout(timer.current);
-    timer.current = window.setTimeout(() => setFront('lock'), 1100);
-  }, []);
-  const change = useCallback(() => {
-    window.clearTimeout(timer.current);
-    setFront('app');
-    setPage({ name: 'choose' });
-  }, []);
-  return { verse, page, setPage, justSet, front, save, change };
-}
-export type AppDemoState = ReturnType<typeof useAppDemo>;
+const useWords = () => useCopy('app-demo', en).words;
 
 /* ---------- symbols, drawn after the app's ---------- */
 const stroke = { fill: 'none', stroke: 'currentColor', strokeLinecap: 'round', strokeLinejoin: 'round' } as const;
@@ -82,6 +54,7 @@ const Gear = () => (
 
 /* ---------- the parts of the app's pages ---------- */
 function Bar({ title, onBack, onClose }: { title?: string; onBack: () => void; onClose: () => void }) {
+  const t = useWords();
   return (
     <div className="fwd-bar">
       <button type="button" className="fwd-icon" onClick={onBack} aria-label={t.back}><Back /></button>
@@ -98,14 +71,14 @@ function VerseCard({ verse, onPick }: { verse: DemoVerse; onPick: (v: DemoVerse)
     </button>
   );
 }
-function Row({ emoji, title, value }: { emoji: string; title: string; value?: string }) {
+function Row({ emoji, title, value, onTap }: { emoji: string; title: string; value?: string; onTap: () => void }) {
   return (
-    <div className="fwd-row">
+    <button type="button" className="fwd-row" onClick={onTap}>
       <span className="fwd-row-emoji" aria-hidden="true">{emoji}</span>
       <span className="fwd-row-title">{title}</span>
       {value && <span className="fwd-row-value">{value}</span>}
       <span className="fwd-row-more"><Forward /></span>
-    </div>
+    </button>
   );
 }
 
@@ -127,6 +100,7 @@ function useFade(verse: DemoVerse) {
 }
 
 export function DemoLockPhone({ demo }: { demo: AppDemoState }) {
+  const t = useWords();
   const date = useLockDate();
   const { now, was, n } = useFade(demo.verse);
   return (
@@ -151,6 +125,7 @@ function LockPicture({ verse, date }: { verse: DemoVerse; date: string }) {
 }
 
 function Home({ demo }: { demo: AppDemoState }) {
+  const t = useWords();
   return (
     <div className="fwd-home">
       <p className="fwd-home-title">FaithWall</p>
@@ -168,16 +143,18 @@ function Home({ demo }: { demo: AppDemoState }) {
           <span>{t.changeHome}</span>
           <Forward size={17} />
         </button>
-        <div className="fwd-tabs" aria-hidden="true">
+        <div className="fwd-tabs">
           <span className="is-on"><House />{t.home}</span>
-          <span><Gear />{t.settings}</span>
+          <button type="button" onClick={demo.onlyInApp}><Gear />{t.settings}</button>
         </div>
       </div>
     </div>
   );
 }
 
-function Choose({ onPick, onList, onClose }: { onPick: (v: DemoVerse) => void; onList: (i: number) => void; onClose: () => void }) {
+function Choose({ onPick, onList, onWrite, onOther, onClose }: { onPick: (v: DemoVerse) => void; onList: (i: number) => void; onWrite: () => void; onOther: () => void; onClose: () => void }) {
+  const copy = useCopy('app-demo', en);
+  const t = copy.words;
   return (
     <>
       <div className="fwd-top">
@@ -188,9 +165,9 @@ function Choose({ onPick, onList, onClose }: { onPick: (v: DemoVerse) => void; o
           </div>
           <button type="button" className="fwd-icon fwd-icon-dark" onClick={onClose} aria-label={t.close}><Close /></button>
         </div>
-        <div className="fwd-search" aria-hidden="true">
-          <span className="fwd-field"><Search />{t.example}</span>
-          <span className="fwd-version">{copy.bible}<Down /></span>
+        <div className="fwd-search">
+          <button type="button" className="fwd-field" onClick={onOther}><Search /><span>{t.example}</span></button>
+          <button type="button" className="fwd-version" onClick={onOther}>{t.version}<Down /></button>
         </div>
       </div>
       <div className="fwd-scroll">
@@ -202,17 +179,72 @@ function Choose({ onPick, onList, onClose }: { onPick: (v: DemoVerse) => void; o
             <button type="button" key={l.title} className="fwd-chip" onClick={() => onList(i)}>{l.emoji} {l.title}</button>
           ))}
         </div>
-        <div className="fwd-group" aria-hidden="true">
-          <Row emoji="📚" title={t.allBooks} />
+        <div className="fwd-group">
+          <Row emoji="📚" title={t.allBooks} onTap={onOther} />
           <i />
-          <Row emoji="✏️" title={t.writeOwn} />
+          <Row emoji="✏️" title={t.writeOwn} onTap={onWrite} />
         </div>
       </div>
     </>
   );
 }
 
+/** "Write my own" and "Edit Verse Text" share the fields. What is typed stays on this page. */
+function Fields({ value, onChange, withRef }: { value: DemoVerse; onChange: (v: DemoVerse) => void; withRef: boolean }) {
+  const t = useWords();
+  return (
+    <div className="fwd-fields">
+      <p className="fwd-header">{withRef ? t.reference : value.ref}</p>
+      {withRef && <input className="fwd-input" value={value.ref} placeholder={t.refExample} aria-label={t.reference} maxLength={40} autoComplete="off" onChange={(e) => onChange({ ...value, ref: e.target.value })} />}
+      {withRef && <p className="fwd-header">{t.verseText}</p>}
+      <textarea className="fwd-input fwd-area" value={value.text} placeholder={t.typeHere} aria-label={t.verseText} maxLength={280} onChange={(e) => onChange({ ...value, text: e.target.value })} />
+    </div>
+  );
+}
+
+/** One page of the app that stands still, for the pictures in other sections. */
+export function DemoStill({ show, children }: { show: 'choose' | 'picked'; children?: ReactNode }) {
+  const copy = useCopy('app-demo', en);
+  const date = useLockDate();
+  const none = () => {};
+  return (
+    <DeviceMockup device="iphone" width={1290} height={2796} showUi ui="home" uiTone="dark" dateLabel="" variant="showcase">
+      <div className="fwd" {...{ inert: '' }}>
+        <div className="fwd-dim is-up" />
+        <div className="fwd-sheet is-up">
+          {show === 'choose' ? (
+            <Choose onPick={none} onList={none} onWrite={none} onOther={none} onClose={none} />
+          ) : (
+            <Picked verse={copy.often[0]} date={date} onBack={none} onClose={none} onSave={none} onOther={none} onEdit={none} />
+          )}
+        </div>
+        {children}
+      </div>
+    </DeviceMockup>
+  );
+}
+
+function Picked({ verse, date, onBack, onClose, onSave, onOther, onEdit }: Record<'onBack' | 'onClose' | 'onSave' | 'onOther' | 'onEdit', () => void> & { verse: DemoVerse; date: string }) {
+  const t = useWords();
+  return (
+    <div className="fwd-page">
+      <Bar onBack={onBack} onClose={onClose} />
+      <div className="fwd-picked">
+        <LockPicture verse={verse} date={date} />
+        <div className="fwd-group">
+          <Row emoji="✍️" title={t.textStyle} value={t.classic} onTap={onOther} />
+          <i />
+          <Row emoji="✏️" title={t.editText} onTap={onEdit} />
+        </div>
+      </div>
+      <button type="button" className="fwd-main" onClick={onSave}>{t.makeItMine}</button>
+    </div>
+  );
+}
+
 export function DemoAppPhone({ demo }: { demo: AppDemoState }) {
+  const copy = useCopy('app-demo', en);
+  const t = copy.words;
   const { page, setPage } = demo;
   const date = useLockDate();
   const sheet = page.name !== 'home';
@@ -220,6 +252,7 @@ export function DemoAppPhone({ demo }: { demo: AppDemoState }) {
   const [last, setLast] = useState<Page>(page);
   if (sheet && last !== page) setLast(page);
   const shown = sheet ? page : last;
+  const [own, setOwn] = useState<DemoVerse>({ ref: '', text: '' });
   const close = () => setPage({ name: 'home' });
   const pick = (verse: DemoVerse) => setPage({ name: 'picked', verse, from: page });
 
@@ -229,25 +262,41 @@ export function DemoAppPhone({ demo }: { demo: AppDemoState }) {
         <div {...(sheet ? { inert: '' } : {})} aria-hidden={sheet || undefined}><Home demo={demo} /></div>
         <div className={`fwd-dim ${sheet ? 'is-up' : ''}`} />
         <div className={`fwd-sheet ${sheet ? 'is-up' : ''}`} {...(sheet ? {} : { inert: '' })} aria-hidden={!sheet || undefined}>
-          {shown.name === 'choose' && <Choose onPick={pick} onList={(list) => setPage({ name: 'list', list })} onClose={close} />}
+          {shown.name === 'choose' && (
+            <Choose onPick={pick} onList={(list) => setPage({ name: 'list', list })} onWrite={() => setPage({ name: 'write' })} onOther={demo.onlyInApp} onClose={close} />
+          )}
           {shown.name === 'list' && (
             <div className="fwd-page">
               <Bar title={copy.lists[shown.list].title} onBack={() => setPage({ name: 'choose' })} onClose={close} />
               <div className="fwd-scroll">{copy.lists[shown.list].verses.map((v) => <VerseCard key={v.ref} verse={v} onPick={pick} />)}</div>
             </div>
           )}
-          {shown.name === 'picked' && (
+          {shown.name === 'write' && (
             <div className="fwd-page">
-              <Bar onBack={() => setPage(shown.from)} onClose={close} />
-              <div className="fwd-picked">
-                <LockPicture verse={shown.verse} date={date} />
-                <div className="fwd-group" aria-hidden="true">
-                  <Row emoji="✍️" title={t.textStyle} value={t.classic} />
-                  <i />
-                  <Row emoji="✏️" title={t.editText} />
-                </div>
+              <Bar title={t.writeOwn} onBack={() => setPage({ name: 'choose' })} onClose={close} />
+              <Fields value={own} onChange={setOwn} withRef />
+              <button type="button" className="fwd-main" disabled={!own.text.trim() || !own.ref.trim()} onClick={() => pick({ ...own })}>{t.continue}</button>
+            </div>
+          )}
+          {shown.name === 'picked' && (
+            <Picked
+              verse={shown.verse}
+              date={date}
+              onBack={() => setPage(shown.from)}
+              onClose={close}
+              onSave={() => demo.save(shown.verse)}
+              onOther={demo.onlyInApp}
+              onEdit={() => setPage({ name: 'edit', verse: shown.verse, draft: shown.verse, from: shown.from })}
+            />
+          )}
+          {shown.name === 'edit' && (
+            <div className="fwd-page">
+              <div className="fwd-bar fwd-editbar">
+                <button type="button" onClick={() => setPage({ name: 'picked', verse: shown.verse, from: shown.from })}>{t.cancel}</button>
+                <p className="fwd-bar-title">{t.editText}</p>
+                <button type="button" disabled={!shown.draft.text.trim()} onClick={() => setPage({ name: 'picked', verse: shown.draft, from: shown.from })}><b>{t.done}</b></button>
               </div>
-              <button type="button" className="fwd-main" onClick={() => demo.save(shown.verse)}>{t.makeItMine}</button>
+              <Fields value={shown.draft} onChange={(draft) => setPage({ ...shown, draft })} withRef={shown.from.name === 'write'} />
             </div>
           )}
         </div>
