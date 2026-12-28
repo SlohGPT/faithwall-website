@@ -50,8 +50,6 @@
     },
     "sub": "{translations}개 번역본에서 원하는 구절을 고르면 FaithWall이 iPhone 잠금 화면 배경화면으로 설정해 줘요. 바꾸고 싶을 때 언제든 바꿀 수 있어요.",
     "listedAs": "App Store 등록명: {storeName}",
-    "tryIt": "직접 해 보세요: 구절을 누른 다음 ‘내 것으로 만들기’를 누르세요.",
-    "tryAgain": "구절 바꾸기",
     "stageLabel": "FaithWall 예시: 직접 고른 성경 구절이 보이는 iPhone 잠금 화면, 그리고 고른 구절을 보여 주는 홈 화면 위젯(‘구절 자동 변경’을 켜면 새 구절로 바뀌어요)",
     "labels": {
       "widget": "위젯",

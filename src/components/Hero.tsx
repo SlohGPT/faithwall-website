@@ -1,11 +1,15 @@
-import { ChevronRight } from 'lucide-react';
+import { useEffect, useState } from 'react';
+import { BookOpen, ChevronRight, Languages, Smartphone } from 'lucide-react';
 import AppStoreButton, { CTA_BUTTON_CLASS } from './AppStoreButton';
 import { RatingLine } from './AppNudge';
 import facts from '../data/facts.json';
 import en from '../data/i18n/en/home.json';
+import { useShowcaseVerses } from '../data/showcaseVerses';
 import { useAppStoreUrl, useCopy, useIsLocalized, useLangSite, useNumberFormat } from '../i18n/LangContext';
 import { fill, localNumber, splitAt } from '../i18n/format';
-import { DemoAppPhone, DemoLockPhone, useAppDemo } from './app-demo/AppDemo';
+import AppLockScreen from './showcase/AppLockScreen';
+import HomeScreenPhone from './showcase/HomeScreen';
+import { useMediaQuery, usePageVisible, usePrefersReducedMotion } from './showcase/utils';
 import CrossPattern from './ui/CrossPattern';
 import GlowDisc from './ui/GlowDisc';
 
@@ -17,9 +21,11 @@ import GlowDisc from './ui/GlowDisc';
  *    from the viewport height (and is width-limited so the text column is never squeezed), so the whole front
  *    phone is always visible.
  *  - "stacked" (phones, portrait tablets, narrow windows): text first, phones underneath. The stage takes the
- *    whole height it needs: the drawn app is there to be used, so it is never cut.
+ *    rest of the first screen (flex:1) and clips the phone at its bottom edge with a fade, so the top of the
+ *    phone peeks in under the CTA (or shows whole when the screen is tall enough).
  *
- * The phones are drawn and usable (app-demo/AppDemo.tsx): the app and the Lock Screen it sets.
+ * Everything in the stage is sized from --H (stage height): front phone width .412 H (height .86 H, from
+ * DeviceMockup's real aspect: screen 93.2 cqw wide x 202.0 tall + 6.8 frame = W/H 0.479), back phone .36 H.
  * Nav bottom edge measured in the browser (see report): 68px below 768px, 80px at md, 92px from 1024px,
  * plus env(safe-area-inset-top) and the browser URL-bar inset.
  */
@@ -37,24 +43,29 @@ const HERO_CSS = `
 .hero-ctas{justify-content:center}
 .hero-rating{justify-content:center}
 
-/* phones: one place for both iPhones, the app first; "Make It Mine" brings the Lock Screen to the front */
-.hero-stage{margin-top:calc(var(--gap)*1.4);padding-bottom:2.5rem}
-.hero-phones{display:grid;width:min(80vw,20.5rem);margin-inline:auto}
-.hero-app,.hero-lock{grid-area:1/1;min-width:0;transition:opacity .5s,visibility 0s}
-.hero-stage[data-front=app] .hero-lock,.hero-stage[data-front=lock] .hero-app{opacity:0;visibility:hidden;transition:opacity .5s,visibility 0s .5s}
-.hero-try{display:grid;justify-items:center;margin-top:1.25rem;font-size:1rem;line-height:1.5;color:rgba(255,255,255,.7);text-align:center}
-.hero-try>*{grid-area:1/1}
-.hero-try-lock{min-height:2.75rem;margin-top:-.6rem;font-weight:600;color:#eea36b}
-.hero-stage[data-front=app] .hero-try-lock,.hero-stage[data-front=lock] .hero-try-app{visibility:hidden}
+.hero-stage{--H:calc(clamp(14rem,66vw,18rem)/.412);position:relative;flex:1 1 0;min-height:9rem;margin-top:var(--gap);overflow:hidden;container-type:size}
+.hero-comp{position:absolute;top:0;left:50%;width:calc(var(--H)*.412);height:var(--H);transform:translateX(-50%)}
+.hero-front{position:absolute;z-index:20;right:0;top:calc(var(--H)*.03);width:calc(var(--H)*.412)}
+.hero-back{position:absolute;z-index:10;left:0;top:calc(var(--H)*.14);width:calc(var(--H)*.36);transform:rotate(-6deg);display:none}
+.hero-back-dim{filter:brightness(.86)}
+.hero-label{display:none;position:absolute;z-index:30;font-size:clamp(.625rem,calc(var(--H)*.0185),.8125rem);line-height:1.3;white-space:nowrap;padding:.5em .85em;border-radius:.9em;border:1px solid rgba(255,255,255,.12);background:rgba(20,20,28,.88);box-shadow:0 12px 30px -10px rgba(0,0,0,.7),inset 0 1px 0 rgba(255,255,255,.06)}
+.hero-label-widget{left:0;top:0}
+.hero-label-lock{right:calc(var(--H)*.206);top:0;transform:translateX(50%)}
+.hero-chips{display:none}
+.hero-chip{display:inline-flex;align-items:center;gap:.55em;font-size:clamp(.75rem,calc(var(--H)*.0195),.9rem);font-weight:600;line-height:1;white-space:nowrap;color:rgba(255,255,255,.92);padding:.45em 1.05em .45em .5em;border-radius:999px;border:1px solid rgba(255,255,255,.14);background:rgba(20,20,28,.9);box-shadow:0 12px 30px -10px rgba(0,0,0,.7),inset 0 1px 0 rgba(255,255,255,.07)}
+.hero-chip-ico{display:inline-flex;align-items:center;justify-content:center;width:1.8em;height:1.8em;border-radius:999px;background:rgba(217,123,59,.2);color:#eea36b}
+.hero-chip-ico svg{width:1em;height:1em}
+.hero-fade{position:absolute;z-index:25;inset-inline:0;bottom:0;height:4.5rem;pointer-events:none}
 
 @media (min-width:768px){
   .hero-text{padding-inline:1rem}
   .hero-h1{font-size:clamp(2.75rem,1.4rem + 3.4vw,3.5rem)}
   .hero-sub{font-size:1.125rem}
-  .hero-phones{grid-template-columns:1fr 1fr;gap:1.5rem;width:min(100%,42rem)}
-  .hero-stage .hero-app,.hero-stage .hero-lock{grid-area:auto;opacity:1!important;visibility:visible!important}
-  .hero-stage .hero-try-app{visibility:visible!important}
-  .hero-stage .hero-try-lock{display:none}
+  .hero-stage{--H:clamp(34rem,calc(100cqh - .5rem),50rem);min-height:18rem}
+  .hero-comp{width:calc(var(--H)*.75)}
+  .hero-front{top:calc(var(--H)*.09)}
+  .hero-back{display:block}
+  .hero-label{display:block}
 }
 
 @media (min-width:1024px) and (min-aspect-ratio:11/10){
@@ -63,26 +74,133 @@ const HERO_CSS = `
   .hero-h1{font-size:max(2.25rem,min(8.4cqw,calc(var(--svh)*6.4),4.5rem))}
   .hero-sub{font-size:clamp(1rem,calc(.55rem + .55vw + var(--svh)*.4),1.3rem);margin-inline:0}
   .hero-ctas,.hero-rating{justify-content:flex-start}
-  .hero-stage{--h:clamp(27rem,min(calc(var(--svh)*100 - var(--nav) - 6rem),calc(min(100vw,1500px)*.49)),46rem);flex:none;margin-top:0;padding-bottom:0}
-  .hero-phones{width:auto;grid-template-columns:repeat(2,calc(var(--h)*.479));gap:clamp(1rem,1.6vw,1.75rem)}
+  .hero-stage{--H:clamp(30rem,min(calc(var(--svh)*100 - var(--nav) - 2.5rem),calc(min(100vw,1600px)*.52)),49rem);flex:none;width:calc(var(--H)*.75);height:var(--H);min-height:0;margin-top:0;overflow:visible;container-type:normal}
+  .hero-comp{inset:0;left:0;width:100%;height:100%;transform:none}
+  .hero-fade{display:none}
+}
+
+/* the chip row needs room under the phones: tall enough viewports only */
+@media (min-width:1024px) and (min-aspect-ratio:11/10) and (min-height:781px){
+  .hero-chips{display:flex;position:absolute;z-index:30;left:0;right:0;bottom:calc(var(--H)*-.025);justify-content:space-between;gap:.5rem}
 }
 `;
 
+// Widget demo loop: the Home Screen widget starts with the user's verse (Day 1 = the Lock Screen verse), then shows
+// the next verses one at a time. First render (server and client) is day 1, verse 0.
+const LOOP_MS = 4000;
+
 const AVATARS = ['/assets/avatars/avatar-1-72.webp', '/assets/avatars/avatar-2-72.webp', '/assets/avatars/avatar-3-72.webp'];
 
-function PhoneStage() {
-  const demo = useAppDemo();
-  const t = useCopy('home', en).hero;
+function useWidgetLoop(count: number) {
+  const reduced = usePrefersReducedMotion();
+  const backShown = useMediaQuery('(min-width: 768px)');
+  const visible = usePageVisible();
+  const [paused, setPaused] = useState(false);
+  const [index, setIndex] = useState(0);
+
+  const running = backShown && visible && !reduced && !paused;
+
+  useEffect(() => {
+    if (!running) return;
+    const id = setInterval(() => setIndex((i) => (i + 1) % count), LOOP_MS);
+    return () => clearInterval(id);
+  }, [running, count]);
+
+  // Reduced motion: back to the static first state.
+  useEffect(() => {
+    if (reduced) setIndex(0);
+  }, [reduced]);
+
+  return { index, setPaused };
+}
+
+function DayCounter({ index, count }: { index: number; count: number }) {
+  const t = useCopy('home', en).hero.labels;
   return (
-    <div className="hero-stage animate-fade-in-slide" data-front={demo.front}>
-      <div className="hero-phones">
-        <div className="hero-app" data-hero-front><DemoAppPhone demo={demo} /></div>
-        <div className="hero-lock"><DemoLockPhone demo={demo} /></div>
+    <span className="grid" aria-hidden="true">
+      {Array.from({ length: count }, (_, i) => (
+        <span
+          key={i}
+          className="col-start-1 row-start-1 text-brand transition-opacity duration-500"
+          style={{ opacity: i === index ? 1 : 0 }}
+        >
+          {fill(i === 0 ? t.dayYourVerse : t.dayNextVerse, { n: i + 1 })}
+        </span>
+      ))}
+    </span>
+  );
+}
+
+function PhoneStage() {
+  const t = useCopy('home', en).hero;
+  const verses = useShowcaseVerses();
+  const { index, setPaused } = useWidgetLoop(verses.length);
+  const translations = splitAt(t.chips.translations, 'translations');
+  const appLanguages = splitAt(t.chips.appLanguages, 'languages');
+  const lockVerse = verses[0];
+
+  return (
+    <div
+      role="img"
+      aria-label={t.stageLabel}
+      className="hero-stage animate-fade-in-slide"
+      onPointerEnter={(e) => e.pointerType === 'mouse' && setPaused(true)}
+      onPointerLeave={(e) => e.pointerType === 'mouse' && setPaused(false)}
+      onFocusCapture={() => setPaused(true)}
+      onBlurCapture={() => setPaused(false)}
+    >
+      <div className="hero-comp">
+        {/* soft brand glow behind the phones */}
+        <div
+          aria-hidden="true"
+          className="pointer-events-none absolute left-1/2 top-1/2 h-[115%] w-[130%] -translate-x-1/2 -translate-y-1/2 rounded-full"
+          style={{ background: 'radial-gradient(closest-side,rgba(217,123,59,0.22),rgba(217,123,59,0.07) 58%,transparent)' }}
+        />
+
+        {/* back phone: Home Screen with the medium widget (tablet width and up) */}
+        <div className="hero-back" data-hero-back>
+          <div className="hero-back-dim">
+            <HomeScreenPhone verse={verses[index]} wallpaper="dawn" />
+          </div>
+        </div>
+
+        {/* front phone: Lock Screen. The wallpaper is one verse the user picks, so it never changes here. */}
+        <div className="hero-front" data-hero-front>
+          <AppLockScreen verse={lockVerse} wallpaper="dawn" />
+        </div>
+
+        <div aria-hidden="true" className="hero-label hero-label-widget text-white/90">
+          <div>
+            <span className="font-semibold text-white">{t.labels.widget}</span>
+            <span className="text-white/40">{' · '}</span>
+            <span className="text-white/70">{t.labels.autoRotateOn}</span>
+          </div>
+          <DayCounter index={index} count={verses.length} />
+        </div>
+        <div aria-hidden="true" className="hero-label hero-label-lock text-white/90">
+          <span className="font-semibold text-white">{t.labels.lockScreen}</span>
+          <span className="text-white/40">{' · '}</span>
+          <span className="text-white/70">{t.labels.verseYouPick}</span>
+        </div>
+        {/* feature chips: true facts from facts.json, in a row under the phones (wide layout only), never on a screen */}
+        <div aria-hidden="true" className="hero-chips">
+          <div className="hero-chip">
+            <span className="hero-chip-ico"><BookOpen /></span>
+            {translations[0]}{facts.translationCount}{translations[1]}
+          </div>
+          <div className="hero-chip">
+            <span className="hero-chip-ico"><Languages /></span>
+            {appLanguages[0]}{facts.uiLanguageCount}{appLanguages[1]}
+          </div>
+          <div className="hero-chip">
+            <span className="hero-chip-ico"><Smartphone /></span>
+            {t.chips.lockOrWidget}
+          </div>
+        </div>
       </div>
-      <p className="hero-try">
-        <span className="hero-try-app">{t.tryIt}</span>
-        <button type="button" className="hero-try-lock" onClick={demo.change}>{t.tryAgain}</button>
-      </p>
+
+      {/* stacked layouts: the phone melts into the page where the first screen ends */}
+      <div aria-hidden="true" className="hero-fade bg-gradient-to-t from-surface to-transparent" />
     </div>
   );
 }

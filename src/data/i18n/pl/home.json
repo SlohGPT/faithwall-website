@@ -50,8 +50,6 @@
     },
     "sub": "Wybierz dowolny werset z {translations} przekładów, a FaithWall ustawi go jako tapetę ekranu blokady iPhone’a. Zmieniasz go, kiedy chcesz.",
     "listedAs": "W App Store pod nazwą {storeName}",
-    "tryIt": "Wypróbuj: dotknij wersetu, a potem „Wybieram to”.",
-    "tryAgain": "Zmień werset",
     "stageLabel": "Przykład FaithWall: ekran blokady iPhone’a z wybranym wersetem biblijnym oraz widżet na ekranie początkowym, który pokazuje twój werset (może pokazywać inne wersety, jeśli włączysz „Automatycznie zmieniaj wersety”)",
     "labels": {
       "widget": "Widżet",

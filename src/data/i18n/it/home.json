@@ -50,8 +50,6 @@
     },
     "sub": "Scegli un versetto qualsiasi tra {translations} traduzioni e FaithWall lo imposta come sfondo della schermata di blocco del tuo iPhone. Lo cambi quando vuoi.",
     "listedAs": "Sull’App Store si chiama {storeName}",
-    "tryIt": "Provala: tocca un versetto, poi «Lo voglio».",
-    "tryAgain": "Cambia il versetto",
     "stageLabel": "Esempio di FaithWall: la schermata di blocco di un iPhone con un versetto biblico scelto e un widget sulla schermata Home che mostra il tuo versetto (può mostrare altri versetti se attivi «Ruota i versetti automaticamente»)",
     "labels": {
       "widget": "Widget",

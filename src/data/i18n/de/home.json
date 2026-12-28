@@ -50,8 +50,6 @@
     },
     "sub": "Wähle einen beliebigen Vers aus {translations} Übersetzungen, und FaithWall macht ihn zum Hintergrundbild deines iPhone-Sperrbildschirms. Wechsle ihn, wann immer du willst.",
     "listedAs": "Im App Store unter dem Namen {storeName}",
-    "tryIt": "Probier es aus: Tippe auf einen Vers, dann auf „Das nehme ich“.",
-    "tryAgain": "Vers ändern",
     "stageLabel": "FaithWall-Beispiel: ein iPhone-Sperrbildschirm mit einem gewählten Bibelvers und ein Home-Bildschirm-Widget, das deinen Vers zeigt (es kann andere Verse zeigen, wenn du „Verse automatisch wechseln“ einschaltest)",
     "labels": {
       "widget": "Widget",

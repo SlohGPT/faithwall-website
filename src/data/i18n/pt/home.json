@@ -50,8 +50,6 @@
     },
     "sub": "Escolha qualquer versículo em {translations} traduções e o FaithWall o coloca como papel de parede da tela de bloqueio do seu iPhone. Troque quando quiser.",
     "listedAs": "Na App Store, aparece como {storeName}",
-    "tryIt": "Experimente: toque em um versículo e depois em “Quero esse”.",
-    "tryAgain": "Trocar o versículo",
     "stageLabel": "Exemplo do FaithWall: a tela de bloqueio de um iPhone com um versículo bíblico escolhido e um widget na tela de início que mostra o seu versículo (pode mostrar outros versículos se você ativar “Rotacionar versículos automaticamente”)",
     "labels": {
       "widget": "Widget",
