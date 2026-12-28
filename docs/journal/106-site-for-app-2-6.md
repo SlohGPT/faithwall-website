@@ -26,7 +26,7 @@ Pulled by script: every sentence about the app in all posts, guides, compare pag
 | /blog/new-year-bible-verses-lock-screen | 2027 list, 1 January first | Yes | Yes | Left alone |
 | All pages | 34 translations, 10 app languages, iOS 15 and 16, widget sizes and times, iPhone only | Yes | Yes | Left alone |
 | /random-bible-verse and its languages | Two old widget sentences | No | No | Frozen until 2027-01-08 (p112) |
-| /privacy-policy, /terms-of-use, /eula | A few app descriptions are out of date | No | No | Karol's decision (`TODO-KAROL.md`) |
+| /privacy-policy, /terms-of-use, /eula | Widget called "rotating" or "random" | No | No | Corrected and live on 2026-12-28; two data paragraphs wait for Karol (`TODO-KAROL.md`) |
 | Any page | Files, folders, "Replace", camera, iPad, hourly wallpaper | Not on the site | | Nothing to do |
 
 One-sentence fact corrections move no dates (precedent p78), so page-checks prints an honest-dates warning for the touched posts.
