@@ -103,7 +103,7 @@ export function AppSection({ id, title, children, aside }: { id: string; title: 
       <h2 id={`${id}-h`} className="text-2xl md:text-3xl font-bold text-white tracking-tight [text-wrap:balance]">{title}</h2>
       <div className={aside ? 'mt-4 gap-10 md:flex md:items-start' : 'mt-4'}>
         <div className="min-w-0 max-w-2xl flex-1 space-y-4 leading-relaxed text-white/70">{children}</div>
-        {aside && <div className="mt-8 md:mt-0 md:w-[240px] md:flex-none">{aside}</div>}
+        {aside && <div className="mx-auto mt-8 w-[min(62vw,240px)] md:mt-0 md:w-[240px] md:flex-none">{aside}</div>}
       </div>
     </section>
   );

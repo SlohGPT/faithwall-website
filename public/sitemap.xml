@@ -24,6 +24,30 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://faithwall.app/features/change-your-verse</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://faithwall.app/features/daily-verse</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://faithwall.app/features/wallpapers</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://faithwall.app/features/widgets</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://faithwall.app/help</loc>
     <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>

@@ -8,6 +8,8 @@
 .fwd button:active{opacity:.6}
 
 .fwd-home{position:absolute;inset:0;display:flex;flex-direction:column;padding-top:calc(103*var(--p))}
+.fwd-dots{position:absolute;right:calc(27*var(--p));top:calc(74*var(--p));display:flex;gap:calc(3.5*var(--p))}
+.fwd-dots i{width:calc(5*var(--p));height:calc(5*var(--p));border-radius:50%;background:#000}
 .fwd-home-title{font-weight:700;font-size:calc(34*var(--p));line-height:1.2;padding:0 calc(16*var(--p)) calc(8*var(--p))}
 .fwd-note{padding:calc(20*var(--p)) calc(16*var(--p)) calc(17*var(--p));border-bottom:max(.5px,calc(.5*var(--p))) solid rgba(60,60,67,.29)}
 .fwd-note-ref{margin-top:calc(8*var(--p))!important;font-size:calc(13*var(--p));color:var(--grey)}

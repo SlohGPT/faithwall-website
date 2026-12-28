@@ -1,6 +1,6 @@
 # 106 — The site for FaithWall 3.0 (prepared 2026-12-28, not online before 3.0 is)
 
-Session type: manual session, second half of entry 105. **Everything in this entry sits on the local branch `site/app-3.0` and goes online only after FaithWall 3.0 is in the App Store.** The number 106 may change at the merge if another entry took it.
+Session type: manual session, second half of entry 105. **Everything in this entry sits on the local branch `site/app-2.6` and goes online only after FaithWall 3.0 is in the App Store.** The number 106 may change at the merge if another entry took it.
 
 ## Every page against the app map
 
@@ -58,8 +58,8 @@ Karol decided on one bigger update, 3.0, instead of 2.6. The texts of the branch
 ## When 3.0 is live
 
 1. Read `docs/app-facts.md` against the released build (button names, 32 pictures, 6:00). The app session announced a button "Put it on my Lock Screen" after a change of photo, style or verse. It was not in the committed code on this day: if the release has it, `/help` (text size, changed Bible) and `docs/app-facts.md` name it instead of Update Wallpaper Now.
-2. Merge origin/main into the branch; renumber this entry and p113 to p117 if taken; set the two `lastmod` dates in `scripts/generate-sitemap.mjs` to the day.
-3. Add the screenshots to `src/data/appShots.ts`.
+2. Merge origin/main into the branch; renumber this entry and p113 to p117 if taken; set the six `lastmod` dates in `scripts/generate-sitemap.mjs` to the day.
+3. The app pictures are drawn, not screenshots: compare them once with the released build (`src/components/app-demo/`).
 4. Build, all gates, push, check the live pages and the sitemap, IndexNow `--all`.
 5. No page makes a promise about what data the app collects; the privacy policy has to be true for the version that is live that day and for people on older versions.
 6. Take "not online" out of the status line in `docs/README.md`.
@@ -71,3 +71,16 @@ Karol: "they can actually use the app in the website ... model themselves everyt
 - Code: `src/components/app-demo/` (HTML, CSS, SVG; sizes in the app's points), words and verses in `src/data/appDemo/en.json`, modelled on the app's commit 7f65848. The only picture is the app's photograph Evening Shore.
 - Apple's own fonts cannot be served from the site: Apple devices use them where the browser allows it, others get DM Sans and the site's serifs.
 - Not yet: search, All books, Write my own, Text Style, Edit Verse Text and Settings are drawn but do nothing; the other nine languages still show the English app; every other section and page. They follow after Karol has seen this one.
+
+## The hero stays, the app gets its own places (28 December, night)
+
+Karol: "no need to change the hero section ... if you want to add some new sections about what we do or how we do stuff, you can ... really great and minimalistic design ... more sub pages of the sections of the feature that you actually have." This replaces the hero part of the section above.
+
+- **Hero:** exactly the live one again.
+- **Home, new section "Try it"** (`src/components/TryApp.tsx`): the drawn app beside the Lock Screen it sets, usable, in all 10 languages. Words come from the app's own string files, verses from each language's Bible (`src/data/i18n/<lang>/app-demo.json`, filled by `scripts/i18n-verses.mjs`). Write my own and Edit Verse Text work; search, All books, Text Style and Settings answer with "This part is in the app." The lists show the first eight verses in the app's order; the app has 30. Nothing typed is stored or sent.
+- **Home, features and steps:** the app's own photographs instead of the older drawn backgrounds; steps 2 and 3 show the 3.0 pages. The pictures in the page's search data are five drawings in `public/app/screens`; `public/assets/slideshow` (old store pictures) is no longer used by any page.
+- **/features** is an overview now, one drawn screen per feature. Four pages under it: `/features/change-your-verse`, `/features/daily-verse`, `/features/wallpapers`, `/features/widgets` (English only). They say what FaithWall does; the guides on the blog keep the search questions.
+- **/help** has the set-up screens as drawings. `src/components/app-demo/GuideScreens.tsx` holds twelve screens modelled on the app's code; `AppShot` and `appShots.ts` are gone.
+- **Texts read against 3.0:** set-up order in 19 posts (verse first, then big or small), the random-verse pages in 10 languages (the widget never draws random verses), `llms.txt`, `docs/app-facts.md`. The calmer Settings page announced earlier is not part of 3.0.
+- **Daily verse:** "also while the iPhone is locked" was seen on a real iPhone with iOS 27. It is always said with both limits: switched on once, and another Lock Screen that is showing is left alone.
+- **New posts:** none. The pause on new posts stands; feature topics wait in the queue (p113 to p117).

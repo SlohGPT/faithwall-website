@@ -4,6 +4,7 @@ import AppNudge from '../components/AppNudge';
 import AppPage, { APP_LINK, AppSection, Steps } from '../components/AppPage';
 import { TryStage } from '../components/TryApp';
 import { BigOrSmall, DailyVerse, DailyVerseEnabled, WidgetAdd, YourVerses } from '../components/app-demo/GuideScreens';
+import LockWidgetPhone from '../components/showcase/LockWidgetPhone';
 import FaithWallWidget from '../components/showcase/FaithWallWidget';
 import { useShowcaseVerses } from '../data/showcaseVerses';
 import { APP_PHOTOS, APP_PHOTO_H, APP_PHOTO_W, type AppPhotoId } from '../data/appPhotos';
@@ -185,11 +186,18 @@ export function WallpapersFeature() {
   );
 }
 
-const WIDGETS: ['small' | 'medium' | 'rectangular', string, string][] = [
-  ['small', 'Home Screen, small', 'A short verse in a square'],
-  ['medium', 'Home Screen, medium', 'Room for a longer verse'],
-  ['rectangular', 'Lock Screen', 'Under the clock, on iOS 16 or later'],
-];
+/** A widget at a size where its words can be read (its sizes are parts of the box width). */
+function HomeWidget({ size, name, text }: { size: 'small' | 'medium'; name: string; text: string }) {
+  const verse = useShowcaseVerses()[0];
+  return (
+    <figure className="w-full max-w-[380px]">
+      <div aria-hidden="true" className="flex justify-center" style={{ containerType: 'inline-size' }}>
+        <FaithWallWidget size={size} verse={verse} />
+      </div>
+      <figcaption className="mt-4 text-center text-white/60"><B>{name}</B><span className="block text-sm">{text}</span></figcaption>
+    </figure>
+  );
+}
 
 export function WidgetsFeature() {
   const verse = useShowcaseVerses()[0];
@@ -197,23 +205,22 @@ export function WidgetsFeature() {
     <AppPage
       path="/features/widgets"
       title="FaithWall Widgets for Lock Screen and Home Screen"
-      description="The FaithWall widget shows your Bible verse under the iPhone clock or on the Home Screen, and can bring a new verse daily, every 8 hours or every hour."
+      description="The FaithWall widget shows your Bible verse under the iPhone clock or on the Home Screen, and can change by itself once you turn on Auto-rotate verses."
       crumb="Widgets"
       parent={PARENT}
       h1="Your verse, small"
       intro={<p>Keep the wallpaper you love. The widget shows your verse under the clock or on the Home Screen.</p>}
     >
-      <ul className="mt-14 grid items-end gap-10 sm:grid-cols-3">
-        {WIDGETS.map(([size, name, text]) => (
-          <li key={size} className="text-center">
-            <div aria-hidden="true" className="mx-auto flex h-40 items-center justify-center text-white" style={{ width: 300, containerType: 'inline-size' }}>
-              <FaithWallWidget size={size} verse={verse} />
-            </div>
-            <h2 className="mt-3 font-semibold text-white">{name}</h2>
-            <p className="mt-0.5 text-sm text-white/60">{text}</p>
-          </li>
-        ))}
-      </ul>
+      <div className="mt-14 grid items-center gap-12 md:grid-cols-2">
+        <figure className={phone}>
+          <LockWidgetPhone verse={verse} photo="three-crosses" />
+          <figcaption className="mt-4 text-center text-white/60"><B>Lock Screen</B><span className="block text-sm">Under the clock, on iOS 16 or later</span></figcaption>
+        </figure>
+        <div className="flex flex-col items-center gap-12">
+          <HomeWidget size="medium" name="Home Screen, medium" text="Room for a longer verse" />
+          <HomeWidget size="small" name="Home Screen, small" text="A short verse in a square" />
+        </div>
+      </div>
       <AppSection id="changes" title="It can change by itself">
         <p>
           In FaithWall, open <B>Settings</B>. Under <B>Widget</B>, turn on <B>Auto-rotate verses</B> and choose daily, every 8

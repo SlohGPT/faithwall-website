@@ -4,7 +4,9 @@ import AppNudge from '../components/AppNudge';
 import AppPage, { APP_LINK, AppSection } from '../components/AppPage';
 import PhotoLockScreens from '../components/showcase/PhotoLockScreens';
 import { DemoStill } from '../components/app-demo/AppDemo';
-import { DailyVerse, FaithWallpapers, HomeLine, PickYourLook, WidgetAdd } from '../components/app-demo/GuideScreens';
+import { DailyVerse, FaithWallpapers, HomeLine, PickYourLook } from '../components/app-demo/GuideScreens';
+import LockWidgetPhone from '../components/showcase/LockWidgetPhone';
+import { useShowcaseVerses } from '../data/showcaseVerses';
 import facts from '../data/facts.json';
 
 // Facts on this page: docs/app-facts.md. A number that changes in the app changes there first.
@@ -28,6 +30,7 @@ function Row({ id, title, phone, more, children }: { id: string; title: string; 
 }
 
 export default function AppFeatures() {
+  const verse = useShowcaseVerses()[0];
   return (
     <AppPage
       path="/features"
@@ -59,7 +62,7 @@ export default function AppFeatures() {
           Choose from 32 Faith Wallpapers, a color, or a photo of your own. Then set the font, the size and the color of the
           verse.
         </Row>
-        <Row id="widgets" title="Or small, under the clock" phone={<WidgetAdd />} more={['/features/widgets', 'What the widgets show']}>
+        <Row id="widgets" title="Or small, under the clock" phone={<LockWidgetPhone verse={verse} photo="three-crosses" />} more={['/features/widgets', 'What the widgets show']}>
           Keep the wallpaper you have. The FaithWall widget puts the verse below the time, or on your Home Screen.
         </Row>
         <Row id="setup" title="Set-up, shown tap by tap" phone={<PickYourLook />} more={['/help', 'Read the set-up steps']}>

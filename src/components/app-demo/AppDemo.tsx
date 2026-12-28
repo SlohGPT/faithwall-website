@@ -128,6 +128,7 @@ function Home({ demo }: { demo: AppDemoState }) {
   const t = useWords();
   return (
     <div className="fwd-home">
+      <span className="fwd-dots" aria-hidden="true"><i /><i /><i /></span>
       <p className="fwd-home-title">FaithWall</p>
       <div className="fwd-note">
         <p>{demo.verse.text}</p>

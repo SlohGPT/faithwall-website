@@ -3,7 +3,7 @@ import DeviceMockup, { type UiTone } from '../DeviceMockup';
 import copy from '../../data/appDemo/guide-en.json';
 import { APP_PHOTOS } from '../../data/appPhotos';
 import { useIsLocalized, useLang } from '../../i18n/LangContext';
-import type { DemoVerse } from './AppDemo';
+import type { DemoVerse } from './useAppDemo';
 import './app-demo.css';
 import './guide-screens.css';
 

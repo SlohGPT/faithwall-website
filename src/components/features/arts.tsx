@@ -6,6 +6,7 @@ import DeviceMockup from '../DeviceMockup';
 import AppLockScreen from '../showcase/AppLockScreen';
 import FaithWallWidget from '../showcase/FaithWallWidget';
 import { AppTile, Dock, SearchPill, TILES } from '../showcase/HomeScreen';
+import LockWidgetPhone from '../showcase/LockWidgetPhone';
 import Wallpaper, { type WallpaperVariant } from '../showcase/Wallpaper';
 import { SYSTEM_FONT, useLockDate, usePageVisible, usePrefersReducedMotion } from '../showcase/utils';
 import { useInView } from './useInView';
@@ -83,7 +84,6 @@ export function WidgetsArt() {
   }, [reduced]);
 
   const verse = verses[index];
-  const date = useLockDate();
   const caption = 'mb-2 block text-center text-[11px] leading-none text-white/60 [text-shadow:0_1px_4px_rgba(0,0,0,0.5)]';
 
   return (
@@ -99,13 +99,7 @@ export function WidgetsArt() {
         {/* Lock Screen: the clock, the accessory-rectangular widget under it */}
         <div className="w-[48%]">
           <span className={caption}>{t.lockScreen}</span>
-          <DeviceMockup device="iphone" width={1290} height={2796} showUi uiTone="light" dateLabel={date} variant="showcase">
-            <Wallpaper variant="photo:evening-shore" />
-            <div className="absolute inset-0" style={{ background: 'rgba(0,0,0,0.14)' }} />
-            <div className="absolute inset-x-0 flex justify-center text-white" style={{ top: '57cqw', fontFamily: SYSTEM_FONT }}>
-              <FaithWallWidget size="rectangular" verse={verse} />
-            </div>
-          </DeviceMockup>
+          <LockWidgetPhone verse={verse} />
         </div>
       </div>
     </div>

@@ -54,11 +54,11 @@ export default function Home() {
         description: t.schema.offerDescription,
       },
       screenshot: [
-        'https://faithwall.app/assets/slideshow/slide1.webp',
-        'https://faithwall.app/assets/slideshow/slide2.webp',
-        'https://faithwall.app/assets/slideshow/slide3.webp',
-        'https://faithwall.app/assets/slideshow/slide4.webp',
-        'https://faithwall.app/assets/slideshow/slide5.webp',
+        'https://faithwall.app/app/screens/lock-screen-verse.webp',
+        'https://faithwall.app/app/screens/change-your-verse.webp',
+        'https://faithwall.app/app/screens/daily-verse.webp',
+        'https://faithwall.app/app/screens/faith-wallpapers.webp',
+        'https://faithwall.app/app/screens/lock-screen-widget.webp',
       ],
       author: {
         '@type': 'Person',
