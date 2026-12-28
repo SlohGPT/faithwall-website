@@ -63,3 +63,11 @@ Karol decided on one bigger update, 3.0, instead of 2.6. The texts of the branch
 4. Build, all gates, push, check the live pages and the sitemap, IndexNow `--all`.
 5. No page makes a promise about what data the app collects; the privacy policy has to be true for the version that is live that day and for people on older versions.
 6. Take "not online" out of the status line in `docs/README.md`.
+
+## The app itself on the home page (28 December, evening, first piece)
+
+Karol: "they can actually use the app in the website ... model themselves everything from vector ... I don't want them to use the screenshots from my phone." The hero has two drawn iPhones now: the app (Home, Change your verse, the four feeling lists, the picked verse) and the Lock Screen it sets. A tap on a verse and "Make It Mine" puts it on the Lock Screen beside it; on a phone the Lock Screen takes the app's place.
+
+- Code: `src/components/app-demo/` (HTML, CSS, SVG; sizes in the app's points), words and verses in `src/data/appDemo/en.json`, modelled on the app's commit 7f65848. The only picture is the app's photograph Evening Shore.
+- Apple's own fonts cannot be served from the site: Apple devices use them where the browser allows it, others get DM Sans and the site's serifs.
+- Not yet: search, All books, Write my own, Text Style, Edit Verse Text and Settings are drawn but do nothing; the other nine languages still show the English app; every other section and page. They follow after Karol has seen this one.

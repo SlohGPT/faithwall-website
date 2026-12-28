@@ -50,6 +50,8 @@
     },
     "sub": "从{translations}个译本中任选一节经文，FaithWall会把它设为你的iPhone锁屏壁纸。想换的时候，随时可以换。",
     "listedAs": "App Store上架名称：{storeName}",
+    "tryIt": "试一试:点一节经文,再点“我要这个”。",
+    "tryAgain": "更换经文",
     "stageLabel": "FaithWall示例：一个显示所选圣经经文的iPhone锁屏，以及一个显示你所选经文的主屏幕小组件（打开“自动轮换经文”后，它会轮换显示新的经文）",
     "labels": {
       "widget": "小组件",

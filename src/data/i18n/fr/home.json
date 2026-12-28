@@ -50,6 +50,8 @@
     },
     "sub": "Choisis n’importe quel verset, dans {translations} traductions : FaithWall l’affiche en fond d’écran sur l’écran verrouillé de ton iPhone. Change-le quand tu veux.",
     "listedAs": "Référencée sur l’App Store sous le nom {storeName}",
+    "tryIt": "Essayez : touchez un verset, puis « Je le prends ».",
+    "tryAgain": "Changer le verset",
     "stageLabel": "Exemple FaithWall : un écran verrouillé d’iPhone avec un verset biblique choisi, et un widget d’écran d’accueil qui affiche ton verset (il peut afficher d’autres versets si tu actives « Rotation automatique des versets »)",
     "labels": {
       "widget": "Widget",

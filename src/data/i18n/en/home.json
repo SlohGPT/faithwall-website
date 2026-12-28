@@ -50,6 +50,8 @@
     },
     "sub": "Pick any verse in {translations} translations, and FaithWall sets it as your iPhone Lock Screen wallpaper. Change it whenever you like.",
     "listedAs": "Listed on the App Store as {storeName}",
+    "tryIt": "Try it: tap a verse, then Make It Mine.",
+    "tryAgain": "Change the verse",
     "stageLabel": "FaithWall example: an iPhone Lock Screen with a chosen Bible verse, and a Home Screen widget that shows your verse (it can rotate fresh verses if you turn on Auto-rotate verses)",
     "labels": {
       "widget": "Widget",
