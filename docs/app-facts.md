@@ -60,6 +60,7 @@ Widgets: FaithWall Verse (Home Screen small and medium; Lock Screen rectangle an
 - That the wallpaper changes every hour, on every unlock, or every day without naming iOS 27 and the switch.
 - That it works on iPad, Mac, Apple Watch or any phone other than the iPhone.
 - That it has an audio Bible, reading plans, devotionals, notes, a prayer journal, a community or a button to share a verse.
+- That verses or typed words are not collected, or "stay on your iPhone". Data questions are answered by the privacy policy only.
 - "Never touches your other Lock Screens", "collects nothing", "completely anonymous".
 - Set-up steps with Files, folders, several shortcuts or "Replace".
 - That FaithWall sets a Home Screen picture, or changes iPhone settings.

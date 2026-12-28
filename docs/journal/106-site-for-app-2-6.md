@@ -57,4 +57,5 @@ The app session answered: the whole first set-up on iOS 18 was walked through in
 2. Merge origin/main into the branch; renumber this entry and p113 to p117 if taken; set the two `lastmod` dates in `scripts/generate-sitemap.mjs` to the day.
 3. Add the screenshots to `src/data/appShots.ts`.
 4. Build, all gates, push, check the live pages and the sitemap, IndexNow `--all`.
-5. Take "not online" out of the status line in `docs/README.md`.
+5. No page makes a promise about what data the app collects; the privacy policy has to be true for the version that is live that day and for people on older versions.
+6. Take "not online" out of the status line in `docs/README.md`.

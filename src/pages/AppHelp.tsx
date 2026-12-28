@@ -21,7 +21,7 @@ const QUESTIONS: [string, ReactNode][] = [
   ['Can I use my own photo or my own words?', <>Yes. Pick a photo from your library when you choose the look, and use <B>Write</B> when you choose the verse.</>],
   ['The text is too small. Can I change it?', <>Yes. Open <B>Settings</B>, then <B>Text Style</B>, move the size slider and tap <B>Update Wallpaper Now</B>. Very long verses are made smaller so they fit.</>],
   ['I changed the Bible, but my Lock Screen shows the old words.', <>The picture keeps the old words until the next update. Tap <B>Update Wallpaper Now</B> in Settings.</>],
-  ['I have a new iPhone and my verses are gone.', <>Your verses are kept on the iPhone, not in an account. Unless you restored a backup, choose your verse again and set it up once more.</>],
+  ['I have a new iPhone and my verses are gone.', <>FaithWall has no account, so your verses don’t move to a new iPhone by themselves. Unless you restored a backup, choose your verse again and set it up once more.</>],
   ['How do I take the verse off my Lock Screen?', <>Touch and hold the Lock Screen and swipe to another wallpaper. If the daily verse is on, also turn off <B>A new verse each day</B> in FaithWall and the time in the shortcut.</>],
 ];
 

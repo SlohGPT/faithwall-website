@@ -144,7 +144,7 @@ export default function AppFeatures() {
           <li>The wallpaper can’t change every hour or each time you unlock. The widget can change every hour.</li>
           <li>It is made for the iPhone, on {facts.minIOSText}. There is no iPad, Mac or Apple Watch version.</li>
           <li>It has no audio Bible, reading plans, devotionals or commentary.</li>
-          <li>There is no account, so your verses stay on your iPhone and don’t sync to another one.</li>
+          <li>There is no account, so your verses don’t sync to another iPhone.</li>
         </ul>
       </AppSection>
 
