@@ -855,6 +855,23 @@
       "text": "Strength and honour are her clothing; and she shall rejoice in time to come.",
       "file": "/blog-thumbnails/proverbs-31-25-bible-verse-iphone-wallpaper.jpg",
       "alt": "iPhone lock screen showing Proverbs 31:25 (KJV) as a wallpaper"
+    },
+    {
+      "slug": "good-morning-bible-verses-lock-screen",
+      "ref": "Psalm 5:3",
+      "palette": "sunrise",
+      "hook": "Wake up to a *verse*",
+      "tag": "Good morning",
+      "icon": "Sunrise",
+      "layout": "right",
+      "float": {
+        "icon": "AlarmClock",
+        "title": "Alarm, 6:30 AM",
+        "text": "Good morning"
+      },
+      "text": "My voice shalt thou hear in the morning, O Lord; in the morning will I direct my prayer unto thee, and will look up.",
+      "file": "/blog-thumbnails/psalm-5-3-bible-verse-iphone-wallpaper.jpg",
+      "alt": "iPhone lock screen showing Psalm 5:3 (KJV) as a wallpaper"
     }
   ]
 }

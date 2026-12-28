@@ -4,6 +4,7 @@ Session journal for this repo. One entry per session, append-only, numbered in o
 
 ## Status (2026-12-27)
 
+- **Daily post 12-28 (entry 102).** p110 pushed for the merge gate, not live yet: new post `/blog/good-morning-bible-verses-lock-screen`. Open for Karol: p96, p97 and p98 conflict with the 12-27 Google limits.
 - **Merge gate 12-27 (entry 101).** p109 landed (`8583d05`, fast-forward): new post `/blog/bible-verses-for-strong-women-lock-screen` with day-one links from two posts and the top spot in the pillar's featured list. No fix round, all gates 0 FAIL, line counts re-measured, live on the third poll, IndexNow --all 200 OK, branch deleted, none left unmerged.
 - **Merge gate 12-26 (entry 100).** p108 landed (`97b3670`, fast-forward): new post `/blog/bible-verses-about-fasting-lock-screen` with day-one links from two posts and the top spot in the pillar's featured list. One fix round: Daniel 1:12 was counted as a verse that names a fast. All gates 0 FAIL, line counts re-measured, live on the fourth poll, IndexNow --all 200 OK, branch deleted, none left unmerged.
 - **Weekly refresh 12-28 (entry 103).** The English pages stepped down on 12-18/19 as the December core update finished; the site is technically healthy, so waiting is the plan. Olive Tree merge queued (p111), p96 to p98 on hold under the 12-27 Google limits. Two questions for Karol in `TODO-KAROL.md`.
@@ -239,6 +240,7 @@ Session journal for this repo. One entry per session, append-only, numbered in o
 - [99 — Overdue items p85 and p86, 2026-12-25](journal/99-overdue-p85-p86-2026-12-25.md): hub listing re-read, grief post folded into the anxiety post with a 308, why the verse page waits.
 - [100 — Merge gate, 2026-12-26](journal/100-merge-gate-2026-12-26.md): p108 fasting post, one verse claim fixed, merged, live, IndexNow --all.
 - [101 — Merge gate, 2026-12-27](journal/101-merge-gate-2026-12-27.md): p109 strong women post, no fixes needed, merged, live, IndexNow --all.
+- [102 — Daily post p110, 2026-12-28](journal/102-daily-post-p110-2026-12-28.md): good morning verses post, pushed for the gate; p96 to p98 need a decision.
 - [96 — Merge gate, 2026-12-23](journal/96-merge-gate-2026-12-23.md): p103 Deuteronomy 6:5 post verified, merged, live, IndexNow --all.
 - [95 — Stuck post and gate rule, 2026-12-22](journal/95-stuck-post-and-gate-rule-2026-12-22.md): the 12-21 branch repaired and queued as p103; the gate's conflict rule now covers the list files.
 - [103 — Weekly SEO refresh, 2026-12-28](journal/103-weekly-seo-refresh-2026-12-28.md): core-update step down, wait; p111 queued, p96 to p98 on hold, no new post from the refresh.
