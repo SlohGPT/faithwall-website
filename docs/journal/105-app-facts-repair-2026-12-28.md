@@ -138,3 +138,7 @@ Typecheck 0 errors, 171 of 171 pages built, lint-facts 0 FAIL on the change, eng
 
 - `/random-bible-verse` and its nine language versions still say B and C in two sentences. That page may not be edited before 2027-01-08 (p106). Queued as p112.
 - The legal pages were not touched. They call the widget "rotating", and the EULA says it "then shows random verses". Karol's call, in `TODO-KAROL.md`.
+
+## Added the same day: legal pages
+
+Karol left the open question to the session. The three outdated descriptions of the widget (privacy policy, terms, EULA) now say what the app does, and the "Last updated" dates moved. The offer wall paragraph and the unnamed statistics service stay open in `TODO-KAROL.md`.

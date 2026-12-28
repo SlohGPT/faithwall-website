@@ -22,7 +22,7 @@ export default function EULA() {
             <main className="container-main pt-32 pb-16">
                 <div className="prose prose-invert max-w-4xl mx-auto">
                     <h1>End-User License Agreement (EULA)</h1>
-                    <p className="text-white/60">Last updated November 26, 2025</p>
+                    <p className="text-white/60">Last updated December 28, 2026</p>
 
                     <p>
                         <strong>FaithWall</strong> is licensed to You (End-User) by <strong>FaithWall</strong>, located and registered at Borová 9, 951 01 Nitrianske Hrnčiarovce, Slovakia, Nitrianske Hrnčiarovce, Nitra 95101, Slovakia ("Licensor"), for use only under the terms of this License Agreement.
@@ -70,7 +70,7 @@ export default function EULA() {
                         <strong>FaithWall</strong> ("Licensed Application") is a piece of software that displays Bible verses on the iPhone lock screen using wallpapers and widgets. It is customized for iOS mobile devices ("Devices").
                     </p>
                     <p>
-                        The Application’s main use is to let users pick a Bible verse (by book, chapter and verse, or by search) and show it on their lock screen, either as a wallpaper applied through an iOS Shortcut or in a lock-screen widget that starts with the verse they picked and then shows random verses.
+                        The Application’s main use is to let users pick a Bible verse (by book, chapter and verse, or by search) and show it on their lock screen, either as a wallpaper applied through an iOS Shortcut or in a lock-screen widget that shows the verse they picked (with an optional setting that shows verses from the app's own list instead).
                     </p>
                     <p>Furthermore, it is used to:</p>
                     <ul>
