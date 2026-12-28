@@ -42,12 +42,15 @@ Widgets: FaithWall Verse (Home Screen small and medium; Lock Screen rectangle an
 ## Set-up
 
 - **iOS 26 and 27:** Pick your look, Looks good. Add it, then Apple's Add Shortcut. Back with "FaithWall" at the top left. Put it on my Lock Screen, Allow on two questions. Stay until it is done, then swipe down to look. "Already have this shortcut": Cancel.
-- **iOS 16 to 18:** the same, but the shortcut comes from an Apple link. Don't describe Apple's screens on iOS 16 and 17 in detail; they were not checked on a phone.
-- **iOS 15:** Save it, Open Photos, Share, Use as Wallpaper, Set Lock Screen. Not checked on a phone.
+- **iOS 18:** the same, but the shortcut comes from an Apple link. For the widget, Customize asks which screen: Lock Screen, not Home Screen.
+- **iOS 16 and 17:** same kind of shortcut. Keep it to that one sentence; nobody has walked through the screens yet.
+- **iOS 15:** the app saves the picture to Photos and the user sets it from there. No step-by-step.
+- Never write "tested on" for any version.
 - The app shows every tap on a drawn iPhone.
 
 ## Help
 
+- Messages go to Karol, who built the app; up to five a day from inside the app.
 - The line under the verse on Home: "On your Lock Screen" or "Not there? Fix it". Or Settings, "Wallpaper not showing?". The app tries again, names one cause and gives one button.
 - Words blurry while the iPhone rests (Always On display): Settings, Display & Brightness, Always On Display: Show Wallpaper on, Blur Wallpaper Photo off.
 - Home Screen blurry: iOS 27 hold it, brush, Edit Wallpaper, Color. iOS 26 hold it, Edit, Edit Wallpaper, Color. iOS 16 to 18 hold the Lock Screen, Customize, Home Screen, Color.

@@ -43,7 +43,7 @@ export default function AppHelp() {
       jump={[
         { id: 'not-showing', label: 'Verse not showing' },
         { id: 'ios-27-26', label: 'Set-up: iOS 27 and 26' },
-        { id: 'ios-18', label: 'iOS 16 to 18' },
+        { id: 'ios-18', label: 'iOS 18, 17 and 16' },
         { id: 'ios-15', label: 'iOS 15' },
         { id: 'daily-verse', label: 'Daily verse' },
         { id: 'widget', label: 'Widget' },
@@ -83,8 +83,8 @@ export default function AppHelp() {
         </p>
       </AppSection>
 
-      <AppSection id="ios-18" title="Set-up on iOS 16, 17 and 18">
-        <p>The steps are nearly the same. Only the shortcut comes another way.</p>
+      <AppSection id="ios-18" title="Set-up on iOS 18, 17 and 16">
+        <p>On iOS 18, only the shortcut comes another way:</p>
         <Steps
           items={[
             <>Under <B>Pick your look</B>, choose your picture and tap <B>Looks good</B>.</>,
@@ -93,18 +93,17 @@ export default function AppHelp() {
             <>Tap <B>Allow</B> each time your iPhone asks, then look at your Lock Screen.</>,
           ]}
         />
+        <p>
+          <B>On iOS 17 and 16</B> FaithWall uses the same kind of shortcut. Apple’s pages can look different there, so follow
+          the drawn iPhone in the app.
+        </p>
       </AppSection>
 
       <AppSection id="ios-15" title="Set-up on iOS 15">
-        <p>On iOS 15 the shortcut can’t set a wallpaper, so you set the picture yourself.</p>
-        <Steps
-          items={[
-            <>In FaithWall, tap <B>Save it</B> and allow adding photos.</>,
-            <>Tap <B>Open Photos</B> and open the picture.</>,
-            <>Tap the Share button, then <B>Use as Wallpaper</B>.</>,
-            <>Tap <B>Set Lock Screen</B>.</>,
-          ]}
-        />
+        <p>
+          On iOS 15 the shortcut can’t set a wallpaper. FaithWall saves the picture to your Photos instead, and you set it as
+          your Lock Screen wallpaper from there. The app shows you how.
+        </p>
       </AppSection>
 
       <AppSection id="daily-verse" title="Switch on a new verse every morning" aside={<AppShot id="daily-verse-enabled" />}>
@@ -131,7 +130,7 @@ export default function AppHelp() {
         <Steps
           items={[
             <>Swipe down from the top, then touch and hold the wallpaper. Tap <B>Customize</B>.</>,
-            <>On iOS 16 to 18, choose <B>Lock Screen</B>.</>,
+            <>On iOS 16 to 18, your iPhone asks which screen. Tap <B>Lock Screen</B>, not Home Screen.</>,
             <>Tap the empty area below the clock.</>,
             <>Find <B>FaithWall</B>, add <B>FaithWall Verse</B> and tap <B>Done</B>.</>,
           ]}

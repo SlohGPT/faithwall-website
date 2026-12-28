@@ -47,9 +47,13 @@ One-sentence fact corrections move no dates (precedent p78), so page-checks prin
 
 Typecheck 0 errors, build 173 of 173 pages, lint-facts on the change 0 FAIL, self-test 275 of 275, check-i18n and lint-i18n 0, dedupe gate 0 FAIL, page-checks 0 FAIL, engine tests 140 of 140. Looked at in headless Chrome at 390 and 1280 px: no sideways scrolling, layout shift at most 0.001, no console errors.
 
+## Added later the same day
+
+The app session answered: the whole first set-up on iOS 18 was walked through in a simulator, iOS 15, 16 and 17 by nobody. So `/help` has iOS 18 in full, one sentence for iOS 16 and 17, and no step list for iOS 15. The widget steps say "Lock Screen, not Home Screen".
+
 ## When 2.6 is live
 
-1. Read `docs/app-facts.md` against the released build (button names, 32 pictures, 6:00).
+1. Read `docs/app-facts.md` against the released build (button names, 32 pictures, 6:00). The app session announced a button "Put it on my Lock Screen" after a change of photo, style or verse. It was not in the committed code on this day: if the release has it, `/help` (text size, changed Bible) and `docs/app-facts.md` name it instead of Update Wallpaper Now.
 2. Merge origin/main into the branch; renumber this entry and p113 to p117 if taken; set the two `lastmod` dates in `scripts/generate-sitemap.mjs` to the day.
 3. Add the screenshots to `src/data/appShots.ts`.
 4. Build, all gates, push, check the live pages and the sitemap, IndexNow `--all`.
