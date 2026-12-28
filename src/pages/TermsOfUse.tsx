@@ -22,13 +22,13 @@ export default function TermsOfUse() {
             <main className="container-main pt-32 pb-16">
                 <div className="prose prose-invert max-w-4xl mx-auto">
                     <h1>AGREEMENT TO OUR LEGAL TERMS</h1>
-                    <p className="text-white/60">Last updated June 19, 2026</p>
+                    <p className="text-white/60">Last updated December 28, 2026</p>
 
                     <p>We are FaithWall ("Company," "we," "us," "our"), a company registered in Slovakia at Borová 9, 951 01 Nitrianske Hrnčiarovce, Slovakia, Nitrianske Hrnčiarovce, Nitriansky kraj 95101.</p>
 
                     <p>We operate the mobile application FaithWall — Daily Bible Verses on Your iPhone Lock Screen (the "App"), as well as any other related products and services that refer or link to these legal terms (the "Legal Terms") (collectively, the "Services").</p>
 
-                    <p>FaithWall is an iOS app that displays daily Bible verses on the iPhone lock screen using wallpapers and widgets. You pick your verses — by book, chapter and verse, or by search — and FaithWall shows them on your lock screen through a Shortcut-applied wallpaper or a rotating lock-screen widget. The app may process basic usage data to improve functionality.</p>
+                    <p>FaithWall is an iOS app that displays daily Bible verses on the iPhone lock screen using wallpapers and widgets. You pick your verses — by book, chapter and verse, or by search — and FaithWall shows them on your lock screen through a Shortcut-applied wallpaper or a lock-screen widget (with an optional auto-rotate setting). The app may process basic usage data to improve functionality.</p>
 
                     <p>You can contact us by email at <a href="mailto:hello@faithwall.app" className="text-primary hover:underline">hello@faithwall.app</a>, or by mail to Borová 9, 951 01 Nitrianske Hrnčiarovce, Slovakia, Nitrianske Hrnčiarovce, Nitriansky kraj 95101, Slovakia.</p>
 

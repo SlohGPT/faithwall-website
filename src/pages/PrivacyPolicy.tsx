@@ -22,14 +22,14 @@ export default function PrivacyPolicy() {
             <main className="container-main pt-32 pb-16">
                 <div className="prose prose-invert max-w-4xl mx-auto">
                     <h1>Privacy Notice</h1>
-                    <p className="text-white/60">Last updated May 19, 2026</p>
+                    <p className="text-white/60">Last updated December 28, 2026</p>
 
                     <p>
                         This Privacy Notice for FaithWall ("we," "us," or "our"), describes how and why we might access, collect, store, use, and/or share ("process") your personal information when you use our services ("Services"), including when you:
                     </p>
                     <ul>
                         <li>Download and use our mobile application (FaithWall — Daily Bible Verses on Your iPhone Lock Screen), or any other application of ours that links to this Privacy Notice</li>
-                        <li>Use FaithWall. FaithWall is an iOS app that displays daily Bible verses on the iPhone lock screen using wallpapers and widgets. You pick your verses — by book, chapter and verse, or by search — and FaithWall shows them on your lock screen through a Shortcut-applied wallpaper or a rotating lock-screen widget. The app may process basic usage data to improve functionality.</li>
+                        <li>Use FaithWall. FaithWall is an iOS app that displays daily Bible verses on the iPhone lock screen using wallpapers and widgets. You pick your verses — by book, chapter and verse, or by search — and FaithWall shows them on your lock screen through a Shortcut-applied wallpaper or a lock-screen widget (with an optional auto-rotate setting). The app may process basic usage data to improve functionality.</li>
                         <li>Engage with us in other related ways, including any marketing or events</li>
                     </ul>
 

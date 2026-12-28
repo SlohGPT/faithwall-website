@@ -4,7 +4,7 @@ Items the SEO autopilot can't do itself. Newest first. Resolved items are delete
 
 ## 2026-12-28 (app facts check, journal 105)
 
-- **DECISION: the legal pages.** The EULA says the widget "then shows random verses", and the privacy policy and terms call it a "rotating" widget. The app now uses its own list of 365 verses. The privacy policy also has a paragraph about an "offer wall", which the app does not have, and does not name the statistics service the app uses. Say yes and the next session corrects these lines.
+- **DONE 2026-12-28: the widget lines on the legal pages** are corrected (you left it to the session). **Still your decision:** the privacy policy has a paragraph about an "offer wall", which the app does not have, and does not name the statistics service the app uses. Those say what happens with people's data, so they were not touched.
 
 ## 2026-12-28 (weekly refresh)
 
