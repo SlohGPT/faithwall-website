@@ -4,7 +4,7 @@ import AppPage, { APP_LINK, AppSection, Steps } from '../components/AppPage';
 import AppShot from '../components/AppShot';
 import facts from '../data/facts.json';
 
-// Facts on this page: docs/app-facts.md (button names are the English app's, FaithWall 2.6).
+// Facts on this page: docs/app-facts.md (button names are the English app's, FaithWall 3.0).
 const B = ({ children }: { children: ReactNode }) => <strong className="font-semibold text-white">{children}</strong>;
 
 const CAUSES: [string, ReactNode][] = [

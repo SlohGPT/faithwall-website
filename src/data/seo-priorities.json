@@ -534,8 +534,8 @@
       "cluster": "daily-scripture-lock-screen",
       "status": "pending",
       "not_before": "2027-01-18",
-      "reason": "This post owns the how-to question for putting a verse on the Lock Screen. Since app 2.6 the set-up differs by iOS version, and readers of this post need the steps for their own phone.",
-      "notes": "CONDITION: FaithWall 2.6 must be live in the App Store (docs/app-facts.md describes 2.6); if it is not, skip this item and do not close it. Replace the app's set-up steps with the ones for iOS 26 and 27, add the iOS 18 difference and one short line for iOS 16 and 17 and for iOS 15 (no step-by-step there), and send the rest to /help (one link; stay inside the 5-link cap). No title or meta change. Do not copy /help: the post answers how to start, /help answers what to do when something is missing. Facts and button names only from docs/app-facts.md. Not in the same week as another edit of this page; respect the pause for new posts (SEO hub journal 32) and the cap of 2 new posts a week."
+      "reason": "This post owns the how-to question for putting a verse on the Lock Screen. Since app 3.0 the set-up differs by iOS version, and readers of this post need the steps for their own phone.",
+      "notes": "CONDITION: FaithWall 3.0 must be live in the App Store (docs/app-facts.md describes 3.0); if it is not, skip this item and do not close it. Replace the app's set-up steps with the ones for iOS 26 and 27, add the iOS 18 difference and one short line for iOS 16 and 17 and for iOS 15 (no step-by-step there), and send the rest to /help (one link; stay inside the 5-link cap). No title or meta change. Do not copy /help: the post answers how to start, /help answers what to do when something is missing. Facts and button names only from docs/app-facts.md. Not in the same week as another edit of this page; respect the pause for new posts (SEO hub journal 32) and the cap of 2 new posts a week."
     },
     {
       "id": "p114",
@@ -545,8 +545,8 @@
       "cluster": "daily-scripture-lock-screen",
       "status": "pending",
       "not_before": "2027-01-25",
-      "reason": "This post owns the verse of the day on the Lock Screen. App 2.6 can bring a new verse to the wallpaper every morning on iOS 27, which is the exact thing its readers ask for.",
-      "notes": "CONDITION: FaithWall 2.6 must be live in the App Store (docs/app-facts.md describes 2.6); if it is not, skip this item and do not close it. After p101. The one-sentence facts were already corrected when 2.6 went live; this item adds a small table (wallpaper on iOS 27, wallpaper on iOS 16 to 26, widget) and the four taps that switch the daily verse on, with one link to /help#daily-verse. Say plainly that it is off until switched on. Keep the first two answer sentences short. The sister page /blog/daily-scripture-wallpaper-iphone gets no copy of the table. Facts and button names only from docs/app-facts.md. Not in the same week as another edit of this page; respect the pause for new posts (SEO hub journal 32) and the cap of 2 new posts a week."
+      "reason": "This post owns the verse of the day on the Lock Screen. App 3.0 can bring a new verse to the wallpaper every morning on iOS 27, which is the exact thing its readers ask for.",
+      "notes": "CONDITION: FaithWall 3.0 must be live in the App Store (docs/app-facts.md describes 3.0); if it is not, skip this item and do not close it. After p101. The one-sentence facts were already corrected when 3.0 went live; this item adds a small table (wallpaper on iOS 27, wallpaper on iOS 16 to 26, widget) and the four taps that switch the daily verse on, with one link to /help#daily-verse. Say plainly that it is off until switched on. Keep the first two answer sentences short. The sister page /blog/daily-scripture-wallpaper-iphone gets no copy of the table. Facts and button names only from docs/app-facts.md. Not in the same week as another edit of this page; respect the pause for new posts (SEO hub journal 32) and the cap of 2 new posts a week."
     },
     {
       "id": "p115",
@@ -556,8 +556,8 @@
       "cluster": "daily-scripture-lock-screen",
       "status": "pending",
       "not_before": "2027-02-01",
-      "reason": "The post explains what can and cannot rotate on an iPhone. With iOS 27 and app 2.6 the honest answer has changed for the wallpaper.",
-      "notes": "CONDITION: FaithWall 2.6 must be live in the App Store (docs/app-facts.md describes 2.6); if it is not, skip this item and do not close it. Re-read the whole post against docs/app-facts.md: what rotates by itself on which iOS version, and why an hourly wallpaper is still not possible while an hourly widget is. Correct, do not lengthen. No link added unless one goes out. Facts and button names only from docs/app-facts.md. Not in the same week as another edit of this page; respect the pause for new posts (SEO hub journal 32) and the cap of 2 new posts a week."
+      "reason": "The post explains what can and cannot rotate on an iPhone. With iOS 27 and app 3.0 the honest answer has changed for the wallpaper.",
+      "notes": "CONDITION: FaithWall 3.0 must be live in the App Store (docs/app-facts.md describes 3.0); if it is not, skip this item and do not close it. Re-read the whole post against docs/app-facts.md: what rotates by itself on which iOS version, and why an hourly wallpaper is still not possible while an hourly widget is. Correct, do not lengthen. No link added unless one goes out. Facts and button names only from docs/app-facts.md. Not in the same week as another edit of this page; respect the pause for new posts (SEO hub journal 32) and the cap of 2 new posts a week."
     },
     {
       "id": "p116",
@@ -567,8 +567,8 @@
       "cluster": null,
       "status": "pending",
       "not_before": "2027-02-08",
-      "reason": "App 2.6 has a list of 30 short verses called When I'm anxious, next to lists for a hard season, for feeling God is near and for strength. The post that owns this topic should show how to use it.",
-      "notes": "CONDITION: FaithWall 2.6 must be live in the App Store (docs/app-facts.md describes 2.6); if it is not, skip this item and do not close it. After p107 (translation labels). Add one short section: where the list is (Settings, Bible, Your verses), what it does (the next verses come from it), and that the words appear in the reader's own translation. No health claim, no promise about anxiety. The strength and hard-season lists are named in one sentence; no new page for them, the existing strength posts own those questions. Facts and button names only from docs/app-facts.md. Not in the same week as another edit of this page; respect the pause for new posts (SEO hub journal 32) and the cap of 2 new posts a week."
+      "reason": "App 3.0 has a list of 30 short verses called When I'm anxious, next to lists for a hard season, for feeling God is near and for strength. The post that owns this topic should show how to use it.",
+      "notes": "CONDITION: FaithWall 3.0 must be live in the App Store (docs/app-facts.md describes 3.0); if it is not, skip this item and do not close it. After p107 (translation labels). Add one short section: where the list is (Settings, Bible, Your verses), what it does (the next verses come from it), and that the words appear in the reader's own translation. No health claim, no promise about anxiety. The strength and hard-season lists are named in one sentence; no new page for them, the existing strength posts own those questions. Facts and button names only from docs/app-facts.md. Not in the same week as another edit of this page; respect the pause for new posts (SEO hub journal 32) and the cap of 2 new posts a week."
     },
     {
       "id": "p117",
@@ -581,7 +581,7 @@
       "status": "pending",
       "not_before": "2027-02-15",
       "reason": "Readers who put words on a Lock Screen see them blur while the iPhone rests, or see a blurry Home Screen behind the apps. The app map lists it as a question customers really ask. No page of ours covers it beyond a short section on /help.",
-      "notes": "CONDITION: FaithWall 2.6 must be live in the App Store (docs/app-facts.md describes 2.6); if it is not, skip this item and do not close it. CANDIDATE ONLY. Run the SEO-STRATEGY section 5 demand test first; no search data has been read for it yet, and its cluster is not in keyword-clusters.json; add it there with the evidence. If the demand or the information gain is not there, or if Google's results are answered by Apple's own help page, close the item with a note and write nothing: /help#blurry already answers it for users of the app. If it passes: the two Always On switches, the Home Screen steps per iOS version, and which verse length stays readable, measured in the wallpaper maker. Every Apple step is read again in Apple's iPhone User Guide. Facts and button names only from docs/app-facts.md. Not in the same week as another edit of this page; respect the pause for new posts (SEO hub journal 32) and the cap of 2 new posts a week."
+      "notes": "CONDITION: FaithWall 3.0 must be live in the App Store (docs/app-facts.md describes 3.0); if it is not, skip this item and do not close it. CANDIDATE ONLY. Run the SEO-STRATEGY section 5 demand test first; no search data has been read for it yet, and its cluster is not in keyword-clusters.json; add it there with the evidence. If the demand or the information gain is not there, or if Google's results are answered by Apple's own help page, close the item with a note and write nothing: /help#blurry already answers it for users of the app. If it passes: the two Always On switches, the Home Screen steps per iOS version, and which verse length stays readable, measured in the wallpaper maker. Every Apple step is read again in Apple's iPhone User Guide. Facts and button names only from docs/app-facts.md. Not in the same week as another edit of this page; respect the pause for new posts (SEO hub journal 32) and the cap of 2 new posts a week."
     }
   ],
   "done": [

@@ -11,7 +11,7 @@ import { useCopy, useIsLocalized } from '../i18n/LangContext';
 const ICONS: LucideIcon[] = [Smartphone, LifeBuoy, HeartHandshake, ImageIcon];
 
 /**
- * Home section for FaithWall 2.6: the daily verse on iOS 27, the drawn set-up, the help that names the reason, the four
+ * Home section for FaithWall 3.0: the daily verse on iOS 27, the drawn set-up, the help that names the reason, the four
  * lists and the photographs. Facts: docs/app-facts.md. The two page links are English pages, so only the English home has them.
  */
 export default function EveryMorning() {

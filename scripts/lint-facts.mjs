@@ -168,7 +168,7 @@ const WP_SUBJ = String.raw`(?:lock[- ]?screen|wallpaper)(?:\s+verses?)?`;
 const CHG_V = String.raw`(?:changes?|updates?|shuffles?|cycles?|rotates?|refreshes|switches|swaps?|renews?|replaces?)`;
 const BARE_TIMED = new RegExp(String.raw`\b(?:the\s+)?verse\s+on\s+(?:your|the)\s+${WP_SUBJ}\s+(?:is|gets)\s+(?:automatically\s+)?(?:updated|refreshed|changed|swapped|replaced|renewed|rotated)\b[^.;]{0,30}\b(?:${TIME_S})|\b${WP_SUBJ}\s+(?:(?:is|gets?)\s+(?:automatically\s+)?)?(?:${CHG_V}|updated|refreshed|changed|swapped|replaced|renewed|rotated)\b[^.;]{0,40}\b(?:${TIME_S})|\b(?:${CHG_V})\s+(?:your|the)\s+${WP_SUBJ}\b[^.;]{0,40}\b(?:${TIME_S})|\b(?:${TIME_S})[^.;]{0,50}\b${WP_SUBJ}\s+(?:is|looks|feels)\s+(?:different|new|fresh)\b|\b${WP_SUBJ}\s+(?:gets?|receives?)\s+(?:a\s+|an\s+)?${NEW_V}s?\b[^.;]{0,30}\b(?:${TIME_S})`, 'i');
 const bareTimed = (s) => BARE_TIMED.test(s) && !USER_ACTS.test(s) && !USER_LEAD.test(s) && !/\b(?:lets?|allows?|helps?)\s+you\b/i.test(s) && !hasOptIn(s) && !OTHER_APPS_RE.test(s) && !/\bwidgets?\b/i.test(s);
-// FaithWall 2.6: on iOS 27 the wallpaper can bring a new verse every morning, after the user switches it on. A sentence that
+// FaithWall 3.0: on iOS 27 the wallpaper can bring a new verse every morning, after the user switches it on. A sentence that
 // names iOS 27 or the app's own switch is the true form of the claim; hourly and per-unlock wallpaper changes stay wrong.
 const DAILY_26 = /\biOS 27\b|\bA new verse each day\b|\bdaily (?:time|verse) (?:is )?on\b|\bfirst (?:update|tap)\b[^.]{0,40}\b(?:each|the|of the) day\b/i;
 const dailyOk = (s) => DAILY_26.test(s) && !/\b(?:every|each)\s+(?:hour|unlock|time you (?:unlock|look|wake))|\bhourly\b|\brandom\b/i.test(s);
@@ -720,7 +720,7 @@ function runDist() {
 /** Each case: [text, ruleId, shouldHit, fwDoc?]. Exits 0 when every case behaves, 1 otherwise. */
 function selfTest() {
   const cases = [
-    // the daily verse of FaithWall 2.6: true with iOS 27 or the app's own switch named, wrong without
+    // the daily verse of FaithWall 3.0: true with iOS 27 or the app's own switch named, wrong without
     ['On iOS 27, FaithWall can bring a new verse to your wallpaper every morning.', 'wallpaper-automatic', false],
     ['FaithWall updates your wallpaper with a new verse every morning.', 'wallpaper-automatic', true],
     ['On iOS 27 FaithWall changes your wallpaper automatically every hour.', 'wallpaper-automatic', true],

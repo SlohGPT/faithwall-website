@@ -1,5 +1,5 @@
 /**
- * Photographs from the app's Faith Wallpapers (FaithWall 2.6), as small WebP files in public/app/photos.
+ * Photographs from the app's Faith Wallpapers (FaithWall 3.0), as small WebP files in public/app/photos.
  * `name` is the name the app gives the picture.
  */
 export const APP_PHOTOS = {

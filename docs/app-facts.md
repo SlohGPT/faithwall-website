@@ -2,7 +2,7 @@
 
 The source for every sentence this site writes about the app. It is the public short form of the app map that is made from the app's code; the full map lives in the private app documentation (`docs/app-maps/FaithWall.md` in the ASO repo). If the two differ, or something is missing here, ask before writing. Never fill a gap with a guess.
 
-- **App version:** 2.6. Numbers that also sit in `src/data/facts.json` (translations, app languages, minimum iOS) must match it.
+- **App version:** 3.0. Numbers that also sit in `src/data/facts.json` (translations, app languages, minimum iOS) must match it.
 - **When a new version ships:** this file changes first, then the skill's Product facts, then the pages.
 - Price, subscription and offers are never written on the site (legal pages only).
 

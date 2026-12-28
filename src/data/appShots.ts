@@ -1,5 +1,5 @@
 /**
- * Real screenshots of FaithWall 2.6 for /features and /help. Empty until the pictures of the released build are there:
+ * Real screenshots of FaithWall 3.0 for /features and /help. Empty until the pictures of the released build are there:
  * put the WebP into public/app/shots and add its line here, and the page shows it at its place. Never a drawn screen.
  */
 export type AppShotId =

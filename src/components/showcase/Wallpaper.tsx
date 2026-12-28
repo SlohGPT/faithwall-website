@@ -1,7 +1,7 @@
 import { useId } from 'react';
 
 /**
- * Wallpapers for the homepage mockups. CSS/SVG, plus the photographs of FaithWall 2.6 (src/data/appPhotos.ts).
+ * Wallpapers for the homepage mockups. CSS/SVG, plus the photographs of FaithWall 3.0 (src/data/appPhotos.ts).
  *  - APP_PRESETS: the app's own gradient presets (vertical, top to bottom) plus its solids.
  *  - Three cinematic SVG scenes: 'dawn', 'hills', 'night'. Each is light (a few paths, no filters) and keeps its
  *    upper-middle calm and dark enough for white Lock Screen text.

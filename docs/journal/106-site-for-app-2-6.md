@@ -1,12 +1,12 @@
-# 106 — The site for FaithWall 2.6 (prepared 2026-12-28, not online before 2.6 is)
+# 106 — The site for FaithWall 3.0 (prepared 2026-12-28, not online before 3.0 is)
 
-Session type: manual session, second half of entry 105. **Everything in this entry sits on the local branch `site/app-2.6` and goes online only after FaithWall 2.6 is in the App Store.** The number 106 may change at the merge if another entry took it.
+Session type: manual session, second half of entry 105. **Everything in this entry sits on the local branch `site/app-3.0` and goes online only after FaithWall 3.0 is in the App Store.** The number 106 may change at the merge if another entry took it.
 
 ## Every page against the app map
 
 Pulled by script: every sentence about the app in all posts, guides, compare pages, tool pages, the home page, `llms.txt` and the nine translated languages, read against the app map (public short form: `docs/app-facts.md`). "Today" is 2.5.1, the version in the App Store on this day.
 
-| Page | Statement | True today (2.5.1)? | True with 2.6? | What was done |
+| Page | Statement | True today (2.5.1)? | True with 3.0? | What was done |
 |---|---|---|---|---|
 | Home, all 10 languages | The verse stays until you choose another | Yes | Yes, unless the daily verse is switched on | One sentence added; new section "A new verse every day"; new question in the FAQ |
 | /daily-scripture-lock-screen (English and 9 languages) | "New verse every day? Only with the widget, the wallpaper stays fixed" | Yes | No | Answer rewritten per iOS version |
@@ -41,7 +41,7 @@ One-sentence fact corrections move no dates (precedent p78), so page-checks prin
 - **Screenshots:** none yet, on purpose. `src/data/appShots.ts` has ten named places; a picture appears on its page as soon as its line is added, and until then nothing shows. Only real screens of the released build.
 - **`docs/app-facts.md`:** the public source for product facts, named in the blog skill and in SEO-STRATEGY §11.
 - **lint-facts:** a daily wallpaper verse is allowed when the sentence names iOS 27 or the app's switch; hourly, on every unlock and random stay wrong. Four new self-test cases.
-- **Queue:** p113 to p117, one a week from 2027-01-18, each with the condition that 2.6 is live. Four refreshes of pages that already own their question, one candidate for a new post that must pass the demand test first.
+- **Queue:** p113 to p117, one a week from 2027-01-18, each with the condition that 3.0 is live. Four refreshes of pages that already own their question, one candidate for a new post that must pass the demand test first.
 
 ## Checks
 
@@ -51,7 +51,11 @@ Typecheck 0 errors, build 173 of 173 pages, lint-facts on the change 0 FAIL, sel
 
 The app session answered: the whole first set-up on iOS 18 was walked through in a simulator, iOS 15, 16 and 17 by nobody. So `/help` has iOS 18 in full, one sentence for iOS 16 and 17, and no step list for iOS 15. The widget steps say "Lock Screen, not Home Screen".
 
-## When 2.6 is live
+## Later: the update is called 3.0
+
+Karol decided on one bigger update, 3.0, instead of 2.6. The texts of the branch say 3.0; the branch and this file keep their names. 3.0 also brings a new tour, a calmer Settings page and a new page for changing the verse, so every path through Settings and every button name on `/help`, `/features` and in `docs/app-facts.md` is read again against the 3.0 build before the merge. The privacy policy says "versions before 2.6" (true, 2.5.1 is the last one) and becomes 3.0 with the release.
+
+## When 3.0 is live
 
 1. Read `docs/app-facts.md` against the released build (button names, 32 pictures, 6:00). The app session announced a button "Put it on my Lock Screen" after a change of photo, style or verse. It was not in the committed code on this day: if the release has it, `/help` (text size, changed Bible) and `docs/app-facts.md` name it instead of Update Wallpaper Now.
 2. Merge origin/main into the branch; renumber this entry and p113 to p117 if taken; set the two `lastmod` dates in `scripts/generate-sitemap.mjs` to the day.
