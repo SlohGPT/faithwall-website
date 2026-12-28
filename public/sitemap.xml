@@ -18,6 +18,18 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://faithwall.app/"/>
   </url>
   <url>
+    <loc>https://faithwall.app/features</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://faithwall.app/help</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://faithwall.app/random-bible-verse</loc>
     <lastmod>2026-12-18</lastmod>
     <changefreq>monthly</changefreq>

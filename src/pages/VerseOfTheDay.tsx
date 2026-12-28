@@ -270,7 +270,8 @@ export default function VerseOfTheDay() {
               </li>
               <li>
                 Optional: if you turn on the setting Auto-rotate verses, the widget shows a new verse from the
-                app's own list of 365 every hour, every 8 hours or once a day. The wallpaper does not change on its own.
+                app's own list of 365 every hour, every 8 hours or once a day. On iOS 27 you can also
+                switch on a new verse for the wallpaper every morning.
               </li>
             </ol>
             <p>

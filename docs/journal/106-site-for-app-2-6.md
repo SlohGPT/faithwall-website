@@ -1,0 +1,56 @@
+# 106 — The site for FaithWall 2.6 (prepared 2026-12-28, not online before 2.6 is)
+
+Session type: manual session, second half of entry 105. **Everything in this entry sits on the local branch `site/app-2.6` and goes online only after FaithWall 2.6 is in the App Store.** The number 106 may change at the merge if another entry took it.
+
+## Every page against the app map
+
+Pulled by script: every sentence about the app in all posts, guides, compare pages, tool pages, the home page, `llms.txt` and the nine translated languages, read against the app map (public short form: `docs/app-facts.md`). "Today" is 2.5.1, the version in the App Store on this day.
+
+| Page | Statement | True today (2.5.1)? | True with 2.6? | What was done |
+|---|---|---|---|---|
+| Home, all 10 languages | The verse stays until you choose another | Yes | Yes, unless the daily verse is switched on | One sentence added; new section "A new verse every day"; new question in the FAQ |
+| /daily-scripture-lock-screen (English and 9 languages) | "New verse every day? Only with the widget, the wallpaper stays fixed" | Yes | No | Answer rewritten per iOS version |
+| /blog/verse-of-the-day-lock-screen-iphone | Daily change only with the widget (four places) | Yes | No | Four places rewritten |
+| /blog/daily-scripture-wallpaper-iphone | Wallpaper stays until you pick a new verse (two places) | Yes | Half | iOS 27 added |
+| /blog/rotating-bible-verse-wallpaper-iphone | "Rotation is a widget setting, not part of the wallpaper" | Yes | No | Sentence rewritten; full re-read is p115 |
+| /blog/best-christian-wallpaper-app-iphone | "Do these apps change the verse automatically?" answered with no | Yes | No | Answer rewritten |
+| /blog/lock-screen-verses-for-anxiety | "Will FaithWall change my verse for me? No." | Yes | No | Answer rewritten, names the list "When I'm anxious" |
+| /blog/isaiah-41-10-wallpaper-iphone, /blog/philippians-4-13-wallpaper-iphone, /blog/the-joy-of-the-lord-is-my-strength-lock-screen, /blog/this-is-the-day-the-lord-has-made-lock-screen | "Will the verse change by itself? No." | Yes | No | Answers rewritten, each in its own words |
+| /blog/love-the-lord-your-god-with-all-your-heart-lock-screen | Other verses appear only in the widget | Yes | No | Sentence rewritten |
+| /best-bible-verse-lock-screen-apps | Wallpaper never rotates; 15 Faith Wallpapers | Yes | No | iOS 27 added; 32 |
+| /bible-verse-wallpaper-maker (10 languages) | 15 Faith Wallpapers | Yes | No | 32 |
+| /bible-verse-of-the-day | "The wallpaper does not change on its own" | Yes | No | iOS 27 added |
+| /llms.txt | "The wallpaper never changes by itself"; "never changes in the background" | Yes | No | Rewritten; lists, help and the two new pages added |
+| About 25 more posts and compare pages | "It stays until you pick another" | Yes | Yes: the daily verse is off until switched on | Left alone |
+| Posts with set-up steps | Pick a verse, Apple Shortcut, tap Allow | Yes | Yes, only less detailed than the app now is | Left alone; depth is p113 |
+| /blog/new-year-bible-verses-lock-screen | 2027 list, 1 January first | Yes | Yes | Left alone |
+| All pages | 34 translations, 10 app languages, iOS 15 and 16, widget sizes and times, iPhone only | Yes | Yes | Left alone |
+| /random-bible-verse and its languages | Two old widget sentences | No | No | Frozen until 2027-01-08 (p112) |
+| /privacy-policy, /terms-of-use, /eula | A few app descriptions are out of date | No | No | Karol's decision (`TODO-KAROL.md`) |
+| Any page | Files, folders, "Replace", camera, iPad, hourly wallpaper | Not on the site | | Nothing to do |
+
+One-sentence fact corrections move no dates (precedent p78), so page-checks prints an honest-dates warning for the touched posts.
+
+## New on the branch
+
+- **Home:** the section `EveryMorning` between the features and "How it works", in all 10 languages, with the words the app itself uses: daily verse, drawn set-up, help that names the reason, the four lists, photographs. Title and meta untouched.
+- **/features** ("What FaithWall does"): daily verse per iOS version, lists, Bibles, pictures, widgets, and what the app can't do. The site had no such page.
+- **/help** ("FaithWall help"): verse not showing, set-up for iOS 27 and 26, iOS 16 to 18, iOS 15, switching on the daily verse, the widget, blurry words, seven questions, contact. One page, not one per iOS version: single pages would be thin. It answers brand questions; `/blog/bible-verse-lock-screen-iphone` keeps the general how-to.
+- Both pages are English only (the language layer is closed), linked from the home section and the footer, in the sitemap, prerender and IndexNow lists. No FAQPage or HowTo markup.
+- **Photographs:** eleven small WebP files in `public/app/photos` (4 to 52 KB), from the app's own Faith Wallpapers.
+- **Screenshots:** none yet, on purpose. `src/data/appShots.ts` has ten named places; a picture appears on its page as soon as its line is added, and until then nothing shows. Only real screens of the released build.
+- **`docs/app-facts.md`:** the public source for product facts, named in the blog skill and in SEO-STRATEGY §11.
+- **lint-facts:** a daily wallpaper verse is allowed when the sentence names iOS 27 or the app's switch; hourly, on every unlock and random stay wrong. Four new self-test cases.
+- **Queue:** p113 to p117, one a week from 2027-01-18, each with the condition that 2.6 is live. Four refreshes of pages that already own their question, one candidate for a new post that must pass the demand test first.
+
+## Checks
+
+Typecheck 0 errors, build 173 of 173 pages, lint-facts on the change 0 FAIL, self-test 275 of 275, check-i18n and lint-i18n 0, dedupe gate 0 FAIL, page-checks 0 FAIL, engine tests 140 of 140. Looked at in headless Chrome at 390 and 1280 px: no sideways scrolling, layout shift at most 0.001, no console errors.
+
+## When 2.6 is live
+
+1. Read `docs/app-facts.md` against the released build (button names, 32 pictures, 6:00).
+2. Merge origin/main into the branch; renumber this entry and p113 to p117 if taken; set the two `lastmod` dates in `scripts/generate-sitemap.mjs` to the day.
+3. Add the screenshots to `src/data/appShots.ts`.
+4. Build, all gates, push, check the live pages and the sitemap, IndexNow `--all`.
+5. Take "not online" out of the status line in `docs/README.md`.

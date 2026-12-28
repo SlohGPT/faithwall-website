@@ -55,7 +55,8 @@ export default function Footer() {
   const nav = useSiteNav();
   const storeUrl = useAppStoreUrl()('web-site');
   const about = [
-    { name: t.features, href: `${nav.home}#features` },
+    nav.localized ? { name: t.features, href: `${nav.home}#features` } : { name: t.features, href: '/features' },
+    ...(nav.localized ? [] : [{ name: 'Help', href: '/help' }]),
     { name: t.download, href: storeUrl },
     { name: t.faq, href: `${nav.home}#faq` },
   ];

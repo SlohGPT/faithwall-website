@@ -69,6 +69,8 @@ const PAGE_ROUTES = {
   'src/pages/Home.tsx': ['/'],
   'src/pages/RandomVerse.tsx': ['/random-bible-verse'],
   'src/pages/WallpaperMaker.tsx': ['/bible-verse-wallpaper-maker'],
+  'src/pages/AppFeatures.tsx': ['/features'],
+  'src/pages/AppHelp.tsx': ['/help'],
   'src/pages/VerseOfTheDay.tsx': ['/bible-verse-of-the-day'],
   'src/pages/VerseOfTheDayEmbed.tsx': ['/bible-verse-of-the-day/embed'],
   'src/pages/WallpaperHub.tsx': ['/wallpapers'],

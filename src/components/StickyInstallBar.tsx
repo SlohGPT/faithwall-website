@@ -5,7 +5,7 @@ import { useAppStoreUrl, useCopy, useLangSite } from '../i18n/LangContext';
 import { useIsAndroid } from '../hooks/useIsAndroid';
 import { useStaticBars } from '../lib/useVisualZoom';
 
-export type InstallBarKind = 'blog' | 'pillar' | 'compare' | 'maker' | 'random';
+export type InstallBarKind = 'blog' | 'pillar' | 'compare' | 'maker' | 'random' | 'app';
 
 /** One App Store campaign token per page type, so installs can be attributed in App Store Connect. */
 const CAMPAIGN: Record<InstallBarKind, string> = {
@@ -14,6 +14,7 @@ const CAMPAIGN: Record<InstallBarKind, string> = {
   compare: 'web-cmp',
   maker: 'web-maker',
   random: 'web-random',
+  app: 'web-site',
 };
 
 const DISMISS_KEY = 'fw-install-bar-dismissed';

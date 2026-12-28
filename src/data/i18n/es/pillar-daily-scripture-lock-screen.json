@@ -36,7 +36,7 @@
     {
       "type": "list",
       "items": [
-        "**Fondo de pantalla:** el versículo ocupa toda la pantalla de bloqueo y se queda ahí hasta que eliges otro. No rota. Es lo mejor para un versículo ancla con el que quieres convivir una temporada.",
+        "**Fondo de pantalla:** el versículo ocupa toda la pantalla de bloqueo y se queda ahí hasta que eliges otro. Es lo mejor para un versículo ancla con el que quieres convivir una temporada.",
         "**Widget:** un recuadro pequeño en la pantalla de bloqueo (iOS 16 o posterior) o en la pantalla de inicio que muestra el versículo que elegiste. Tiene un ajuste opcional, «Rotar versículos automáticamente»: si lo activas, el widget pasa a mostrar versículos bíblicos muy conocidos cada hora, cada 8 horas o cada día."
       ]
     },
@@ -141,7 +141,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Sí, con la configuración de widget. El fondo de pantalla se queda fijo hasta que eliges otro versículo. El widget muestra el versículo que elegiste y, si activas el ajuste opcional **Rotar versículos automáticamente**, pasa a mostrar versículos bíblicos muy conocidos cada hora, cada 8 horas o cada día. Si quieres Escritura distinta cada día en vez de un versículo ancla para una temporada, elige el widget y activa ese ajuste."
+      "text": "Sí. En iOS 27 el fondo de pantalla puede traer un versículo nuevo cada mañana, si lo activas en FaithWall. En iOS 16 a 26, tu primera actualización del día trae el siguiente versículo. El widget muestra el versículo que elegiste y, si activas el ajuste opcional **Rotar versículos automáticamente**, pasa a mostrar versículos bíblicos muy conocidos cada hora, cada 8 horas o cada día. Si quieres Escritura distinta cada día en vez de un versículo ancla para una temporada, elige el widget y activa ese ajuste."
     },
     {
       "type": "heading",

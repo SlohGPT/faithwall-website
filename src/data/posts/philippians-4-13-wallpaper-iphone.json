@@ -159,7 +159,7 @@
       "type": "list",
       "items": [
         "**Which translation is quoted here?** The King James Version, which is in the public domain in the United States. Check any downloaded image against the translation it names.",
-        "**Will the verse change on its own?** No. The wallpaper keeps the verse you picked. The app's separate widget setup moves on to other verses only if you turn on Auto-rotate verses.",
+        "**Will the verse change on its own?** Not unless you ask for it. On iOS 27 you can switch on a new verse for every morning; until then the wallpaper stays on the verse you picked. The widget shows other verses only with Auto-rotate verses turned on.",
         "**Is there a laptop version?** The maker can save the same verse in a 4K desktop size."
       ]
     },

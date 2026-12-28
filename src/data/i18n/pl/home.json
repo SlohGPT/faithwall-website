@@ -79,7 +79,7 @@
     "tiles": {
       "lockScreen": {
         "title": "Werset, którego potrzebujesz, na ekranie blokady",
-        "text": "Wybierz werset według księgi, rozdziału i wersetu albo go wyszukaj, w {translations} przekładach. FaithWall ustawia go jako tapetę i werset zostaje, dopóki nie wybierzesz innego."
+        "text": "Wybierz werset według księgi, rozdziału i wersetu albo go wyszukaj, w {translations} przekładach. FaithWall ustawia go jako tapetę i werset zostaje, dopóki nie wybierzesz innego. W iOS 27 możesz też włączyć nowy werset co rano."
       },
       "widget": {
         "title": "Widżet, który pokazuje twój werset",
@@ -124,6 +124,37 @@
         "gold": "Złoty",
         "sky": "Błękitny"
       }
+    }
+  },
+  "everyMorning": {
+    "eyebrow": "Co rano",
+    "title": {
+      "lead": "Codziennie nowy werset,",
+      "accent": "sam z siebie"
+    },
+    "text": "W iOS 27 włączasz to raz. Potem nowy werset pojawia się co rano o 6:00, nawet gdy iPhone jest zablokowany.",
+    "cards": [
+      {
+        "title": "Konfiguracja dla twojego iPhone’a",
+        "text": "Narysowany iPhone pokazuje każde stuknięcie, zanim je zrobisz, dla twojej wersji iOS."
+      },
+      {
+        "title": "Pomoc, która znajdzie przyczynę",
+        "text": "Nie ma wersetu na ekranie blokady? Stuknij wiersz pod nim, a FaithWall poszuka przyczyny."
+      },
+      {
+        "title": "Wersety na to, co przeżywasz",
+        "text": "Niespokojne dni, trudny czas, bliskość Boga, siła: cztery listy po 30 wersetów."
+      },
+      {
+        "title": "Zdjęcia pełne wiary",
+        "text": "Krzyże, wzgórza i spokojna woda: 32 Tapety wiary jako tło dla twojego wersetu."
+      }
+    ],
+    "note": "W iOS od 16 do 26 pierwsza aktualizacja dnia przynosi następny werset. Z włączonym „Automatycznie zmieniaj wersety” widżet zmienia się sam w każdej wersji.",
+    "links": {
+      "features": "Wszystko, co potrafi FaithWall",
+      "help": "Konfiguracja i pomoc"
     }
   },
   "howItWorks": {
@@ -171,6 +202,11 @@
         "$visual": "setup",
         "q": "Jak działa FaithWall?",
         "a": "Werset wybierasz samodzielnie: według księgi, rozdziału i wersetu albo przez wyszukiwanie, w {translations} przekładach. Potem decydujesz, jak ma się pojawić: jako pełnoekranowa tapeta ekranu blokady, którą ustawia skrót Apple, albo w kompaktowym widżecie ekranu blokady, który pokazuje wybrany werset (opcjonalne ustawienie „Automatycznie zmieniaj wersety” sprawia, że widżet pokazuje zamiast niego dobrze znane wersety: co godzinę, co 8 godzin lub raz dziennie). W FaithWall jest wbudowana przeglądarka Biblii (wszystkie księgi i rozdziały), która pomaga znaleźć werset, ale aplikacja powstała z myślą o ekranie blokady, a nie o studium Biblii."
+      },
+      {
+        "$id": "daily-verse",
+        "q": "Czy FaithWall może codziennie sam zmieniać werset?",
+        "a": "Tak. W iOS 27 tapeta może przynosić nowy werset co rano o 6:00, nawet gdy iPhone jest zablokowany. Funkcja jest wyłączona, dopóki nie włączysz jej w ustawieniach aplikacji. W iOS od 16 do 26 następny werset przynosi pierwsza aktualizacja każdego dnia, jednym stuknięciem w aplikacji. Widżet zmienia się sam w każdej wersji, gdy włączysz „Automatycznie zmieniaj wersety”: co godzinę, co 8 godzin lub raz dziennie."
       },
       {
         "$id": "which-iphones",

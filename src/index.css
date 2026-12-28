@@ -665,10 +665,12 @@
    (auto remembers the real size after the first render). Not used on the hero, SocialProof, FinalCTA or anything holding an install card. */
 .cv-section { content-visibility: auto; }
 .cv-features { contain-intrinsic-size: auto 1470px; }
+.cv-morning { contain-intrinsic-size: auto 1200px; }
 .cv-how { contain-intrinsic-size: auto 1080px; }
 .cv-faq { contain-intrinsic-size: auto 1080px; }
 @media (max-width: 767px) {
   .cv-features { contain-intrinsic-size: auto 2500px; }
+  .cv-morning { contain-intrinsic-size: auto 1400px; }
   .cv-how { contain-intrinsic-size: auto 2110px; }
   .cv-faq { contain-intrinsic-size: auto 1100px; }
 }

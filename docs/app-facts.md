@@ -1,0 +1,62 @@
+# FaithWall app facts for the website
+
+The source for every sentence this site writes about the app. It is the public short form of the app map that is made from the app's code; the full map lives in the private app documentation (`docs/app-maps/FaithWall.md` in the ASO repo). If the two differ, or something is missing here, ask before writing. Never fill a gap with a guess.
+
+- **App version:** 2.6. Numbers that also sit in `src/data/facts.json` (translations, app languages, minimum iOS) must match it.
+- **When a new version ships:** this file changes first, then the skill's Product facts, then the pages.
+- Price, subscription and offers are never written on the site (legal pages only).
+
+## What it is
+
+An iPhone app that puts a Bible verse on the Lock Screen, in one of two ways:
+
+| | Wallpaper | Widget |
+|---|---|---|
+| What you see | The verse large, on a picture | A small verse under the clock, on your own picture |
+| Needs | Apple's Shortcuts app (iOS 15: set by hand in Photos) | Adding a widget, no shortcut |
+| New verse by itself | iOS 27: 6:00 every morning, once switched on | Daily, every 8 hours or every hour, with Auto-rotate verses on |
+
+iPhone only, iOS 15.0 or later. Lock Screen widgets and the shortcut need iOS 16. No account and no login. App languages: 10.
+
+## A new verse every day
+
+- **Wallpaper, iOS 27:** off until the user switches it on. Settings, Wallpaper Settings, "A new verse each day", then "Switch on the daily time". In Shortcuts: Edit, the blue arrow by the time, Enabled. It runs at 6:00 and also while the iPhone is locked. If another Lock Screen is showing, FaithWall changes nothing.
+- **Wallpaper, iOS 16 to 26:** nothing changes by the clock. With "A new verse each day" on, the first tap on Update Wallpaper Now each day brings the next verse. Write no automation steps for these versions.
+- **Widget:** Settings, Widget, Auto-rotate verses: Daily, 8 hours or Hourly.
+- Without any of these the chosen verse stays until the user picks another.
+
+## Verses and Bibles
+
+- 34 translations in 14 languages, 16 of them English. 17 are inside the app, 17 download once when picked. On the phone they work offline. All have the 66 books, the two Catholic translations too.
+- Find a verse with Explore (book, chapter, verse), Search (reference or words) or Write (own words; text and reference are both needed). One verse at a time.
+- Everyday list: 365 verses, one for each day of the year.
+- "Your verses" (Settings, Bible): When I'm anxious, Hope in a hard season, God is near, Strength. 30 verses each.
+- Seasons: "A verse a day for 2027" and "40 days of Lent" (10 February to 28 March 2027). No Advent, Christmas or Easter list.
+
+## Look
+
+32 Faith Wallpapers, 12 gradients, any plain color, or a photo from the library (no camera button). 13 fonts, size 65 to 180 percent, color, shadow, alignment, text background. "Leave room for widgets" moves the verse.
+
+Widgets: FaithWall Verse (Home Screen small and medium; Lock Screen rectangle and the line above the clock) and FaithWall Logo (Lock Screen rectangle).
+
+## Set-up
+
+- **iOS 26 and 27:** Pick your look, Looks good. Add it, then Apple's Add Shortcut. Back with "FaithWall" at the top left. Put it on my Lock Screen, Allow on two questions. Stay until it is done, then swipe down to look. "Already have this shortcut": Cancel.
+- **iOS 16 to 18:** the same, but the shortcut comes from an Apple link. Don't describe Apple's screens on iOS 16 and 17 in detail; they were not checked on a phone.
+- **iOS 15:** Save it, Open Photos, Share, Use as Wallpaper, Set Lock Screen. Not checked on a phone.
+- The app shows every tap on a drawn iPhone.
+
+## Help
+
+- The line under the verse on Home: "On your Lock Screen" or "Not there? Fix it". Or Settings, "Wallpaper not showing?". The app tries again, names one cause and gives one button.
+- Words blurry while the iPhone rests (Always On display): Settings, Display & Brightness, Always On Display: Show Wallpaper on, Blur Wallpaper Photo off.
+- Home Screen blurry: iOS 27 hold it, brush, Edit Wallpaper, Color. iOS 26 hold it, Edit, Edit Wallpaper, Color. iOS 16 to 18 hold the Lock Screen, Customize, Home Screen, Color.
+
+## Never write
+
+- That the wallpaper changes every hour, on every unlock, or every day without naming iOS 27 and the switch.
+- That it works on iPad, Mac, Apple Watch or any phone other than the iPhone.
+- That it has an audio Bible, reading plans, devotionals, notes, a prayer journal, a community or a button to share a verse.
+- "Never touches your other Lock Screens", "collects nothing", "completely anonymous".
+- Set-up steps with Files, folders, several shortcuts or "Replace".
+- That FaithWall sets a Home Screen picture, or changes iPhone settings.

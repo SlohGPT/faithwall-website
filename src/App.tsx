@@ -20,6 +20,8 @@ const WallpaperMaker = lazy(() => import('./pages/WallpaperMaker'));
 const VerseOfTheDay = lazy(() => import('./pages/VerseOfTheDay'));
 const VerseOfTheDayEmbed = lazy(() => import('./pages/VerseOfTheDayEmbed'));
 const WallpaperHub = lazy(() => import('./pages/WallpaperHub'));
+const AppFeatures = lazy(() => import('./pages/AppFeatures'));
+const AppHelp = lazy(() => import('./pages/AppHelp'));
 const VerseWallpaper = lazy(() => import('./pages/VerseWallpaper'));
 // Every translated page (src/data/i18n/routes.json) goes through one lazy route component per language prefix.
 const Localized = lazy(() => import('./pages/Localized'));
@@ -32,6 +34,22 @@ export default function App() {
       <ScrollManager />
       <Routes>
         <Route path="/" element={<Home />} />
+        <Route
+          path="/features"
+          element={
+            <Suspense fallback={blogFallback}>
+              <AppFeatures />
+            </Suspense>
+          }
+        />
+        <Route
+          path="/help"
+          element={
+            <Suspense fallback={blogFallback}>
+              <AppHelp />
+            </Suspense>
+          }
+        />
         <Route
           path="/privacy-policy"
           element={

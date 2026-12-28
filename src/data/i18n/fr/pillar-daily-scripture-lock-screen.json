@@ -150,7 +150,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Oui, avec le widget. Le fond d’écran, lui, ne change pas : il reste jusqu’à ce que tu choisisses un autre verset. Le widget affiche le verset que tu as choisi ; si tu actives le réglage facultatif **Rotation automatique des versets**, il affiche à la place des versets bibliques bien connus, chaque heure, toutes les 8 heures ou chaque jour. Ces versets-là, ce n’est pas toi qui les choisis. Si tu veux une parole nouvelle chaque jour plutôt qu’un verset d’ancrage, prends la configuration widget et active ce réglage."
+      "text": "Oui. Avec iOS 27, le fond d’écran peut apporter un nouveau verset chaque matin, une fois que tu l’actives dans FaithWall. Avec iOS 16 à 26, ta première mise à jour de la journée apporte le verset suivant. Le widget affiche le verset que tu as choisi ; si tu actives le réglage facultatif **Rotation automatique des versets**, il affiche à la place des versets bibliques bien connus, chaque heure, toutes les 8 heures ou chaque jour. Ces versets-là, ce n’est pas toi qui les choisis. Si tu veux une parole nouvelle chaque jour plutôt qu’un verset d’ancrage, prends la configuration widget et active ce réglage."
     },
     {
       "type": "heading",

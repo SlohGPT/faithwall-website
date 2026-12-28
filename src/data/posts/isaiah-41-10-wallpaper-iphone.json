@@ -147,7 +147,7 @@
       "type": "list",
       "items": [
         "**Which translation is quoted here?** The King James Version, which is in the public domain in the United States. Newer translations word the opening differently, so read the text before you trust a downloaded image.",
-        "**Will the verse change by itself?** No. A wallpaper keeps the verse you picked until you pick another. The app's separate widget setup moves on to other verses only if you turn on Auto-rotate verses.",
+        "**Will the verse change by itself?** Only if you want it to. On iOS 27 you can switch on a new verse for every morning; until then the wallpaper keeps the verse you picked. The widget moves on to other verses only if you turn on Auto-rotate verses.",
         "**Is there a version for a laptop?** Yes. The maker's gallery has it in 4K on Pure black."
       ]
     },

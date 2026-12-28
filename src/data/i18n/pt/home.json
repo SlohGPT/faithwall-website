@@ -79,7 +79,7 @@
     "tiles": {
       "lockScreen": {
         "title": "O versículo de que você precisa, na sua tela de bloqueio",
-        "text": "Escolha um versículo por livro, capítulo e versículo, ou use a busca, em {translations} traduções. O FaithWall o coloca como papel de parede, e ele fica ali até você escolher outro."
+        "text": "Escolha um versículo por livro, capítulo e versículo, ou use a busca, em {translations} traduções. O FaithWall o coloca como papel de parede, e ele fica ali até você escolher outro. No iOS 27, você também pode ativar um novo toda manhã."
       },
       "widget": {
         "title": "Um widget com o seu versículo",
@@ -124,6 +124,37 @@
         "gold": "Dourado",
         "sky": "Azul-céu"
       }
+    }
+  },
+  "everyMorning": {
+    "eyebrow": "Toda manhã",
+    "title": {
+      "lead": "Um versículo novo todo dia,",
+      "accent": "sozinho"
+    },
+    "text": "No iOS 27, você ativa uma vez só. Depois, um versículo novo chega toda manhã às 6:00, mesmo com o iPhone bloqueado.",
+    "cards": [
+      {
+        "title": "Uma configuração para o seu iPhone",
+        "text": "Um iPhone desenhado mostra cada toque antes de você fazer, de acordo com a sua versão do iOS."
+      },
+      {
+        "title": "Uma ajuda que descobre o motivo",
+        "text": "Seu versículo não está na tela de bloqueio? Toque na linha abaixo dele, e o FaithWall procura o motivo."
+      },
+      {
+        "title": "Versículos para o que você está vivendo",
+        "text": "Dias de ansiedade, fases difíceis, Deus está perto, força: quatro listas com 30 versículos cada."
+      },
+      {
+        "title": "Fotografias de fé",
+        "text": "Cruzes, colinas e águas calmas: 32 Papéis de parede de fé para colocar atrás do seu versículo."
+      }
+    ],
+    "note": "No iOS 16 a 26, sua primeira atualização do dia traz o próximo versículo. Com “Rotacionar versículos automaticamente”, o widget muda sozinho em todas as versões.",
+    "links": {
+      "features": "Tudo o que o FaithWall faz",
+      "help": "Configuração e ajuda"
     }
   },
   "howItWorks": {
@@ -171,6 +202,11 @@
         "$visual": "setup",
         "q": "Como o FaithWall funciona?",
         "a": "Quem escolhe o versículo é você, por livro, capítulo e versículo ou pela busca, em {translations} traduções. Depois você decide como quer vê-lo: como papel de parede em tela cheia na tela de bloqueio, aplicado com um atalho da Apple, ou como um widget compacto na tela de bloqueio que mostra o versículo escolhido (o ajuste opcional “Rotacionar versículos automaticamente” faz o widget mostrar versículos bem conhecidos, que mudam a cada hora, a cada 8 horas ou uma vez por dia). O FaithWall traz uma Bíblia para você percorrer todos os livros e capítulos e encontrar seu versículo, mas foi pensado para a tela de bloqueio, não para o estudo."
+      },
+      {
+        "$id": "daily-verse",
+        "q": "O FaithWall pode trocar o versículo sozinho todos os dias?",
+        "a": "Sim. No iOS 27, o papel de parede pode trazer um versículo novo toda manhã às 6:00, mesmo com o iPhone bloqueado. Fica desativado até você ativar nos ajustes do app. No iOS 16 a 26, a primeira atualização de cada dia traz o próximo versículo, com um toque no app. O widget muda sozinho em todas as versões quando “Rotacionar versículos automaticamente” está ativado: a cada hora, a cada 8 horas ou uma vez por dia."
       },
       {
         "$id": "which-iphones",
