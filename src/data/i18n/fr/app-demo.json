@@ -1,10 +1,10 @@
 {
-  "$note": "The drawn FaithWall 3.0 (src/components/app-demo). words = the app's own strings (lproj), verses = the language's Bible (i18n-verses.mjs fill), lists = the five suggestions of VersesFor.swift. section = the site's own words.",
+  "$note": "The drawn FaithWall 3.0 (src/components/app-demo). words = the app's own strings (lproj), verses = the language's Bible (i18n-verses.mjs fill), lists = the head of each list in CalmVerseData.verses(for:): the five suggestions, then the next three. The app has 30. section = the site's own words.",
   "section": {
-    "eyebrow": "Essayez",
+    "eyebrow": "Essaie",
     "title": "Changer de verset",
     "accent": "en trois touches",
-    "text": "Voici comment cela marche dans l’app. Choisissez votre humeur, touchez un verset, puis « Je le prends ».",
+    "text": "Voici comment ça marche dans l’app. Choisis comment tu te sens, touche un verset, puis « Je le prends ».",
     "onlyInApp": "Cette partie se trouve dans l’app.",
     "again": "Changer le verset"
   },
@@ -28,7 +28,7 @@
     "isSet": "C’est en place. Balaie depuis le haut et regarde.",
     "onLock": "Sur ton écran verrouillé",
     "onLockToday": "Sur ton écran verrouillé · Aujourd’hui",
-    "group": "L’app FaithWall, dessinée. Vous pouvez l’utiliser.",
+    "group": "L’app FaithWall, dessinée. Tu peux l’utiliser.",
     "reference": "Référence",
     "verseText": "Texte du verset",
     "refExample": "ex. : Jean 3:16",
@@ -84,6 +84,21 @@
           "$v": "40:11:28",
           "ref": "Matthieu 11:28",
           "text": "Venez à moi, vous tous qui vous fatiguez et qui êtes chargés, et moi, je vous donnerai du repos."
+        },
+        {
+          "$v": "19:23:4",
+          "ref": "Psaume 23:4",
+          "text": "Même quand je marcherais par la vallée de l’ombre de la mort, je ne craindrai aucun mal ; car tu es avec moi : ta houlette et ton bâton, ce sont eux qui me consolent."
+        },
+        {
+          "$v": "5:31:8",
+          "ref": "Deutéronome 31:8",
+          "text": "Et l’Éternel est celui qui marche devant toi ; lui, sera avec toi ; il ne te laissera pas et il ne t’abandonnera pas : ne crains point, et ne t’effraie point."
+        },
+        {
+          "$v": "40:6:26",
+          "ref": "Matthieu 6:26",
+          "text": "Regardez aux oiseaux du ciel : ils ne sèment, ni ne moissonnent, ni n’assemblent dans des greniers, et votre Père céleste les nourrit. Ne valez-vous pas beaucoup mieux qu’eux ?"
         }
       ]
     },
@@ -115,6 +130,21 @@
           "$v": "43:16:33",
           "ref": "Jean 16:33",
           "text": "Je vous ai dit ces choses, afin qu’en moi vous ayez la paix. Vous avez de la tribulation dans le monde ; mais ayez bon courage, moi j’ai vaincu le monde."
+        },
+        {
+          "$v": "23:40:29",
+          "ref": "Ésaïe 40:29",
+          "text": "Il donne de la force à celui qui est las, et il augmente l’énergie à celui qui n’a pas de vigueur."
+        },
+        {
+          "$v": "25:3:25",
+          "ref": "Lamentations de Jérémie 3:25",
+          "text": "L’Éternel est bon pour ceux qui s’attendent à lui, pour l’âme qui le cherche."
+        },
+        {
+          "$v": "43:1:5",
+          "ref": "Jean 1:5",
+          "text": "Et la lumière luit dans les ténèbres ; et les ténèbres ne l’ont pas comprise."
         }
       ]
     },
@@ -146,6 +176,21 @@
           "$v": "58:4:16",
           "ref": "Hébreux 4:16",
           "text": "Approchons-nous donc avec confiance du trône de la grâce, afin que nous recevions miséricorde et que nous trouvions grâce pour avoir du secours au moment opportun."
+        },
+        {
+          "$v": "23:40:11",
+          "ref": "Ésaïe 40:11",
+          "text": "Comme un berger il paîtra son troupeau ; par son bras il rassemblera les agneaux et les portera dans son sein ; il conduira doucement celles qui allaitent."
+        },
+        {
+          "$v": "62:4:19",
+          "ref": "1 Jean 4:19",
+          "text": "Nous, nous l’aimons parce que lui nous a aimés le premier."
+        },
+        {
+          "$v": "23:43:1",
+          "ref": "Ésaïe 43:1",
+          "text": "Mais maintenant, ainsi dit l’Éternel, qui t’a créé, ô Jacob, et qui t’a formé, ô Israël : Ne crains point, car je t’ai racheté ; je t’ai appelé par ton nom, tu es à moi."
         }
       ]
     },
@@ -177,6 +222,21 @@
           "$v": "49:6:10",
           "ref": "Éphésiens 6:10",
           "text": "Au reste, mes frères, fortifiez-vous dans le Seigneur et dans la puissance de sa force ;"
+        },
+        {
+          "$v": "23:40:29",
+          "ref": "Ésaïe 40:29",
+          "text": "Il donne de la force à celui qui est las, et il augmente l’énergie à celui qui n’a pas de vigueur."
+        },
+        {
+          "$v": "19:16:8",
+          "ref": "Psaume 16:8",
+          "text": "Je me suis toujours proposé l’Éternel devant moi ; parce qu’il est à ma droite je ne serai pas ébranlé."
+        },
+        {
+          "$v": "20:3:5",
+          "ref": "Proverbes 3:5",
+          "text": "Confie-toi de tout ton cœur à l’Éternel, et ne t’appuie pas sur ton intelligence ;"
         }
       ]
     }

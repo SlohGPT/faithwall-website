@@ -151,7 +151,7 @@
         "text": "Kreuze, Berge und stilles Wasser: 32 Glaubens-Hintergründe für deinen Vers."
       }
     ],
-    "note": "Unter iOS 16 bis 26 bringt deine erste Aktualisierung am Tag den nächsten Vers. Mit „Verse automatisch wechseln“ wechselt das Widget in jeder Version von selbst.",
+    "note": "Ist in dem Moment ein anderer Sperrbildschirm zu sehen, lässt FaithWall ihn, wie er ist. Unter iOS 16 bis 26 bringt mit „Jeden Tag ein neuer Vers“ deine erste Aktualisierung am Tag den nächsten Vers. Mit „Verse automatisch wechseln“ wechselt das Widget in jeder Version von selbst.",
     "links": {
       "features": "Alles, was FaithWall kann",
       "help": "Einrichtung und Hilfe"
@@ -206,7 +206,7 @@
       {
         "$id": "daily-verse",
         "q": "Kann FaithWall den Vers jeden Tag von selbst wechseln?",
-        "a": "Ja. Unter iOS 27 kann das Hintergrundbild jeden Morgen um 6:00 Uhr einen neuen Vers bringen, auch wenn das iPhone gesperrt ist. Das ist ausgeschaltet, bis du es in den Einstellungen der App einschaltest. Unter iOS 16 bis 26 bringt die erste Aktualisierung am Tag den nächsten Vers, mit einem Tipp in der App. Das Widget wechselt in jeder Version von selbst, wenn „Verse automatisch wechseln“ eingeschaltet ist: stündlich, alle 8 Stunden oder einmal täglich."
+        "a": "Ja. Unter iOS 27 kann das Hintergrundbild jeden Morgen um 6:00 Uhr einen neuen Vers bringen, auch wenn das iPhone gesperrt ist. Das ist ausgeschaltet, bis du es in den Einstellungen der App einschaltest. Ist in dem Moment ein anderer Sperrbildschirm zu sehen, lässt FaithWall ihn, wie er ist. Unter iOS 16 bis 26 bringt die erste Aktualisierung am Tag den nächsten Vers, mit einem Tipp in der App. Das Widget wechselt in jeder Version von selbst, wenn „Verse automatisch wechseln“ eingeschaltet ist: stündlich, alle 8 Stunden oder einmal täglich."
       },
       {
         "$id": "which-iphones",

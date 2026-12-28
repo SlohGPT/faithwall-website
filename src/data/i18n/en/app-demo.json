@@ -1,5 +1,5 @@
 {
-  "$note": "The drawn FaithWall 3.0 (src/components/app-demo). words = the app's own strings (lproj), verses = the language's Bible (i18n-verses.mjs fill), lists = the five suggestions of VersesFor.swift. section = the site's own words.",
+  "$note": "The drawn FaithWall 3.0 (src/components/app-demo). words = the app's own strings (lproj), verses = the language's Bible (i18n-verses.mjs fill), lists = the head of each list in CalmVerseData.verses(for:): the five suggestions, then the next three. The app has 30. section = the site's own words.",
   "section": {
     "eyebrow": "Try it",
     "title": "Change your verse",
@@ -84,6 +84,21 @@
           "$v": "40:11:28",
           "ref": "Matthew 11:28",
           "text": "Come unto me, all ye that labour and are heavy laden, and I will give you rest."
+        },
+        {
+          "$v": "19:23:4",
+          "ref": "Psalm 23:4",
+          "text": "Yea, though I walk through the valley of the shadow of death, I will fear no evil: for thou art with me; thy rod and thy staff they comfort me."
+        },
+        {
+          "$v": "5:31:8",
+          "ref": "Deuteronomy 31:8",
+          "text": "And the LORD, he it is that doth go before thee; he will be with thee, he will not fail thee, neither forsake thee: fear not, neither be dismayed."
+        },
+        {
+          "$v": "40:6:26",
+          "ref": "Matthew 6:26",
+          "text": "Behold the fowls of the air: for they sow not, neither do they reap, nor gather into barns; yet your heavenly Father feedeth them. Are ye not much better than they?"
         }
       ]
     },
@@ -115,6 +130,21 @@
           "$v": "43:16:33",
           "ref": "John 16:33",
           "text": "These things I have spoken unto you, that in me ye might have peace. In the world ye shall have tribulation: but be of good cheer; I have overcome the world."
+        },
+        {
+          "$v": "23:40:29",
+          "ref": "Isaiah 40:29",
+          "text": "He giveth power to the faint; and to them that have no might he increaseth strength."
+        },
+        {
+          "$v": "25:3:25",
+          "ref": "Lamentations 3:25",
+          "text": "The LORD is good unto them that wait for him, to the soul that seeketh him."
+        },
+        {
+          "$v": "43:1:5",
+          "ref": "John 1:5",
+          "text": "And the light shineth in darkness; and the darkness comprehended it not."
         }
       ]
     },
@@ -146,6 +176,21 @@
           "$v": "58:4:16",
           "ref": "Hebrews 4:16",
           "text": "Let us therefore come boldly unto the throne of grace, that we may obtain mercy, and find grace to help in time of need."
+        },
+        {
+          "$v": "23:40:11",
+          "ref": "Isaiah 40:11",
+          "text": "He shall feed his flock like a shepherd: he shall gather the lambs with his arm, and carry them in his bosom, and shall gently lead those that are with young."
+        },
+        {
+          "$v": "62:4:19",
+          "ref": "1 John 4:19",
+          "text": "We love him, because he first loved us."
+        },
+        {
+          "$v": "23:43:1",
+          "ref": "Isaiah 43:1",
+          "text": "But now thus saith the LORD that created thee, O Jacob, and he that formed thee, O Israel, Fear not: for I have redeemed thee, I have called thee by thy name; thou art mine."
         }
       ]
     },
@@ -177,6 +222,21 @@
           "$v": "49:6:10",
           "ref": "Ephesians 6:10",
           "text": "Finally, my brethren, be strong in the Lord, and in the power of his might."
+        },
+        {
+          "$v": "23:40:29",
+          "ref": "Isaiah 40:29",
+          "text": "He giveth power to the faint; and to them that have no might he increaseth strength."
+        },
+        {
+          "$v": "19:16:8",
+          "ref": "Psalm 16:8",
+          "text": "I have set the LORD always before me: because he is at my right hand, I shall not be moved."
+        },
+        {
+          "$v": "20:3:5",
+          "ref": "Proverbs 3:5",
+          "text": "Trust in the LORD with all thine heart; and lean not unto thine own understanding."
         }
       ]
     }

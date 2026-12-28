@@ -1,5 +1,5 @@
 {
-  "$note": "The drawn FaithWall 3.0 (src/components/app-demo). words = the app's own strings (lproj), verses = the language's Bible (i18n-verses.mjs fill), lists = the five suggestions of VersesFor.swift. section = the site's own words.",
+  "$note": "The drawn FaithWall 3.0 (src/components/app-demo). words = the app's own strings (lproj), verses = the language's Bible (i18n-verses.mjs fill), lists = the head of each list in CalmVerseData.verses(for:): the five suggestions, then the next three. The app has 30. section = the site's own words.",
   "section": {
     "eyebrow": "Provala",
     "title": "Cambia il tuo versetto",
@@ -84,6 +84,21 @@
           "$v": "40:11:28",
           "ref": "Matteo 11:28",
           "text": "Venite a me, voi tutti che siete travagliati ed aggravati, e io vi darò riposo."
+        },
+        {
+          "$v": "19:23:4",
+          "ref": "Salmo 23:4",
+          "text": "Quand’anche camminassi nella valle dell’ombra della morte, io non temerei male alcuno, perché tu sei meco; il tuo bastone e la tua verga son quelli che mi consolano."
+        },
+        {
+          "$v": "5:31:8",
+          "ref": "Deuteronomio 31:8",
+          "text": "E l’Eterno cammina egli stesso davanti a te; egli sarà con te; non ti lascerà e non ti abbandonerà; non temere e non ti perdere d’animo\"."
+        },
+        {
+          "$v": "40:6:26",
+          "ref": "Matteo 6:26",
+          "text": "Guardate gli uccelli del cielo: non seminano, non mietono, non raccolgono in granai, e il Padre vostro celeste li nutrisce. Non siete voi assai più di loro?"
         }
       ]
     },
@@ -115,6 +130,21 @@
           "$v": "43:16:33",
           "ref": "Giovanni 16:33",
           "text": "V’ho dette queste cose, affinché abbiate pace in me. Nel mondo avrete tribolazione; ma fatevi animo, io ho vinto il mondo."
+        },
+        {
+          "$v": "23:40:29",
+          "ref": "Isaia 40:29",
+          "text": "Egli dà forza allo stanco, e accresce vigore a colui ch’è spossato."
+        },
+        {
+          "$v": "25:3:25",
+          "ref": "Lamentazioni 3:25",
+          "text": "L’Eterno è buono per quelli che sperano in lui, per l’anima che lo cerca."
+        },
+        {
+          "$v": "43:1:5",
+          "ref": "Giovanni 1:5",
+          "text": "e la luce splende nelle tenebre, e le tenebre non l’hanno ricevuta."
         }
       ]
     },
@@ -146,6 +176,21 @@
           "$v": "58:4:16",
           "ref": "Ebrei 4:16",
           "text": "Accostiamoci dunque con piena fiducia al trono della grazia, affinché otteniamo misericordia e troviamo grazia per esser soccorsi al momento opportuno."
+        },
+        {
+          "$v": "23:40:11",
+          "ref": "Isaia 40:11",
+          "text": "Come un pastore, egli pascerà il suo gregge; raccoglierà gli agnelli in braccio, se li torrà in seno, e condurrà pian piano le pecore che allattano."
+        },
+        {
+          "$v": "62:4:19",
+          "ref": "1 Giovanni 4:19",
+          "text": "Noi amiamo perché Egli ci ha amati il primo."
+        },
+        {
+          "$v": "23:43:1",
+          "ref": "Isaia 43:1",
+          "text": "Ma ora così parla l’Eterno, il tuo Creatore, o Giacobbe, Colui che t’ha formato, o Israele! Non temere, perché io t’ho riscattato, t’ho chiamato per nome; tu sei mio!"
         }
       ]
     },
@@ -177,6 +222,21 @@
           "$v": "49:6:10",
           "ref": "Efesini 6:10",
           "text": "Del rimanente, fortificatevi nel Signore e nella forza della sua possanza."
+        },
+        {
+          "$v": "23:40:29",
+          "ref": "Isaia 40:29",
+          "text": "Egli dà forza allo stanco, e accresce vigore a colui ch’è spossato."
+        },
+        {
+          "$v": "19:16:8",
+          "ref": "Salmo 16:8",
+          "text": "Io ho sempre posto l’Eterno davanti agli occhi miei; poich’egli è alla mia destra, io non sarò punto smosso."
+        },
+        {
+          "$v": "20:3:5",
+          "ref": "Proverbi 3:5",
+          "text": "Confidati nell’Eterno con tutto il cuore, e non t’appoggiare sul tuo discernimento."
         }
       ]
     }

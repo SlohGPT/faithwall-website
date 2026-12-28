@@ -20,7 +20,7 @@ iPhone only, iOS 15.0 or later. Lock Screen widgets and the shortcut need iOS 16
 
 ## A new verse every day
 
-- **Wallpaper, iOS 27:** off until the user switches it on. Settings, Wallpaper Settings, "A new verse each day", then "Switch on the daily time". In Shortcuts: Edit, the blue arrow by the time, Enabled. It runs at 6:00 and also while the iPhone is locked. If another Lock Screen is showing, FaithWall changes nothing.
+- **Wallpaper, iOS 27:** off until the user switches it on. Settings, Wallpaper Settings, "A new verse each day", then "Switch on the daily time". In Shortcuts: Edit, the blue arrow by the time, Enabled. It runs at 6:00 and also while the iPhone is locked. Always say both limits: switched on once, and another Lock Screen that is showing is left alone. If another Lock Screen is showing, FaithWall changes nothing.
 - **Wallpaper, iOS 16 to 26:** nothing changes by the clock. With "A new verse each day" on, the first tap on Update Wallpaper Now each day brings the next verse. Write no automation steps for these versions.
 - **Widget:** Settings, Widget, Auto-rotate verses: Daily, 8 hours or Hourly.
 - Without any of these the chosen verse stays until the user picks another.

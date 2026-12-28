@@ -151,7 +151,7 @@
         "text": "Crosses, hills and quiet water: 32 Faith Wallpapers to put behind your verse."
       }
     ],
-    "note": "On iOS 16 to 26, your first update of the day brings the next verse. With Auto-rotate verses on, the widget changes by itself on every version.",
+    "note": "If another Lock Screen is showing at that moment, FaithWall leaves it alone. On iOS 16 to 26, with A new verse each day on, your first update of the day brings the next verse. With Auto-rotate verses on, the widget changes by itself on every version.",
     "links": {
       "features": "See everything FaithWall does",
       "help": "Set-up and help"
@@ -206,7 +206,7 @@
       {
         "$id": "daily-verse",
         "q": "Can FaithWall change the verse by itself every day?",
-        "a": "Yes. On iOS 27 the wallpaper can bring a new verse at 6:00 every morning, even while the phone is locked. It is off until you switch it on in the app’s settings. On iOS 16 to 26 the first update of each day brings the next verse, with one tap in the app. The widget changes by itself on every version when “Auto-rotate verses” is on: every hour, every 8 hours or once a day."
+        "a": "Yes. On iOS 27 the wallpaper can bring a new verse at 6:00 every morning, even while the phone is locked. It is off until you switch it on in the app’s settings. If another Lock Screen is showing at that moment, FaithWall leaves it alone. On iOS 16 to 26 the first update of each day brings the next verse, with one tap in the app. The widget changes by itself on every version when “Auto-rotate verses” is on: every hour, every 8 hours or once a day."
       },
       {
         "$id": "which-iphones",

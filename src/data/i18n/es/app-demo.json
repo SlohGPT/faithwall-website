@@ -1,5 +1,5 @@
 {
-  "$note": "The drawn FaithWall 3.0 (src/components/app-demo). words = the app's own strings (lproj), verses = the language's Bible (i18n-verses.mjs fill), lists = the five suggestions of VersesFor.swift. section = the site's own words.",
+  "$note": "The drawn FaithWall 3.0 (src/components/app-demo). words = the app's own strings (lproj), verses = the language's Bible (i18n-verses.mjs fill), lists = the head of each list in CalmVerseData.verses(for:): the five suggestions, then the next three. The app has 30. section = the site's own words.",
   "section": {
     "eyebrow": "Pruébalo",
     "title": "Cambia tu versículo",
@@ -84,6 +84,21 @@
           "$v": "40:11:28",
           "ref": "Mateo 11:28",
           "text": "Venid á mí todos los que estáis trabajados y cargados, que yo os haré descansar."
+        },
+        {
+          "$v": "19:23:4",
+          "ref": "Salmo 23:4",
+          "text": "Aunque ande en valle de sombra de muerte, no temeré mal alguno; porque tú estarás conmigo: tu vara y tu cayado me infundirán aliento."
+        },
+        {
+          "$v": "5:31:8",
+          "ref": "Deuteronomio 31:8",
+          "text": "Y Jehová es el que va delante de ti; él será contigo, no te dejará, ni te desamparará; no temas, ni te intimides."
+        },
+        {
+          "$v": "40:6:26",
+          "ref": "Mateo 6:26",
+          "text": "Mirad las aves del cielo, que no siembran, ni siegan, ni allegan en alfolíes; y vuestro Padre celestial las alimenta. ¿No sois vosotros mucho mejores que ellas?"
         }
       ]
     },
@@ -115,6 +130,21 @@
           "$v": "43:16:33",
           "ref": "Juan 16:33",
           "text": "Estas cosas os he hablado, para que en mí tengáis paz. En el mundo tendréis aflicción: mas confiad, yo he vencido al mundo."
+        },
+        {
+          "$v": "23:40:29",
+          "ref": "Isaías 40:29",
+          "text": "El da esfuerzo al cansado, y multiplica las fuerzas al que no tiene ningunas."
+        },
+        {
+          "$v": "25:3:25",
+          "ref": "Lamentaciones 3:25",
+          "text": "Bueno es Jehová á los que en él esperan, al alma que le buscare."
+        },
+        {
+          "$v": "43:1:5",
+          "ref": "Juan 1:5",
+          "text": "Y la luz en las tinieblas resplandece; mas las tinieblas no la comprendieron."
         }
       ]
     },
@@ -146,6 +176,21 @@
           "$v": "58:4:16",
           "ref": "Hebreos 4:16",
           "text": "Lleguémonos pues confiadamente al trono de la gracia, para alcanzar misericordia, y hallar gracia para el oportuno socorro."
+        },
+        {
+          "$v": "23:40:11",
+          "ref": "Isaías 40:11",
+          "text": "Como pastor apacentará su rebaño; en su brazo cogerá los corderos, y en su seno los llevará; pastoreará suavemente las paridas."
+        },
+        {
+          "$v": "62:4:19",
+          "ref": "1 Juan 4:19",
+          "text": "Nosotros le amamos á él, porque él nos amó primero."
+        },
+        {
+          "$v": "23:43:1",
+          "ref": "Isaías 43:1",
+          "text": "Y Ahora, así dice Jehová Criador tuyo, oh Jacob, y Formador tuyo, oh Israel: No temas, porque yo te redimí; te puse nombre, mío eres tú."
         }
       ]
     },
@@ -177,6 +222,21 @@
           "$v": "49:6:10",
           "ref": "Efesios 6:10",
           "text": "Por lo demás, hermanos míos, confortaos en el Señor, y en la potencia de su fortaleza."
+        },
+        {
+          "$v": "23:40:29",
+          "ref": "Isaías 40:29",
+          "text": "El da esfuerzo al cansado, y multiplica las fuerzas al que no tiene ningunas."
+        },
+        {
+          "$v": "19:16:8",
+          "ref": "Salmo 16:8",
+          "text": "A Jehová he puesto siempre delante de mí: porque está á mi diestra no seré conmovido."
+        },
+        {
+          "$v": "20:3:5",
+          "ref": "Proverbios 3:5",
+          "text": "Fíate de Jehová de todo tu corazón, y no estribes en tu prudencia."
         }
       ]
     }

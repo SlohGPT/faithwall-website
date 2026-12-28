@@ -151,7 +151,7 @@
         "text": "Croix, collines et eaux calmes : 32 Fonds de foi à placer derrière ton verset."
       }
     ],
-    "note": "Avec iOS 16 à 26, ta première mise à jour de la journée apporte le verset suivant. Avec « Rotation automatique des versets », le widget change tout seul sur toutes les versions.",
+    "note": "Si un autre écran verrouillé est affiché à ce moment-là, FaithWall n’y touche pas. Avec iOS 16 à 26, quand « Un nouveau verset chaque jour » est activé, ta première mise à jour de la journée apporte le verset suivant. Avec « Rotation automatique des versets », le widget change tout seul sur toutes les versions.",
     "links": {
       "features": "Tout ce que fait FaithWall",
       "help": "Installation et aide"
@@ -206,7 +206,7 @@
       {
         "$id": "daily-verse",
         "q": "FaithWall peut-il changer le verset tout seul chaque jour ?",
-        "a": "Oui. Avec iOS 27, le fond d’écran peut apporter un nouveau verset chaque matin à 6 h, même quand l’iPhone est verrouillé. C’est désactivé tant que tu ne l’actives pas dans les réglages de l’app. Avec iOS 16 à 26, la première mise à jour de chaque journée apporte le verset suivant, en un geste dans l’app. Le widget change tout seul sur toutes les versions si « Rotation automatique des versets » est activée : toutes les heures, toutes les 8 heures ou une fois par jour."
+        "a": "Oui. Avec iOS 27, le fond d’écran peut apporter un nouveau verset chaque matin à 6 h, même quand l’iPhone est verrouillé. C’est désactivé tant que tu ne l’actives pas dans les réglages de l’app. Si un autre écran verrouillé est affiché à ce moment-là, FaithWall n’y touche pas. Avec iOS 16 à 26, la première mise à jour de chaque journée apporte le verset suivant, en un geste dans l’app. Le widget change tout seul sur toutes les versions si « Rotation automatique des versets » est activée : toutes les heures, toutes les 8 heures ou une fois par jour."
       },
       {
         "$id": "which-iphones",

@@ -1,5 +1,5 @@
 {
-  "$note": "The drawn FaithWall 3.0 (src/components/app-demo). words = the app's own strings (lproj), verses = the language's Bible (i18n-verses.mjs fill), lists = the five suggestions of VersesFor.swift. section = the site's own words.",
+  "$note": "The drawn FaithWall 3.0 (src/components/app-demo). words = the app's own strings (lproj), verses = the language's Bible (i18n-verses.mjs fill), lists = the head of each list in CalmVerseData.verses(for:): the five suggestions, then the next three. The app has 30. section = the site's own words.",
   "section": {
     "eyebrow": "Wypróbuj",
     "title": "Zmień swój werset",
@@ -84,6 +84,21 @@
           "$v": "40:11:28",
           "ref": "Mateusza 11:28",
           "text": "Przyjdźcie do mnie wszyscy, którzy jesteście spracowani i obciążeni, a ja wam dam odpoczynek."
+        },
+        {
+          "$v": "19:23:4",
+          "ref": "Psalm 23:4",
+          "text": "Choćbym nawet chodził doliną cienia śmierci, zła się nie ulęknę, bo ty jesteś ze mną; twoja laska i kij pocieszają mnie."
+        },
+        {
+          "$v": "5:31:8",
+          "ref": "Powtórzonego Prawa 31:8",
+          "text": "A sam Pan pójdzie przed tobą, on będzie z tobą, nie porzuci cię ani cię nie opuści. Nie bój się ani się nie lękaj."
+        },
+        {
+          "$v": "40:6:26",
+          "ref": "Mateusza 6:26",
+          "text": "Spójrzcie na ptaki nieba, że nie sieją ani nie żną, ani nie zbierają do spichlerzy, a jednak wasz Ojciec niebieski żywi je. Czy wy nie jesteście o wiele cenniejsi niż one?"
         }
       ]
     },
@@ -115,6 +130,21 @@
           "$v": "43:16:33",
           "ref": "Jana 16:33",
           "text": "To wam powiedziałem, abyście mieli pokój we mnie. Na świecie będziecie mieć ucisk, ale ufajcie, ja zwyciężyłem świat."
+        },
+        {
+          "$v": "23:40:29",
+          "ref": "Izajasza 40:29",
+          "text": "On dodaje siły spracowanemu i przymnaża mocy temu, który nie ma żadnej siły."
+        },
+        {
+          "$v": "25:3:25",
+          "ref": "Lamentacje 3:25",
+          "text": "Dobry jest Pan dla tych, którzy go oczekują, dla duszy, która go szuka."
+        },
+        {
+          "$v": "43:1:5",
+          "ref": "Jana 1:5",
+          "text": "A ta światłość świeci w ciemności, ale ciemność jej nie ogarnęła."
         }
       ]
     },
@@ -146,6 +176,21 @@
           "$v": "58:4:16",
           "ref": "Hebrajczyków 4:16",
           "text": "Przystąpmy więc z ufnością do tronu łaski, abyśmy dostąpili miłosierdzia i znaleźli łaskę ku pomocy w stosownej chwili."
+        },
+        {
+          "$v": "23:40:11",
+          "ref": "Izajasza 40:11",
+          "text": "Jak pasterz będzie pasł swoją trzodę, swoim ramieniem zgromadzi baranki, na swoim łonie będzie je nosił, a ciężarne poprowadzi ostrożnie."
+        },
+        {
+          "$v": "62:4:19",
+          "ref": "1 Jana 4:19",
+          "text": "My go miłujemy, ponieważ on pierwszy nas umiłował."
+        },
+        {
+          "$v": "23:43:1",
+          "ref": "Izajasza 43:1",
+          "text": "Ale teraz tak mówi Pan, który cię stworzył, Jakubie, i który cię ukształtował, Izraelu: Nie bój się, bo cię odkupiłem i wezwałem cię po imieniu; jesteś mój."
         }
       ]
     },
@@ -177,6 +222,21 @@
           "$v": "49:6:10",
           "ref": "Efezjan 6:10",
           "text": "W końcu, moi bracia, umacniajcie się w Panu i w potędze jego mocy."
+        },
+        {
+          "$v": "23:40:29",
+          "ref": "Izajasza 40:29",
+          "text": "On dodaje siły spracowanemu i przymnaża mocy temu, który nie ma żadnej siły."
+        },
+        {
+          "$v": "19:16:8",
+          "ref": "Psalm 16:8",
+          "text": "Stawiam Pana zawsze przed oczami; skoro on jest po mojej prawicy, nie zachwieję się."
+        },
+        {
+          "$v": "20:3:5",
+          "ref": "Przysłów 3:5",
+          "text": "Ufaj Panu z całego swego serca i nie polegaj na swoim rozumie."
         }
       ]
     }

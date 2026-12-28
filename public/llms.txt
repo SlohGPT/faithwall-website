@@ -43,6 +43,10 @@ The app interface is available in 10 languages. FaithWall is built for the lock 
 
 - Homepage: https://faithwall.app/
 - What FaithWall does: https://faithwall.app/features
+- Change your verse in FaithWall (try it on the page): https://faithwall.app/features/change-your-verse
+- The daily verse, iOS 27 and older: https://faithwall.app/features/daily-verse
+- Faith Wallpapers: https://faithwall.app/features/wallpapers
+- Widgets: https://faithwall.app/features/widgets
 - Set-up and help, per iOS version: https://faithwall.app/help
 - Blog index: https://faithwall.app/blog
 - Privacy Policy: https://faithwall.app/privacy-policy

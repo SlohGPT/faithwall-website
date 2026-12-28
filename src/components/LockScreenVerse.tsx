@@ -81,14 +81,17 @@ export function AppLockVerse({
   reference,
   size,
   color = '#fff',
+  onPhoto = false,
 }: {
   text: string;
   reference: string;
   /** Override the fitted size (cqw). */
   size?: number;
   color?: string;
+  /** The verse as FaithWall 3.0 sets it on a photograph: larger, with a deeper shadow and the reference without a dash. */
+  onPhoto?: boolean;
 }) {
-  const s = size ?? appVerseSize(text);
+  const s = size ?? appVerseSize(text) * (onPhoto ? 7.256 / APP_VERSE_MAX : 1);
   // 'FW Verse Serif' (Latin only) where the language's verses fit it, system serifs otherwise.
   const fontFamily = useVerseFont();
   return (
@@ -102,7 +105,7 @@ export function AppLockVerse({
         color,
         fontFamily,
         fontWeight: 600,
-        textShadow: `0 0.16cqw ${(0.12 * s).toFixed(3)}cqw rgba(0,0,0,0.8)`,
+        textShadow: onPhoto ? '0 0 .33em rgba(0,0,0,.72)' : `0 0.16cqw ${(0.12 * s).toFixed(3)}cqw rgba(0,0,0,0.8)`,
       }}
     >
       <p style={{ margin: 0, fontSize: `${s}cqw`, lineHeight: 1.3 }}>{text}</p>
@@ -112,10 +115,10 @@ export function AppLockVerse({
           marginTop: `${(0.3 * s).toFixed(3)}cqw`,
           fontSize: `${(0.78 * s).toFixed(3)}cqw`,
           lineHeight: 1.3,
-          opacity: 0.78,
+          opacity: onPhoto ? 1 : 0.78,
         }}
       >
-        {`— ${reference}`}
+        {onPhoto ? reference : `— ${reference}`}
       </p>
     </div>
   );

@@ -151,7 +151,7 @@
         "text": "Cruces, montes y aguas tranquilas: 32 Fondos de fe para poner detrás de tu versículo."
       }
     ],
-    "note": "En iOS 16 a 26, tu primera actualización del día trae el siguiente versículo. Con «Rotar versículos automáticamente», el widget cambia solo en todas las versiones.",
+    "note": "Si en ese momento se muestra otra pantalla de bloqueo, FaithWall la deja como está. En iOS 16 a 26, con «Un versículo nuevo cada día» activado, tu primera actualización del día trae el siguiente versículo. Con «Rotar versículos automáticamente», el widget cambia solo en todas las versiones.",
     "links": {
       "features": "Todo lo que hace FaithWall",
       "help": "Configuración y ayuda"
@@ -206,7 +206,7 @@
       {
         "$id": "daily-verse",
         "q": "¿Puede FaithWall cambiar el versículo solo cada día?",
-        "a": "Sí. En iOS 27 el fondo de pantalla puede traer un versículo nuevo cada mañana a las 6:00, incluso con el iPhone bloqueado. Está desactivado hasta que lo actives en los ajustes de la app. En iOS 16 a 26, la primera actualización de cada día trae el siguiente versículo, con un toque en la app. El widget cambia solo en todas las versiones si activas «Rotar versículos automáticamente»: cada hora, cada 8 horas o una vez al día."
+        "a": "Sí. En iOS 27 el fondo de pantalla puede traer un versículo nuevo cada mañana a las 6:00, incluso con el iPhone bloqueado. Está desactivado hasta que lo actives en los ajustes de la app. Si en ese momento se muestra otra pantalla de bloqueo, FaithWall la deja como está. En iOS 16 a 26, la primera actualización de cada día trae el siguiente versículo, con un toque en la app. El widget cambia solo en todas las versiones si activas «Rotar versículos automáticamente»: cada hora, cada 8 horas o una vez al día."
       },
       {
         "$id": "which-iphones",

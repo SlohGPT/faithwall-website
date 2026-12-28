@@ -21,6 +21,10 @@ const VerseOfTheDay = lazy(() => import('./pages/VerseOfTheDay'));
 const VerseOfTheDayEmbed = lazy(() => import('./pages/VerseOfTheDayEmbed'));
 const WallpaperHub = lazy(() => import('./pages/WallpaperHub'));
 const AppFeatures = lazy(() => import('./pages/AppFeatures'));
+const ChangeYourVerse = lazy(() => import('./pages/AppFeaturePages').then((m) => ({ default: m.ChangeYourVerse })));
+const DailyVerseFeature = lazy(() => import('./pages/AppFeaturePages').then((m) => ({ default: m.DailyVerseFeature })));
+const WallpapersFeature = lazy(() => import('./pages/AppFeaturePages').then((m) => ({ default: m.WallpapersFeature })));
+const WidgetsFeature = lazy(() => import('./pages/AppFeaturePages').then((m) => ({ default: m.WidgetsFeature })));
 const AppHelp = lazy(() => import('./pages/AppHelp'));
 const VerseWallpaper = lazy(() => import('./pages/VerseWallpaper'));
 // Every translated page (src/data/i18n/routes.json) goes through one lazy route component per language prefix.
@@ -39,6 +43,38 @@ export default function App() {
           element={
             <Suspense fallback={blogFallback}>
               <AppFeatures />
+            </Suspense>
+          }
+        />
+        <Route
+          path="/features/change-your-verse"
+          element={
+            <Suspense fallback={blogFallback}>
+              <ChangeYourVerse />
+            </Suspense>
+          }
+        />
+        <Route
+          path="/features/daily-verse"
+          element={
+            <Suspense fallback={blogFallback}>
+              <DailyVerseFeature />
+            </Suspense>
+          }
+        />
+        <Route
+          path="/features/wallpapers"
+          element={
+            <Suspense fallback={blogFallback}>
+              <WallpapersFeature />
+            </Suspense>
+          }
+        />
+        <Route
+          path="/features/widgets"
+          element={
+            <Suspense fallback={blogFallback}>
+              <WidgetsFeature />
             </Suspense>
           }
         />

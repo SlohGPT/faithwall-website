@@ -8,15 +8,16 @@ import Breadcrumbs from './Breadcrumbs';
 const SITE = 'https://faithwall.app';
 export const APP_LINK = 'text-brand hover:text-brand-light underline underline-offset-2';
 
-/** Shell of the two pages about the app itself (/features and /help): head tags, breadcrumb, headline, jump links. */
+/** Shell of the pages about the app itself (/features, the pages under it, and /help): head tags, breadcrumb, headline, jump links. */
 export default function AppPage({
   path,
   title,
   description,
   crumb,
+  parent,
   h1,
   intro,
-  jump,
+  jump = [],
   installBar = true,
   children,
 }: {
@@ -24,9 +25,11 @@ export default function AppPage({
   title: string;
   description: string;
   crumb: string;
+  /** The page above this one, for the pages under /features. */
+  parent?: { label: string; to: string };
   h1: string;
   intro: ReactNode;
-  jump: { id: string; label: string }[];
+  jump?: { id: string; label: string }[];
   /** Off on the help page: its readers have the app. */
   installBar?: boolean;
   children: ReactNode;
@@ -38,7 +41,8 @@ export default function AppPage({
       '@type': 'BreadcrumbList',
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: 'Home', item: `${SITE}/` },
-        { '@type': 'ListItem', position: 2, name: crumb, item: url },
+        ...(parent ? [{ '@type': 'ListItem', position: 2, name: parent.label, item: `${SITE}${parent.to}` }] : []),
+        { '@type': 'ListItem', position: parent ? 3 : 2, name: crumb, item: url },
       ],
     },
     { '@context': 'https://schema.org', '@type': 'WebPage', name: title, description, url, inLanguage: 'en' },
@@ -67,13 +71,13 @@ export default function AppPage({
       <main className="container-main pt-28 md:pt-32 pb-20">
         <div className="mx-auto max-w-4xl">
           <div className="mb-8">
-            <Breadcrumbs crumbs={[{ label: 'Home', to: '/' }, { label: crumb }]} />
+            <Breadcrumbs crumbs={[{ label: 'Home', to: '/' }, ...(parent ? [parent] : []), { label: crumb }]} />
           </div>
           <header className="max-w-3xl">
             <h1 className="text-3xl md:text-5xl font-black text-white tracking-tight leading-tight [text-wrap:balance]">{h1}</h1>
             <div className="mt-5 text-lg text-white/70 leading-relaxed">{intro}</div>
           </header>
-          <nav aria-label="On this page" className="mt-8 flex flex-wrap gap-2">
+          {jump.length > 0 && <nav aria-label="On this page" className="mt-8 flex flex-wrap gap-2">
             {jump.map((j) => (
               <a
                 key={j.id}
@@ -83,7 +87,7 @@ export default function AppPage({
                 {j.label}
               </a>
             ))}
-          </nav>
+          </nav>}
           {children}
         </div>
       </main>

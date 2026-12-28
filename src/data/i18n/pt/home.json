@@ -151,7 +151,7 @@
         "text": "Cruzes, colinas e águas calmas: 32 Papéis de parede de fé para colocar atrás do seu versículo."
       }
     ],
-    "note": "No iOS 16 a 26, sua primeira atualização do dia traz o próximo versículo. Com “Rotacionar versículos automaticamente”, o widget muda sozinho em todas as versões.",
+    "note": "Se outra tela de bloqueio estiver em uso nesse momento, o FaithWall não mexe nela. No iOS 16 a 26, com “Um novo versículo todo dia” ativado, sua primeira atualização do dia traz o próximo versículo. Com “Rotacionar versículos automaticamente”, o widget muda sozinho em todas as versões.",
     "links": {
       "features": "Tudo o que o FaithWall faz",
       "help": "Configuração e ajuda"
@@ -206,7 +206,7 @@
       {
         "$id": "daily-verse",
         "q": "O FaithWall pode trocar o versículo sozinho todos os dias?",
-        "a": "Sim. No iOS 27, o papel de parede pode trazer um versículo novo toda manhã às 6:00, mesmo com o iPhone bloqueado. Fica desativado até você ativar nos ajustes do app. No iOS 16 a 26, a primeira atualização de cada dia traz o próximo versículo, com um toque no app. O widget muda sozinho em todas as versões quando “Rotacionar versículos automaticamente” está ativado: a cada hora, a cada 8 horas ou uma vez por dia."
+        "a": "Sim. No iOS 27, o papel de parede pode trazer um versículo novo toda manhã às 6:00, mesmo com o iPhone bloqueado. Fica desativado até você ativar nos ajustes do app. Se outra tela de bloqueio estiver em uso nesse momento, o FaithWall não mexe nela. No iOS 16 a 26, a primeira atualização de cada dia traz o próximo versículo, com um toque no app. O widget muda sozinho em todas as versões quando “Rotacionar versículos automaticamente” está ativado: a cada hora, a cada 8 horas ou uma vez por dia."
       },
       {
         "$id": "which-iphones",

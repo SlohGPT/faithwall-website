@@ -1,7 +1,7 @@
 import type { ReactNode } from 'react';
 import { Link } from 'react-router-dom';
 import AppPage, { APP_LINK, AppSection, Steps } from '../components/AppPage';
-import AppShot from '../components/AppShot';
+import { AddShortcut, DailyVerseEnabled, HelpResult, TapAllow, ThereItIs, WidgetAdd } from '../components/app-demo/GuideScreens';
 import facts from '../data/facts.json';
 
 // Facts on this page: docs/app-facts.md (button names are the English app's, FaithWall 3.0).
@@ -18,12 +18,31 @@ const CAUSES: [string, ReactNode][] = [
 const QUESTIONS: [string, ReactNode][] = [
   ['Why does FaithWall need the Shortcuts app?', <>iOS doesn’t let an app set the wallpaper. Apple’s Shortcuts app is allowed to, so FaithWall makes the picture and the shortcut puts it on your Lock Screen.</>],
   ['Does it work without internet?', <>Yes, once your Bible translation is on the iPhone. Some translations download the first time you pick them.</>],
-  ['Can I use my own photo or my own words?', <>Yes. Pick a photo from your library when you choose the look, and use <B>Write</B> when you choose the verse.</>],
+  ['Can I use my own photo or my own words?', <>Yes. Pick a photo from your library when you choose the look. For your own words, tap <B>Write my own</B> on the page <B>Change your verse</B>.</>],
   ['The text is too small. Can I change it?', <>Yes. Open <B>Settings</B>, then <B>Text Style</B>, move the size slider and tap <B>Update Wallpaper Now</B>. Very long verses are made smaller so they fit.</>],
-  ['I changed the Bible, but my Lock Screen shows the old words.', <>The picture keeps the old words until the next update. Tap <B>Update Wallpaper Now</B> in Settings.</>],
+  ['I changed the Bible, but my Lock Screen shows the old words.', <>The picture keeps the old words until the next update. Tap <B>Put it on my Lock Screen</B> on Home, or <B>Update Wallpaper Now</B> in Settings.</>],
   ['I have a new iPhone and my verses are gone.', <>FaithWall has no account, so your verses don’t move to a new iPhone by themselves. Unless you restored a backup, choose your verse again and set it up once more.</>],
   ['How do I take the verse off my Lock Screen?', <>Touch and hold the Lock Screen and swipe to another wallpaper. If the daily verse is on, also turn off <B>A new verse each day</B> in FaithWall and the time in the shortcut.</>],
 ];
+
+/** The three moments of the set-up people stop at, as the app draws them. */
+function SetupPictures() {
+  const steps: [string, ReactNode][] = [
+    ['Tap Add Shortcut', <AddShortcut />],
+    ['Tap Allow, twice', <TapAllow />],
+    ['There it is', <ThereItIs />],
+  ];
+  return (
+    <ul className="mb-8 grid grid-cols-3 gap-3 sm:gap-6">
+      {steps.map(([name, picture]) => (
+        <li key={name} className="text-center">
+          {picture}
+          <span className="mt-3 block text-sm leading-snug text-white/70">{name}</span>
+        </li>
+      ))}
+    </ul>
+  );
+}
 
 export default function AppHelp() {
   return (
@@ -51,7 +70,7 @@ export default function AppHelp() {
         { id: 'questions', label: 'Questions' },
       ]}
     >
-      <AppSection id="not-showing" title="Your verse is not showing" aside={<AppShot id="help-result" />}>
+      <AppSection id="not-showing" title="Your verse is not showing" aside={<HelpResult />}>
         <p>
           Open FaithWall and tap the line under your verse, <B>Not there? Fix it</B>. You can also go to <B>Settings</B> and
           tap <B>Wallpaper not showing?</B> The app tries again, names the reason and gives you one button for it. These
@@ -67,7 +86,8 @@ export default function AppHelp() {
         </dl>
       </AppSection>
 
-      <AppSection id="ios-27-26" title="Set-up on iOS 27 and iOS 26" aside={<AppShot id="add-the-shortcut" />}>
+      <AppSection id="ios-27-26" title="Set-up on iOS 27 and iOS 26">
+        <SetupPictures />
         <Steps
           items={[
             <>Under <B>Pick your look</B>, choose a picture, a color or your own photo. Tap <B>Looks good</B>.</>,
@@ -106,7 +126,7 @@ export default function AppHelp() {
         </p>
       </AppSection>
 
-      <AppSection id="daily-verse" title="Switch on a new verse every morning" aside={<AppShot id="daily-verse-enabled" />}>
+      <AppSection id="daily-verse" title="Switch on a new verse every morning" aside={<DailyVerseEnabled />}>
         <p>On iOS 27, your wallpaper can change by itself at 6:00 every morning. You switch it on once:</p>
         <Steps
           items={[
@@ -125,7 +145,7 @@ export default function AppHelp() {
         </p>
       </AppSection>
 
-      <AppSection id="widget" title="Add the widget to your Lock Screen">
+      <AppSection id="widget" title="Add the widget to your Lock Screen" aside={<WidgetAdd />}>
         <p>Lock Screen widgets need iOS 16 or later. The widget doesn’t need the shortcut.</p>
         <Steps
           items={[

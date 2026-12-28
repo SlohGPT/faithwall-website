@@ -151,7 +151,7 @@
         "text": "Krzyże, wzgórza i spokojna woda: 32 Tapety wiary jako tło dla twojego wersetu."
       }
     ],
-    "note": "W iOS od 16 do 26 pierwsza aktualizacja dnia przynosi następny werset. Z włączonym „Automatycznie zmieniaj wersety” widżet zmienia się sam w każdej wersji.",
+    "note": "Jeśli w tej chwili widać inny ekran blokady, FaithWall zostawia go bez zmian. W iOS od 16 do 26, przy włączonym „Nowy werset każdego dnia”, pierwsza aktualizacja dnia przynosi następny werset. Z włączonym „Automatycznie zmieniaj wersety” widżet zmienia się sam w każdej wersji.",
     "links": {
       "features": "Wszystko, co potrafi FaithWall",
       "help": "Konfiguracja i pomoc"
@@ -206,7 +206,7 @@
       {
         "$id": "daily-verse",
         "q": "Czy FaithWall może codziennie sam zmieniać werset?",
-        "a": "Tak. W iOS 27 tapeta może przynosić nowy werset co rano o 6:00, nawet gdy iPhone jest zablokowany. Funkcja jest wyłączona, dopóki nie włączysz jej w ustawieniach aplikacji. W iOS od 16 do 26 następny werset przynosi pierwsza aktualizacja każdego dnia, jednym stuknięciem w aplikacji. Widżet zmienia się sam w każdej wersji, gdy włączysz „Automatycznie zmieniaj wersety”: co godzinę, co 8 godzin lub raz dziennie."
+        "a": "Tak. W iOS 27 tapeta może przynosić nowy werset co rano o 6:00, nawet gdy iPhone jest zablokowany. Funkcja jest wyłączona, dopóki nie włączysz jej w ustawieniach aplikacji. Jeśli w tej chwili widać inny ekran blokady, FaithWall zostawia go bez zmian. W iOS od 16 do 26 następny werset przynosi pierwsza aktualizacja każdego dnia, jednym stuknięciem w aplikacji. Widżet zmienia się sam w każdej wersji, gdy włączysz „Automatycznie zmieniaj wersety”: co godzinę, co 8 godzin lub raz dziennie."
       },
       {
         "$id": "which-iphones",

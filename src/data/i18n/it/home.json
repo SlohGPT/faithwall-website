@@ -151,7 +151,7 @@
         "text": "Croci, colline e acque calme: 32 Sfondi di fede da mettere dietro al tuo versetto."
       }
     ],
-    "note": "Con iOS da 16 a 26, il primo aggiornamento della giornata porta il versetto successivo. Con «Ruota i versetti automaticamente», il widget cambia da solo su tutte le versioni.",
+    "note": "Se in quel momento è visibile un’altra schermata di blocco, FaithWall la lascia com’è. Con iOS da 16 a 26, con «Un nuovo versetto ogni giorno» attivo, il primo aggiornamento della giornata porta il versetto successivo. Con «Ruota i versetti automaticamente», il widget cambia da solo su tutte le versioni.",
     "links": {
       "features": "Tutto quello che fa FaithWall",
       "help": "Configurazione e aiuto"
@@ -206,7 +206,7 @@
       {
         "$id": "daily-verse",
         "q": "FaithWall può cambiare il versetto da solo ogni giorno?",
-        "a": "Sì. Con iOS 27 lo sfondo può portare un nuovo versetto ogni mattina alle 6:00, anche con l’iPhone bloccato. È disattivato finché non lo attivi nelle impostazioni dell’app. Con iOS da 16 a 26, il primo aggiornamento di ogni giornata porta il versetto successivo, con un tocco nell’app. Il widget cambia da solo su tutte le versioni se «Ruota i versetti automaticamente» è attivo: ogni ora, ogni 8 ore o una volta al giorno."
+        "a": "Sì. Con iOS 27 lo sfondo può portare un nuovo versetto ogni mattina alle 6:00, anche con l’iPhone bloccato. È disattivato finché non lo attivi nelle impostazioni dell’app. Se in quel momento è visibile un’altra schermata di blocco, FaithWall la lascia com’è. Con iOS da 16 a 26, il primo aggiornamento di ogni giornata porta il versetto successivo, con un tocco nell’app. Il widget cambia da solo su tutte le versioni se «Ruota i versetti automaticamente» è attivo: ogni ora, ogni 8 ore o una volta al giorno."
       },
       {
         "$id": "which-iphones",
