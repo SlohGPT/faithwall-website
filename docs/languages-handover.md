@@ -157,7 +157,7 @@ values). `scripts/seo-lang.mjs` must sit next to the engines that import it.
 | Engine | File | Version | sha256 (first 12) | What changed |
 |---|---|---|---|---|
 | Language helpers | `scripts/seo-lang.mjs` | 1.0.0 | `50a497113189` | New. Reads `languages.json`, finds the language of a path, splits words (`Intl.Segmenter` for zh, ja, th), folds, stems and knows the stopwords of each language. |
-| Index governor | `scripts/index-governor.mjs` | 1.1.0 | `76b94ecd6495` | The main verdict counts English posts only. Each other language gets its own tier and number. `--now` without `--gsc-dir` is a preview and writes nothing (the 1.0.1 fix). |
+| Index governor | `scripts/index-governor.mjs` | 1.1.1 | `db6f53ad1b1c` | The main verdict counts English posts only. Each other language gets its own tier and number. `--now` without `--gsc-dir` is a preview and writes nothing (the 1.0.1 fix). |
 | Duplicate check | `scripts/dedupe-check.mjs` | 1.1.0 | `d62ff3d04bfc` | A post is compared only with posts of its own language, never with its hreflang twins. |
 | Page checks | `scripts/page-checks.mjs` | 1.1.0 | `f4f58ef959ea` | New checks: `html-lang`, `hreflang` (complete, two-way, `x-default` = English), `untranslated` (English left on a translated page). |
 | Keyword research | `scripts/keyword-research.mjs` | 1.3.0 | `996ed0e0a7ee` | Clusters only inside one language. Markets and seeds take `lang`. New flag `--lang <code>`. |

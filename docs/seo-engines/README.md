@@ -9,7 +9,7 @@ Since 2026-12-07 the engines understand more than one language. They share one h
 | Engine | File | Version | sha256 (first 12) | Tests |
 |---|---|---|---|---|
 | Language helpers | `scripts/seo-lang.mjs` | 1.0.0 | `50a497113189` | `scripts/tests/seo-lang.test.mjs` (11) |
-| Index governor | `scripts/index-governor.mjs` | 1.1.0 | `76b94ecd6495` | `scripts/tests/index-governor.test.mjs` (48) |
+| Index governor | `scripts/index-governor.mjs` | 1.1.1 | `db6f53ad1b1c` | `scripts/tests/index-governor.test.mjs` (48) |
 | Duplicate check | `scripts/dedupe-check.mjs` | 1.1.0 | `d62ff3d04bfc` | `scripts/tests/dedupe-check.test.mjs` (27) |
 | Page checks | `scripts/page-checks.mjs` | 1.1.0 | `f4f58ef959ea` | `scripts/tests/page-checks.test.mjs` (36) |
 | Keyword research | `scripts/keyword-research.mjs` | 1.3.0 | `996ed0e0a7ee` | `scripts/tests/keyword-research.test.mjs` (12), plus its own `self-test` |
@@ -96,16 +96,16 @@ It decides how many new posts a daily run may write, from how many recent posts 
 | Tier | When (first match wins) | Per day | In any 7 days |
 |---|---|---|---|
 | brake | the brake file is active (the weekly refresh sets it when impressions per indexed page fell two weeks in a row after a confirmed Google core or spam update) | 0 | 0 |
-| young | the first post is under 42 days old, or the service account has no access (both recorded until the exit rule), or this run hit a failure (not recorded). Exit: two ISO weeks in a row at 70% or more | 1 | 4 |
-| slow | fewer than 3 posts in the window, even after widening | 1 | 3 |
+| young | the first post is under 42 days old, or the service account has no access (both recorded until the exit rule), or this run hit a failure (not recorded). Exit: two ISO weeks in a row at 70% or more | 1 | 2 |
+| slow | fewer than 3 posts in the window, even after widening | 1 | 1 |
 | hold | rate under 50% | 0 | 0 |
-| slow | rate 50-69% | 1 | 3 |
-| fast | rate 85%+, first post 90+ days old, and 70%+ of the posts 28-56 days old have impressions in a dump at most 14 days old | 2 | 14 |
-| normal | rate 70%+ | 1 | 7 |
+| slow | rate 50-69% | 1 | 1 |
+| fast | rate 85%+, first post 90+ days old, and 70%+ of the posts 28-56 days old have impressions in a dump at most 14 days old | 1 | 2 |
+| normal | rate 70%+ | 1 | 2 |
 
 `allowed = max(0, min(day cap - posts published today, 7-day cap - posts published in the last 7 days))`.
 
-**How the autopilot uses it.** The queue order still decides the work; the governor only caps new posts. A new-post item that comes up is written only while `allowed` is above 0. At 0 the run passes over new-post items without closing them and takes the next eligible item. In the fast tier a second eligible new-post item may follow in the same run. A missing script or a missing output line counts as `allowed=0`.
+**How the autopilot uses it.** The queue order still decides the work; the governor only caps new posts. A new-post item that comes up is written only while `allowed` is above 0. At 0 the run passes over new-post items without closing them and takes the next eligible item. No tier allows a second new post in the same run (caps since 2026-12-28: at most 2 new posts in any 7 days). A missing script or a missing output line counts as `allowed=0`.
 
 **Other languages (1.1.0).** The verdict above belongs to the default language. A post under another language's path is never counted in it. Each other language gets its own window, rate, tier and number from its own posts, by the same rules, with these additions:
 
@@ -260,7 +260,7 @@ So the generative AI report (AI Overviews and AI Mode) is read in Chrome once a 
    - `"test:engines": "node --test scripts/tests/*.test.mjs"`
 6. Run `npm run corpus:export` once after the port, so the other sites' cross-site checks can see this site.
 7. Prompt lines (FaithWall's wording is in its three scheduled-task prompts; change the paths and the site name):
-   - **Daily autopilot:** run the governor first (`allowed` = N; no line = 0); pass over new-post items while N is 0, without closing them; each new post gets its SERP brief and a varied outline; in the fast tier a second new post may follow, in its own commit; before the commit, export the corpus from live, then run the duplicate check and the page checks on `dist` (exit 1 = fix the content or abort; never edit the engines); the report names the tier and N only.
+   - **Daily autopilot:** run the governor first (`allowed` = N; no line = 0); pass over new-post items while N is 0, without closing them; each new post gets its SERP brief and a varied outline; before the commit, export the corpus from live, then run the duplicate check and the page checks on `dist` (exit 1 = fix the content or abort; never edit the engines); the report names the tier and N only.
    - **Merge gate:** run the same checks on the branch as FAILs (refresh the corpus from live first); skip them on a branch cut before the port; exit 2 = leave the branch unmerged, no quarantine, report at the top; reject a branch that changes the engines; in the liveness check, new-post items do not count while the governor allows none; after a confirmed deploy, export the corpus from live.
    - **Weekly refresh:** run the governor with `--all-posts`; it replaces any older indexing brake; set the brake file only after a confirmed Google update hurt two weeks in a row; supply new-post items up to the tier's 7-day cap; queue fixes for the refresh-or-merge list.
 8. Languages: a site with one language needs nothing more; do not create `languages.json`. A site that adds languages writes `src/data/i18n/languages.json` by the contract in [Languages](#languages), starts `src/data/i18n/untranslated-allow.json` with its brand names, puts the `hreflang` set and `<html lang>` on its pages, and calls the governor with `--languages` in the runs that write translated posts. Do not copy FaithWall's two files.
