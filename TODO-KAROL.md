@@ -5,7 +5,7 @@ Items the SEO autopilot can't do itself. Newest first. Resolved items are delete
 ## 2026-12-28 (weekly refresh)
 
 - **English pages show less in Google since 12-18/19.** It happened as Google's December core update finished. The site is technically healthy, Search Console lists no manual action or security issue, and the sister sites are normal. Waiting is the plan; nothing is rolled back. The random-verse generator fell the most, and its drop watch decides on 12-29.
-- **DECISION: a pause for daily new posts?** The daily run writes a new post every day because you asked for that on 12-18. The newest posts get indexed, but almost none is seen yet, and due repairs wait behind them (the prayer roundup, p100, and the Olive Tree merge, p111). Google's own advice is to improve what is there first. Suggestion: improvements only until the January core update is over. Say yes and the next session changes the daily prompt.
+- **ANSWERED 2026-12-28: new posts are paused.** You asked to be safe on all sites. FaithWall gets improvements only until Google shows the site normally again (a hub tool checks every day and ends the pause by rule). After that: at most 2 new posts a week, on every site. The Lent post (p84) waits for the same moment. Rules: the SEO hub, journal 32. Nothing for you to do.
 - **p96, p97 and p98 are on hold** (15 more single-verse wallpaper pages), because your Google limits of 12-27 rule them out. The 15 live pages stay.
 - **The Olive Tree merge is queued (p111).** Nothing for you to do.
 - **DECISION: read Google's AI report by API?** Since 12-09 Google offers the AI Overviews and AI Mode numbers through the Search Console API. The refresh prompt still forbids that and reads the page in Chrome. Say yes and the next session switches it.
