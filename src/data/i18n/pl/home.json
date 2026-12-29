@@ -5,7 +5,7 @@
     "imageAlt": "FaithWall – wersety biblijne na ekranie blokady twojego iPhone’a"
   },
   "schema": {
-    "appDescription": "FaithWall to aplikacja na iOS, która pokazuje werset biblijny na ekranie blokady iPhone’a: jako tapetę albo w widżecie. Werset wybierasz samodzielnie i widzisz Słowo Boże za każdym razem, gdy spoglądasz na telefon. Do pobrania za darmo.",
+    "appDescription": "FaithWall to aplikacja na iOS, która umieszcza werset biblijny na ekranie blokady iPhone’a, w dużej formie albo w widżecie. Werset wybierasz samodzielnie i widzisz Słowo Boże za każdym razem, gdy spoglądasz na telefon. Do pobrania za darmo.",
     "offerDescription": "Do pobrania za darmo.",
     "operatingSystem": "iOS {minIOS} lub nowszy"
   },
@@ -48,7 +48,7 @@
       "lead": "Twój werset biblijny",
       "accent": "na ekranie blokady"
     },
-    "sub": "Wybierz dowolny werset z {translations} przekładów, a FaithWall ustawi go jako tapetę ekranu blokady iPhone’a. Zmieniasz go, kiedy chcesz.",
+    "sub": "Wybierz dowolny werset z {translations} przekładów, a FaithWall umieści go na ekranie blokady. Zmieniasz go, kiedy chcesz.",
     "listedAs": "W App Store pod nazwą {storeName}",
     "stageLabel": "Przykład FaithWall: ekran blokady iPhone’a z wybranym wersetem biblijnym oraz widżet na ekranie początkowym, który pokazuje twój werset (może pokazywać inne wersety, jeśli włączysz „Automatycznie zmieniaj wersety”)",
     "labels": {
@@ -68,7 +68,7 @@
   "stats": {
     "installed": "osób zainstalowało FaithWall",
     "translations": "przekłady Biblii do wyboru",
-    "rating": "ocena w amerykańskim App Store"
+    "rating": "ocena w App Store"
   },
   "features": {
     "eyebrow": "Funkcje",
@@ -79,7 +79,7 @@
     "tiles": {
       "lockScreen": {
         "title": "Werset, którego potrzebujesz, na ekranie blokady",
-        "text": "Wybierz werset według księgi, rozdziału i wersetu albo go wyszukaj, w {translations} przekładach. FaithWall ustawia go jako tapetę i werset zostaje, dopóki nie wybierzesz innego. W iOS 27 możesz też włączyć nowy werset co rano."
+        "text": "Wybierz werset według księgi, rozdziału i wersetu albo go wyszukaj, w {translations} przekładach. FaithWall umieszcza go na ekranie blokady i werset zostaje tam, dopóki nie wybierzesz innego. W iOS 27 możesz też włączyć nowy werset co rano."
       },
       "widget": {
         "title": "Widżet, który pokazuje twój werset",

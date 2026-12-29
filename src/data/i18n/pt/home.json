@@ -5,7 +5,7 @@
     "imageAlt": "FaithWall: versículos bíblicos na tela de bloqueio do seu iPhone"
   },
   "schema": {
-    "appDescription": "O FaithWall é um app para iPhone que mostra na tela de bloqueio o versículo bíblico que você escolhe, como papel de parede ou como widget. Escolha seu versículo e veja a Palavra toda vez que olhar para o celular. Download gratuito.",
+    "appDescription": "O FaithWall é um app para iPhone que coloca na sua tela de bloqueio o versículo bíblico que você escolhe, grande ou como widget. Escolha seu versículo e veja a Palavra toda vez que olhar para o celular. Download gratuito.",
     "offerDescription": "Download gratuito.",
     "operatingSystem": "iOS {minIOS} ou posterior"
   },
@@ -48,7 +48,7 @@
       "lead": "Versículos bíblicos",
       "accent": "na sua tela de bloqueio"
     },
-    "sub": "Escolha qualquer versículo em {translations} traduções e o FaithWall o coloca como papel de parede da tela de bloqueio do seu iPhone. Troque quando quiser.",
+    "sub": "Escolha qualquer versículo em {translations} traduções, e o FaithWall o coloca na sua tela de bloqueio. Troque quando quiser.",
     "listedAs": "Na App Store, aparece como {storeName}",
     "stageLabel": "Exemplo do FaithWall: a tela de bloqueio de um iPhone com um versículo bíblico escolhido e um widget na tela de início que mostra o seu versículo (pode mostrar outros versículos se você ativar “Rotacionar versículos automaticamente”)",
     "labels": {
@@ -68,7 +68,7 @@
   "stats": {
     "installed": "Pessoas instalaram o FaithWall",
     "translations": "Traduções da Bíblia para escolher",
-    "rating": "Avaliação na App Store dos EUA"
+    "rating": "Avaliação na App Store"
   },
   "features": {
     "eyebrow": "Recursos",
@@ -79,7 +79,7 @@
     "tiles": {
       "lockScreen": {
         "title": "O versículo de que você precisa, na sua tela de bloqueio",
-        "text": "Escolha um versículo por livro, capítulo e versículo, ou use a busca, em {translations} traduções. O FaithWall o coloca como papel de parede, e ele fica ali até você escolher outro. No iOS 27, você também pode ativar um novo toda manhã."
+        "text": "Escolha um versículo por livro, capítulo e versículo, ou use a busca, em {translations} traduções. O FaithWall o coloca na sua tela de bloqueio, e ele fica ali até você escolher outro. No iOS 27, você também pode ativar um novo toda manhã."
       },
       "widget": {
         "title": "Um widget com o seu versículo",

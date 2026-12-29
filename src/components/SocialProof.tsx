@@ -10,8 +10,8 @@ import Reveal from './ui/Reveal';
 import GlowDisc from './ui/GlowDisc';
 
 // Every stat here must be verifiable: the first one is the downloads figure the hero and FinalCTA also show
-// (data/userCount.ts), the others come from facts.json: translationCount = translations in the verse picker, and the rating is the US
-// App Store value, shown only while facts.rating.show is true
+// (data/userCount.ts), the others come from facts.json: translationCount = translations in the verse picker, and the rating is the App Store
+// value of all countries together (no country is named, Karol 2026-12-29), shown only while facts.rating.show is true
 // (scripts/check-facts.mjs keeps it current). No survey percentages without a source.
 const STATS: { id: keyof typeof en.stats; value: number; suffix?: string; decimals?: number }[] = [
   { id: 'installed', value: USER_FLOOR, suffix: '+' },

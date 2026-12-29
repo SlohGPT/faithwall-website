@@ -27,7 +27,7 @@ interface AppNudgeProps {
   className?: string;
 }
 
-/** "4.7 on the US App Store", only while facts.rating.show is on. Public App Store data, no structured data. */
+/** "4.6 on the App Store" (all countries), only while facts.rating.show is on. Public App Store data, no structured data. */
 export function RatingLine({ className = '' }: { className?: string }) {
   const t = useCopy('ui', en).appStore;
   const nf = useNumberFormat();
@@ -36,7 +36,7 @@ export function RatingLine({ className = '' }: { className?: string }) {
   return (
     <p className={`flex items-center gap-1.5 ${className}`}>
       <Star className="h-4 w-4 shrink-0 fill-current text-amber-300" aria-hidden="true" />
-      <span>{fill(t.rating, { rating, storefront: facts.rating.storefront.toUpperCase() })}</span>
+      <span>{fill(t.rating, { rating })}</span>
     </p>
   );
 }

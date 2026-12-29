@@ -56,7 +56,7 @@
   "appStore": {
     "badgeAlt": "App Store에서 다운로드하기",
     "getOnAppStore": "App Store에서 FaithWall 받기",
-    "rating": "{storefront} App Store 평점 {rating}"
+    "rating": "App Store 평점 {rating}"
   },
   "install": {
     "cardLabel": "iPhone에 FaithWall 설치하기",

@@ -72,8 +72,6 @@ const HERO_CSS = `
   .hero{--gap:.625rem}
   .hero-h1{font-size:clamp(1.75rem,7.4vw,2.5rem);line-height:1.08}
   .hero-sub{font-size:.9375rem;line-height:1.42}
-}
-@media (max-width:767px) and (max-height:620px){
   .hero-fade{height:.75rem}
 }
 

@@ -5,7 +5,7 @@
     "imageAlt": "FaithWall：iPhone锁屏上的圣经经文"
   },
   "schema": {
-    "appDescription": "FaithWall是一款iOS应用，通过壁纸或小组件在iPhone锁屏上显示圣经经文。自己选一节经文，每次看手机都能见到神的话。可免费下载。",
+    "appDescription": "FaithWall是一款iOS应用，把圣经经文放到你的iPhone锁屏上，可以大字显示，也可以用小组件。自己选一节经文，每次看手机都能见到神的话。可免费下载。",
     "offerDescription": "可免费下载。",
     "operatingSystem": "iOS {minIOS}或更高版本"
   },
@@ -48,7 +48,7 @@
       "lead": "圣经经文",
       "accent": "就在你的锁屏上"
     },
-    "sub": "从{translations}个译本中任选一节经文，FaithWall会把它设为你的iPhone锁屏壁纸。想换的时候，随时可以换。",
+    "sub": "从{translations}个译本中任选一节经文，FaithWall就把它放到你的锁屏上。想换的时候，随时可以换。",
     "listedAs": "App Store上架名称：{storeName}",
     "stageLabel": "FaithWall示例：一个显示所选圣经经文的iPhone锁屏，以及一个显示你所选经文的主屏幕小组件（打开“自动轮换经文”后，它会轮换显示新的经文）",
     "labels": {
@@ -68,7 +68,7 @@
   "stats": {
     "installed": "FaithWall安装人数",
     "translations": "可选的圣经译本",
-    "rating": "美国区App Store评分"
+    "rating": "App Store评分"
   },
   "features": {
     "eyebrow": "功能",
@@ -79,7 +79,7 @@
     "tiles": {
       "lockScreen": {
         "title": "你需要的那节经文，就在锁屏上",
-        "text": "按书卷、章、节来选，或者直接搜索，共有{translations}个译本。FaithWall把它设为壁纸，在你选下一节之前，它会一直留在那里。在iOS 27上，你还可以开启每天早晨自动换一节新经文。"
+        "text": "按书卷、章、节来选，或者直接搜索，共有{translations}个译本。FaithWall把它放到你的锁屏上，在你选下一节之前，它会一直留在那里。在iOS 27上，你还可以开启每天早晨自动换一节新经文。"
       },
       "widget": {
         "title": "显示你所选经文的小组件",

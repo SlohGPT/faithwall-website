@@ -5,7 +5,7 @@
     "imageAlt": "FaithWall: iPhone 잠금 화면의 성경 말씀"
   },
   "schema": {
-    "appDescription": "FaithWall은 배경화면이나 위젯으로 iPhone 잠금 화면에 성경 구절을 보여 주는 iOS 앱이에요. 구절을 직접 고르면 휴대폰을 볼 때마다 하나님의 말씀을 만나게 돼요. 무료로 다운로드할 수 있어요.",
+    "appDescription": "FaithWall은 iPhone 잠금 화면에 성경 구절을 크게, 또는 위젯으로 올려 주는 iOS 앱이에요. 구절을 직접 고르면 휴대폰을 볼 때마다 하나님의 말씀을 만나게 돼요. 무료로 다운로드할 수 있어요.",
     "offerDescription": "무료로 다운로드할 수 있어요.",
     "operatingSystem": "iOS {minIOS} 이상"
   },
@@ -48,7 +48,7 @@
       "lead": "성경 말씀을",
       "accent": "잠금 화면에"
     },
-    "sub": "{translations}개 번역본에서 원하는 구절을 고르면 FaithWall이 iPhone 잠금 화면 배경화면으로 설정해 줘요. 바꾸고 싶을 때 언제든 바꿀 수 있어요.",
+    "sub": "{translations}개 번역본에서 원하는 구절을 고르면 FaithWall이 잠금 화면에 올려 줘요. 바꾸고 싶을 때 언제든 바꿀 수 있어요.",
     "listedAs": "App Store 등록명: {storeName}",
     "stageLabel": "FaithWall 예시: 직접 고른 성경 구절이 보이는 iPhone 잠금 화면, 그리고 고른 구절을 보여 주는 홈 화면 위젯(‘구절 자동 변경’을 켜면 새 구절로 바뀌어요)",
     "labels": {
@@ -68,7 +68,7 @@
   "stats": {
     "installed": "FaithWall을 설치한 사람",
     "translations": "고를 수 있는 성경 번역본",
-    "rating": "미국 App Store 평점"
+    "rating": "App Store 평점"
   },
   "features": {
     "eyebrow": "기능",
@@ -79,7 +79,7 @@
     "tiles": {
       "lockScreen": {
         "title": "필요한 그 말씀을 잠금 화면에",
-        "text": "책·장·절로 고르거나 검색해서 찾으세요. 번역본은 {translations}개예요. FaithWall이 배경화면으로 설정하면 다음 구절을 고를 때까지 그대로 있어요. iOS 27에서는 아침마다 새 구절이 오도록 켤 수도 있어요."
+        "text": "책·장·절로 고르거나 검색해서 찾으세요. 번역본은 {translations}개예요. FaithWall이 잠금 화면에 올려 주면 다음 구절을 고를 때까지 그대로 있어요. iOS 27에서는 아침마다 새 구절이 오도록 켤 수도 있어요."
       },
       "widget": {
         "title": "내가 고른 구절을 보여 주는 위젯",

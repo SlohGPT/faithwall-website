@@ -5,7 +5,7 @@
     "imageAlt": "FaithWall — Daily Bible Verses on Your iPhone Lock Screen"
   },
   "schema": {
-    "appDescription": "FaithWall is an iOS app that displays daily Bible verses on the iPhone lock screen using wallpapers and widgets. Pick your own verse and see Scripture every time you check your phone. Free to download.",
+    "appDescription": "FaithWall is an iPhone app that puts Bible verses on your Lock Screen, large or as a widget. Pick your own verse and see Scripture every time you check your phone. Free to download.",
     "offerDescription": "Free to download.",
     "operatingSystem": "iOS {minIOS} or later"
   },
@@ -48,7 +48,7 @@
       "lead": "Daily Scripture",
       "accent": "On Your Lock Screen"
     },
-    "sub": "Pick any verse in {translations} translations, and FaithWall sets it as your iPhone Lock Screen wallpaper. Change it whenever you like.",
+    "sub": "Pick any verse in {translations} translations, and FaithWall puts it on your Lock Screen. Change it whenever you like.",
     "listedAs": "Listed on the App Store as {storeName}",
     "stageLabel": "FaithWall example: an iPhone Lock Screen with a chosen Bible verse, and a Home Screen widget that shows your verse (it can rotate fresh verses if you turn on Auto-rotate verses)",
     "labels": {
@@ -68,7 +68,7 @@
   "stats": {
     "installed": "People have installed FaithWall",
     "translations": "Bible translations to pick from",
-    "rating": "US App Store rating"
+    "rating": "App Store rating"
   },
   "features": {
     "eyebrow": "Features",
@@ -79,7 +79,7 @@
     "tiles": {
       "lockScreen": {
         "title": "The Verse You Need, on Your Lock Screen",
-        "text": "Pick a verse by book, chapter and verse, or search for it, in {translations} translations. FaithWall sets it as your wallpaper, and it stays there until you choose another. On iOS 27 you can also switch on a new one every morning."
+        "text": "Pick a verse by book, chapter and verse, or search for it, in {translations} translations. FaithWall puts it on your Lock Screen, and it stays there until you choose another. On iOS 27 you can also switch on a new one every morning."
       },
       "widget": {
         "title": "A Widget That Starts With Your Verse",

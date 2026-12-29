@@ -56,7 +56,7 @@
   "appStore": {
     "badgeAlt": "Télécharger dans l’App Store",
     "getOnAppStore": "Obtenir FaithWall sur l’App Store",
-    "rating": "{rating} sur l’App Store ({storefront})"
+    "rating": "{rating} sur l’App Store"
   },
   "install": {
     "cardLabel": "Obtenir FaithWall sur iPhone",

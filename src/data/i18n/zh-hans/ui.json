@@ -56,7 +56,7 @@
   "appStore": {
     "badgeAlt": "在App Store下载",
     "getOnAppStore": "在App Store获取FaithWall",
-    "rating": "App Store评分{rating}（{storefront}）"
+    "rating": "App Store评分{rating}"
   },
   "install": {
     "cardLabel": "在iPhone上安装FaithWall",

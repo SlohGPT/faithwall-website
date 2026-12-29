@@ -101,7 +101,7 @@ export function AppLockVerse({
     <div
       className="absolute text-center"
       style={{
-        top: bold ? '26%' : '30%',
+        top: bold ? '28.6%' : '30%',
         left: bold ? '9%' : '12%',
         right: bold ? '9%' : '12%',
         bottom: '21%',
