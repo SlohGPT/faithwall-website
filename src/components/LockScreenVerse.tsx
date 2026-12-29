@@ -7,6 +7,7 @@ import en from '../data/i18n/en/ui.json';
 import { useCopy } from '../i18n/LangContext';
 import { useVerseFont } from '../data/showcaseVerses';
 import { splitAt } from '../i18n/format';
+import { keepEnd } from '../lib/keepEnd';
 
 /**
  * A verse block drawn as the top of an iPhone lock screen, in the same look as
@@ -135,7 +136,7 @@ export function AppLockVerse({
       }}
     >
       {/* the hero holds its verse twice: phones get one unbroken run of text, from 744px it is cut into phrases */}
-      <p className={bold ? 'min-[744px]:hidden' : undefined} style={{ margin: 0, fontSize: `${s}cqw`, lineHeight: 1.3 }}>{text}</p>
+      <p className={bold ? 'min-[744px]:hidden' : undefined} style={{ margin: 0, fontSize: `${s}cqw`, lineHeight: 1.3 }}>{keepEnd(text)}</p>
       {bold && (
         <p className="hidden min-[744px]:block" style={{ margin: 0, fontSize: `calc(${s}cqw * var(--verse-scale, 1))`, lineHeight: 1.3 }}>
           {phrases(text)}

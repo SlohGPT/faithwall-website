@@ -31,7 +31,7 @@ export function ReminderScene() {
     <div className="fw-reminder">
       <div className="fw-reminder-phone">
         <DeviceMockup device="iphone" width={1290} height={2796} showUi uiTone="light" dateLabel={date} variant="showcase">
-          <img src="/app/hero/shore.webp" alt="" decoding="async" className="absolute inset-0 h-full w-full object-cover" />
+          <img src="/app/scenes/wp-above-the-clouds.webp" alt="" decoding="async" className="absolute inset-0 h-full w-full object-cover" />
         </DeviceMockup>
       </div>
       <div className="fw-notification" style={{ fontFamily: SYSTEM_FONT }}>

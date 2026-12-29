@@ -30,7 +30,7 @@ export default function EveryMorning() {
   return (
     <section id="every-morning" className="section-space bg-surface">
       <Near className="fw-morning">
-        <Picture src="scenes/morning" widths={[2200, 3600, 5120]} sizes="(max-width:1700px) 1700px, 100vw" />
+        <Picture src="scenes/morning" widths={[2200, 3600, 4667]} sizes="(max-width:1700px) 1700px, 100vw" />
       </Near>
       <div className="container-main">
         <SectionHeading align="center" eyebrow={t.eyebrow} title={t.title.lead} muted={t.title.accent} className="mb-10 sm:mb-14">

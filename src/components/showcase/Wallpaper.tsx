@@ -225,8 +225,8 @@ export default function Wallpaper({ variant = 'dawn', className = '' }: Wallpape
     return (
       <img
         // the wide home page draws this one larger than the 540px file; phones (the 1px size) keep the small file
-        {...(variant === 'photo:evening-shore' && {
-          srcSet: '/app/photos/evening-shore.webp 540w, /app/scenes/wp-evening-shore.webp 760w',
+        {...(variant === 'photo:morning-light' && {
+          srcSet: '/app/photos/morning-light.webp 540w, /app/scenes/wp-morning-light.webp 760w',
           sizes: '(min-width:744px) 340px, 1px',
         })}
         src={`/app/photos/${variant.slice(6)}.webp`}

@@ -32,7 +32,7 @@ export default function Features() {
     <section id="features" className="section-space bg-surface">
       <div className="container-main">
         <Near className="fw-linen">
-          <Picture src="scenes/linen" />
+          <Picture src="scenes/olive-shadow" />
         </Near>
         <SectionHeading
           align="center"
@@ -64,7 +64,13 @@ export default function Features() {
             title={t.tiles.widget.title}
             scene="widget"
             ground={<Near className="fw-ground"><div className="fw-table" /></Near>}
-            art={<div className="fw-narrow contents"><WidgetsArt /></div>}
+            art={
+              <>
+                <div className="fw-narrow contents"><WidgetsArt /></div>
+                {/* from 744px another photograph: the sunset sea is kept for the hero and the end of the page */}
+                <Near className="absolute inset-0"><WidgetsArt photo="morning-light" /></Near>
+              </>
+            }
             artClassName={ROW1_ART}
             delay={0.06}
           >
@@ -94,6 +100,7 @@ export default function Features() {
           <FeatureTile
             title={t.tiles.preview.title}
             scene="preview"
+            ground={<Near className="fw-night"><Picture src="scenes/night" widths={[2200, 3600]} sizes="(min-width:1500px) 66vw, (min-width:1024px) 1000px, 1300px" /></Near>}
             art={<div className="fw-narrow contents"><Customiser /></div>}
             artClassName={ROW2_ART}
             fade={false}
