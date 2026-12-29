@@ -1,3 +1,4 @@
+import { useId } from 'react';
 import { Check, Star } from 'lucide-react';
 import AppStoreButton from './AppStoreButton';
 import InstallHandoff from './InstallHandoff';
@@ -27,15 +28,65 @@ interface AppNudgeProps {
   className?: string;
 }
 
-/** "4.6 on the App Store" (all countries), only while facts.rating.show is on. Public App Store data, no structured data. */
-export function RatingLine({ className = '' }: { className?: string }) {
+/** The App Store "A" as the blue app icon with a glassy light. */
+function AppStoreMark() {
+  const id = useId();
+  return (
+    <svg viewBox="0 0 24 24" className="h-[22px] w-[22px] shrink-0" aria-hidden="true">
+      <defs>
+        <linearGradient id={`${id}b`} x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stopColor="#2BC8FF" />
+          <stop offset="1" stopColor="#1763E6" />
+        </linearGradient>
+        <linearGradient id={`${id}h`} x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stopColor="#fff" stopOpacity=".6" />
+          <stop offset="1" stopColor="#fff" stopOpacity=".04" />
+        </linearGradient>
+      </defs>
+      <rect x=".5" y=".5" width="23" height="23" rx="6.2" fill={`url(#${id}b)`} />
+      <path d="M2 8.4C2 3.6 4 1.6 8.6 1.6h6.8c4.6 0 6.6 2 6.6 6.8-2.8 1.5-6.2 2.2-10 2.2S4.8 9.9 2 8.4z" fill={`url(#${id}h)`} opacity=".75" />
+      <rect x=".9" y=".9" width="22.2" height="22.2" rx="5.8" fill="none" stroke="#fff" strokeOpacity=".5" strokeWidth=".8" />
+      <path d="M10.8 6.3 16.9 17.2M13.2 6.3 9 13.8M7.9 15.8l-.7 1.3M5.3 14.4h7.4M15.6 14.4h3.1" stroke="#fff" strokeWidth="1.8" strokeLinecap="round" fill="none" />
+    </svg>
+  );
+}
+
+/** Five stars, filled exactly as far as the rating goes (4.6: four and 60 % of the fifth). */
+function Stars({ value }: { value: number }) {
+  return (
+    <span className="flex gap-0.5" aria-hidden="true">
+      {[0, 1, 2, 3, 4].map((i) => (
+        <span key={i} className="relative block h-[15px] w-[15px] shrink-0">
+          <Star className="h-[15px] w-[15px] fill-current text-white/25" />
+          <span className="absolute inset-y-0 left-0 block overflow-hidden" style={{ width: `${Math.round(Math.min(1, Math.max(0, value - i)) * 100)}%` }}>
+            <Star className="h-[15px] w-[15px] max-w-none fill-current text-amber-300" />
+          </span>
+        </span>
+      ))}
+    </span>
+  );
+}
+
+/**
+ * "4.6 on the App Store" (all countries), only while facts.rating.show is on. Public App Store data, no structured data.
+ * `store` is the hero's form: the App Store symbol and five stars.
+ */
+export function RatingLine({ className = '', store = false }: { className?: string; store?: boolean }) {
   const t = useCopy('ui', en).appStore;
   const nf = useNumberFormat();
   if (!facts.rating.show) return null;
-  const rating = nf ? localNumber(Number(facts.rating.value), 1, nf) : facts.rating.value;
+  const value = Number(facts.rating.value);
+  const rating = nf ? localNumber(value, 1, nf) : facts.rating.value;
   return (
-    <p className={`flex items-center gap-1.5 ${className}`}>
-      <Star className="h-4 w-4 shrink-0 fill-current text-amber-300" aria-hidden="true" />
+    <p className={`flex items-center ${store ? 'gap-2' : 'gap-1.5'} ${className}`}>
+      {store ? (
+        <>
+          <AppStoreMark />
+          <Stars value={value} />
+        </>
+      ) : (
+        <Star className="h-4 w-4 shrink-0 fill-current text-amber-300" aria-hidden="true" />
+      )}
       <span>{fill(t.rating, { rating })}</span>
     </p>
   );
