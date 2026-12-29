@@ -79,7 +79,7 @@
     "tiles": {
       "lockScreen": {
         "title": "Der Vers, den du brauchst, auf deinem Sperrbildschirm",
-        "text": "Wähle einen Vers nach Buch, Kapitel und Vers oder suche danach, in {translations} Übersetzungen. FaithWall legt ihn als Hintergrundbild fest, und er bleibt, bis du einen anderen wählst."
+        "text": "Wähle einen Vers nach Buch, Kapitel und Vers oder suche danach, in {translations} Übersetzungen. FaithWall legt ihn als Hintergrundbild fest, und er bleibt, bis du einen anderen wählst. Unter iOS 27 kannst du auch jeden Morgen einen neuen Vers einschalten."
       },
       "widget": {
         "title": "Ein Widget, das deinen Vers zeigt",
@@ -124,6 +124,37 @@
         "gold": "Gold",
         "sky": "Himmelblau"
       }
+    }
+  },
+  "everyMorning": {
+    "eyebrow": "Jeden Morgen",
+    "title": {
+      "lead": "Jeden Tag ein neuer Vers,",
+      "accent": "von selbst"
+    },
+    "text": "Unter iOS 27 schaltest du es einmal ein. Danach kommt jeden Morgen um 6:00 Uhr ein neuer Vers, auch wenn dein iPhone gesperrt ist.",
+    "cards": [
+      {
+        "title": "Eine Einrichtung für dein iPhone",
+        "text": "Ein gezeichnetes iPhone zeigt dir jeden Schritt vorher, passend zu deiner iOS-Version."
+      },
+      {
+        "title": "Hilfe, die den Grund findet",
+        "text": "Dein Vers ist nicht auf dem Sperrbildschirm? Tippe auf die Zeile darunter, und FaithWall sucht den Grund."
+      },
+      {
+        "title": "Verse für das, was dich bewegt",
+        "text": "Bange Tage, schwere Zeiten, Gottes Nähe, Kraft: vier Listen mit je 30 Versen."
+      },
+      {
+        "title": "Fotos, die zum Glauben passen",
+        "text": "Kreuze, Berge und stilles Wasser: 32 Glaubens-Hintergründe für deinen Vers."
+      }
+    ],
+    "note": "Ist in dem Moment ein anderer Sperrbildschirm zu sehen, lässt FaithWall ihn, wie er ist. Unter iOS 16 bis 26 bringt mit „Jeden Tag ein neuer Vers“ deine erste Aktualisierung am Tag den nächsten Vers. Mit „Verse automatisch wechseln“ wechselt das Widget in jeder Version von selbst.",
+    "links": {
+      "features": "Alles, was FaithWall kann",
+      "help": "Einrichtung und Hilfe"
     }
   },
   "howItWorks": {
@@ -171,6 +202,11 @@
         "$visual": "setup",
         "q": "Wie funktioniert FaithWall?",
         "a": "Du wählst deinen Vers selbst, nach Buch, Kapitel und Vers oder über die Suche, in {translations} Übersetzungen. Dann entscheidest du, wie er erscheint: als bildschirmfüllendes Hintergrundbild für den Sperrbildschirm, das ein Apple-Kurzbefehl festlegt, oder in einem kompakten Sperrbildschirm-Widget, das den gewählten Vers zeigt (die optionale Einstellung „Verse automatisch wechseln“ lässt es stattdessen bekannte Verse zeigen, stündlich, alle 8 Stunden oder einmal täglich). In FaithWall kannst du durch die ganze Bibel blättern (alle Bücher und Kapitel), um deinen Vers zu finden; gebaut ist die App aber für den Sperrbildschirm, nicht fürs Bibelstudium."
+      },
+      {
+        "$id": "daily-verse",
+        "q": "Kann FaithWall den Vers jeden Tag von selbst wechseln?",
+        "a": "Ja. Unter iOS 27 kann das Hintergrundbild jeden Morgen um 6:00 Uhr einen neuen Vers bringen, auch wenn das iPhone gesperrt ist. Das ist ausgeschaltet, bis du es in den Einstellungen der App einschaltest. Ist in dem Moment ein anderer Sperrbildschirm zu sehen, lässt FaithWall ihn, wie er ist. Unter iOS 16 bis 26 bringt die erste Aktualisierung am Tag den nächsten Vers, mit einem Tipp in der App. Das Widget wechselt in jeder Version von selbst, wenn „Verse automatisch wechseln“ eingeschaltet ist: stündlich, alle 8 Stunden oder einmal täglich."
       },
       {
         "$id": "which-iphones",

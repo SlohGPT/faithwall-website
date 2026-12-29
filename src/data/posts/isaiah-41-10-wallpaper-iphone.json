@@ -63,8 +63,8 @@
       "type": "steps",
       "items": [
         "Download FaithWall.",
-        "Select the wallpaper setup, not the widget one.",
-        "Type Isaiah 41:10 into search, or go to Isaiah 41 in the built-in Bible browser, and tap verse 10. KJV is one of 34 translations. Shortcuts appears briefly while the image is applied.",
+        "Type Isaiah 41:10 into search, or go to Isaiah 41 in the built-in Bible browser, and tap verse 10. KJV is one of 34 translations.",
+        "At “Your verse: big or small?”, select the wallpaper, not the widget. Add the shortcut as the app shows you. Shortcuts appears briefly while the image is applied.",
         "For another background or font, use Update Wallpaper Now in Settings. For another verse, pick it the same way."
       ]
     },
@@ -147,7 +147,7 @@
       "type": "list",
       "items": [
         "**Which translation is quoted here?** The King James Version, which is in the public domain in the United States. Newer translations word the opening differently, so read the text before you trust a downloaded image.",
-        "**Will the verse change by itself?** No. A wallpaper keeps the verse you picked until you pick another. The app's separate widget setup moves on to other verses only if you turn on Auto-rotate verses.",
+        "**Will the verse change by itself?** Only if you want it to. On iOS 27 you can switch on a new verse for every morning; until then the wallpaper keeps the verse you picked. The widget moves on to other verses only if you turn on Auto-rotate verses.",
         "**Is there a version for a laptop?** Yes. The maker's gallery has it in 4K on Pure black."
       ]
     },

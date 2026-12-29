@@ -237,6 +237,8 @@ We run an autonomous daily agent in the exact period Google is enforcing against
 
 Built in b73c084 (journal 39, evening update). Without backlinks, Search sends what it sends. This layer makes those visits count and makes the result measurable. Code enforces each rule where it can.
 
+**The app map is the source for product facts.** `docs/app-facts.md` is its public short form: what the app does per iOS version, button names, counts, limits. Read it before writing about the app; when a new version ships it changes first. `/features` and `/help` are written from it and own the brand questions ("what does FaithWall do", "FaithWall not working"), so no post repeats them: link there instead. App screenshots for both go into `src/data/appShots.ts`, real ones only.
+
 **One facts file.** `src/data/facts.json` holds the product facts: store name, app id, provider token, minimum iOS (15.0; the widget needs iOS 16), the install line, and the rating. Components, the home schema and the lint read it, and no product fact is typed into a component. `scripts/check-facts.mjs` runs weekly in the refresh. It compares the file with Apple's lookup and may rewrite `rating.*` only. The site shows a rating only when Apple's live value is at least 4.5 with at least 20 ratings. The script exits 2 when the store title or the minimum iOS changes, because copy depends on them, and exits 1 when the lookup has no rating.
 
 **Gates.** `npm run lint:facts` (`scripts/lint-facts.mjs`) runs on the diff while writing and on `dist/` after a build. It fails on:

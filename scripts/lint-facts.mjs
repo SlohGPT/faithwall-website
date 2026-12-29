@@ -168,6 +168,10 @@ const WP_SUBJ = String.raw`(?:lock[- ]?screen|wallpaper)(?:\s+verses?)?`;
 const CHG_V = String.raw`(?:changes?|updates?|shuffles?|cycles?|rotates?|refreshes|switches|swaps?|renews?|replaces?)`;
 const BARE_TIMED = new RegExp(String.raw`\b(?:the\s+)?verse\s+on\s+(?:your|the)\s+${WP_SUBJ}\s+(?:is|gets)\s+(?:automatically\s+)?(?:updated|refreshed|changed|swapped|replaced|renewed|rotated)\b[^.;]{0,30}\b(?:${TIME_S})|\b${WP_SUBJ}\s+(?:(?:is|gets?)\s+(?:automatically\s+)?)?(?:${CHG_V}|updated|refreshed|changed|swapped|replaced|renewed|rotated)\b[^.;]{0,40}\b(?:${TIME_S})|\b(?:${CHG_V})\s+(?:your|the)\s+${WP_SUBJ}\b[^.;]{0,40}\b(?:${TIME_S})|\b(?:${TIME_S})[^.;]{0,50}\b${WP_SUBJ}\s+(?:is|looks|feels)\s+(?:different|new|fresh)\b|\b${WP_SUBJ}\s+(?:gets?|receives?)\s+(?:a\s+|an\s+)?${NEW_V}s?\b[^.;]{0,30}\b(?:${TIME_S})`, 'i');
 const bareTimed = (s) => BARE_TIMED.test(s) && !USER_ACTS.test(s) && !USER_LEAD.test(s) && !/\b(?:lets?|allows?|helps?)\s+you\b/i.test(s) && !hasOptIn(s) && !OTHER_APPS_RE.test(s) && !/\bwidgets?\b/i.test(s);
+// FaithWall 3.0: on iOS 27 the wallpaper can bring a new verse every morning, after the user switches it on. A sentence that
+// names iOS 27 or the app's own switch is the true form of the claim; hourly and per-unlock wallpaper changes stay wrong.
+const DAILY_26 = /\biOS 27\b|\bA new verse each day\b|\bdaily (?:time|verse) (?:is )?on\b|\bfirst (?:update|tap)\b[^.]{0,40}\b(?:each|the|of the) day\b/i;
+const dailyOk = (s) => DAILY_26.test(s) && !/\b(?:every|each)\s+(?:hour|unlock|time you (?:unlock|look|wake))|\bhourly\b|\brandom\b/i.test(s);
 const NEG_ROT = /\b(?:cannot|can['’]?t|can not|won['’]?t|will not|doesn['’]?t|does not|never)\s+(?:\w+\s+){0,2}?(?:rotat\w*|cycle\w*|change|swap|bring|deliver|push)\b/i;
 const AUTO_SKIP = /\b(?:renew\w*\b(?!\s+(?:your|the|a)\s+(?:\w+\s+)?(?:wallpaper|lock|verse))|subscri\w+|billed|billing|cancel\w*|trial|sync\w*|iCloud|backup|terminat\w*|licen[sc]e\w*)\b/i;
 // wallpaper-widget-combo: a FaithWall sentence recommending a wallpaper plus a rotating or daily widget in one setup.
@@ -257,11 +261,12 @@ function lintText(text, out) {
       if (LEGAL_PAGE && (id === 'free-claim' || id === 'free-use-claim')) continue;
       if (id === 'free-use-claim' && ((OTHER_APPS_RE.test(s) && !/Faith ?Wall/i.test(s)) || (!/Faith ?Wall|\bour app\b/i.test(s) && /\b(?:the listing|listing says|seller|developer|the other app|that app)\b/i.test(s)))) continue;
       if (!re.test(s)) continue;
+      if (id === 'wallpaper-automatic' && dailyOk(s)) continue;
       if (allow && allow.test(s)) continue;
       if ((id === 'free-claim' || id === 'free-use-claim' ? NEG_FREE : NEG).test(s)) continue;
       out.push({ id, s: s.replace(/\s+/g, ' ').slice(0, 190) });
     }
-    if (!aboutOtherApp && !/\?\s*["']?\s*$/.test(s) && !NEG.test(s) && bareTimed(s) && !out.some((h) => h.id === 'wallpaper-automatic' && h.s === s.replace(/\s+/g, ' ').slice(0, 190))) {
+    if (!aboutOtherApp && !dailyOk(s) && !/\?\s*["']?\s*$/.test(s) && !NEG.test(s) && bareTimed(s) && !out.some((h) => h.id === 'wallpaper-automatic' && h.s === s.replace(/\s+/g, ' ').slice(0, 190))) {
       out.push({ id: 'wallpaper-automatic', s: s.replace(/\s+/g, ' ').slice(0, 190) });
     }
     // facts.json counts
@@ -282,6 +287,7 @@ function lintText(text, out) {
         // A widget clause is exempt from the weak phrases only when it is a genuine opt-in sentence or does not
         // talk about the wallpaper ("FaithWall updates your wallpaper every morning, and the widget is nice" is not exempt).
         const widgetClause = /\bwidgets?\b/i.test(c) && (hasOptIn(c) || !/\bwallpapers?\b/i.test(c));
+        if (dailyOk(s)) continue;
         if (AUTO_STRONG.test(c) || (!widgetClause && (weakAuto(c) || timedClaim(c)))) {
           const hs = s.replace(/\s+/g, ' ').slice(0, 190);
           if (!out.some((h) => h.id === 'wallpaper-automatic' && h.s === hs)) out.push({ id: 'wallpaper-automatic', s: hs });
@@ -295,7 +301,7 @@ function lintText(text, out) {
       }
     }
     // widget rotation default
-    if (aboutFw && !(aboutOtherApp && !FW_DOC) && !OTHER_APPS.test(s) && !/\?\s*["']?\s*$/.test(s) && !/\b(?:another|other) apps?\b/i.test(s) && WIDGET_ROTATION.test(s) && !hasOptIn(s) && !NEG_ROT.test(s)) {
+    if (aboutFw && !(aboutOtherApp && !FW_DOC) && !OTHER_APPS.test(s) && !/\?\s*["']?\s*$/.test(s) && !/\b(?:another|other) apps?\b/i.test(s) && WIDGET_ROTATION.test(s) && !dailyOk(s) && !hasOptIn(s) && !NEG_ROT.test(s)) {
       out.push({ id: 'widget-rotation-default', soft: true, s: s.replace(/\s+/g, ' ').slice(0, 190), full: s.replace(/\s+/g, ' ').trim() });
     }
   }
@@ -714,6 +720,11 @@ function runDist() {
 /** Each case: [text, ruleId, shouldHit, fwDoc?]. Exits 0 when every case behaves, 1 otherwise. */
 function selfTest() {
   const cases = [
+    // the daily verse of FaithWall 3.0: true with iOS 27 or the app's own switch named, wrong without
+    ['On iOS 27, FaithWall can bring a new verse to your wallpaper every morning.', 'wallpaper-automatic', false],
+    ['FaithWall updates your wallpaper with a new verse every morning.', 'wallpaper-automatic', true],
+    ['On iOS 27 FaithWall changes your wallpaper automatically every hour.', 'wallpaper-automatic', true],
+    ['On iOS 16 to 26 the first update of each day brings the next verse in FaithWall.', 'wallpaper-automatic', false],
     // bible-reader-denial
     ['FaithWall is not a Bible reader.', 'bible-reader-denial', true],
     ["It isn't a Bible reader, so it complements either one.", 'bible-reader-denial', true],

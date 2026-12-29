@@ -16,7 +16,7 @@
       "type": "callout",
       "icon": "zap",
       "title": "Quick Answer",
-      "content": "FaithWall puts a new verse on your Lock Screen when you pick one: the app launches an Apple Shortcut that applies it as your wallpaper, and it stays until you pick another. For a **verse of the day on your lock screen** that changes daily, use the widget and turn on the optional Auto-rotate verses setting."
+      "content": "FaithWall puts the verse you pick on your Lock Screen as a wallpaper, and it stays until you pick another. For a **verse of the day on your lock screen** that changes daily, switch on the daily verse on iOS 27, or use the widget and turn on the optional Auto-rotate verses setting."
     },
     {
       "type": "paragraph",
@@ -29,7 +29,7 @@
     },
     {
       "type": "paragraph",
-      "text": "You pick the verse in FaithWall, by book, chapter and verse or by search, and the app does the rest: it launches an Apple Shortcut that applies the wallpaper, or its widget shows the verse you picked. FaithWall never chooses a verse for you; the only exception is the optional Auto-rotate verses setting, which makes the widget show well-loved verses."
+      "text": "You pick the verse in FaithWall, by book, chapter and verse or by search, and the app does the rest: it launches an Apple Shortcut that applies the wallpaper, or its widget shows the verse you picked. FaithWall changes your verse by itself only when you switch that on: the daily verse for the wallpaper on iOS 27, or Auto-rotate verses for the widget."
     },
     {
       "type": "paragraph",
@@ -101,7 +101,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Two problems sink most DIY attempts. First — **manual rotation dies by week two**. Saving a YouVersion screenshot as wallpaper works on Monday; by Friday you forget, and by week three you've still got Monday's verse from three weeks ago. The whole \"of the day\" quality vanishes. **FaithWall fixes this** in two ways: the wallpaper setup keeps the verse you picked on your lock screen until you pick another, and in the separate widget setup, with the optional Auto-rotate verses setting turned on, the widget can show a fresh verse every day, no manual swap."
+      "text": "Two problems sink most DIY attempts. First — **manual rotation dies by week two**. Saving a YouVersion screenshot as wallpaper works on Monday; by Friday you forget, and by week three you've still got Monday's verse from three weeks ago. The whole \"of the day\" quality vanishes. **FaithWall fixes this** in two ways: on iOS 27 the wallpaper can bring a new verse every morning once you switch it on, and in the widget, with the optional Auto-rotate verses setting turned on, the widget can show a fresh verse every day, no manual swap."
     },
     {
       "type": "paragraph",
@@ -173,7 +173,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Install FaithWall and choose a verse. FaithWall applies the wallpaper through an Apple Shortcut, and it stays until you pick another. Its separate widget setup can show a fresh verse every hour, every 8 hours or once a day if you turn on the optional Auto-rotate verses setting — no email, no Camera Roll."
+      "text": "Install FaithWall and choose a verse. FaithWall applies the wallpaper through an Apple Shortcut, and it stays until you pick another. On iOS 27 you can switch on a new verse for 6:00 every morning; on iOS 16 to 26 your first update of the day brings the next one. The widget can show a fresh verse every hour, every 8 hours or once a day if you turn on the optional Auto-rotate verses setting — no email, no Camera Roll."
     },
     {
       "type": "heading",
@@ -209,7 +209,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Yes, in one setup. FaithWall's widget shows well-loved Bible verses on your Lock Screen hourly, every 8 hours or daily if you turn on the optional Auto-rotate verses setting, and you do not pick those verses. Without it, FaithWall shows the one verse you picked, as a wallpaper or in the widget, until you pick another."
+      "text": "Yes. On iOS 27, FaithWall can set a new verse as your wallpaper every morning after you switch it on once. On any iPhone with iOS 16 or later, its widget shows well-loved Bible verses on your Lock Screen hourly, every 8 hours or daily if you turn on the optional Auto-rotate verses setting, and you do not pick those verses. Without either, FaithWall shows the one verse you picked, as a wallpaper or in the widget, until you pick another."
     },
     {
       "type": "heading",

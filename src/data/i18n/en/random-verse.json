@@ -63,7 +63,7 @@
     {
       "heading": "How can I see a Bible verse every day without opening a page?",
       "paragraphs": [
-        "The easiest way is an app that keeps Scripture on your iPhone lock screen. FaithWall does this with a verse you pick yourself, shown as a wallpaper applied through an iOS Shortcut or as a lock-screen widget that shows that verse (an optional setting, off by default, makes the widget show random verses instead).",
+        "The easiest way is an app that keeps Scripture on your iPhone lock screen. FaithWall does this with a verse you pick yourself, shown as a wallpaper applied through an iOS Shortcut or as a lock-screen widget that shows that verse (an optional Auto-rotate verses setting makes the widget show well-loved verses instead).",
         "Our [[daily-scripture-lock-screen|daily Scripture lock screen guide]] walks through the setup, wallpaper versus widget, and which verses work best on a small screen. If a verse here catches your eye, the button under it turns it into a wallpaper image."
       ]
     },
@@ -83,7 +83,7 @@
     },
     {
       "question": "Can I set one of these verses as my lock screen?",
-      "answer": "Yes. The wallpaper button under any verse opens our wallpaper maker with that verse filled in. For a verse that stays on your lock screen, FaithWall is an iPhone app where you pick a verse and it shows it as a Shortcut-applied wallpaper or a lock-screen widget that shows that verse (an optional setting, off by default, makes the widget show random verses instead)."
+      "answer": "Yes. The wallpaper button under any verse opens our wallpaper maker with that verse filled in. For a verse that stays on your lock screen, FaithWall is an iPhone app where you pick a verse and it shows it as a Shortcut-applied wallpaper or a lock-screen widget that shows that verse (an optional Auto-rotate verses setting makes the widget show well-loved verses instead)."
     },
     {
       "question": "Is this the same verse list FaithWall uses?",

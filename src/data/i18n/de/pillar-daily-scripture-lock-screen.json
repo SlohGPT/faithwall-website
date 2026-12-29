@@ -150,7 +150,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Ja, mit dem Widget. Das Hintergrundbild wechselt nicht: Es bleibt, bis du einen anderen Vers wählst. Das Widget zeigt den Vers, den du gewählt hast; schaltest du die optionale Einstellung **Verse automatisch wechseln** ein, zeigt es stattdessen bekannte Bibelverse, stündlich, alle 8 Stunden oder täglich. Diese Verse suchst du nicht selbst aus. Wenn du lieber jeden Tag ein neues Wort als einen Ankervers möchtest, nimm die Widget-Variante und schalte diese Einstellung ein."
+      "text": "Ja. Unter iOS 27 kann das Hintergrundbild jeden Morgen einen neuen Vers bringen, sobald du das in FaithWall einschaltest. Unter iOS 16 bis 26 bringt die erste Aktualisierung am Tag den nächsten Vers. Das Widget zeigt den Vers, den du gewählt hast; schaltest du die optionale Einstellung **Verse automatisch wechseln** ein, zeigt es stattdessen bekannte Bibelverse, stündlich, alle 8 Stunden oder täglich. Diese Verse suchst du nicht selbst aus. Wenn du lieber jeden Tag ein neues Wort als einen Ankervers möchtest, nimm die Widget-Variante und schalte diese Einstellung ein."
     },
     {
       "type": "heading",

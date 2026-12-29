@@ -62,7 +62,7 @@
     {
       "heading": "Jak widzieć werset biblijny każdego dnia bez otwierania strony?",
       "paragraphs": [
-        "Najprościej z aplikacją, która trzyma Słowo Boże na ekranie blokady iPhone’a. FaithWall robi to z wersetem, który wybierasz samodzielnie: jako tapetę, którą ustawia skrót Apple, albo jako widżet ekranu blokady, który pokazuje ten werset (opcjonalne ustawienie, domyślnie wyłączone, sprawia, że widżet pokazuje zamiast niego losowe wersety).",
+        "Najprościej z aplikacją, która trzyma Słowo Boże na ekranie blokady iPhone’a. FaithWall robi to z wersetem, który wybierasz samodzielnie: jako tapetę, którą ustawia skrót Apple, albo jako widżet ekranu blokady, który pokazuje ten werset (opcjonalne ustawienie „Automatycznie zmieniaj wersety” sprawia, że widżet pokazuje zamiast niego lubiane wersety).",
         "Nasz [[daily-scripture-lock-screen|poradnik o wersecie biblijnym na ekranie blokady]] wyjaśnia konfigurację, różnicę między tapetą a widżetem i to, jakie wersety najlepiej sprawdzają się na małym ekranie. Jeśli jakiś werset tutaj do ciebie przemówi, przycisk pod nim zrobi z niego tapetę."
       ]
     },
@@ -82,7 +82,7 @@
     },
     {
       "question": "Czy mogę ustawić któryś z tych wersetów na ekranie blokady?",
-      "answer": "Tak. Przycisk tapety pod każdym wersetem otwiera nasz kreator tapet z tym wersetem. A jeśli chcesz, żeby werset został na ekranie blokady, jest FaithWall: w tej aplikacji na iPhone’a wybierasz werset, a ona pokazuje go jako tapetę, którą ustawia skrót, albo jako widżet ekranu blokady z tym wersetem (opcjonalne ustawienie, domyślnie wyłączone, sprawia, że widżet pokazuje zamiast niego losowe wersety)."
+      "answer": "Tak. Przycisk tapety pod każdym wersetem otwiera nasz kreator tapet z tym wersetem. A jeśli chcesz, żeby werset został na ekranie blokady, jest FaithWall: w tej aplikacji na iPhone’a wybierasz werset, a ona pokazuje go jako tapetę, którą ustawia skrót, albo jako widżet ekranu blokady z tym wersetem (opcjonalne ustawienie „Automatycznie zmieniaj wersety” sprawia, że widżet pokazuje zamiast niego lubiane wersety)."
     },
     {
       "question": "Czy to ta sama lista wersetów co w FaithWall?",

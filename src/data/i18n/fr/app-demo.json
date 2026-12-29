@@ -1,0 +1,244 @@
+{
+  "$note": "The drawn FaithWall 3.0 (src/components/app-demo). words = the app's own strings (lproj), verses = the language's Bible (i18n-verses.mjs fill), lists = the head of each list in CalmVerseData.verses(for:): the five suggestions, then the next three. The app has 30. section = the site's own words.",
+  "section": {
+    "eyebrow": "Essaie",
+    "title": "Changer de verset",
+    "accent": "en trois touches",
+    "text": "Voici comment ça marche dans l’app. Choisis comment tu te sens, touche un verset, puis « Je le prends ».",
+    "onlyInApp": "Cette partie se trouve dans l’app.",
+    "again": "Changer le verset"
+  },
+  "words": {
+    "home": "Accueil",
+    "settings": "Réglages",
+    "back": "Retour",
+    "close": "Fermer",
+    "change": "Change ton verset",
+    "changeHome": "Change ton verset",
+    "tapOne": "Touche un verset, ou cherche dans toute la Bible.",
+    "example": "Jean 3:16, ou un mot",
+    "wellLoved": "Très aimés",
+    "howAreYou": "Comment te sens-tu aujourd’hui ?",
+    "allBooks": "Tous les livres",
+    "writeOwn": "Écrire le mien",
+    "textStyle": "Style de texte",
+    "classic": "Classic",
+    "editText": "Modifier le texte du verset",
+    "makeItMine": "Je le prends",
+    "isSet": "C’est en place. Balaie depuis le haut et regarde.",
+    "onLock": "Sur ton écran verrouillé",
+    "onLockToday": "Sur ton écran verrouillé · Aujourd’hui",
+    "group": "L’app FaithWall, dessinée. Tu peux l’utiliser.",
+    "reference": "Référence",
+    "verseText": "Texte du verset",
+    "refExample": "ex. : Jean 3:16",
+    "typeHere": "Écris ici ton verset préféré...",
+    "version": "Darby",
+    "continue": "Continuer",
+    "cancel": "Annuler",
+    "done": "Terminé"
+  },
+  "start": {
+    "$v": "19:23:1",
+    "ref": "Psaume 23:1",
+    "text": "Psaume de David. L’Éternel est mon berger : je ne manquerai de rien."
+  },
+  "often": [
+    {
+      "$v": "50:4:13",
+      "ref": "Philippiens 4:13",
+      "text": "Je puis toutes choses en celui qui me fortifie."
+    },
+    {
+      "$v": "24:29:11",
+      "ref": "Jérémie 29:11",
+      "text": "Car moi je connais les pensées que je pense à votre égard, dit l’Éternel, pensées de paix et non de mal, pour vous donner un avenir et une espérance."
+    }
+  ],
+  "lists": [
+    {
+      "emoji": "😟",
+      "title": "Quand l'anxiété monte",
+      "verses": [
+        {
+          "$v": "60:5:7",
+          "ref": "1 Pierre 5:7",
+          "text": "rejetant sur lui tout votre souci, car il a soin de vous."
+        },
+        {
+          "$v": "50:4:6",
+          "ref": "Philippiens 4:6",
+          "text": "ne vous inquiétez de rien, mais, en toutes choses, exposez vos requêtes à Dieu par des prières et des supplications avec des actions de grâces ;"
+        },
+        {
+          "$v": "43:14:27",
+          "ref": "Jean 14:27",
+          "text": "Je vous laisse la paix ; je vous donne ma paix ; je ne vous donne pas, moi, comme le monde donne. Que votre cœur ne soit pas troublé, ni craintif."
+        },
+        {
+          "$v": "23:41:10",
+          "ref": "Ésaïe 41:10",
+          "text": "ne crains point, car je suis avec toi ; ne sois pas inquiet, car moi je suis ton Dieu. Je te fortifierai ; oui, je t’aiderai ; oui, je te soutiendrai par la droite de ma justice."
+        },
+        {
+          "$v": "40:11:28",
+          "ref": "Matthieu 11:28",
+          "text": "Venez à moi, vous tous qui vous fatiguez et qui êtes chargés, et moi, je vous donnerai du repos."
+        },
+        {
+          "$v": "19:23:4",
+          "ref": "Psaume 23:4",
+          "text": "Même quand je marcherais par la vallée de l’ombre de la mort, je ne craindrai aucun mal ; car tu es avec moi : ta houlette et ton bâton, ce sont eux qui me consolent."
+        },
+        {
+          "$v": "5:31:8",
+          "ref": "Deutéronome 31:8",
+          "text": "Et l’Éternel est celui qui marche devant toi ; lui, sera avec toi ; il ne te laissera pas et il ne t’abandonnera pas : ne crains point, et ne t’effraie point."
+        },
+        {
+          "$v": "40:6:26",
+          "ref": "Matthieu 6:26",
+          "text": "Regardez aux oiseaux du ciel : ils ne sèment, ni ne moissonnent, ni n’assemblent dans des greniers, et votre Père céleste les nourrit. Ne valez-vous pas beaucoup mieux qu’eux ?"
+        }
+      ]
+    },
+    {
+      "emoji": "🌤",
+      "title": "L'espérance dans l'épreuve",
+      "verses": [
+        {
+          "$v": "19:34:18",
+          "ref": "Psaume 34:19",
+          "text": "L’Éternel est près de ceux qui ont le cœur brisé, et il sauve ceux qui ont l’esprit abattu."
+        },
+        {
+          "$v": "25:3:22",
+          "ref": "Lamentations de Jérémie 3:22",
+          "text": "Ce sont les bontés de l’Éternel que nous ne sommes pas consumés, car ses compassions ne cessent pas ;"
+        },
+        {
+          "$v": "45:15:13",
+          "ref": "Romains 15:13",
+          "text": "Or que le Dieu d’espérance vous remplisse de toute joie et paix en croyant, pour que vous abondiez en espérance par la puissance de l’Esprit Saint."
+        },
+        {
+          "$v": "19:23:4",
+          "ref": "Psaume 23:4",
+          "text": "Même quand je marcherais par la vallée de l’ombre de la mort, je ne craindrai aucun mal ; car tu es avec moi : ta houlette et ton bâton, ce sont eux qui me consolent."
+        },
+        {
+          "$v": "43:16:33",
+          "ref": "Jean 16:33",
+          "text": "Je vous ai dit ces choses, afin qu’en moi vous ayez la paix. Vous avez de la tribulation dans le monde ; mais ayez bon courage, moi j’ai vaincu le monde."
+        },
+        {
+          "$v": "23:40:29",
+          "ref": "Ésaïe 40:29",
+          "text": "Il donne de la force à celui qui est las, et il augmente l’énergie à celui qui n’a pas de vigueur."
+        },
+        {
+          "$v": "25:3:25",
+          "ref": "Lamentations de Jérémie 3:25",
+          "text": "L’Éternel est bon pour ceux qui s’attendent à lui, pour l’âme qui le cherche."
+        },
+        {
+          "$v": "43:1:5",
+          "ref": "Jean 1:5",
+          "text": "Et la lumière luit dans les ténèbres ; et les ténèbres ne l’ont pas comprise."
+        }
+      ]
+    },
+    {
+      "emoji": "🧡",
+      "title": "Dieu est proche",
+      "verses": [
+        {
+          "$v": "19:145:18",
+          "ref": "Psaume 145:18",
+          "text": "L’Éternel est près de tous ceux qui l’invoquent, de tous ceux qui l’invoquent en vérité."
+        },
+        {
+          "$v": "5:31:8",
+          "ref": "Deutéronome 31:8",
+          "text": "Et l’Éternel est celui qui marche devant toi ; lui, sera avec toi ; il ne te laissera pas et il ne t’abandonnera pas : ne crains point, et ne t’effraie point."
+        },
+        {
+          "$v": "36:3:17",
+          "ref": "Sophonie 3:17",
+          "text": "L’Éternel, ton Dieu, au milieu de toi, est puissant ; il sauvera ; il se réjouira avec joie à ton sujet : il se reposera dans son amour, il s’égaiera en toi avec chant de triomphe."
+        },
+        {
+          "$v": "45:8:39",
+          "ref": "Romains 8:39",
+          "text": "ni hauteur, ni profondeur, ni aucune autre créature, ne pourra nous séparer de l’amour de Dieu, qui est dans le christ Jésus, notre Seigneur."
+        },
+        {
+          "$v": "58:4:16",
+          "ref": "Hébreux 4:16",
+          "text": "Approchons-nous donc avec confiance du trône de la grâce, afin que nous recevions miséricorde et que nous trouvions grâce pour avoir du secours au moment opportun."
+        },
+        {
+          "$v": "23:40:11",
+          "ref": "Ésaïe 40:11",
+          "text": "Comme un berger il paîtra son troupeau ; par son bras il rassemblera les agneaux et les portera dans son sein ; il conduira doucement celles qui allaitent."
+        },
+        {
+          "$v": "62:4:19",
+          "ref": "1 Jean 4:19",
+          "text": "Nous, nous l’aimons parce que lui nous a aimés le premier."
+        },
+        {
+          "$v": "23:43:1",
+          "ref": "Ésaïe 43:1",
+          "text": "Mais maintenant, ainsi dit l’Éternel, qui t’a créé, ô Jacob, et qui t’a formé, ô Israël : Ne crains point, car je t’ai racheté ; je t’ai appelé par ton nom, tu es à moi."
+        }
+      ]
+    },
+    {
+      "emoji": "💪",
+      "title": "La force",
+      "verses": [
+        {
+          "$v": "23:41:10",
+          "ref": "Ésaïe 41:10",
+          "text": "ne crains point, car je suis avec toi ; ne sois pas inquiet, car moi je suis ton Dieu. Je te fortifierai ; oui, je t’aiderai ; oui, je te soutiendrai par la droite de ma justice."
+        },
+        {
+          "$v": "23:40:31",
+          "ref": "Ésaïe 40:31",
+          "text": "mais ceux qui s’attendent à l’Éternel renouvelleront leur force ; ils s’élèveront avec des ailes, comme des aigles ; ils courront et ne se fatigueront pas, ils marcheront et ne se lasseront pas."
+        },
+        {
+          "$v": "6:1:9",
+          "ref": "Josué 1:9",
+          "text": "Ne t’ai-je pas commandé : Fortifie-toi et sois ferme ? Ne te laisse point terrifier, et ne sois point effrayé ; car l’Éternel, ton Dieu, est avec toi partout où tu iras."
+        },
+        {
+          "$v": "19:46:10",
+          "ref": "Psaume 46:11",
+          "text": "Tenez-vous tranquilles, et sachez que je suis Dieu : je serai exalté parmi les nations, je serai exalté sur la terre."
+        },
+        {
+          "$v": "49:6:10",
+          "ref": "Éphésiens 6:10",
+          "text": "Au reste, mes frères, fortifiez-vous dans le Seigneur et dans la puissance de sa force ;"
+        },
+        {
+          "$v": "23:40:29",
+          "ref": "Ésaïe 40:29",
+          "text": "Il donne de la force à celui qui est las, et il augmente l’énergie à celui qui n’a pas de vigueur."
+        },
+        {
+          "$v": "19:16:8",
+          "ref": "Psaume 16:8",
+          "text": "Je me suis toujours proposé l’Éternel devant moi ; parce qu’il est à ma droite je ne serai pas ébranlé."
+        },
+        {
+          "$v": "20:3:5",
+          "ref": "Proverbes 3:5",
+          "text": "Confie-toi de tout ton cœur à l’Éternel, et ne t’appuie pas sur ton intelligence ;"
+        }
+      ]
+    }
+  ]
+}

@@ -60,8 +60,8 @@
       "type": "steps",
       "items": [
         "Download FaithWall.",
-        "Choose the wallpaper setup, not the widget setup.",
-        "Pick KJV or another of the 34 translations, then search for Psalm 118:24, or open Psalm 118 in the built-in Bible browser and tap verse 24. Shortcuts shows for a moment while the image is applied.",
+        "Pick KJV or another of the 34 translations, then search for Psalm 118:24, or open Psalm 118 in the built-in Bible browser and tap verse 24.",
+        "When FaithWall asks big or small, choose the wallpaper, not the widget. Add the shortcut. Shortcuts shows for a moment while the image is applied.",
         "To change the font, colour or background later, tap Update Wallpaper Now in Settings."
       ]
     },
@@ -156,7 +156,7 @@
       "type": "list",
       "items": [
         "**Where is \"this is the day the Lord has made\" in the Bible?** Psalm 118:24, quoted here from the King James Version, which is in the public domain in the United States.",
-        "**Will the verse change on its own?** No. The wallpaper keeps the verse you picked until you pick another. Only the widget setup shows other verses, and only with Auto-rotate verses on.",
+        "**Will the verse change on its own?** Not by default. The wallpaper keeps your verse until you pick another or, on iOS 27, switch on a new verse for every morning. The widget shows other verses only with Auto-rotate verses on.",
         "**Can I keep the NKJV \"has made\" wording?** The web maker takes any wording you type, so the NKJV line works there. In the app, choose your translation before you pick the verse."
       ]
     },

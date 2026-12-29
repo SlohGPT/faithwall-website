@@ -1,7 +1,7 @@
 import { useId } from 'react';
 
 /**
- * Wallpapers for the homepage mockups. Original CSS/SVG only, never the app's photo images.
+ * Wallpapers for the homepage mockups. CSS/SVG, plus the photographs of FaithWall 3.0 (src/data/appPhotos.ts).
  *  - APP_PRESETS: the app's own gradient presets (vertical, top to bottom) plus its solids.
  *  - Three cinematic SVG scenes: 'dawn', 'hills', 'night'. Each is light (a few paths, no filters) and keeps its
  *    upper-middle calm and dark enough for white Lock Screen text.
@@ -46,7 +46,7 @@ export const APP_TEXT_COLORS: { id: string; name: string; color: string }[] = [
 
 export const WALLPAPER_SCENES = ['dawn', 'hills', 'night'] as const;
 export type WallpaperScene = (typeof WALLPAPER_SCENES)[number];
-/** A scene name, an APP_PRESETS id or an APP_SOLIDS id. */
+/** A scene name, an APP_PRESETS id, an APP_SOLIDS id, or 'photo:' and a file name from src/data/appPhotos.ts. */
 export type WallpaperVariant = WallpaperScene | (string & {});
 
 // Deterministic star field (same on server and client, so hydration matches).
@@ -229,6 +229,19 @@ export default function Wallpaper({ variant = 'dawn', className = '' }: Wallpape
   if (variant === 'hills') return <div className={`absolute inset-0 ${className}`}><Hills id={id} /></div>;
   if (variant === 'night') return <div className={`absolute inset-0 ${className}`}><Night id={id} /></div>;
 
+  if (variant.startsWith('photo:')) {
+    return (
+      <img
+        src={`/app/photos/${variant.slice(6)}.webp`}
+        alt=""
+        width={540}
+        height={1173}
+        loading="lazy"
+        decoding="async"
+        className={`absolute inset-0 h-full w-full object-cover ${className}`}
+      />
+    );
+  }
   const preset = APP_PRESETS.find((p) => p.id === variant);
   const solid = APP_SOLIDS.find((p) => p.id === variant);
   const background = preset

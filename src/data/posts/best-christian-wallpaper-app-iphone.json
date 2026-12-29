@@ -141,8 +141,8 @@
       "type": "steps",
       "items": [
         "Download FaithWall from the App Store.",
-        "Choose the wallpaper setup. The widget setup is the other option; Settings > Change Setup Mode switches between them later and clears the saved verse.",
         "Pick the verse that fits your season, by book, chapter and verse or by search.",
+        "At “Your verse: big or small?”, choose the wallpaper. The widget is the other option. Settings > Change Setup Mode switches between them later, and your verse stays.",
         "Choose a wallpaper style, designed to sit clear of the clock and widgets.",
         "FaithWall launches an Apple Shortcut that applies it; iOS shows Shortcuts for a moment.",
         "To change the style later, tap Update Wallpaper Now in Settings. To change the verse, pick a new one."
@@ -190,7 +190,7 @@
     },
     {
       "type": "paragraph",
-      "text": "The FaithWall wallpaper stays on the verse you picked until you pick another. Its widget can show well-loved verses when you switch on the optional Auto-rotate verses setting."
+      "text": "Some can. On iOS 27, FaithWall can set a new verse as your wallpaper every morning once you switch that on; otherwise the wallpaper stays on the verse you picked. Its widget can show well-loved verses when you switch on the optional Auto-rotate verses setting."
     },
     {
       "type": "heading",

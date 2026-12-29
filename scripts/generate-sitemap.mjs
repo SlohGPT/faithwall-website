@@ -20,7 +20,14 @@ const SITE = 'https://faithwall.app';
 // copy, bump that route's lastmod here IN THE SAME COMMIT (SEO-STRATEGY §6).
 // Nothing else can do it for you — the generator cannot detect the edit.
 const STATIC_ROUTES = [
-  { path: '/', lastmod: '2026-11-16', changefreq: 'weekly', priority: '1.0' },
+  { path: '/', lastmod: '2026-12-29', changefreq: 'weekly', priority: '1.0' },
+  // FaithWall 3.0 went live on 2026-12-29: the home page and these six carry that day.
+  { path: '/features', lastmod: '2026-12-29', changefreq: 'monthly', priority: '0.7' },
+  { path: '/features/change-your-verse', lastmod: '2026-12-29', changefreq: 'monthly', priority: '0.6' },
+  { path: '/features/daily-verse', lastmod: '2026-12-29', changefreq: 'monthly', priority: '0.6' },
+  { path: '/features/wallpapers', lastmod: '2026-12-29', changefreq: 'monthly', priority: '0.6' },
+  { path: '/features/widgets', lastmod: '2026-12-29', changefreq: 'monthly', priority: '0.6' },
+  { path: '/help', lastmod: '2026-12-29', changefreq: 'monthly', priority: '0.6' },
   { path: '/random-bible-verse', lastmod: '2026-12-18', changefreq: 'monthly', priority: '0.7' },
   { path: '/bible-verse-wallpaper-maker', lastmod: '2026-12-19', changefreq: 'monthly', priority: '0.8' },
   { path: '/bible-verse-of-the-day', lastmod: '2026-12-19', changefreq: 'daily', priority: '0.7' },
@@ -32,6 +39,10 @@ const STATIC_ROUTES = [
   { path: '/terms-of-use', lastmod: '2026-12-28', changefreq: 'monthly', priority: '0.3' },
   { path: '/eula', lastmod: '2026-12-28', changefreq: 'monthly', priority: '0.3' },
 ];
+
+// The pages about the app stay out of the sitemap while they are closed to Google (src/data/appPages.json).
+const appPages = JSON.parse(readFileSync(join(root, 'src/data/appPages.json'), 'utf-8'));
+const isAppPage = (path) => path === '/help' || path === '/features' || path.startsWith('/features/');
 
 const pillarsData = JSON.parse(
   readFileSync(join(root, 'src/data/pillars.json'), 'utf-8')
@@ -110,7 +121,7 @@ const newestPostDate = posts
   .pop();
 
 const blocks = [
-  ...STATIC_ROUTES.map((r) =>
+  ...STATIC_ROUTES.filter((r) => appPages.inGoogle || !isAppPage(r.path)).map((r) =>
     urlBlock(r.path, r.path === '/blog' ? newestPostDate : r.lastmod, r.changefreq, r.priority)
   ),
   ...verseWallpapers.verses.map((v) => urlBlock(`/wallpapers/${v.slug}`, '2026-12-19', 'monthly', '0.7')),

@@ -309,7 +309,7 @@
       "heading": "¿Cómo cambio de versículo sin rehacer el fondo de pantalla cada vez?",
       "paragraphs": [
         "Un fondo hecho a mano no cambia hasta que lo vuelves a hacer. FaithWall, una app para iPhone, te ahorra ese trabajo: eliges un versículo en la app y llega a tu pantalla de bloqueo como fondo a pantalla completa o como widget, así que no tienes que abrir un editor cada vez que quieras otro versículo.",
-        "El versículo lo eliges tú, por libro, capítulo y versículo o con el buscador, en 34 traducciones. Luego llega a la pantalla de bloqueo de una de dos maneras: como fondo a pantalla completa que aplica un atajo de Apple, o como widget de la pantalla de bloqueo que muestra el versículo que elegiste; si activas el ajuste opcional «Rotar versículos automáticamente», el widget pasa a mostrar versículos muy conocidos cada hora, cada 8 horas o cada día. Para el fondo puedes usar los 15 Fondos de fe, tus propias fotos, degradados o un color liso negro o gris."
+        "El versículo lo eliges tú, por libro, capítulo y versículo o con el buscador, en 34 traducciones. Luego llega a la pantalla de bloqueo de una de dos maneras: como fondo a pantalla completa que aplica un atajo de Apple, o como widget de la pantalla de bloqueo que muestra el versículo que elegiste; si activas el ajuste opcional «Rotar versículos automáticamente», el widget pasa a mostrar versículos muy conocidos cada hora, cada 8 horas o cada día. Para el fondo puedes usar los 32 Fondos de fe, tus propias fotos, degradados o un color liso negro o gris."
       ],
       "more": "¿Quieres leer más antes? Consulta la [[daily-scripture-lock-screen|guía del versículo del día en la pantalla de bloqueo]], o el [[random-verse|generador de versículos bíblicos al azar]] si necesitas un versículo para empezar."
     }
@@ -317,7 +317,7 @@
   "cta": {
     "heading": "Pon un versículo en tu pantalla de bloqueo sin rehacer la imagen",
     "text": "En FaithWall, una app para iPhone, el versículo lo eliges tú, por libro, capítulo y versículo o con el buscador, en 34 traducciones. Llega a tu pantalla de bloqueo como fondo a pantalla completa aplicado con un atajo de Apple, o como widget de la pantalla de bloqueo que muestra ese versículo; con el ajuste opcional «Rotar versículos automáticamente», el widget muestra versículos muy conocidos cada hora, cada 8 horas o cada día.",
-    "backgrounds": "Para el fondo puedes usar los 15 Fondos de fe, tus propias fotos, degradados o un color liso negro o gris."
+    "backgrounds": "Para el fondo puedes usar los 32 Fondos de fe, tus propias fotos, degradados o un color liso negro o gris."
   },
   "faq": {
     "heading": "Preguntas frecuentes",
@@ -336,7 +336,7 @@
       },
       {
         "question": "¿Puedo usar mi propia foto como fondo?",
-        "answer": "Sí. Elige «Tu foto» en Fondo, acércala y arrástrala hasta dejarla en su sitio, y usa los controles de oscurecer y desenfocar para que el versículo se lea bien. La foto se procesa en tu navegador y nunca sale de tu dispositivo. FaithWall, la app para iPhone, también puede poner los versículos que eliges sobre tus propias fotos, degradados, un negro o gris liso o sus 15 Fondos de fe."
+        "answer": "Sí. Elige «Tu foto» en Fondo, acércala y arrástrala hasta dejarla en su sitio, y usa los controles de oscurecer y desenfocar para que el versículo se lea bien. La foto se procesa en tu navegador y nunca sale de tu dispositivo. FaithWall, la app para iPhone, también puede poner los versículos que eliges sobre tus propias fotos, degradados, un negro o gris liso o sus 32 Fondos de fe."
       },
       {
         "question": "¿Por qué el versículo queda tan abajo en los fondos para iPhone?",

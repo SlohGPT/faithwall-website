@@ -6,15 +6,16 @@ import DeviceMockup from '../DeviceMockup';
 import AppLockScreen from '../showcase/AppLockScreen';
 import FaithWallWidget from '../showcase/FaithWallWidget';
 import { AppTile, Dock, SearchPill, TILES } from '../showcase/HomeScreen';
+import LockWidgetPhone from '../showcase/LockWidgetPhone';
 import Wallpaper, { type WallpaperVariant } from '../showcase/Wallpaper';
 import { SYSTEM_FONT, useLockDate, usePageVisible, usePrefersReducedMotion } from '../showcase/utils';
 import { useInView } from './useInView';
 
-/* T1: three app-look Lock Screens, each on one of the app's gradient presets, cropped by the tile's bottom edge. */
+/* T1: three app-look Lock Screens, each on one of the app's photographs, cropped by the tile's bottom edge. */
 const LOCKS: { wallpaper: WallpaperVariant; verse: number; className: string }[] = [
-  { wallpaper: 'midnight-blue', verse: 1, className: 'z-0 mt-10 sm:mt-12' },
-  { wallpaper: 'faithwall', verse: 2, className: 'relative z-10 -mx-[3%] mt-4 sm:mx-0' },
-  { wallpaper: 'forest-green', verse: 3, className: 'z-0 mt-10 sm:mt-12' },
+  { wallpaper: 'photo:evening-tide', verse: 1, className: 'z-0 mt-10 sm:mt-12' },
+  { wallpaper: 'photo:evening-shore', verse: 2, className: 'relative z-10 -mx-[3%] mt-4 sm:mx-0' },
+  { wallpaper: 'photo:olive-branch', verse: 3, className: 'z-0 mt-10 sm:mt-12' },
 ];
 
 export function LockScreensArt() {
@@ -40,7 +41,7 @@ function SmallWidgetHome({ verse }: { verse: ShowcaseVerse }) {
   return (
     <div className="absolute inset-0 overflow-hidden text-white" style={{ fontFamily: SYSTEM_FONT, borderRadius: 'inherit' }}>
       <div className="absolute" style={{ inset: '-6cqw', filter: 'blur(1.4cqw) saturate(1.05)' }}>
-        <Wallpaper variant="dawn" />
+        <Wallpaper variant="photo:evening-shore" />
       </div>
       <div className="absolute inset-0" style={{ background: 'rgba(0,0,0,0.3)' }} />
       <div
@@ -83,7 +84,6 @@ export function WidgetsArt() {
   }, [reduced]);
 
   const verse = verses[index];
-  const date = useLockDate();
   const caption = 'mb-2 block text-center text-[11px] leading-none text-white/60 [text-shadow:0_1px_4px_rgba(0,0,0,0.5)]';
 
   return (
@@ -99,13 +99,7 @@ export function WidgetsArt() {
         {/* Lock Screen: the clock, the accessory-rectangular widget under it */}
         <div className="w-[48%]">
           <span className={caption}>{t.lockScreen}</span>
-          <DeviceMockup device="iphone" width={1290} height={2796} showUi uiTone="light" dateLabel={date} variant="showcase">
-            <Wallpaper variant="dawn" />
-            <div className="absolute inset-0" style={{ background: 'rgba(0,0,0,0.14)' }} />
-            <div className="absolute inset-x-0 flex justify-center text-white" style={{ top: '57cqw', fontFamily: SYSTEM_FONT }}>
-              <FaithWallWidget size="rectangular" verse={verse} />
-            </div>
-          </DeviceMockup>
+          <LockWidgetPhone verse={verse} />
         </div>
       </div>
     </div>
@@ -121,7 +115,7 @@ export function ReminderArt() {
     <div aria-hidden="true" className="absolute inset-0 flex justify-center px-4 pt-4 sm:px-6">
       <div className="w-[66%] max-w-[250px]">
         <DeviceMockup device="iphone" width={1290} height={2796} showUi uiTone="light" dateLabel={date} variant="showcase">
-          <Wallpaper variant="hills" />
+          <Wallpaper variant="photo:evening-shore" />
           <div className="absolute inset-0" style={{ background: 'rgba(0,0,0,0.3)' }} />
           <div
             className="fw-bdf absolute flex text-white"
@@ -163,11 +157,11 @@ export function ReminderArt() {
   );
 }
 
-/* T4: a fan of three real framed phones (AppLockScreen) on the original SVG scenes, cropped by the tile's bottom edge. */
+/* T4: a fan of three real framed phones (AppLockScreen) on the app's photographs, cropped by the tile's bottom edge. */
 const FAN: { scene: WallpaperVariant; verse: number; style: CSSProperties }[] = [
-  { scene: 'hills', verse: 3, style: { left: '6%', top: '16%', transform: 'rotate(-9deg)', zIndex: 1 } },
-  { scene: 'night', verse: 4, style: { right: '6%', top: '16%', transform: 'rotate(9deg)', zIndex: 1 } },
-  { scene: 'dawn', verse: 0, style: { left: '50%', top: '7%', transform: 'translateX(-50%)', zIndex: 2 } },
+  { scene: 'photo:steadfast', verse: 3, style: { left: '6%', top: '16%', transform: 'rotate(-9deg)', zIndex: 1 } },
+  { scene: 'photo:unto-the-hills', verse: 4, style: { right: '6%', top: '16%', transform: 'rotate(9deg)', zIndex: 1 } },
+  { scene: 'photo:evening-prayer', verse: 0, style: { left: '50%', top: '7%', transform: 'translateX(-50%)', zIndex: 2 } },
 ];
 
 export function WallpapersArt() {

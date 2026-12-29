@@ -2,6 +2,10 @@
 
 Items the SEO autopilot can't do itself. Newest first. Resolved items are deleted at each weekly refresh, not archived here — the queue and `SEO-STRATEGY.md` carry the history.
 
+## 2026-12-29 (FaithWall 3.0 release on the site, journal 107)
+
+- **/features (with its four pages) and /help are online but closed to Google** because of the new-page pause. Visitors see them; Google is told not to index them. Nothing to do now. When the pause ends, a session sets `inGoogle` to true in `src/data/appPages.json`. If you want them in Google sooner, say so.
+
 ## 2026-12-28 (app facts check, journal 105)
 
 - **DONE 2026-12-28: the widget lines on the legal pages** are corrected (you left it to the session). The privacy policy no longer has the "offer wall" paragraph (the app has no ads). It also names Mixpanel now, with the wording you approved.

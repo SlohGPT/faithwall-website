@@ -79,7 +79,7 @@
     "tiles": {
       "lockScreen": {
         "title": "The Verse You Need, on Your Lock Screen",
-        "text": "Pick a verse by book, chapter and verse, or search for it, in {translations} translations. FaithWall sets it as your wallpaper, and it stays there until you choose another."
+        "text": "Pick a verse by book, chapter and verse, or search for it, in {translations} translations. FaithWall sets it as your wallpaper, and it stays there until you choose another. On iOS 27 you can also switch on a new one every morning."
       },
       "widget": {
         "title": "A Widget That Starts With Your Verse",
@@ -124,6 +124,37 @@
         "gold": "Gold",
         "sky": "Sky"
       }
+    }
+  },
+  "everyMorning": {
+    "eyebrow": "Every morning",
+    "title": {
+      "lead": "A new verse every day,",
+      "accent": "by itself"
+    },
+    "text": "On iOS 27, switch it on once. A new verse is then set for 6:00 every morning, even while your iPhone is locked.",
+    "cards": [
+      {
+        "title": "A set-up made for your iPhone",
+        "text": "A drawn iPhone shows every tap before you make it, for the iOS version you have."
+      },
+      {
+        "title": "Help that finds out why",
+        "text": "Your verse is not on your Lock Screen? Tap the line under it, and FaithWall looks for the reason."
+      },
+      {
+        "title": "Verses for what you’re facing",
+        "text": "Anxious days, a hard season, God is near, strength: four lists with 30 verses each."
+      },
+      {
+        "title": "Photographs of faith",
+        "text": "Crosses, hills and quiet water: 32 Faith Wallpapers to put behind your verse."
+      }
+    ],
+    "note": "If another Lock Screen is showing at that moment, FaithWall leaves it alone. On iOS 16 to 26, with A new verse each day on, your first update of the day brings the next verse. With Auto-rotate verses on, the widget changes by itself on every version.",
+    "links": {
+      "features": "See everything FaithWall does",
+      "help": "Set-up and help"
     }
   },
   "howItWorks": {
@@ -171,6 +202,11 @@
         "$visual": "setup",
         "q": "How does FaithWall work?",
         "a": "You pick your own verse by book, chapter and verse or by search, in {translations} translations. Then you choose how to show it: a full-screen lock-screen wallpaper applied with an Apple Shortcut, or a compact lock-screen widget that shows the verse you picked (an optional \"Auto-rotate verses\" setting makes it show well-loved verses from a built-in list of 365 instead, changing every hour, every 8 hours or once a day). FaithWall has a built-in Bible browser (all books and chapters) for finding your verse, but it is built for the lock screen, not for study."
+      },
+      {
+        "$id": "daily-verse",
+        "q": "Can FaithWall change the verse by itself every day?",
+        "a": "Yes. On iOS 27 the wallpaper can bring a new verse at 6:00 every morning, even while the phone is locked. It is off until you switch it on in the app’s settings. If another Lock Screen is showing at that moment, FaithWall leaves it alone. On iOS 16 to 26 the first update of each day brings the next verse, with one tap in the app. The widget changes by itself on every version when “Auto-rotate verses” is on: every hour, every 8 hours or once a day."
       },
       {
         "$id": "which-iphones",

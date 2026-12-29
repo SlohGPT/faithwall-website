@@ -25,7 +25,7 @@ const SITES = siteLanguages as Record<string, LangSite>;
 function namespaces(type: PageType, id: string): string[] {
   switch (type) {
     case 'home':
-      return ['ui', 'home'];
+      return ['ui', 'home', 'app-demo'];
     case 'maker':
       return ['ui', 'wallpaper-maker'];
     case 'generator':

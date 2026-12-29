@@ -3,6 +3,8 @@ import Navigation from '../components/Navigation';
 import Hero from '../components/Hero';
 import SocialProof from '../components/SocialProof';
 import Features from '../components/Features';
+import TryApp from '../components/TryApp';
+import EveryMorning from '../components/EveryMorning';
 import HowItWorksAndPreview from '../components/HowItWorksAndPreview';
 import TestimonialsAndFAQ from '../components/TestimonialsAndFAQ';
 import FinalCTA from '../components/FinalCTA';
@@ -52,11 +54,11 @@ export default function Home() {
         description: t.schema.offerDescription,
       },
       screenshot: [
-        'https://faithwall.app/assets/slideshow/slide1.webp',
-        'https://faithwall.app/assets/slideshow/slide2.webp',
-        'https://faithwall.app/assets/slideshow/slide3.webp',
-        'https://faithwall.app/assets/slideshow/slide4.webp',
-        'https://faithwall.app/assets/slideshow/slide5.webp',
+        'https://faithwall.app/app/screens/lock-screen-verse.webp',
+        'https://faithwall.app/app/screens/change-your-verse.webp',
+        'https://faithwall.app/app/screens/daily-verse.webp',
+        'https://faithwall.app/app/screens/faith-wallpapers.webp',
+        'https://faithwall.app/app/screens/lock-screen-widget.webp',
       ],
       author: {
         '@type': 'Person',
@@ -110,6 +112,10 @@ export default function Home() {
             {/* Below the fold: skipped by the renderer until near the viewport (hash jumps to #features, #how-it-works and
                 #faq still render their target). Never on SocialProof (near the fold) or FinalCTA (holds the install card). */}
             <div className="cv-section cv-features"><Features /></div>
+            <Seam />
+            <TryApp />
+            <Seam />
+            <div className="cv-section cv-morning"><EveryMorning /></div>
             <Seam />
             <div className="cv-section cv-how"><HowItWorksAndPreview /></div>
             <Seam />

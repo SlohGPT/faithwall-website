@@ -41,8 +41,8 @@
       "type": "steps",
       "items": [
         "Download FaithWall.",
-        "Choose the wallpaper setup, then find your verse by search or in the built-in Bible browser. Every verse on this page is KJV.",
-        "Pick the verse. The app runs an Apple Shortcut that applies it as your wallpaper, and iOS shows Shortcuts for a moment.",
+        "Find your verse by search or in the built-in Bible browser, and pick it. Every verse on this page is KJV.",
+        "At “Your verse: big or small?”, choose the wallpaper and add the shortcut as the app shows you. iOS shows Shortcuts for a moment while it applies your verse.",
         "A verse set on December 31 is still there on January 1, 2027, and stays until you pick another. For a new text style, colour or background, tap Update Wallpaper Now in Settings."
       ]
     },

@@ -36,7 +36,7 @@
     {
       "type": "list",
       "items": [
-        "**Sfondo:** il versetto occupa tutta la schermata di blocco e resta lì finché non ne scegli un altro. Non ruota. È la scelta giusta per un versetto àncora, con cui vuoi vivere per un periodo.",
+        "**Sfondo:** il versetto occupa tutta la schermata di blocco e resta lì finché non ne scegli un altro. È la scelta giusta per un versetto àncora, con cui vuoi vivere per un periodo.",
         "**Widget:** un riquadro piccolo sulla schermata di blocco (iOS 16 o versioni successive) o sulla schermata Home che mostra il versetto che hai scelto. Ha un’impostazione facoltativa, «Ruota i versetti automaticamente»: se la attivi, il widget passa a mostrare versetti biblici molto noti ogni ora, ogni 8 ore o ogni giorno."
       ]
     },
@@ -141,7 +141,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Sì, con la configurazione a widget. Lo sfondo resta fisso finché non scegli un altro versetto. Il widget mostra il versetto che hai scelto e, se attivi l’impostazione facoltativa **Ruota i versetti automaticamente**, passa a mostrare versetti biblici molto noti ogni ora, ogni 8 ore o ogni giorno. Se vuoi un versetto diverso ogni giorno, invece di un versetto àncora per un periodo, scegli il widget e attiva questa impostazione."
+      "text": "Sì. Con iOS 27 lo sfondo può portare un nuovo versetto ogni mattina, se lo attivi in FaithWall. Con iOS da 16 a 26, il primo aggiornamento della giornata porta il versetto successivo. Il widget mostra il versetto che hai scelto e, se attivi l’impostazione facoltativa **Ruota i versetti automaticamente**, passa a mostrare versetti biblici molto noti ogni ora, ogni 8 ore o ogni giorno. Se vuoi un versetto diverso ogni giorno, invece di un versetto àncora per un periodo, scegli il widget e attiva questa impostazione."
     },
     {
       "type": "heading",

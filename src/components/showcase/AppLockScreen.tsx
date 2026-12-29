@@ -40,7 +40,7 @@ export default function AppLockScreen({
         {(w) => <Wallpaper variant={w} />}
       </CrossFade>
       <CrossFade value={verse} duration={fade}>
-        {(v) => <AppLockVerse text={v.text} reference={v.reference} color={textColor} />}
+        {(v) => <AppLockVerse text={v.text} reference={v.reference} color={textColor} onPhoto={wallpaper.startsWith('photo:')} />}
       </CrossFade>
     </DeviceMockup>
   );

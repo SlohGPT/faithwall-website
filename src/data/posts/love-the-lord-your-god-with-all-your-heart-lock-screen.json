@@ -113,9 +113,9 @@
       "type": "steps",
       "items": [
         "Download FaithWall.",
-        "When it asks how to show your verse, go with the wallpaper option rather than the widget.",
         "Set your translation (KJV or any of the 34 on offer), then type Deuteronomy 6:5 or Mark 12:30 into search, or go to the chapter in the app's Bible and select the verse.",
-        "Let Shortcuts run when it flashes up: that step writes the image to your lock screen. For another font, colour or background later, use Update Wallpaper Now in the app's Settings."
+        "When it asks “Your verse: big or small?”, go with the wallpaper option rather than the widget.",
+        "Add the shortcut, and let Shortcuts run when it flashes up: that step writes the image to your lock screen. For another font, colour or background later, use Update Wallpaper Now in the app's Settings."
       ]
     },
     {
@@ -166,7 +166,7 @@
       "type": "list",
       "items": [
         "**Is it heart, soul and mind, or heart, soul and strength?** Both are in the Bible: Matthew 22:37 says mind, Deuteronomy 6:5 says might or strength, and Mark 12:30 and Luke 10:27 have all four.",
-        "**Does the wallpaper switch to other verses?** No. It holds the verse you chose until you choose another; other verses appear only in the widget, and only after you turn on Auto-rotate verses.",
+        "**Does the wallpaper switch to other verses?** No. It holds the verse you chose until you choose another; other verses appear only if you ask for them, with the daily verse on iOS 27 or with Auto-rotate verses in the widget.",
         "**Can both great commandments fit on one wallpaper?** Luke 10:27 holds both in one verse, seven lines in the King James, a public-domain translation in the US."
       ]
     },

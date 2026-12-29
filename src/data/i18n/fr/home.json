@@ -79,7 +79,7 @@
     "tiles": {
       "lockScreen": {
         "title": "Le verset qu’il te faut, sur ton écran verrouillé",
-        "text": "Choisis un verset par livre, chapitre et verset, ou cherche-le, dans {translations} traductions. FaithWall en fait ton fond d’écran, et il reste en place jusqu’à ce que tu en choisisses un autre."
+        "text": "Choisis un verset par livre, chapitre et verset, ou cherche-le, dans {translations} traductions. FaithWall en fait ton fond d’écran, et il reste en place jusqu’à ce que tu en choisisses un autre. Avec iOS 27, tu peux aussi activer un nouveau verset chaque matin."
       },
       "widget": {
         "title": "Un widget qui affiche ton verset",
@@ -124,6 +124,37 @@
         "gold": "Or",
         "sky": "Ciel"
       }
+    }
+  },
+  "everyMorning": {
+    "eyebrow": "Chaque matin",
+    "title": {
+      "lead": "Un nouveau verset chaque jour,",
+      "accent": "tout seul"
+    },
+    "text": "Avec iOS 27, tu l’actives une seule fois. Ensuite, un nouveau verset arrive chaque matin à 6 h, même quand ton iPhone est verrouillé.",
+    "cards": [
+      {
+        "title": "Une installation faite pour ton iPhone",
+        "text": "Un iPhone dessiné te montre chaque geste avant toi, selon ta version d’iOS."
+      },
+      {
+        "title": "Une aide qui trouve pourquoi",
+        "text": "Ton verset n’est pas sur l’écran verrouillé ? Touche la ligne en dessous, et FaithWall cherche la raison."
+      },
+      {
+        "title": "Des versets pour ce que tu traverses",
+        "text": "Jours d’angoisse, période difficile, Dieu est proche, force : quatre listes de 30 versets chacune."
+      },
+      {
+        "title": "Des photos pour la foi",
+        "text": "Croix, collines et eaux calmes : 32 Fonds de foi à placer derrière ton verset."
+      }
+    ],
+    "note": "Si un autre écran verrouillé est affiché à ce moment-là, FaithWall n’y touche pas. Avec iOS 16 à 26, quand « Un nouveau verset chaque jour » est activé, ta première mise à jour de la journée apporte le verset suivant. Avec « Rotation automatique des versets », le widget change tout seul sur toutes les versions.",
+    "links": {
+      "features": "Tout ce que fait FaithWall",
+      "help": "Installation et aide"
     }
   },
   "howItWorks": {
@@ -171,6 +202,11 @@
         "$visual": "setup",
         "q": "Comment fonctionne FaithWall ?",
         "a": "Tu choisis toi-même ton verset, par livre, chapitre et verset ou par recherche, dans {translations} traductions. Puis tu choisis comment l’afficher : en fond d’écran qui occupe tout l’écran verrouillé, appliqué par un raccourci Apple, ou dans un widget compact d’écran verrouillé qui affiche le verset choisi (un réglage facultatif, « Rotation automatique des versets », lui fait afficher des versets bien connus à la place, toutes les heures, toutes les 8 heures ou une fois par jour). FaithWall permet de parcourir toute la Bible (tous les livres et chapitres) pour trouver ton verset, mais l’app est pensée pour l’écran verrouillé, pas pour l’étude."
+      },
+      {
+        "$id": "daily-verse",
+        "q": "FaithWall peut-il changer le verset tout seul chaque jour ?",
+        "a": "Oui. Avec iOS 27, le fond d’écran peut apporter un nouveau verset chaque matin à 6 h, même quand l’iPhone est verrouillé. C’est désactivé tant que tu ne l’actives pas dans les réglages de l’app. Si un autre écran verrouillé est affiché à ce moment-là, FaithWall n’y touche pas. Avec iOS 16 à 26, la première mise à jour de chaque journée apporte le verset suivant, en un geste dans l’app. Le widget change tout seul sur toutes les versions si « Rotation automatique des versets » est activée : toutes les heures, toutes les 8 heures ou une fois par jour."
       },
       {
         "$id": "which-iphones",

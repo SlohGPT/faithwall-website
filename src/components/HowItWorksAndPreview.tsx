@@ -36,17 +36,17 @@ function StepCard({
                     <p className="text-base leading-relaxed text-white/60 md:text-[0.9375rem] lg:text-base">{step.description}</p>
                 </div>
 
-                {/* the phone, cropped by the card's bottom edge */}
+                {/* the whole phone */}
                 <div
                     ref={stageRef}
                     aria-hidden="true"
-                    className="relative mx-auto mt-auto aspect-square w-full max-w-[22rem] flex-none overflow-hidden"
+                    className="relative mx-auto mt-auto aspect-[1/1.24] w-full max-w-[22rem] flex-none overflow-hidden"
                 >
                     <div
                         className="pointer-events-none absolute left-1/2 top-[18%] h-[90%] w-[110%] -translate-x-1/2 rounded-full"
                         style={{ background: 'radial-gradient(closest-side,rgba(217,123,59,0.2),rgba(217,123,59,0.06) 60%,transparent)' }}
                     />
-                    <div className="absolute left-1/2 top-[6%] w-[66%] -translate-x-1/2">{children}</div>
+                    <div className="absolute left-1/2 top-[3%] w-[55%] -translate-x-1/2">{children}</div>
                 </div>
             </GlassCard>
         </Reveal>

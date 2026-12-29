@@ -1,0 +1,244 @@
+{
+  "$note": "The drawn FaithWall 3.0 (src/components/app-demo). words = the app's own strings (lproj), verses = the language's Bible (i18n-verses.mjs fill), lists = the head of each list in CalmVerseData.verses(for:): the five suggestions, then the next three. The app has 30. section = the site's own words.",
+  "section": {
+    "eyebrow": "Provala",
+    "title": "Cambia il tuo versetto",
+    "accent": "in tre tocchi",
+    "text": "Funziona così nell’app. Scegli come ti senti, tocca un versetto, poi «Lo voglio».",
+    "onlyInApp": "Questa parte è nell’app.",
+    "again": "Cambia il versetto"
+  },
+  "words": {
+    "home": "Home",
+    "settings": "Impostazioni",
+    "back": "Indietro",
+    "close": "Chiudi",
+    "change": "Cambia il tuo versetto",
+    "changeHome": "Cambia il tuo versetto",
+    "tapOne": "Toccane uno o cerca in tutta la Bibbia.",
+    "example": "Giovanni 3:16 o una parola",
+    "wellLoved": "Molto amati",
+    "howAreYou": "Come stai oggi?",
+    "allBooks": "Tutti i libri",
+    "writeOwn": "Scrivo il mio",
+    "textStyle": "Stile del testo",
+    "classic": "Classic",
+    "editText": "Modifica il testo del versetto",
+    "makeItMine": "Lo voglio",
+    "isSet": "Fatto. Scorri dall’alto e guarda.",
+    "onLock": "Sulla schermata di blocco",
+    "onLockToday": "Sulla schermata di blocco · Oggi",
+    "group": "L’app FaithWall, disegnata. Puoi usarla.",
+    "reference": "Riferimento",
+    "verseText": "Testo del versetto",
+    "refExample": "es. Giovanni 3:16",
+    "typeHere": "Scrivi qui il tuo versetto preferito...",
+    "version": "Riveduta",
+    "continue": "Continua",
+    "cancel": "Annulla",
+    "done": "Fatto"
+  },
+  "start": {
+    "$v": "19:23:1",
+    "ref": "Salmo 23:1",
+    "text": "Salmo di Davide. L’Eterno è il mio pastore, nulla mi mancherà."
+  },
+  "often": [
+    {
+      "$v": "50:4:13",
+      "ref": "Filippesi 4:13",
+      "text": "Io posso ogni cosa in Colui che mi fortifica."
+    },
+    {
+      "$v": "24:29:11",
+      "ref": "Geremia 29:11",
+      "text": "Poiché io so i pensieri che medito per voi, dice l’Eterno: pensieri di pace e non di male, per darvi un avvenire e una speranza."
+    }
+  ],
+  "lists": [
+    {
+      "emoji": "😟",
+      "title": "Quando sono in ansia",
+      "verses": [
+        {
+          "$v": "60:5:7",
+          "ref": "1 Pietro 5:7",
+          "text": "gettando su lui ogni vostra sollecitudine, perch’Egli ha cura di voi."
+        },
+        {
+          "$v": "50:4:6",
+          "ref": "Filippesi 4:6",
+          "text": "Il Signore è vicino. Non siate con ansietà solleciti di cosa alcuna; ma in ogni cosa siano le vostre richieste rese note a Dio in preghiera e supplicazione con azioni di grazie."
+        },
+        {
+          "$v": "43:14:27",
+          "ref": "Giovanni 14:27",
+          "text": "Io vi lascio pace; vi do la mia pace. Io non vi do come il mondo dà. Il vostro cuore non sia turbato e non si sgomenti."
+        },
+        {
+          "$v": "23:41:10",
+          "ref": "Isaia 41:10",
+          "text": "tu, non temere, perché io son teco; non ti smarrire, perché io sono il tuo Dio; io ti fortifico, io ti soccorro, io ti sostengo con la destra della mia giustizia."
+        },
+        {
+          "$v": "40:11:28",
+          "ref": "Matteo 11:28",
+          "text": "Venite a me, voi tutti che siete travagliati ed aggravati, e io vi darò riposo."
+        },
+        {
+          "$v": "19:23:4",
+          "ref": "Salmo 23:4",
+          "text": "Quand’anche camminassi nella valle dell’ombra della morte, io non temerei male alcuno, perché tu sei meco; il tuo bastone e la tua verga son quelli che mi consolano."
+        },
+        {
+          "$v": "5:31:8",
+          "ref": "Deuteronomio 31:8",
+          "text": "E l’Eterno cammina egli stesso davanti a te; egli sarà con te; non ti lascerà e non ti abbandonerà; non temere e non ti perdere d’animo\"."
+        },
+        {
+          "$v": "40:6:26",
+          "ref": "Matteo 6:26",
+          "text": "Guardate gli uccelli del cielo: non seminano, non mietono, non raccolgono in granai, e il Padre vostro celeste li nutrisce. Non siete voi assai più di loro?"
+        }
+      ]
+    },
+    {
+      "emoji": "🌤",
+      "title": "Speranza nei momenti difficili",
+      "verses": [
+        {
+          "$v": "19:34:18",
+          "ref": "Salmo 34:18",
+          "text": "L’Eterno è vicino a quelli che hanno il cuor rotto, e salva quelli che hanno lo spirito contrito."
+        },
+        {
+          "$v": "25:3:22",
+          "ref": "Lamentazioni 3:22",
+          "text": "È una grazia dell’Eterno che non siamo stati interamente distrutti; poiché le sue compassioni non sono esaurite;"
+        },
+        {
+          "$v": "45:15:13",
+          "ref": "Romani 15:13",
+          "text": "Or l’Iddio della speranza vi riempia d’ogni allegrezza e d’ogni pace nel vostro credere, onde abbondiate nella speranza, mediante la potenza dello Spirito Santo."
+        },
+        {
+          "$v": "19:23:4",
+          "ref": "Salmo 23:4",
+          "text": "Quand’anche camminassi nella valle dell’ombra della morte, io non temerei male alcuno, perché tu sei meco; il tuo bastone e la tua verga son quelli che mi consolano."
+        },
+        {
+          "$v": "43:16:33",
+          "ref": "Giovanni 16:33",
+          "text": "V’ho dette queste cose, affinché abbiate pace in me. Nel mondo avrete tribolazione; ma fatevi animo, io ho vinto il mondo."
+        },
+        {
+          "$v": "23:40:29",
+          "ref": "Isaia 40:29",
+          "text": "Egli dà forza allo stanco, e accresce vigore a colui ch’è spossato."
+        },
+        {
+          "$v": "25:3:25",
+          "ref": "Lamentazioni 3:25",
+          "text": "L’Eterno è buono per quelli che sperano in lui, per l’anima che lo cerca."
+        },
+        {
+          "$v": "43:1:5",
+          "ref": "Giovanni 1:5",
+          "text": "e la luce splende nelle tenebre, e le tenebre non l’hanno ricevuta."
+        }
+      ]
+    },
+    {
+      "emoji": "🧡",
+      "title": "Dio è vicino",
+      "verses": [
+        {
+          "$v": "19:145:18",
+          "ref": "Salmo 145:18",
+          "text": "L’Eterno è presso a tutti quelli che lo invocano, a tutti quelli che lo invocano in verità."
+        },
+        {
+          "$v": "5:31:8",
+          "ref": "Deuteronomio 31:8",
+          "text": "E l’Eterno cammina egli stesso davanti a te; egli sarà con te; non ti lascerà e non ti abbandonerà; non temere e non ti perdere d’animo\"."
+        },
+        {
+          "$v": "36:3:17",
+          "ref": "Sofonia 3:17",
+          "text": "L’Eterno, il tuo Dio, è in mezzo a te, come un Potente che salva; egli si rallegrerà con gran gioia per via di te, si acqueterà nell’amor suo, esulterà, per via di te, con gridi di gioia\"."
+        },
+        {
+          "$v": "45:8:39",
+          "ref": "Romani 8:39",
+          "text": "né potestà, né altezza, né profondità, né alcun’altra creatura potranno separarci dall’amore di Dio, che è in Cristo Gesù, nostro Signore."
+        },
+        {
+          "$v": "58:4:16",
+          "ref": "Ebrei 4:16",
+          "text": "Accostiamoci dunque con piena fiducia al trono della grazia, affinché otteniamo misericordia e troviamo grazia per esser soccorsi al momento opportuno."
+        },
+        {
+          "$v": "23:40:11",
+          "ref": "Isaia 40:11",
+          "text": "Come un pastore, egli pascerà il suo gregge; raccoglierà gli agnelli in braccio, se li torrà in seno, e condurrà pian piano le pecore che allattano."
+        },
+        {
+          "$v": "62:4:19",
+          "ref": "1 Giovanni 4:19",
+          "text": "Noi amiamo perché Egli ci ha amati il primo."
+        },
+        {
+          "$v": "23:43:1",
+          "ref": "Isaia 43:1",
+          "text": "Ma ora così parla l’Eterno, il tuo Creatore, o Giacobbe, Colui che t’ha formato, o Israele! Non temere, perché io t’ho riscattato, t’ho chiamato per nome; tu sei mio!"
+        }
+      ]
+    },
+    {
+      "emoji": "💪",
+      "title": "Forza",
+      "verses": [
+        {
+          "$v": "23:41:10",
+          "ref": "Isaia 41:10",
+          "text": "tu, non temere, perché io son teco; non ti smarrire, perché io sono il tuo Dio; io ti fortifico, io ti soccorro, io ti sostengo con la destra della mia giustizia."
+        },
+        {
+          "$v": "23:40:31",
+          "ref": "Isaia 40:31",
+          "text": "ma quelli che sperano nell’Eterno acquistan nuove forze, s’alzano a volo come aquile; corrono e non si stancano, camminano e non s’affaticano."
+        },
+        {
+          "$v": "6:1:9",
+          "ref": "Giosuè 1:9",
+          "text": "Non te l’ho io comandato? Sii forte e fatti animo; non ti spaventare e non ti sgomentare, perché l’Eterno, il tuo Dio, sarà teco dovunque andrai\"."
+        },
+        {
+          "$v": "19:46:10",
+          "ref": "Salmo 46:10",
+          "text": "Fermatevi, ei dice, riconoscete che io sono Dio. Io sarò esaltato fra le nazioni, sarò esaltato sulla terra."
+        },
+        {
+          "$v": "49:6:10",
+          "ref": "Efesini 6:10",
+          "text": "Del rimanente, fortificatevi nel Signore e nella forza della sua possanza."
+        },
+        {
+          "$v": "23:40:29",
+          "ref": "Isaia 40:29",
+          "text": "Egli dà forza allo stanco, e accresce vigore a colui ch’è spossato."
+        },
+        {
+          "$v": "19:16:8",
+          "ref": "Salmo 16:8",
+          "text": "Io ho sempre posto l’Eterno davanti agli occhi miei; poich’egli è alla mia destra, io non sarò punto smosso."
+        },
+        {
+          "$v": "20:3:5",
+          "ref": "Proverbi 3:5",
+          "text": "Confidati nell’Eterno con tutto il cuore, e non t’appoggiare sul tuo discernimento."
+        }
+      ]
+    }
+  ]
+}

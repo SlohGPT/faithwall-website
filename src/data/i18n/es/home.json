@@ -79,7 +79,7 @@
     "tiles": {
       "lockScreen": {
         "title": "El versículo que necesitas, en tu pantalla de bloqueo",
-        "text": "Elige un versículo por libro, capítulo y versículo, o búscalo, en {translations} traducciones. FaithWall lo pone como fondo de pantalla y ahí se queda hasta que elijas otro."
+        "text": "Elige un versículo por libro, capítulo y versículo, o búscalo, en {translations} traducciones. FaithWall lo pone como fondo de pantalla y ahí se queda hasta que elijas otro. En iOS 27 también puedes activar uno nuevo cada mañana."
       },
       "widget": {
         "title": "Un widget con tu versículo",
@@ -124,6 +124,37 @@
         "gold": "Dorado",
         "sky": "Celeste"
       }
+    }
+  },
+  "everyMorning": {
+    "eyebrow": "Cada mañana",
+    "title": {
+      "lead": "Un versículo nuevo cada día,",
+      "accent": "sin hacer nada"
+    },
+    "text": "En iOS 27 lo activas una sola vez. Después llega un versículo nuevo cada mañana a las 6:00, incluso con el iPhone bloqueado.",
+    "cards": [
+      {
+        "title": "Una configuración para tu iPhone",
+        "text": "Un iPhone dibujado te muestra cada toque antes de hacerlo, según tu versión de iOS."
+      },
+      {
+        "title": "Una ayuda que encuentra el motivo",
+        "text": "¿Tu versículo no está en la pantalla de bloqueo? Toca la línea que tiene debajo y FaithWall busca el motivo."
+      },
+      {
+        "title": "Versículos para lo que estás viviendo",
+        "text": "Días de ansiedad, tiempos difíciles, Dios está cerca, fuerza: cuatro listas con 30 versículos cada una."
+      },
+      {
+        "title": "Fotografías de fe",
+        "text": "Cruces, montes y aguas tranquilas: 32 Fondos de fe para poner detrás de tu versículo."
+      }
+    ],
+    "note": "Si en ese momento se muestra otra pantalla de bloqueo, FaithWall la deja como está. En iOS 16 a 26, con «Un versículo nuevo cada día» activado, tu primera actualización del día trae el siguiente versículo. Con «Rotar versículos automáticamente», el widget cambia solo en todas las versiones.",
+    "links": {
+      "features": "Todo lo que hace FaithWall",
+      "help": "Configuración y ayuda"
     }
   },
   "howItWorks": {
@@ -171,6 +202,11 @@
         "$visual": "setup",
         "q": "¿Cómo funciona FaithWall?",
         "a": "El versículo lo eliges tú, por libro, capítulo y versículo o con el buscador, en {translations} traducciones. Luego decides cómo verlo: como fondo a pantalla completa en la pantalla de bloqueo, que se aplica con un atajo de Apple, o como un widget compacto en la pantalla de bloqueo que muestra el versículo elegido (el ajuste opcional «Rotar versículos automáticamente» hace que muestre versículos muy conocidos, que cambian cada hora, cada 8 horas o una vez al día). FaithWall incluye una Biblia para recorrer todos los libros y capítulos y encontrar tu versículo, pero la app está pensada para la pantalla de bloqueo, no para el estudio bíblico."
+      },
+      {
+        "$id": "daily-verse",
+        "q": "¿Puede FaithWall cambiar el versículo solo cada día?",
+        "a": "Sí. En iOS 27 el fondo de pantalla puede traer un versículo nuevo cada mañana a las 6:00, incluso con el iPhone bloqueado. Está desactivado hasta que lo actives en los ajustes de la app. Si en ese momento se muestra otra pantalla de bloqueo, FaithWall la deja como está. En iOS 16 a 26, la primera actualización de cada día trae el siguiente versículo, con un toque en la app. El widget cambia solo en todas las versiones si activas «Rotar versículos automáticamente»: cada hora, cada 8 horas o una vez al día."
       },
       {
         "$id": "which-iphones",

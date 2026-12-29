@@ -24,9 +24,12 @@ The app interface is available in 10 languages. FaithWall is built for the lock 
 ## What makes it different
 
 - **Single-purpose**: Most Christian apps try to do everything. FaithWall does one thing — your chosen Scripture on the lock screen.
-- **Your verse**: You pick the verse for your wallpaper and the verse your widget shows. The wallpaper never changes by itself.
-- **Changing the wallpaper**: To change it later, pick a new verse in the app (or tap Update Wallpaper Now in Settings after changing the text style). The app runs the Shortcut for you. It never changes in the background.
-- **Two ways to show a verse**: a wallpaper or a widget, chosen in the app. Change Setup Mode in Settings switches between them and clears the saved verse. Auto-rotate verses changes only the widget, never the wallpaper.
+- **Your verse**: You pick the verse for your wallpaper and the verse your widget shows. The wallpaper keeps it until you pick another, unless you switch on the daily verse (iOS 27).
+- **Changing the wallpaper**: To change it later, pick a new verse in the app (or tap Update Wallpaper Now in Settings after changing the text style). The app runs the Shortcut for you.
+- **A new verse every day**: On iOS 27 the wallpaper can bring a new verse at 6:00 every morning, also while the iPhone is locked, after you switch it on once. On iOS 16 to 26 the wallpaper does not change by itself: with A new verse each day switched on, the first tap on Update Wallpaper Now each day brings the next verse.
+- **Verses for hard days**: four lists with 30 verses each (When I'm anxious, Hope in a hard season, God is near, Strength), next to the everyday list of 365.
+- **Help that names the reason**: the app shows every set-up tap on a drawn iPhone, and if the verse is missing it checks why and offers one button to fix it.
+- **Two ways to show a verse**: a wallpaper or a widget, chosen in the app. Change Setup Mode in Settings switches between them, and the saved verse stays. Auto-rotate verses is the widget's own setting.
 
 ## Topic clusters / pillar guides
 
@@ -39,6 +42,12 @@ The app interface is available in 10 languages. FaithWall is built for the lock 
 ## Key pages
 
 - Homepage: https://faithwall.app/
+- What FaithWall does: https://faithwall.app/features
+- Change your verse in FaithWall (try it on the page): https://faithwall.app/features/change-your-verse
+- The daily verse, iOS 27 and older: https://faithwall.app/features/daily-verse
+- Faith Wallpapers: https://faithwall.app/features/wallpapers
+- Widgets: https://faithwall.app/features/widgets
+- Set-up and help, per iOS version: https://faithwall.app/help
 - Blog index: https://faithwall.app/blog
 - Privacy Policy: https://faithwall.app/privacy-policy
 - Terms of Use: https://faithwall.app/terms-of-use
