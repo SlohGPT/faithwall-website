@@ -58,21 +58,41 @@ const HERO_CSS = `
 .hero-chip-ico svg{width:1em;height:1em}
 .hero-fade{position:absolute;z-index:25;inset-inline:0;bottom:0;height:4.5rem;pointer-events:none}
 
-/* phones: tighter, so more of the drawn iPhone (the verse included) is on the first screen */
+/*
+ * phones: a large title, spaces of 8 (inside a group), 16 and 32 (between groups), the drawn iPhone lower and narrower.
+ * --H is the drawn iPhone's height, .412 H its width; the verse reference ends about .40 H under its top, so --H is also
+ * held to the room that is left (100cqh of the stage) and the verse stays on the first screen in the longer languages.
+ */
 @media (max-width:767px){
-  .hero{--gap:clamp(.625rem,calc(var(--svh)*1.6),1rem)}
-  .hero-fold{padding-top:calc(var(--nav) + .25rem)}
-  .hero-front{top:.25rem}
-  .hero-fade{height:2rem}
+  .hero-fold{padding-top:calc(var(--nav) + 4px)}
+  .hero-pill{gap:8px;border-width:1px;padding:3px 12px 3px 4px}
+  .hero-pill img{width:24px;height:24px}
+  .hero-pill span{font-size:12px}
+  .hero-h1{margin-top:16px;font-size:min(2.5rem,calc((100vw - 2rem) / (var(--chars) * .5)));line-height:1.08;letter-spacing:-.03em;white-space:nowrap}
+  .hero-sub{margin-top:8px;font-size:15px;line-height:1.5;max-width:21rem}
+  .hero-keep{white-space:nowrap}
+  .hero-action{margin-top:32px}
   /* the two buttons stay side by side in the longer languages too */
   .hero-ctas > a:last-child{padding-inline:.75rem;font-size:1rem}
-}
-/* short phones (a browser with its bars): the long languages need less height for the words */
-@media (max-width:767px) and (max-height:760px){
-  .hero{--gap:.625rem}
-  .hero-h1{font-size:clamp(1.75rem,7.4vw,2.5rem);line-height:1.08}
-  .hero-sub{font-size:.9375rem;line-height:1.42}
+  .hero-stage{--H:calc(clamp(13rem,63vw,17.5rem)/.412);margin-top:32px}
+  .hero-front{top:0}
   .hero-fade{height:.75rem}
+}
+@supports (height:1cqh){
+  @media (max-width:767px){
+    .hero-stage{--H:clamp(calc(min(56vw,15rem) / .412),calc((100cqh - 14px) / .4),calc(min(63vw,17.5rem) / .412))}
+  }
+}
+/* tall phones: the extra height goes to the space above the iPhone and to the iPhone itself */
+@media (max-width:767px) and (min-height:720px){
+  .hero-stage{margin-top:48px}
+  @supports (height:1cqh){.hero-stage{--H:clamp(calc(min(56vw,15rem) / .412),calc((100cqh - 14px) / .4),calc(min(64vw,18rem) / .412))}}
+}
+/* short phones (375 x 600): tighter, at least the verse's first two lines stay on the first screen */
+@media (max-width:767px) and (max-height:620px){
+  .hero-fold{padding-top:var(--nav)}
+  .hero-h1{margin-top:8px}
+  .hero-action,.hero-stage{margin-top:16px}
 }
 
 @media (min-width:768px){
@@ -223,14 +243,19 @@ function PhoneStage() {
   );
 }
 
+/** "Lock Screen" in each language (German is one word): on phones the two halves stay on one line. */
+const LOCK_PHRASE = /(Lock Screen|pantalla de bloqueo|tela de bloqueio|écran verrouillé|schermata di blocco|экран блокировки|锁屏|ekranie blokady|잠금 화면)/;
+
 export default function Hero() {
   const home = useCopy('home', en);
   const t = home.hero;
   const nf = useNumberFormat();
   const users = nf ? `${localNumber(USER_FLOOR, 0, nf)}+` : USER_FLOOR_TEXT;
   const storeUrl = useAppStoreUrl()('web-home-hero');
+  // the longer of the title's two lines sets its size on phones, so neither line wraps
+  const chars = Math.max(t.title.lead.length, t.title.accent.length);
   return (
-    <section data-hero className="hero relative overflow-hidden bg-surface">
+    <section data-hero style={{ '--chars': chars } as React.CSSProperties} className="hero relative overflow-hidden bg-surface">
       <style dangerouslySetInnerHTML={{ __html: HERO_CSS }} />
       <div className="pointer-events-none absolute inset-0 overflow-hidden" aria-hidden="true">
         {/* Static ambient glow - no GPU-heavy animations */}
@@ -245,7 +270,7 @@ export default function Hero() {
       <div className="container-main relative">
         <div className="hero-fold">
           <div className="hero-text">
-            <div className="inline-flex items-center gap-3 rounded-full border-2 border-brand/30 bg-surface-card py-2 pl-3 pr-4 animate-fade-up-d1 sm:gap-4 sm:py-2.5 sm:pl-4 sm:pr-5">
+            <div className="hero-pill inline-flex items-center gap-3 rounded-full border-2 border-brand/30 bg-surface-card py-2 pl-3 pr-4 animate-fade-up-d1 sm:gap-4 sm:py-2.5 sm:pl-4 sm:pr-5">
               <div className="flex -space-x-2.5">
                 {AVATARS.map((src) => (
                   <img
@@ -270,10 +295,12 @@ export default function Hero() {
             </h1>
 
             <p className="hero-sub max-w-xl text-balance text-white/60 animate-fade-up-d3">
-              {fill(t.sub, { translations: facts.translationCount })}
+              {fill(t.sub, { translations: facts.translationCount })
+                .split(LOCK_PHRASE)
+                .map((part, i) => (i % 2 ? <span key={i} className="hero-keep">{part}</span> : part))}
             </p>
 
-            <div className="animate-fade-up-d4">
+            <div className="hero-action animate-fade-up-d4">
               <div data-hero-cta className="hero-ctas flex flex-row flex-wrap items-center gap-x-4 gap-y-3">
                 <AppStoreButton size="cta" href={storeUrl} />
                 <a
@@ -286,7 +313,7 @@ export default function Hero() {
                   <ChevronRight className="ml-1.5 hidden h-5 w-5 sm:block lg:h-6 lg:w-6" aria-hidden="true" />
                 </a>
               </div>
-              <RatingLine className="hero-rating mt-2 text-sm text-white/60 md:mt-3" />
+              <RatingLine store className="hero-rating mt-2 text-sm text-white/80 md:mt-3" />
             </div>
           </div>
 
