@@ -23,14 +23,18 @@ function StepCard({
 }) {
     const step = useCopy('home', en).howItWorks.steps[index];
     return (
-        <Reveal delay={index * 0.06} className="h-full">
+        <Reveal kind="card" delay={index * 0.09} className="h-full">
             <GlassCard as="article" className="flex h-full flex-col overflow-hidden">
                 <div className="p-6 pb-6 sm:p-7 sm:pb-6 md:p-5 md:pb-6 lg:p-8 lg:pb-6">
                     <div className="mb-4 flex items-center gap-3">
-                        <span className="inline-flex h-9 min-w-[2.25rem] items-center justify-center rounded-full border border-brand/30 bg-brand/10 px-2.5 text-sm font-bold tracking-wide text-brand">
+                        <span className="relative inline-flex h-9 min-w-[2.25rem] items-center justify-center rounded-full bg-brand/10 px-2.5 text-sm font-bold tracking-wide text-brand">
+                            {/* the ring round the number, drawn as the card arrives */}
+                            <svg aria-hidden="true" focusable="false" className="lc-num pointer-events-none absolute left-[0.5px] top-[0.5px] h-[calc(100%-1px)] w-[calc(100%-1px)] overflow-visible">
+                                <rect width="100%" height="100%" rx="17.5" pathLength={1} fill="none" stroke="currentColor" strokeOpacity="0.35" />
+                            </svg>
                             {NUMBERS[index]}
                         </span>
-                        <span aria-hidden="true" className="h-px flex-1 bg-gradient-to-r from-brand/30 to-transparent" />
+                        <span aria-hidden="true" className="lc-rule h-px flex-1 origin-left bg-gradient-to-r from-brand/30 to-transparent" />
                     </div>
                     <h3 className="mb-2 text-2xl font-bold tracking-tight text-white md:text-xl lg:text-2xl">{step.title}</h3>
                     <p className="text-base leading-relaxed text-white/60 md:text-[0.9375rem] lg:text-base">{step.description}</p>
@@ -40,7 +44,7 @@ function StepCard({
                 <div
                     ref={stageRef}
                     aria-hidden="true"
-                    className="relative mx-auto mt-auto aspect-[1/1.24] w-full max-w-[22rem] flex-none overflow-hidden"
+                    className="lc-pic relative mx-auto mt-auto aspect-[1/1.24] w-full max-w-[22rem] flex-none overflow-hidden"
                 >
                     <div
                         className="pointer-events-none absolute left-1/2 top-[18%] h-[90%] w-[110%] -translate-x-1/2 rounded-full"

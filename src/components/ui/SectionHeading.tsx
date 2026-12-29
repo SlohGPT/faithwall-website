@@ -1,4 +1,4 @@
-import type { ReactNode } from 'react';
+import type { CSSProperties, ReactNode } from 'react';
 import Reveal from './Reveal';
 
 interface SectionHeadingProps {
@@ -14,7 +14,7 @@ interface SectionHeadingProps {
   level?: 1 | 2 | 3;
   id?: string;
   className?: string;
-  /** Fade in once on scroll (see Reveal). */
+  /** Play in once on scroll (see Reveal). */
   reveal?: boolean;
 }
 
@@ -42,26 +42,30 @@ export default function SectionHeading({
           center ? 'justify-center' : ''
         }`}
       >
-        <span aria-hidden="true" className="h-px w-8 bg-gradient-to-r from-transparent to-brand/60" />
-        {eyebrow}
-        {center && <span aria-hidden="true" className="h-px w-8 bg-gradient-to-l from-transparent to-brand/60" />}
+        <span aria-hidden="true" className="lc-rule h-px w-8 origin-right bg-gradient-to-r from-transparent to-brand/60" />
+        <span className="lc-soft">{eyebrow}</span>
+        {center && <span aria-hidden="true" className="lc-rule h-px w-8 origin-left bg-gradient-to-l from-transparent to-brand/60" />}
       </p>
       <H id={id} className="text-[2rem] font-bold leading-[1.08] tracking-tight text-white [text-wrap:balance] min-[400px]:text-4xl sm:text-5xl">
-        {title}
+        <span className="lc-line">
+          <span>{title}</span>
+        </span>
         {muted && (
           <>
-            <br />
-            <span className="text-white/40">{muted}</span>
+            {' '}
+            <span className="lc-line" style={{ '--i': 1 } as CSSProperties}>
+              <span className="text-white/40">{muted}</span>
+            </span>
           </>
         )}
       </H>
       {children && (
-        <p className={`mt-5 text-base leading-relaxed text-white/60 sm:text-lg ${center ? 'mx-auto max-w-2xl' : 'max-w-xl'}`}>
+        <p style={{ '--i': 2 } as CSSProperties} className={`lc-soft mt-5 text-base leading-relaxed text-white/60 sm:text-lg ${center ? 'mx-auto max-w-2xl' : 'max-w-xl'}`}>
           {children}
         </p>
       )}
     </>
   );
   const cls = `${center ? 'mx-auto text-center' : 'text-left'} ${className}`;
-  return reveal ? <Reveal className={cls}>{body}</Reveal> : <div className={cls}>{body}</div>;
+  return reveal ? <Reveal kind="group" className={cls}>{body}</Reveal> : <div className={cls}>{body}</div>;
 }

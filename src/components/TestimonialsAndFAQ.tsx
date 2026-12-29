@@ -33,7 +33,7 @@ export default function TestimonialsAndFAQ() {
                             const index = faq.index;
                             const open = openIndex === index;
                             return (
-                                <Reveal key={index} delay={Math.min(index, 3) * 0.06} y={12}>
+                                <Reveal key={index} delay={Math.min(index, 4) * 0.07}>
                                     <GlassCard
                                         className={`overflow-hidden !rounded-2xl transition-colors duration-300 ${
                                             open ? '!border-brand/40 !bg-white/[0.05]' : 'hover:!border-white/15'
@@ -47,7 +47,9 @@ export default function TestimonialsAndFAQ() {
                                             aria-controls={`faq-answer-${index}`}
                                         >
                                             <span className={`flex items-center gap-3 font-medium transition-colors ${open ? 'text-white' : 'text-white/80 group-hover:text-white'}`}>
-                                                <FaqIcon index={index} />
+                                                <span className="lc-draw contents">
+                                                    <FaqIcon index={index} />
+                                                </span>
                                                 {faq.q}
                                             </span>
                                             <span

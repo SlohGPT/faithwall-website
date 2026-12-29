@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useState, type CSSProperties } from 'react';
 import en from '../../data/i18n/en/home.json';
 import { useShowcaseVerses } from '../../data/showcaseVerses';
 import { useCopy } from '../../i18n/LangContext';
@@ -39,14 +39,15 @@ export default function Customiser() {
             {t.background}
           </p>
           <div className="grid grid-cols-3 gap-x-1 gap-y-0.5">
-            {BACKGROUNDS.map((p) => (
+            {BACKGROUNDS.map((p, i) => (
               <button
                 key={p.id}
                 type="button"
                 aria-label={t.backgrounds[p.id as (typeof BG_IDS)[number]]}
                 aria-pressed={bg === p.id}
                 onClick={() => setBg(p.id)}
-                className={BUTTON}
+                className={`lc-pop ${BUTTON}`}
+                style={{ '--i': i } as CSSProperties}
               >
                 <span
                   className={`${DOT} ${bg === p.id ? 'shadow-[0_0_0_2px_#101016,0_0_0_4px_#fff]' : ''}`}
@@ -61,14 +62,15 @@ export default function Customiser() {
             {t.text}
           </p>
           <div className="flex gap-1">
-            {TEXTS.map((c) => (
+            {TEXTS.map((c, i) => (
               <button
                 key={c.id}
                 type="button"
                 aria-label={t.textColors[c.id as (typeof TEXT_IDS)[number]]}
                 aria-pressed={text === c.id}
                 onClick={() => setText(c.id)}
-                className={BUTTON}
+                className={`lc-pop ${BUTTON}`}
+                style={{ '--i': i + 6 } as CSSProperties}
               >
                 <span
                   className={`${DOT} ${text === c.id ? 'shadow-[0_0_0_2px_#101016,0_0_0_4px_#fff]' : ''}`}

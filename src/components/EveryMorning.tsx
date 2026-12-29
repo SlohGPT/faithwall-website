@@ -25,14 +25,16 @@ export default function EveryMorning() {
           {t.text}
         </SectionHeading>
 
-        <PhotoLockScreens photos={['firmly-rooted', 'three-crosses', 'one-candle']} verses={[2, 5, 3]} />
+        <Reveal kind="group">
+          <PhotoLockScreens photos={['firmly-rooted', 'three-crosses', 'one-candle']} verses={[2, 5, 3]} />
+        </Reveal>
 
         <p className="mx-auto mt-8 max-w-xl text-center text-sm leading-relaxed text-white/60">{t.note}</p>
 
         <ul className="mt-12 grid gap-4 sm:grid-cols-2">
           {t.cards.map((card, i) => (
-            <Reveal as="li" key={i} delay={(i % 2) * 0.06} className={`${glassCardClass} !rounded-2xl p-6`}>
-              <SectionIcon icon={ICONS[i]} size="sm" />
+            <Reveal as="li" kind="card" key={i} delay={(i % 2) * 0.075} className={`${glassCardClass} !rounded-2xl p-6`}>
+              <SectionIcon icon={ICONS[i]} size="sm" className="lc-draw" />
               <h3 className="mt-4 text-lg font-bold tracking-tight text-white">{card.title}</h3>
               <p className="mt-1.5 text-[15px] leading-relaxed text-white/60">{card.text}</p>
             </Reveal>

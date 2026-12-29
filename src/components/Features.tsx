@@ -45,7 +45,7 @@ export default function Features() {
             title={t.tiles.widget.title}
             art={<WidgetsArt />}
             artClassName={ROW1_ART}
-            delay={0.06}
+            delay={0.075}
           >
             <p>{t.tiles.widget.text}</p>
           </FeatureTile>
@@ -54,7 +54,7 @@ export default function Features() {
             <p>{t.tiles.reminders.text}</p>
           </FeatureTile>
 
-          <FeatureTile title={t.tiles.wallpapers.title} art={<WallpapersArt />} artClassName={ROW2_ART} delay={0.06}>
+          <FeatureTile title={t.tiles.wallpapers.title} art={<WallpapersArt />} artClassName={ROW2_ART} delay={0.075}>
             <p>{t.tiles.wallpapers.text}</p>
           </FeatureTile>
 
@@ -63,7 +63,7 @@ export default function Features() {
             art={<Customiser />}
             artClassName={ROW2_ART}
             fade={false}
-            delay={0.12}
+            delay={0.15}
           >
             <p>{t.tiles.preview.text}</p>
             {makerPath && (

@@ -29,9 +29,9 @@ export default function FeatureTile({
 }) {
   const mask = 'linear-gradient(to bottom, #000 70%, transparent 100%)';
   return (
-    <Reveal delay={delay} className={className}>
-      <GlassCard as="article" className="group flex h-full flex-col overflow-hidden">
-        <div className={`relative overflow-hidden ${artClassName}`}>
+    <Reveal kind="card" delay={delay} className={className}>
+      <GlassCard as="article" className="group flex h-full flex-col overflow-hidden [overflow:clip]">
+        <div className={`relative overflow-hidden [overflow:clip] ${artClassName}`}>
           <div
             aria-hidden="true"
             className="pointer-events-none absolute inset-0"

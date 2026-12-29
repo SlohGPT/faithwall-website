@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react';
+import { useEffect, useState, type CSSProperties } from 'react';
 import { BookOpen, ChevronRight, Languages, Smartphone } from 'lucide-react';
 import AppStoreButton, { CTA_BUTTON_CLASS } from './AppStoreButton';
 import { RatingLine } from './AppNudge';
@@ -13,6 +13,7 @@ import HomeScreenPhone from './showcase/HomeScreen';
 import { useMediaQuery, usePageVisible, usePrefersReducedMotion } from './showcase/utils';
 import CrossPattern from './ui/CrossPattern';
 import GlowDisc from './ui/GlowDisc';
+import './ui/motion.css';
 
 /*
  * Layout. Two modes, chosen in CSS only (no JS, so the prerendered HTML is the final layout):
@@ -181,7 +182,7 @@ function PhoneStage() {
     <div
       role="img"
       aria-label={t.stageLabel}
-      className="hero-stage animate-fade-in-slide"
+      className="hero-stage"
       onPointerEnter={(e) => e.pointerType === 'mouse' && setPaused(true)}
       onPointerLeave={(e) => e.pointerType === 'mouse' && setPaused(false)}
       onFocusCapture={() => setPaused(true)}
@@ -204,7 +205,7 @@ function PhoneStage() {
 
         {/* front phone: Lock Screen. The wallpaper is one verse the user picks, so it never changes here. */}
         <div className="hero-front" data-hero-front>
-          <AppLockScreen verse={lockVerse} wallpaper="dawn" bold />
+          <AppLockScreen verse={lockVerse} wallpaper="dawn" bold veil />
         </div>
 
         <div aria-hidden="true" className="hero-label hero-label-widget text-white/90">
@@ -246,7 +247,17 @@ function PhoneStage() {
 /** "Lock Screen" in each language (German is one word): on phones the two halves stay on one line. */
 const LOCK_PHRASE = /(Lock Screen|pantalla de bloqueo|tela de bloqueio|écran verrouillé|schermata di blocco|экран блокировки|锁屏|ekranie blokady|잠금 화면)/;
 
+// The entrance plays once per visit: coming back to the home page inside the site shows it settled.
+let introPlayed = false;
+
 export default function Hero() {
+  const [intro, setIntro] = useState(() => !introPlayed);
+  useEffect(() => {
+    introPlayed = true;
+    // settled: drop the class, so no animation, mask or composited layer stays behind
+    const t = window.setTimeout(() => setIntro(false), 1800);
+    return () => window.clearTimeout(t);
+  }, []);
   const home = useCopy('home', en);
   const t = home.hero;
   const nf = useNumberFormat();
@@ -255,7 +266,7 @@ export default function Hero() {
   // the longer of the title's two lines sets its size on phones, so neither line wraps
   const chars = Math.max(t.title.lead.length, t.title.accent.length);
   return (
-    <section data-hero style={{ '--chars': chars } as React.CSSProperties} className="hero relative overflow-hidden bg-surface">
+    <section data-hero style={{ '--chars': chars } as CSSProperties} className={`hero relative overflow-hidden bg-surface${intro ? ' lc-intro' : ''}`}>
       <style dangerouslySetInnerHTML={{ __html: HERO_CSS }} />
       <div className="pointer-events-none absolute inset-0 overflow-hidden" aria-hidden="true">
         {/* Static ambient glow - no GPU-heavy animations */}
@@ -270,7 +281,7 @@ export default function Hero() {
       <div className="container-main relative">
         <div className="hero-fold">
           <div className="hero-text">
-            <div className="hero-pill inline-flex items-center gap-3 rounded-full border-2 border-brand/30 bg-surface-card py-2 pl-3 pr-4 animate-fade-up-d1 sm:gap-4 sm:py-2.5 sm:pl-4 sm:pr-5">
+            <div className="hero-pill inline-flex items-center gap-3 rounded-full border-2 border-brand/30 bg-surface-card py-2 pl-3 pr-4 sm:gap-4 sm:py-2.5 sm:pl-4 sm:pr-5">
               <div className="flex -space-x-2.5">
                 {AVATARS.map((src) => (
                   <img
@@ -288,19 +299,22 @@ export default function Hero() {
               <span className="text-base font-medium text-white/70">{fill(home.usedBy, { users })}</span>
             </div>
 
-            <h1 className="hero-h1 font-bold tracking-tight text-white animate-fade-up-d2">
-              {t.title.lead}
-              <br />
-              <span className="text-white/40">{t.title.accent}</span>
+            <h1 className="hero-h1 font-bold tracking-tight text-white">
+              <span className="lc-hl">
+                <span>{t.title.lead}</span>
+              </span>{' '}
+              <span className="lc-hl">
+                <span className="text-white/40" style={{ '--i': 1 } as CSSProperties}>{t.title.accent}</span>
+              </span>
             </h1>
 
-            <p className="hero-sub max-w-xl text-balance text-white/60 animate-fade-up-d3">
+            <p className="hero-sub max-w-xl text-balance text-white/60">
               {fill(t.sub, { translations: facts.translationCount })
                 .split(LOCK_PHRASE)
                 .map((part, i) => (i % 2 ? <span key={i} className="hero-keep">{part}</span> : part))}
             </p>
 
-            <div className="hero-action animate-fade-up-d4">
+            <div className="hero-action">
               <div data-hero-cta className="hero-ctas flex flex-row flex-wrap items-center gap-x-4 gap-y-3">
                 <AppStoreButton size="cta" href={storeUrl} />
                 <a

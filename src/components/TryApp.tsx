@@ -1,4 +1,5 @@
 import SectionHeading from './ui/SectionHeading';
+import Reveal from './ui/Reveal';
 import { DemoAppPhone, DemoLockPhone } from './app-demo/AppDemo';
 import { useAppDemo } from './app-demo/useAppDemo';
 import en from '../data/i18n/en/app-demo.json';
@@ -31,7 +32,9 @@ export default function TryApp() {
         <SectionHeading align="center" eyebrow={t.eyebrow} title={t.title} muted={t.accent}>
           {t.text}
         </SectionHeading>
-        <TryStage />
+        <Reveal kind="group">
+          <TryStage />
+        </Reveal>
       </div>
     </section>
   );
