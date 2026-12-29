@@ -17,6 +17,9 @@ export default defineConfig(({ isSsrBuild }) => ({
         }
       : {
           output: {
+            // "-v2-": the CDN in front of the site cached a 404 for the previous entry script's address (it was asked
+            // for before that deploy was live, and /assets/* answers carry a one-year cache header), so it needed a new one.
+            entryFileNames: 'assets/[name]-v2-[hash].js',
             manualChunks: {
               'vendor-react': ['react', 'react-dom', 'react-router-dom'],
             },
