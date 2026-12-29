@@ -42,7 +42,6 @@
     }
   ],
   "usedBy": "{users} croyants",
-  "usedByOne": "{users} croyant",
   "getFaithWall": "Obtenir FaithWall",
   "hero": {
     "title": {

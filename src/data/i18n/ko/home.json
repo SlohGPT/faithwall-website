@@ -42,7 +42,6 @@
     }
   ],
   "usedBy": "성도 {users}명",
-  "usedByOne": "성도 {users}명",
   "getFaithWall": "FaithWall 받기",
   "hero": {
     "title": {

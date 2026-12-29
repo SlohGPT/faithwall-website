@@ -3,10 +3,10 @@ import { BookOpen, ChevronRight, Languages, Smartphone } from 'lucide-react';
 import AppStoreButton, { CTA_BUTTON_CLASS } from './AppStoreButton';
 import { RatingLine } from './AppNudge';
 import facts from '../data/facts.json';
-import { USER_COUNT, USER_COUNT_TEXT, proofLine } from '../data/userCount';
+import { USER_COUNT, USER_COUNT_TEXT } from '../data/userCount';
 import en from '../data/i18n/en/home.json';
 import { useShowcaseVerses } from '../data/showcaseVerses';
-import { useAppStoreUrl, useCopy, useNumberFormat, useLang } from '../i18n/LangContext';
+import { useAppStoreUrl, useCopy, useNumberFormat } from '../i18n/LangContext';
 import { fill, localNumber, splitAt } from '../i18n/format';
 import AppLockScreen from './showcase/AppLockScreen';
 import HomeScreenPhone from './showcase/HomeScreen';
@@ -65,9 +65,6 @@ const HERO_CSS = `
  */
 @media (max-width:767px){
   .hero-fold{padding-top:calc(var(--nav) + 4px)}
-  .hero-pill{gap:8px;border-width:1px;padding:3px 12px 3px 4px}
-  .hero-pill img{width:24px;height:24px}
-  .hero-pill span{font-size:12px}
   .hero-h1{margin-top:16px;font-size:min(2.5rem,calc((100vw - 2rem) / (var(--chars) * .5)));line-height:1.08;letter-spacing:-.03em;white-space:nowrap}
   .hero-sub{margin-top:8px;font-size:15px;line-height:1.5;max-width:21rem}
   .hero-keep{white-space:nowrap}
@@ -258,8 +255,9 @@ export default function Hero() {
   const home = useCopy('home', en);
   const t = home.hero;
   const nf = useNumberFormat();
-  const users = nf ? localNumber(USER_COUNT, 0, nf) : USER_COUNT_TEXT;
-  const lang = useLang();
+  // the real number, odd, with a plus: more come every day
+  const users = `${nf ? localNumber(USER_COUNT, 0, nf) : USER_COUNT_TEXT}+`;
+  const [usedByBefore, usedByAfter] = splitAt(home.usedBy, 'users');
   const storeUrl = useAppStoreUrl()('web-home-hero');
   // the longer of the title's two lines sets its size on phones, so neither line wraps
   const chars = Math.max(t.title.lead.length, t.title.accent.length);
@@ -279,22 +277,16 @@ export default function Hero() {
       <div className="container-main relative">
         <div className="hero-fold">
           <div className="hero-text">
-            <div className={`hero-pill inline-flex items-center gap-3 rounded-full border-2 border-brand/30 bg-surface-card py-2 pl-3 pr-4 sm:gap-4 sm:py-2.5 sm:pl-4 sm:pr-5${rise('[--n:0]')}`}>
-              <div className="flex -space-x-2.5">
+            {/* The believers line: no pill (the floating bar above is one already), three faces, the number strong, the word quiet */}
+            <div className={`hero-pill inline-flex h-9 items-center gap-2.5${rise('[--n:0]')}`}>
+              <div className="flex -space-x-[7px]">
                 {AVATARS.map((src) => (
-                  <img
-                    key={src}
-                    src={src}
-                    alt=""
-                    width={36}
-                    height={36}
-                    className="h-9 w-9 rounded-full object-cover ring-2 ring-surface-card"
-                    loading="lazy"
-                    decoding="async"
-                  />
+                  <img key={src} src={src} alt="" width={24} height={24} className="h-6 w-6 rounded-full object-cover ring-2 ring-surface" decoding="async" />
                 ))}
               </div>
-              <span className="text-base font-medium text-white/70">{fill(proofLine(home, lang.code), { users })}</span>
+              <span className="whitespace-nowrap text-[15px] leading-5 tabular-nums text-white/[0.56]">
+                {usedByBefore}<span className="font-semibold tracking-[-0.005em] text-white">{users}</span>{usedByAfter}
+              </span>
             </div>
 
             <h1 className={`hero-h1 font-bold tracking-tight text-white${rise('[--n:1]')}`}>
