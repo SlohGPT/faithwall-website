@@ -41,7 +41,8 @@
       "text": "Vinde a mim todos vós que estais cansados e sobrecarregados, e eu vos farei descansar."
     }
   ],
-  "usedBy": "{users} downloads",
+  "usedBy": "{users} fiéis",
+  "usedByOne": "{users} fiel",
   "getFaithWall": "Baixar o FaithWall",
   "hero": {
     "title": {

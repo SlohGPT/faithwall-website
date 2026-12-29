@@ -41,7 +41,8 @@
       "text": "Venite a me, voi tutti che siete travagliati ed aggravati, e io vi darò riposo."
     }
   ],
-  "usedBy": "{users} download",
+  "usedBy": "{users} credenti",
+  "usedByOne": "{users} credente",
   "getFaithWall": "Scarica FaithWall",
   "hero": {
     "title": {

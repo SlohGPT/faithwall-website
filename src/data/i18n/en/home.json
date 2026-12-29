@@ -41,7 +41,8 @@
       "text": "Come unto me, all ye that labour and are heavy laden, and I will give you rest."
     }
   ],
-  "usedBy": "{users} downloads",
+  "usedBy": "{users} believers",
+  "usedByOne": "{users} believer",
   "getFaithWall": "Get FaithWall",
   "hero": {
     "title": {
