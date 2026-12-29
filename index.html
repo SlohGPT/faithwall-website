@@ -62,6 +62,9 @@
   }
   </script>
 
+  <!-- The menu floats on a dark pill unless the page stands at its very top (.bar-pill in index.css). Here, not in the app: it
+       has to be right before the app has loaded, also after a reload in the middle of a page. Without scripts the pill is there. -->
+  <script>(function(){var c=document.documentElement.classList,f=function(){var y=scrollY;c.toggle('near-top',y<innerHeight/2);c.toggle('at-top',y<=20)};f();addEventListener('scroll',f,{passive:true});addEventListener('pageshow',f)})()</script>
 </head>
 
 <body>

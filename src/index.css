@@ -834,3 +834,26 @@
   }
 }
 
+
+/* The menu's pill: dark glass, solid enough for white words over the lightest picture. It is the normal state, in the
+   prerendered page too; the small script in index.html takes it away (.at-top) while the page stands at its top. */
+.bar-pill {
+  background: rgba(10, 10, 12, 0.92);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3), 0 0 0 1px rgba(255, 255, 255, 0.05) inset;
+}
+@media (min-width: 768px) {
+  /* Mobile Safari composites several backdrop blurs slowly, so the glass is for wider screens only. */
+  .bar-pill {
+    background: rgba(10, 10, 12, 0.84);
+    -webkit-backdrop-filter: blur(24px);
+    backdrop-filter: blur(24px);
+  }
+}
+/* it fades only over the first screen; after a jump, a reload or fast scrolling it is there in the same frame */
+html.near-top .bar-pill { transition: opacity 0.4s ease; }
+html.at-top .bar-pill { opacity: 0; }
+/* a menu that does not float has no pill */
+@media (max-height: 480px) {
+  .bar-pill { opacity: 0; }
+}
+.bar-pill[data-off] { opacity: 0; }

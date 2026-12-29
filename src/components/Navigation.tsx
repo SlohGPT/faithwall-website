@@ -133,11 +133,11 @@ export default function Navigation() {
   const t = useCopy('ui', en).nav;
   const nav = useSiteNav();
   const storeUrl = useAppStoreUrl()('web-site');
-  const [hasScrolled, setHasScrolled] = useState(false);
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
   const [containerSize, setContainerSize] = useState({ width: 0, height: 0 });
   const [isMobileView, setIsMobileView] = useState(false);
   // Pinch-zoomed or short viewport: the bar sits at the top of the document instead of floating over the page.
+  // Whether the pill shows is not decided here: .bar-pill in index.css and the small script in index.html.
   const barStatic = useStaticBars();
   const containerRef = useRef<HTMLDivElement>(null);
   // Refs for direct DOM mutation of the SVG progress ring. Updating
@@ -149,7 +149,6 @@ export default function Navigation() {
 
   useEffect(() => {
     let ticking = false;
-    let lastHasScrolled = false;
     const handleScroll = () => {
       if (ticking) return;
       ticking = true;
@@ -162,12 +161,6 @@ export default function Navigation() {
         const perimeter = perimeterRef.current;
         if (rect && perimeter > 0) {
           rect.style.strokeDashoffset = String(perimeter * (1 - progress));
-        }
-        // hasScrolled only flips once (boolean) — cheap to keep in state.
-        const next = scrollY > 20;
-        if (next !== lastHasScrolled) {
-          lastHasScrolled = next;
-          setHasScrolled(next);
         }
         ticking = false;
       });
@@ -198,9 +191,6 @@ export default function Navigation() {
 
   const menu = useMenu();
 
-  // No scrolled pill (glass, shadow, progress ring) while the bar does not float.
-  const pill = hasScrolled && !barStatic;
-  const showIndicator = pill;
   const borderRadius = isMobileView ? 16 : 40;
   const strokeWidth = 2;
   const { width, height } = containerSize;
@@ -244,20 +234,9 @@ export default function Navigation() {
           <div className="relative mx-auto max-w-6xl">
             <div
               ref={containerRef}
-              className="absolute inset-0 rounded-2xl md:rounded-[40px] overflow-visible"
-              style={{
-                // Mobile Safari composites multiple backdrop-filter layers slowly.
-                // Use a solid translucent background on mobile, keep the glass look on desktop.
-                background: pill
-                  ? (isMobileView ? 'rgba(10, 10, 12, 0.92)' : 'rgba(0, 0, 0, 0.25)')
-                  : 'transparent',
-                backdropFilter: pill && !isMobileView ? 'blur(24px)' : 'none',
-                WebkitBackdropFilter: pill && !isMobileView ? 'blur(24px)' : 'none',
-                boxShadow: pill
-                  ? '0 8px 32px rgba(0, 0, 0, 0.3), 0 0 0 1px rgba(255, 255, 255, 0.05) inset'
-                  : 'none',
-                transition: 'background 0.6s cubic-bezier(0.22, 1, 0.36, 1), backdrop-filter 0.6s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.6s cubic-bezier(0.22, 1, 0.36, 1)',
-              }}
+              className="bar-pill absolute inset-0 rounded-2xl md:rounded-[40px] overflow-visible"
+              // no pill (glass, shadow, progress ring) while the bar does not float
+              data-off={barStatic || undefined}
             >
               {width > 0 && height > 0 && (
                 <svg
@@ -268,8 +247,6 @@ export default function Navigation() {
                     width: width,
                     height: height,
                     overflow: 'visible',
-                    opacity: showIndicator ? 1 : 0,
-                    transition: 'opacity 0.4s ease',
                   }}
                   viewBox={`0 0 ${width} ${height}`}
                 >
