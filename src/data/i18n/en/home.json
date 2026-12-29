@@ -42,7 +42,6 @@
     }
   ],
   "usedBy": "{users} believers",
-  "usedByOne": "{users} believer",
   "getFaithWall": "Get FaithWall",
   "hero": {
     "title": {

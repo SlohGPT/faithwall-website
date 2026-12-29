@@ -184,7 +184,7 @@ const COUNT_CLAIMS = [
   ['translations', /(?<![\d,.])(\d{1,3})\+?\s+(?:Bible\s+)?translations\b/gi, facts.translationCount],
   ['languages', /(?<![\d,.])(\d{1,3})\+?\s+(?:interface\s+|app\s+|display\s+)?languages\b/gi, facts.uiLanguageCount],
   // the proof line's number (2026-12-29): a bare "<N> believers" (four digits or more) is the exact number of the home page
-  ['count', /(?<![\d,.])(?<!\b(?:over|than)\s)(\d{1,3}(?:,\d{3})+|\d{4,})\s+believers\b/gi, userCount()],
+  ['count', /(?<![\d,.])(?<!\b(?:over|than)\s)(\d{1,3}(?:,\d{3})+|\d{4,})\s+believers\b/gi, userCount()], // without the plus; with it, see below,
   // users floor (2026-11-17): "<N>+ people/users/…" or "over <N> people" about FaithWall must equal the number the build shows (user-count.mjs)
   ['users', /(?:\b(?:over|more than)\s+(\d{1,3}(?:,\d{3})+|\d+)|(?<![\d,.])(\d{1,3}(?:,\d{3})+|\d+)\+)\s+(?:\w+\s+)?(?:people|users|believers|Christians|downloads|installs|customers)\b/gi, userFloor()],
 ];
@@ -278,7 +278,10 @@ function lintText(text, out) {
       for (const [what, re, want] of COUNT_CLAIMS) {
         if (want === undefined) continue;
         for (const m of s.matchAll(re)) {
-          if (Number((m[1] ?? m[2]).replace(/,/g, '')) !== want) out.push({ id: 'count-mismatch', s: `${m[0]} (facts.json ${COUNT_KEY[what]} is ${want}): ${s.replace(/\s+/g, ' ').slice(0, 150)}` });
+          const n = Number((m[1] ?? m[2]).replace(/,/g, ''));
+          // the proof line's own form, "6,437+ believers", is as true as the floor "6,400+"
+          if (what === 'users' && n === userCount() && /\+\s+(?:\w+\s+)?believers$/i.test(m[0])) continue;
+          if (n !== want) out.push({ id: 'count-mismatch', s: `${m[0]} (facts.json ${COUNT_KEY[what]} is ${want}): ${s.replace(/\s+/g, ' ').slice(0, 150)}` });
         }
       }
     }
@@ -573,7 +576,7 @@ function proofLineProblem(lang, html, count = userCount()) {
   const shown = !number ? count.toLocaleString('en-US')
     : count >= (number.groupFrom ?? 1000) ? String(count).replace(/\B(?=(\d{3})+(?!\d))/g, number.group) : String(count);
   const copy = JSON.parse(readFileSync(join(ROOT, `src/data/i18n/${lang}/home.json`), 'utf8'));
-  const want = (new Intl.PluralRules(lang).select(count) === 'one' ? copy.usedByOne : copy.usedBy).replace('{users}', shown);
+  const want = copy.usedBy.replace('{users}', `${shown}+`);
   const text = html.replace(/<!--[\s\S]*?-->/g, '').replace(/<[^>]+>/g, '').replace(/&nbsp;/g, '\u00a0');
   const times = [...text.matchAll(new RegExp(`(?<!\\d[.,\\u00a0]?)${want.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}`, 'g'))].length;
   return times >= 2 ? null : `the proof line "${want}" is on the page ${times} of 2 times`;
@@ -1015,16 +1018,21 @@ function selfTest() {
     ['FaithWall has 6,438 believers.', 'count-mismatch', true],
     ['FaithWall has over 6,400 believers.', 'count-mismatch', userFloor() !== 6400],
     ['About 3,000 believers were added that day.', 'count-mismatch', false],
+    [`FaithWall has ${exact}+ believers.`, 'count-mismatch', false],
+    ['FaithWall has 6,400+ believers.', 'count-mismatch', userFloor() !== 6400],
+    ['FaithWall has 7,001+ believers.', 'count-mismatch', true],
+    ['FaithWall has 6,438+ believers.', 'count-mismatch', true],
+    [`FaithWall has ${exact}+ downloads.`, 'count-mismatch', userCount() !== userFloor()],
   );
   let bad = 0;
   const page = (line) => `<span>${line}</span><p><span>${line}</span></p>`;
   const proof = [
-    ['en', page('6,437 believers'), 6437, true], ['de', page('6.437 Gläubige'), 6437, true], ['fr', page('6\u00a0437 croyants'), 6437, true],
-    ['pl', page('6437 wierzących'), 6437, true], ['ru', page('6441 верующий'), 6441, true],
-    ['en', page('7,001 believers'), 6437, false], ['en', page('16,437 believers'), 6437, false], ['en', page('6,438 believers'), 6437, false],
-    ['en', page('6,400+ downloads'), 6437, false], ['de', page('6.439 Gläubige'), 6437, false], ['ru', page('6441 верующих'), 6441, false],
+    ['en', page('6,437+ believers'), 6437, true], ['de', page('6.437+ Gläubige'), 6437, true], ['fr', page('6\u00a0437+ croyants'), 6437, true],
+    ['pl', page('6437+ wierzących'), 6437, true], ['ru', page('6441+ верующих'), 6441, true], ['ko', page('성도 6,437+명'), 6437, true],
+    ['en', page('6,437 believers'), 6437, false], ['en', page('7,001+ believers'), 6437, false], ['en', page('16,437+ believers'), 6437, false],
+    ['en', page('6,438+ believers'), 6437, false], ['en', page('6,400+ downloads'), 6437, false], ['de', page('6.439+ Gläubige'), 6437, false],
   ];
-  if (SITE_LANGS.fr.number.group !== '\u00a0') proof[2][1] = page(`6${SITE_LANGS.fr.number.group}437 croyants`);
+  if (SITE_LANGS.fr.number.group !== '\u00a0') proof[2][1] = page(`6${SITE_LANGS.fr.number.group}437+ croyants`);
   for (const [lang, html, count, ok] of proof) {
     if ((proofLineProblem(lang, html, count) === null) !== ok) { bad++; console.log(`SELF-TEST FAIL proof line ${lang} expected ${ok ? 'pass' : 'fail'}: ${html}`); }
   }

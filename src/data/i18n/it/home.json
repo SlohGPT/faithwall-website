@@ -42,7 +42,6 @@
     }
   ],
   "usedBy": "{users} credenti",
-  "usedByOne": "{users} credente",
   "getFaithWall": "Scarica FaithWall",
   "hero": {
     "title": {

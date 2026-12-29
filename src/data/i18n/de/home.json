@@ -42,7 +42,6 @@
     }
   ],
   "usedBy": "{users} Gläubige",
-  "usedByOne": "{users} Gläubiger",
   "getFaithWall": "FaithWall laden",
   "hero": {
     "title": {

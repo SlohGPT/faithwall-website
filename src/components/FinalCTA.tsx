@@ -1,9 +1,9 @@
 import AppStoreButton, { CTA_BUTTON_CLASS } from './AppStoreButton';
 import InstallHandoff from './InstallHandoff';
-import { USER_COUNT, USER_COUNT_TEXT, proofLine } from '../data/userCount';
+import { USER_COUNT, USER_COUNT_TEXT } from '../data/userCount';
 import en from '../data/i18n/en/home.json';
 import { useShowcaseVerses } from '../data/showcaseVerses';
-import { useAppStoreUrl, useCopy, useNumberFormat, useLang } from '../i18n/LangContext';
+import { useAppStoreUrl, useCopy, useNumberFormat } from '../i18n/LangContext';
 import { localNumber, splitAt } from '../i18n/format';
 import AppLockScreen from './showcase/AppLockScreen';
 import CrossPattern from './ui/CrossPattern';
@@ -15,10 +15,9 @@ export default function FinalCTA() {
   const t = home.finalCta;
   const verses = useShowcaseVerses();
   const storeUrl = useAppStoreUrl()('web-site');
-  const lang = useLang();
-  const [usedByBefore, usedByAfter] = splitAt(proofLine(home, lang.code), 'users');
+  const [usedByBefore, usedByAfter] = splitAt(home.usedBy, 'users');
   const nf = useNumberFormat();
-  const users = nf ? localNumber(USER_COUNT, 0, nf) : USER_COUNT_TEXT;
+  const users = `${nf ? localNumber(USER_COUNT, 0, nf) : USER_COUNT_TEXT}+`;
   return (
     <section className="section-space relative bg-surface">
       <div className="container-main">

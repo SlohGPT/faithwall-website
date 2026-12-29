@@ -4,6 +4,8 @@ Session journal for this repo. One entry per session, append-only, numbered in o
 
 ## Status (2026-12-29)
 
+- **Believers line redrawn (entry 117).** No pill, three small faces, "6,437+ believers"; on branch `site/believers-line`.
+
 - **Believers, odd number (entry 116).** The proof line reads "6,437 believers" in ten languages, the real count made odd; on branch `site/believers`.
 
 - **Small entrance, short menu, phone details (entry 115).** On branch `site/light-comes-in`, waiting for Karol's look before it goes to main. The first screen fades and glides up once, the menu has fold-outs for Guides and Free tools, back returns to the place left.
@@ -176,6 +178,7 @@ Session journal for this repo. One entry per session, append-only, numbered in o
 - [114 — Pull-down at the top no longer pulls the page apart, 2026-12-29](journal/114-pull-down-at-top-2026-12-29.md): two causes, the sticky bar, how it was measured in the Simulator.
 - [115 — A small entrance, the short menu, phone details, 2026-12-29](journal/115-entrance-menu-details-2026-12-29.md): what was built on `site/light-comes-in`, how it was measured, the larger version that was dropped.
 - [116 — "Believers", and an odd number, 2026-12-29](journal/116-believers-2026-12-29.md): the proof line, how the number is made and linted.
+- [117 — The believers line without a pill, with a plus, 2026-12-29](journal/117-believers-line-2026-12-29.md): the four versions, the chosen one and its values.
 - [01 — Weekly SEO refresh, 2026-10-19](journal/01-weekly-seo-refresh-2026-10-19.md): money-page drop dated to 09-30, p53 queued, new-URL hold, newest posts not indexed.
 - [02 — Merge gate, 2026-10-19](journal/02-merge-gate-2026-10-19.md): fallback post merged but held unpublished under the new-URL hold; gate cleared.
 - [03 — Local autopilot, 2026-10-20: p53](journal/03-autopilot-p53-2026-10-20.md): money-page passage that listed search phrasings rewritten as a reader question; verified, pushed for the merge gate.

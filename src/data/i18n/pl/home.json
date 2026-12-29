@@ -42,7 +42,6 @@
     }
   ],
   "usedBy": "{users} wierzących",
-  "usedByOne": "{users} wierzący",
   "getFaithWall": "Pobierz FaithWall",
   "hero": {
     "title": {

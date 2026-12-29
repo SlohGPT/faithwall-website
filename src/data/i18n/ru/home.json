@@ -42,7 +42,6 @@
     }
   ],
   "usedBy": "{users} верующих",
-  "usedByOne": "{users} верующий",
   "getFaithWall": "Скачать FaithWall",
   "hero": {
     "title": {
