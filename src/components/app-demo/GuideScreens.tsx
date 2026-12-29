@@ -1,4 +1,6 @@
 import { useEffect, useState, type ReactNode } from 'react';
+import { IosClock, IosHome, IosIsland, IosQuickButtons, IosStatusBar } from '../ios/IosLock';
+import { formatLockDate } from '../showcase/utils';
 import DeviceMockup, { type UiTone } from '../DeviceMockup';
 import copy from '../../data/appDemo/guide-en.json';
 import { APP_PHOTOS } from '../../data/appPhotos';
@@ -40,12 +42,8 @@ const FIRST_PHOTOS: { file: string; name: string }[] = [
 /** Points of the drawn iPhone. */
 const pt = (n: number) => `calc(${n}*var(--p))`;
 
-type DateKind = 'short' | 'long' | 'medium';
-const DATE_FORMAT: Record<DateKind, Intl.DateTimeFormatOptions> = {
-  short: { weekday: 'short', month: 'short', day: 'numeric' },
-  long: { weekday: 'long', month: 'long', day: 'numeric' },
-  medium: { dateStyle: 'medium' },
-};
+/** 'lock': as an iPhone's Lock Screen writes it. 'medium': a date in a list. */
+type DateKind = 'lock' | 'medium';
 /** The visitor's date, as the drawn Lock Screens write it. Empty until the client knows it; its room is kept. */
 function useDate(kind: DateKind, daysAhead = 0): string {
   const [text, setText] = useState('');
@@ -55,7 +53,7 @@ function useDate(kind: DateKind, daysAhead = 0): string {
   useEffect(() => {
     const day = new Date();
     day.setDate(day.getDate() + daysAhead);
-    setText(new Intl.DateTimeFormat(locale, DATE_FORMAT[kind]).format(day));
+    setText(kind === 'lock' ? formatLockDate(day, locale) : new Intl.DateTimeFormat(locale, { dateStyle: 'medium' }).format(day));
   }, [kind, daysAhead, locale]);
   return text;
 }
@@ -191,12 +189,10 @@ function Verse({ verse, low = false }: { verse: DemoVerse; low?: boolean }) {
 /** GuideLockClock: date, time, torch, camera and the line at the foot. `glass`: since iOS 26 the picture shows through the digits. */
 function LockUi({ date, time = '9:41', glass = true }: { date: string; time?: string; glass?: boolean }) {
   return (
-    <div className="fwg-lock">
-      <p className="fwg-lock-day">{date}</p>
-      <p className={`fwg-lock-time ${glass ? 'is-glass' : ''}`}>{time}</p>
-      <span className="fwg-corner" style={{ left: pt(45) }}><Torch /></span>
-      <span className="fwg-corner" style={{ right: pt(45) }}><Cam /></span>
-      <i className="fwg-foot-line" />
+    <div className="ios-ui">
+      <IosClock date={date} time={time} solid={!glass} />
+      <IosQuickButtons />
+      <IosHome />
     </div>
   );
 }
@@ -218,7 +214,7 @@ function InnerPhone({ near = false, lit = false, children }: { near?: boolean; l
         <div className="fwg-body">
           <i className="fwg-key" style={{ left: 0, top: '14.2%', height: '7.4%' }} /><i className="fwg-key" style={{ left: 0, top: '22.5%', height: '22%' }} />
           <i className="fwg-key" style={{ right: 0, top: '26%', height: '13.3%' }} />
-          <div className="fwg-bezel"><div className="fwg-screen">{children}<i className="fwg-island" /></div></div>
+          <div className="fwg-bezel"><div className="fwg-screen">{children}<IosIsland /></div></div>
         </div>
       </div>
     </div>
@@ -252,7 +248,7 @@ const Main = ({ children }: { children: ReactNode }) => <p className="fwg-main">
 
 /** 1. "Pick your look", the first page of the set-up. */
 export function PickYourLook({ verse = copy.verse, className }: VerseScreenProps) {
-  const date = useDate('short');
+  const date = useDate('lock');
   return (
     <Screen label={copy.labels.pickYourLook} className={className}>
       <Page
@@ -279,19 +275,12 @@ export function PickYourLook({ verse = copy.verse, className }: VerseScreenProps
   );
 }
 
-const StatusIcons = () => (
-  <span className="fwg-signal">
-    <svg viewBox="0 0 18 12" fill="currentColor" style={{ width: pt(18) }}><rect y="8" width="3" height="4" rx=".8" /><rect x="5" y="5.5" width="3" height="6.5" rx=".8" /><rect x="10" y="3" width="3" height="9" rx=".8" /><rect x="15" width="3" height="12" rx=".8" /></svg>
-    <svg viewBox="0 0 17 12" {...line} strokeWidth="1.6" style={{ width: pt(17) }}><path d="M5.89 7.5a3.9 3.9 0 0 1 5.22 0M4.15 5.57a6.5 6.5 0 0 1 8.7 0M2.41 3.64a9.1 9.1 0 0 1 12.18 0" /><circle cx="8.5" cy="10.4" r="1.15" fill="currentColor" stroke="none" /></svg>
-    <svg viewBox="0 0 26 12" fill="none" style={{ width: pt(27) }}><rect x=".5" y=".5" width="21" height="11" rx="3.4" stroke="currentColor" opacity=".5" /><rect x="2" y="2" width="18" height="8" rx="2.2" fill="currentColor" /><path d="M23.2 4.2v3.6c.9-.3 1.5-1.1 1.5-1.8s-.6-1.5-1.5-1.8z" fill="currentColor" opacity=".5" /></svg>
-  </span>
-);
 /** The status bar with iPhone's way back to the app under the time. */
 function LinkStatusBar() {
   return (
     <div className="fwg-status">
       <b>9:41</b>
-      <StatusIcons />
+      <IosStatusBar />
       <small><Sym size={9}><path fill="currentColor" d="M17 2.5v15L2 10z" /></Sym>{w.appName}</small>
     </div>
   );
@@ -348,7 +337,7 @@ export function TapAllow({ className }: ScreenProps) {
 
 /** 4. "There it is", after the verse has been seen on the Lock Screen. */
 export function ThereItIs({ verse = copy.verse, className }: VerseScreenProps) {
-  const date = useDate('short');
+  const date = useDate('lock');
   return (
     <Screen label={copy.labels.thereItIs} tone="light" className={className}>
       <Page night progress={1} title={w.there.title} words={<p className="fwg-line">{w.there.line}</p>} foot={<Main>{w.there.button}</Main>}>
@@ -360,7 +349,7 @@ export function ThereItIs({ verse = copy.verse, className }: VerseScreenProps) {
 
 /** 5. "A new verse every day?" (iOS 27), at the end of its small film: the next morning with the next verse. */
 export function DailyVerse({ verse = copy.nextVerse, className }: VerseScreenProps) {
-  const date = useDate('short', 1);
+  const date = useDate('lock', 1);
   return (
     <Screen label={copy.labels.dailyVerse} tone="light" className={className}>
       <Page
@@ -508,7 +497,7 @@ const Card = ({ scale, x = 0, y = 0, edge = false, dim = false, children }: { sc
 );
 /** 10. Help has found the reason: another Lock Screen is in front. */
 export function HelpResult({ verse = copy.verse, className }: VerseScreenProps) {
-  const date = useDate('short');
+  const date = useDate('lock');
   const o = w.other;
   return (
     <Screen label={copy.labels.helpResult} tone="light" className={className}>
@@ -549,7 +538,7 @@ const HomeScreen = () => (
  * "Lock Screen", not on "Home Screen". `customize`: the step before it, the held Lock Screen with "Customize".
  */
 export function WidgetAdd({ step = 'pair', className }: ScreenProps & { step?: 'customize' | 'pair' }) {
-  const date = useDate('long');
+  const date = useDate('lock');
   const pair = step === 'pair';
   const lock = <><OtherPicture /><LockUi date={date} glass={false} /></>;
   return (
@@ -577,7 +566,7 @@ export function WidgetAdd({ step = 'pair', className }: ScreenProps & { step?: '
 
 /** 12. "Your verse: big or small?", where the wallpaper or the widget is chosen. */
 export function BigOrSmall({ verse = copy.verse, className }: VerseScreenProps) {
-  const date = useDate('short').replace(',', '');
+  const date = useDate('lock');
   const c = w.choice;
   return (
     <Screen label={copy.labels.bigOrSmall} className={className}>
@@ -591,12 +580,12 @@ export function BigOrSmall({ verse = copy.verse, className }: VerseScreenProps) 
               <div className="fwg-fill fwd-shore"><Pic src={SHORE} /></div>
               <Verse verse={verse} low />
               <div className="fwg-painted">
-                <b>9:41</b><p>{date}</p><p>9:41</p><StatusIcons />
+                <b>9:41</b><IosClock date={date} /><IosStatusBar />
                 <span className="fwg-dnd"><Moon />{apple.doNotDisturb}</span>
                 <span className="fwg-corner" style={{ left: pt(45) }}><Torch /></span><span className="fwg-corner" style={{ right: pt(45) }}><Cam /></span>
                 <i className="fwg-foot-line" />
               </div>
-              <i className="fwg-island" />
+              <IosIsland />
             </div>
           </div>
         </div>

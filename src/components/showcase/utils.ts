@@ -40,12 +40,11 @@ export function usePageVisible(): boolean {
   return visible;
 }
 
-/**
- * "Monday, November 16": the Lock Screen date line, written in full as iOS does (weekday, month, day).
- * en-US on English pages; a translated page passes its own locale.
- */
+/** The date as an iPhone's Lock Screen writes it, checked against iOS in all ten languages: "Tue Dec 29", "Di. 29. Dez.". */
 export function formatLockDate(d: Date, locale = 'en-US'): string {
-  return d.toLocaleDateString(locale, { weekday: 'long', month: 'long', day: 'numeric' });
+  const s = d.toLocaleDateString(locale, { weekday: 'short', month: 'short', day: 'numeric' }).replace(/,/g, '');
+  if (locale.startsWith('zh')) return s.replace(/\s/g, ''); // WebKit puts a space before the weekday, iOS does not
+  return s.charAt(0).toLocaleUpperCase(locale) + s.slice(1);
 }
 
 /** Visitor's date for the Lock Screen. Empty on the server and the first client render, filled in after mount. */

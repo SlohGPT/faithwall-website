@@ -101,10 +101,14 @@ function Dawn({ id }: { id: string }) {
           <stop offset="0.45" stopColor="#2c1e5e" />
           <stop offset="1" stopColor="#120d33" />
         </linearGradient>
-        <linearGradient id={`${id}refl`} x1="0" y1="0" x2="0" y2="1">
-          <stop offset="0" stopColor="#ffd08a" stopOpacity="0.8" />
-          <stop offset="1" stopColor="#ffd08a" stopOpacity="0" />
-        </linearGradient>
+<radialGradient id={`${id}refl`}>
+          <stop offset="0" stopColor="#ffd08a" stopOpacity="0.62" />
+          <stop offset="0.45" stopColor="#ffb887" stopOpacity="0.24" />
+          <stop offset="1" stopColor="#ffb887" stopOpacity="0" />
+        </radialGradient>
+        <clipPath id={`${id}water`}>
+          <rect x="0" y="624" width="390" height="220" />
+        </clipPath>
         <clipPath id={`${id}clip`}>
           <rect x="0" y="0" width="390" height="624" />
         </clipPath>
@@ -114,21 +118,9 @@ function Dawn({ id }: { id: string }) {
       <g clipPath={`url(#${id}clip)`}>
         <circle cx="195" cy="624" r="30" fill="#ffe2a8" opacity="0.95" />
       </g>
-      {/* thin cloud streaks */}
-      <g fill="#ffb27a" opacity="0.28">
-        <rect x="40" y="566" width="120" height="3" rx="1.5" />
-        <rect x="236" y="548" width="96" height="3" rx="1.5" />
-        <rect x="92" y="586" width="70" height="2.5" rx="1.25" />
-      </g>
       <rect x="0" y="624" width="390" height="220" fill={`url(#${id}sea)`} />
-      <path d="M195 624 L150 844 L240 844 Z" fill={`url(#${id}refl)`} opacity="0.55" />
-      <g fill="#ffd9a0">
-        <rect x="170" y="636" width="50" height="2" rx="1" opacity="0.7" />
-        <rect x="158" y="654" width="74" height="2" rx="1" opacity="0.5" />
-        <rect x="178" y="674" width="36" height="2" rx="1" opacity="0.45" />
-        <rect x="150" y="698" width="92" height="2" rx="1" opacity="0.32" />
-        <rect x="172" y="728" width="50" height="2" rx="1" opacity="0.25" />
-      </g>
+      {/* the sun on the water: one soft light, no drawn lines */}
+      <ellipse clipPath={`url(#${id}water)`} cx="195" cy="626" rx="62" ry="150" fill={`url(#${id}refl)`} />
     </svg>
   );
 }
