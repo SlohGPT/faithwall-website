@@ -456,6 +456,15 @@
 .post-steps .post-text { padding-top: 1px; }
 
 /* Tables: scroll inside their own region, first column sticky, right-edge fade and "Swipe to compare" under 640 px. */
+/* App icons (src/components/AppIcon.tsx): iOS corners and a fine light border, so dark and light icons both stand out. */
+.app-icon { display: block; flex: none; border-radius: 22.5%; border: 1px solid rgba(255, 255, 255, 0.2); background: #1A1A24; box-shadow: 0 6px 16px -8px rgba(0, 0, 0, 0.8); }
+.app-cell { display: flex; align-items: flex-start; gap: 8px; }
+.app-cell > .app-cell-icons { flex: none; flex-direction: column; }
+.app-head { display: flex; flex-direction: column; align-items: flex-start; gap: 8px; }
+.app-lead { float: left; margin: 4px 12px 4px 0; }
+.app-item { position: relative; list-style: none; min-height: 40px; padding-left: 20px; }
+.app-item > .app-item-icon { position: absolute; left: -24px; top: 2px; }
+
 .post-table { position: relative; }
 .post-table-scroll {
   overflow-x: auto;

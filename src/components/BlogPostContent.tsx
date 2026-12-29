@@ -4,6 +4,8 @@ import BlogRenderer from './BlogRenderer';
 import AuthorBio from './AuthorBio';
 import BlogCard from './BlogCard';
 import CoverPicture from './CoverPicture';
+import { VersusIcons } from './AppIcon';
+import { versusApps } from '../lib/appIcons';
 import PostContents from './PostContents';
 import ReadingProgress from './ReadingProgress';
 import { HERO_WIDTHS, HERO_SIZES } from '../lib/covers';
@@ -25,6 +27,7 @@ export default function BlogPostContent({ post, slug, related }: Props) {
   const { meta, sections } = post;
   const label = clusterLabel(meta.cluster);
   const items = contentsItems(sections);
+  const versus = versusApps(slug);
   const pillar = getPillar(meta.cluster);
   const { prev, next } = getPrevNext(slug, meta.cluster);
   const updated =
@@ -52,6 +55,7 @@ export default function BlogPostContent({ post, slug, related }: Props) {
             {label}
           </Link>
           <h1 className="post-h1 text-balance font-extrabold text-white">{meta.title}</h1>
+          {versus && <VersusIcons apps={versus} className="mt-4" />}
           <p className="post-dek line-clamp-2">{meta.description}</p>
           <p className="post-byline">
             By{' '}

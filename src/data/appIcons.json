@@ -1,0 +1,269 @@
+{
+  "$note": "App icons in comparison and list articles (src/lib/appIcons.ts). Icons are Apple's own artwork from https://itunes.apple.com/lookup?id=<appStoreId>, saved at 160 px in public/app-icons/; no hotlinking. Add an app only when the store name and developer surely match. `match` = the names as the articles write them; `exact` = only when a label is just that name. `versus` = two-app articles (header with both icons, icons in table heads). `lists` = articles that list several apps (icons at headings, list rows and table rows); the value is what the blog card shows.",
+  "apps": {
+    "faithwall": {
+      "name": "FaithWall",
+      "icon": "/app-icons/faithwall.webp",
+      "appStoreId": 6756815070,
+      "developer": "Karol Billik",
+      "match": ["FaithWall"]
+    },
+    "youversion": {
+      "name": "YouVersion",
+      "icon": "/app-icons/youversion.webp",
+      "appStoreId": 282935706,
+      "developer": "Life.Church",
+      "match": ["YouVersion Bible App", "YouVersion", "Bible App"]
+    },
+    "hallow": {
+      "name": "Hallow",
+      "icon": "/app-icons/hallow.webp",
+      "appStoreId": 1405323394,
+      "developer": "Hallow, Inc.",
+      "match": ["Hallow"]
+    },
+    "glorify": {
+      "name": "Glorify",
+      "icon": "/app-icons/glorify.webp",
+      "appStoreId": 1490587079,
+      "developer": "TUPOE LTD",
+      "match": ["Glorify"]
+    },
+    "olive-tree": {
+      "name": "Olive Tree",
+      "icon": "/app-icons/olive-tree.webp",
+      "appStoreId": 332615624,
+      "developer": "Gospel Technologies LLC",
+      "match": ["Olive Tree Bible App", "Olive Tree"]
+    },
+    "logos": {
+      "name": "Logos",
+      "icon": "/app-icons/logos.webp",
+      "appStoreId": 336400266,
+      "developer": "Faithlife Corporation",
+      "match": ["Logos Bible App", "Logos"]
+    },
+    "lectio-365": {
+      "name": "Lectio 365",
+      "icon": "/app-icons/lectio-365.webp",
+      "appStoreId": 1483974820,
+      "developer": "24-7 Prayer",
+      "match": ["Lectio 365"]
+    },
+    "pray-com": {
+      "name": "Pray.com",
+      "icon": "/app-icons/pray-com.webp",
+      "appStoreId": 1161035371,
+      "developer": "Pray, Inc.",
+      "match": ["Pray.com"]
+    },
+    "abide": {
+      "name": "Abide",
+      "icon": "/app-icons/abide.webp",
+      "appStoreId": 726031617,
+      "developer": "Guideposts Church Corporation",
+      "match": ["Abide"]
+    },
+    "dwell": {
+      "name": "Dwell",
+      "icon": "/app-icons/dwell.webp",
+      "appStoreId": 1343917374,
+      "developer": "Dwell App, LLC",
+      "match": ["Dwell Audio Bible", "Dwell"]
+    },
+    "she-reads-truth": {
+      "name": "She Reads Truth",
+      "icon": "/app-icons/she-reads-truth.webp",
+      "appStoreId": 892128363,
+      "developer": "Penguin Random House LLC NY",
+      "match": ["She Reads Truth"]
+    },
+    "he-reads-truth": {
+      "name": "He Reads Truth",
+      "icon": "/app-icons/he-reads-truth.webp",
+      "appStoreId": 1009532934,
+      "developer": "Penguin Random House LLC NY",
+      "match": ["He Reads Truth"]
+    },
+    "bible-gateway": {
+      "name": "Bible Gateway",
+      "icon": "/app-icons/bible-gateway.webp",
+      "appStoreId": 506512797,
+      "developer": "HarperCollins Christian Publishing, Inc.",
+      "match": ["Bible Gateway"]
+    },
+    "hosanna": {
+      "name": "Hosanna",
+      "icon": "/app-icons/hosanna.webp",
+      "appStoreId": 6757749757,
+      "developer": "Faith Comes By Hearing",
+      "match": ["Hosanna"]
+    },
+    "blue-letter-bible": {
+      "name": "Blue Letter Bible",
+      "icon": "/app-icons/blue-letter-bible.webp",
+      "appStoreId": 365547505,
+      "developer": "Blue Letter Bible",
+      "match": ["Blue Letter Bible"]
+    },
+    "esv-bible": {
+      "name": "ESV Bible",
+      "icon": "/app-icons/esv-bible.webp",
+      "appStoreId": 361797273,
+      "developer": "Crossway",
+      "match": ["ESV Bible App", "ESV Bible"]
+    },
+    "literal-word": {
+      "name": "Literal Word",
+      "icon": "/app-icons/literal-word.webp",
+      "appStoreId": 1439010388,
+      "developer": "Nicholas Honda",
+      "match": ["Literal Word"]
+    },
+    "echo-prayer": {
+      "name": "Echo Prayer",
+      "icon": "/app-icons/echo-prayer.webp",
+      "appStoreId": 880759027,
+      "developer": "Tech4Christ, LLC",
+      "match": ["Echo Prayer"]
+    },
+    "prayermate": {
+      "name": "PrayerMate",
+      "icon": "/app-icons/prayermate.webp",
+      "appStoreId": 434815549,
+      "developer": "Discipleship Tech",
+      "match": ["PrayerMate"]
+    },
+    "christian-wallpapers": {
+      "name": "Christian Wallpapers",
+      "icon": "/app-icons/christian-wallpapers.webp",
+      "appStoreId": 6469100583,
+      "developer": "Kawaii, Incorporated",
+      "match": ["Christian Wallpapers"],
+      "exact": true
+    },
+    "holywall": {
+      "name": "HolyWall",
+      "icon": "/app-icons/holywall.webp",
+      "appStoreId": 6749360247,
+      "developer": "App Molder",
+      "match": ["HolyWall"]
+    },
+    "saintly": {
+      "name": "Saintly",
+      "icon": "/app-icons/saintly.webp",
+      "appStoreId": 6444663301,
+      "developer": "TAG ALONG K, LLC",
+      "match": ["Saintly"]
+    },
+    "luma": {
+      "name": "Luma",
+      "icon": "/app-icons/luma.webp",
+      "appStoreId": 6753774250,
+      "developer": "Ruilin Wang",
+      "match": ["Luma: Bible Verse Wallpapers", "Luma"]
+    },
+    "pinterest": {
+      "name": "Pinterest",
+      "icon": "/app-icons/pinterest.webp",
+      "appStoreId": 429047995,
+      "developer": "Pinterest, Inc.",
+      "match": ["Pinterest"]
+    },
+    "canva": {
+      "name": "Canva",
+      "icon": "/app-icons/canva.webp",
+      "appStoreId": 897446215,
+      "developer": "Canva Pty Ltd",
+      "match": ["Canva"]
+    },
+    "bible-memory-app": {
+      "name": "The Bible Memory App",
+      "icon": "/app-icons/bible-memory-app.webp",
+      "appStoreId": 496790833,
+      "developer": "Millennial Apps, LLC",
+      "match": ["The Bible Memory App"]
+    },
+    "remember-me": {
+      "name": "Remember Me",
+      "icon": "/app-icons/remember-me.webp",
+      "appStoreId": 1600128209,
+      "developer": "Poimena",
+      "match": ["Remember Me"]
+    },
+    "verselocker": {
+      "name": "VerseLocker",
+      "icon": "/app-icons/verselocker.webp",
+      "appStoreId": 1544933853,
+      "developer": "SCRIPTURE MEMORY FELLOWSHIP INTERNATIONAL",
+      "match": ["VerseLocker"]
+    },
+    "verses": {
+      "name": "Verses",
+      "icon": "/app-icons/verses.webp",
+      "appStoreId": 939461663,
+      "developer": "Verses, Ltd. Co.",
+      "match": ["Verses"],
+      "exact": true
+    },
+    "versify": {
+      "name": "Versify",
+      "icon": "/app-icons/versify.webp",
+      "appStoreId": 1597230197,
+      "developer": "Versify LLC",
+      "match": ["Versify"]
+    },
+    "fighter-verses": {
+      "name": "Fighter Verses",
+      "icon": "/app-icons/fighter-verses.webp",
+      "appStoreId": 411711646,
+      "developer": "Truth78",
+      "match": ["Fighter Verses"]
+    },
+    "lockscreen-bible-verse-widget": {
+      "name": "Lockscreen Bible Verse Widget",
+      "icon": "/app-icons/lockscreen-bible-verse-widget.webp",
+      "appStoreId": 6746179879,
+      "developer": "Boss Web SRL",
+      "match": ["Lockscreen Bible Verse Widget"],
+      "exact": true
+    },
+    "daily-bible-verse-widget": {
+      "name": "Daily Bible Verse Widget",
+      "icon": "/app-icons/daily-bible-verse-widget.webp",
+      "appStoreId": 6739746345,
+      "developer": "Daniel Ni",
+      "match": ["Daily Bible Verse Widget"],
+      "exact": true
+    },
+    "faith-lock": {
+      "name": "Faith Lock",
+      "icon": "/app-icons/faith-lock.webp",
+      "appStoreId": 6754208209,
+      "developer": "Appbiz Studio, LLC",
+      "match": ["Faith Lock: Bible Prayer Focus"],
+      "exact": true
+    }
+  },
+  "versus": {
+    "faithwall-vs-youversion": ["faithwall", "youversion"],
+    "faithwall-vs-hallow": ["faithwall", "hallow"],
+    "bible-app-vs-olive-tree": ["youversion", "olive-tree"],
+    "faithwall-vs-pray-com": ["faithwall", "pray-com"],
+    "hallow-vs-abide": ["hallow", "abide"],
+    "faithwall-vs-lectio-365": ["faithwall", "lectio-365"],
+    "faithwall-vs-bible-app": ["faithwall", "youversion"],
+    "faithwall-vs-glorify": ["faithwall", "glorify"]
+  },
+  "lists": {
+    "christian-app-comparisons": ["faithwall", "youversion", "hallow", "lectio-365"],
+    "best-bible-verse-lock-screen-apps": ["faithwall", "youversion", "glorify", "bible-gateway"],
+    "best-prayer-app-for-iphone": ["faithwall", "hallow", "lectio-365", "abide"],
+    "free-christian-apps-iphone-comparison": ["faithwall", "youversion", "lectio-365"],
+    "best-free-bible-app-iphone": ["faithwall", "youversion", "olive-tree", "bible-gateway"],
+    "best-christian-wallpaper-app-iphone": ["faithwall", "christian-wallpapers", "holywall", "saintly"],
+    "bible-memorization-apps-iphone": ["bible-memory-app", "remember-me", "verselocker", "verses"],
+    "best-christian-app-for-iphone-2026": ["faithwall", "youversion", "hallow", "lectio-365"],
+    "best-bible-study-app-iphone-2026": ["youversion", "olive-tree", "blue-letter-bible", "logos"]
+  }
+}
