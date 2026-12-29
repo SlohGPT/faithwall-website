@@ -4,6 +4,7 @@ Session journal for this repo. One entry per session, append-only, numbered in o
 
 ## Status (2026-12-29)
 
+- **Hero wording and rating (entry 109).** "FaithWall puts it on your Lock Screen" in ten languages; "4.6 on the App Store" from all countries together (143 ratings, average 4.59, rounded normally); the verse a little lower.
 - **Hero with real downloads (entry 108).** "6,300+ downloads", read at build time from the file the app reads and never lowered; store-name line gone; on small phones more of the drawn iPhone and its verse show.
 - **Site for FaithWall 3.0 online (entry 107).** Live since the release on 12-29: the drawn app on the home page in 10 languages, `/features` with four pages, `/help`, corrected daily-verse answers. The six app pages are closed to Google while new pages are paused (`src/data/appPages.json`).
 - **Site for FaithWall 3.0 prepared (entry 106).** Home: the app drawn and usable, in 10 languages. New pages `/features` with four pages under it, and `/help`, corrected answers about the daily verse, `docs/app-facts.md` as the source for product facts, queue items p113 to p117. App pictures are drawings, no screenshots.
@@ -245,6 +246,7 @@ Session journal for this repo. One entry per session, append-only, numbered in o
 - [99 — Overdue items p85 and p86, 2026-12-25](journal/99-overdue-p85-p86-2026-12-25.md): hub listing re-read, grief post folded into the anxiety post with a 308, why the verse page waits.
 - [100 — Merge gate, 2026-12-26](journal/100-merge-gate-2026-12-26.md): p108 fasting post, one verse claim fixed, merged, live, IndexNow --all.
 - [105 — App facts repaired, 2026-12-28](journal/105-app-facts-repair-2026-12-28.md): 34 translations, the widget's own list of 365 verses, new lint rule, p112 queued for the frozen page.
+- [109 — The hero again: wording, rating, verse, 2026-12-29](journal/109-hero-wording-rating-2026-12-29.md): the new positioning line; the worldwide rating and how it is rounded.
 - [108 — The hero: real downloads, more of the phone, 2026-12-29](journal/108-hero-real-downloads-2026-12-29.md): Karol's four changes; how the number is read and kept.
 - [107 — The site for FaithWall 3.0 is online, 2026-12-29](journal/107-site-for-app-3-0-online-2026-12-29.md): merged and live; six app pages kept out of Google during the new-page pause; IndexNow 171 URLs.
 - [106 — The site for FaithWall 3.0](journal/106-site-for-app-2-6.md): every page against the app map, the usable drawn app on the home page, `/features` and its four pages, `/help`, app facts file, p113 to p117.
