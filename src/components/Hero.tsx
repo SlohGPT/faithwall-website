@@ -18,7 +18,7 @@ import GlowDisc from './ui/GlowDisc';
  * Layout. Two modes, chosen in CSS only (no JS, so the prerendered HTML is the final layout):
  *
  *  - "wide" (>= 1024px wide AND landscape-ish, aspect >= 1.1): text left, phones right, the hero is exactly one
- *    viewport tall (svh) with the content centred in the space under the fixed nav. The stage height --H comes
+ *    viewport tall (svh) with the content centred in the space under the nav. The stage height --H comes
  *    from the viewport height (and is width-limited so the text column is never squeezed), so the whole front
  *    phone is always visible.
  *  - "stacked" (phones, portrait tablets, narrow windows): text first, phones underneath. The stage takes the
@@ -28,10 +28,10 @@ import GlowDisc from './ui/GlowDisc';
  * Everything in the stage is sized from --H (stage height): front phone width .412 H (height .86 H, from
  * DeviceMockup's real aspect: screen 93.2 cqw wide x 202.0 tall + 6.8 frame = W/H 0.479), back phone .36 H.
  * Nav bottom edge measured in the browser (see report): 68px below 768px, 80px at md, 92px from 1024px,
- * plus env(safe-area-inset-top) and the browser URL-bar inset.
+ * plus env(safe-area-inset-top).
  */
 const HERO_CSS = `
-.hero{--svh:1vh;--inset:calc(env(safe-area-inset-top,0px) + var(--browser-top-inset,0px));--nav:calc(4.25rem + var(--inset));--gap:clamp(.875rem,calc(var(--svh)*2.4),1.25rem)}
+.hero{--svh:1vh;--inset:env(safe-area-inset-top,0px);--nav:calc(4.25rem + var(--inset));--gap:clamp(.875rem,calc(var(--svh)*2.4),1.25rem)}
 @supports (height:1svh){.hero{--svh:1svh}}
 @media (min-width:768px){.hero{--nav:calc(5rem + var(--inset));--gap:clamp(1rem,calc(var(--svh)*2.4),1.5rem)}}
 @media (min-width:1024px){.hero{--nav:calc(5.75rem + var(--inset))}}

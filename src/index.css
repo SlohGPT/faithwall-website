@@ -97,10 +97,16 @@
 
 @layer base {
   html {
-    /* Hash-target offset: fixed navigation is ~76px tall, give breathing room
+    /* Hash-target offset: the floating navigation is ~76px tall, give breathing room
        so anchor landings don't sit under it. ScrollManager respects this via
        scrollIntoView({ block: 'start' }). */
     scroll-padding-top: 100px;
+  }
+
+  /* The bar is sticky, so without this a browser scrolls the page up to move a focused bar control out of the
+     scroll padding above. Cancels that padding for the bar's own links and buttons. */
+  .site-bar :is(a, button) {
+    scroll-margin-top: -100px;
   }
 
   body {
@@ -272,19 +278,15 @@
     .animate-fade-up-d6, .animate-fade-in-slide { animation: none; }
   }
 
-  /* Layered top padding for the fixed nav:
-       - base 1.25rem (mobile) / 1.5rem (desktop) — the design spec
-       - env(safe-area-inset-top) — covers the hardware notch when viewport-fit=cover
-       - var(--browser-top-inset) — covers the iOS Chrome / iOS 26 Liquid Glass
-         URL bar overlay (live-tracked via visualViewport in Navigation.tsx).
-     On environments where the browser reserves layout space for the URL bar
-     (Safari iOS classic, desktop) the var is 0 and the rule is a no-op. */
+  /* Top padding of the nav bar: 1.25rem (mobile) / 1.5rem (desktop) plus env(safe-area-inset-top) for the notch.
+     Nothing here may follow the scroll position or visualViewport: during an iOS pull-down both go negative, and a
+     value derived from them moves the bar and the hero apart. */
   .nav-safe-pt {
-    padding-top: calc(env(safe-area-inset-top, 0px) + var(--browser-top-inset, 0px) + 1.25rem);
+    padding-top: calc(env(safe-area-inset-top, 0px) + 1.25rem);
   }
   @media (min-width: 768px) {
     .nav-safe-pt {
-      padding-top: calc(env(safe-area-inset-top, 0px) + var(--browser-top-inset, 0px) + 1.5rem);
+      padding-top: calc(env(safe-area-inset-top, 0px) + 1.5rem);
     }
   }
 }
