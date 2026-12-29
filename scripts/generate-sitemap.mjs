@@ -20,14 +20,14 @@ const SITE = 'https://faithwall.app';
 // copy, bump that route's lastmod here IN THE SAME COMMIT (SEO-STRATEGY §6).
 // Nothing else can do it for you — the generator cannot detect the edit.
 const STATIC_ROUTES = [
-  { path: '/', lastmod: '2026-11-16', changefreq: 'weekly', priority: '1.0' },
-  // lastmod of these six = the day FaithWall 3.0 goes live; set it at the merge.
-  { path: '/features', lastmod: '2026-12-28', changefreq: 'monthly', priority: '0.7' },
-  { path: '/features/change-your-verse', lastmod: '2026-12-28', changefreq: 'monthly', priority: '0.6' },
-  { path: '/features/daily-verse', lastmod: '2026-12-28', changefreq: 'monthly', priority: '0.6' },
-  { path: '/features/wallpapers', lastmod: '2026-12-28', changefreq: 'monthly', priority: '0.6' },
-  { path: '/features/widgets', lastmod: '2026-12-28', changefreq: 'monthly', priority: '0.6' },
-  { path: '/help', lastmod: '2026-12-28', changefreq: 'monthly', priority: '0.6' },
+  { path: '/', lastmod: '2026-12-29', changefreq: 'weekly', priority: '1.0' },
+  // FaithWall 3.0 went live on 2026-12-29: the home page and these six carry that day.
+  { path: '/features', lastmod: '2026-12-29', changefreq: 'monthly', priority: '0.7' },
+  { path: '/features/change-your-verse', lastmod: '2026-12-29', changefreq: 'monthly', priority: '0.6' },
+  { path: '/features/daily-verse', lastmod: '2026-12-29', changefreq: 'monthly', priority: '0.6' },
+  { path: '/features/wallpapers', lastmod: '2026-12-29', changefreq: 'monthly', priority: '0.6' },
+  { path: '/features/widgets', lastmod: '2026-12-29', changefreq: 'monthly', priority: '0.6' },
+  { path: '/help', lastmod: '2026-12-29', changefreq: 'monthly', priority: '0.6' },
   { path: '/random-bible-verse', lastmod: '2026-12-18', changefreq: 'monthly', priority: '0.7' },
   { path: '/bible-verse-wallpaper-maker', lastmod: '2026-12-19', changefreq: 'monthly', priority: '0.8' },
   { path: '/bible-verse-of-the-day', lastmod: '2026-12-19', changefreq: 'daily', priority: '0.7' },

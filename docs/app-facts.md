@@ -2,7 +2,7 @@
 
 The source for every sentence this site writes about the app. It is the public short form of the app map that is made from the app's code; the full map lives in the private app documentation (`docs/app-maps/FaithWall.md` in the ASO repo). If the two differ, or something is missing here, ask before writing. Never fill a gap with a guess.
 
-- **App version:** 3.0. Numbers that also sit in `src/data/facts.json` (translations, app languages, minimum iOS) must match it.
+- **App version:** 3.0 (build 34), in the App Store since 29 December 2026. Numbers that also sit in `src/data/facts.json` (translations, app languages, minimum iOS) must match it.
 - **When a new version ships:** this file changes first, then the skill's Product facts, then the pages.
 - Price, subscription and offers are never written on the site (legal pages only).
 
@@ -80,7 +80,7 @@ Widget way: no Wallpapers, Text Style, Wallpaper Settings or "Wallpaper not show
 ## Help
 
 - Messages go to Karol, who built the app; up to five a day from inside the app.
-- The line under the verse on Home: "On your Lock Screen" or "Not there? Fix it". Or Settings, "Wallpaper not showing?". The app tries again, names one cause and gives one button.
+- The line under the verse on Home: "On your Lock Screen" or "Not there? Fix it". Or Settings, "Wallpaper not showing?". The app tries again, names one cause and gives one button. Widget way: the same places open the widget steps instead.
 - The causes: a shortcut that is missing or doubled, the Shortcuts app missing, "Don't Allow" was tapped, it stopped halfway, nothing came back, another Lock Screen in front, Photos not allowed (iOS 15). If nothing helps: the widget, or a message to Karol.
 - Settings, Help: the check "Wallpaper not showing?" with "Open the setup guide", short answers to common questions, and "Email us".
 - Words blurry while the iPhone rests (Always On display): Settings, Display & Brightness, Always On Display: Show Wallpaper on, Blur Wallpaper Photo off.

@@ -84,6 +84,7 @@ export default function AppHelp() {
             </div>
           ))}
         </dl>
+        <p>If you use the widget, the app’s help shows you the widget steps again.</p>
       </AppSection>
 
       <AppSection id="ios-27-26" title="Set-up on iOS 27 and iOS 26">
