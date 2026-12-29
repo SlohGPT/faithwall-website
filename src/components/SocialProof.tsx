@@ -1,6 +1,7 @@
 import { useRef, useEffect, useState } from 'react';
 import { armOnApproach, belowTheFold, neverHide } from '../lib/revealObserver';
 import facts from '../data/facts.json';
+import { USER_FLOOR } from '../data/userCount';
 import en from '../data/i18n/en/home.json';
 import { useCopy, useNumberFormat } from '../i18n/LangContext';
 import { localNumber, type NumberFormat } from '../i18n/format';
@@ -8,14 +9,12 @@ import GlassCard from './ui/GlassCard';
 import Reveal from './ui/Reveal';
 import GlowDisc from './ui/GlowDisc';
 
-// Every stat here must be verifiable and comes from facts.json: userFloor is the
-// 1,000+ users floor the hero and FinalCTA also show (RevenueCat new customers,
-// confirmed by Karol 2026-11-17; this repo is public, so no raw figures here),
-// translationCount = translations in the verse picker, and the rating is the US
+// Every stat here must be verifiable: the first one is the downloads figure the hero and FinalCTA also show
+// (data/userCount.ts), the others come from facts.json: translationCount = translations in the verse picker, and the rating is the US
 // App Store value, shown only while facts.rating.show is true
 // (scripts/check-facts.mjs keeps it current). No survey percentages without a source.
 const STATS: { id: keyof typeof en.stats; value: number; suffix?: string; decimals?: number }[] = [
-  { id: 'installed', value: facts.userFloor, suffix: '+' },
+  { id: 'installed', value: USER_FLOOR, suffix: '+' },
   { id: 'translations', value: facts.translationCount },
   ...(facts.rating.show ? [{ id: 'rating' as const, value: Number(facts.rating.value), decimals: 1 }] : []),
 ];

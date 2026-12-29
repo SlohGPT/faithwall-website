@@ -10,9 +10,9 @@
   "widgetMinIOS": "16.0",
   "translationCount": 34,
   "uiLanguageCount": 10,
-  "userFloor": 1000,
-  "userFloorText": "1,000+",
-  "userFloorSource": "RevenueCat new customers; Karol confirmed the 1,000+ floor on 2026-11-17. Public repo: floor only, no raw figures.",
+  "userFloor": 6300,
+  "userFloorText": "6,300+",
+  "userFloorSource": "Apple first downloads as published at https://notewall.info/user-counts.json (field faithwall), rounded down to the hundred (Karol, 2026-12-29). This is the last known number; the build reads today's and only raises it (scripts/user-count.mjs). Public repo: floor only, no raw figures.",
   "installLine": "Free to download.",
   "rating": {
     "value": "4.5",

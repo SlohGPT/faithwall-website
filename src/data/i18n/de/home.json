@@ -41,7 +41,7 @@
       "text": "Kommet her zu mir alle, die ihr mühselig und beladen seid, so will ich euch erquicken!"
     }
   ],
-  "usedBy": "Von {users} Menschen genutzt",
+  "usedBy": "{users} Downloads",
   "getFaithWall": "FaithWall laden",
   "hero": {
     "title": {

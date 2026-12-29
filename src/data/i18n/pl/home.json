@@ -41,7 +41,7 @@
       "text": "Przyjdźcie do mnie wszyscy, którzy jesteście spracowani i obciążeni, a ja wam dam odpoczynek."
     }
   ],
-  "usedBy": "Z aplikacji korzysta {users} osób",
+  "usedBy": "{users} pobrań",
   "getFaithWall": "Pobierz FaithWall",
   "hero": {
     "title": {
