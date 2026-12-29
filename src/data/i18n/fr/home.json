@@ -5,7 +5,7 @@
     "imageAlt": "FaithWall — des versets bibliques sur l’écran verrouillé de ton iPhone"
   },
   "schema": {
-    "appDescription": "FaithWall est une app iOS qui affiche un verset biblique sur l’écran verrouillé de l’iPhone, en fond d’écran ou dans un widget. Tu choisis ton verset et tu vois la Parole chaque fois que tu regardes ton téléphone. Téléchargement gratuit.",
+    "appDescription": "FaithWall est une app iOS qui met un verset biblique sur l’écran verrouillé de ton iPhone, en grand ou dans un widget. Tu choisis ton verset et tu vois la Parole chaque fois que tu regardes ton téléphone. Téléchargement gratuit.",
     "offerDescription": "Téléchargement gratuit.",
     "operatingSystem": "iOS {minIOS} ou version ultérieure"
   },
@@ -48,7 +48,7 @@
       "lead": "Ton verset biblique",
       "accent": "sur l’écran verrouillé"
     },
-    "sub": "Choisis n’importe quel verset, dans {translations} traductions : FaithWall l’affiche en fond d’écran sur l’écran verrouillé de ton iPhone. Change-le quand tu veux.",
+    "sub": "Choisis n’importe quel verset, dans {translations} traductions : FaithWall l’affiche sur ton écran verrouillé. Change-le quand tu veux.",
     "listedAs": "Référencée sur l’App Store sous le nom {storeName}",
     "stageLabel": "Exemple FaithWall : un écran verrouillé d’iPhone avec un verset biblique choisi, et un widget d’écran d’accueil qui affiche ton verset (il peut afficher d’autres versets si tu actives « Rotation automatique des versets »)",
     "labels": {
@@ -68,7 +68,7 @@
   "stats": {
     "installed": "Personnes ont installé FaithWall",
     "translations": "Traductions de la Bible au choix",
-    "rating": "Note sur l’App Store américain"
+    "rating": "Note sur l’App Store"
   },
   "features": {
     "eyebrow": "Fonctionnalités",
@@ -79,7 +79,7 @@
     "tiles": {
       "lockScreen": {
         "title": "Le verset qu’il te faut, sur ton écran verrouillé",
-        "text": "Choisis un verset par livre, chapitre et verset, ou cherche-le, dans {translations} traductions. FaithWall en fait ton fond d’écran, et il reste en place jusqu’à ce que tu en choisisses un autre. Avec iOS 27, tu peux aussi activer un nouveau verset chaque matin."
+        "text": "Choisis un verset par livre, chapitre et verset, ou cherche-le, dans {translations} traductions. FaithWall l’affiche sur ton écran verrouillé, et il reste en place jusqu’à ce que tu en choisisses un autre. Avec iOS 27, tu peux aussi activer un nouveau verset chaque matin."
       },
       "widget": {
         "title": "Un widget qui affiche ton verset",

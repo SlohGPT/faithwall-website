@@ -5,7 +5,7 @@
     "imageAlt": "FaithWall: versetti biblici sulla schermata di blocco del tuo iPhone"
   },
   "schema": {
-    "appDescription": "FaithWall è un’app per iPhone che mostra sulla schermata di blocco il versetto biblico che scegli tu, come sfondo o come widget. Scegli il tuo versetto e ritrova la Parola ogni volta che guardi il telefono. Download gratuito.",
+    "appDescription": "FaithWall è un’app per iPhone che mette sulla schermata di blocco il versetto biblico che scegli tu, in grande o come widget. Scegli il tuo versetto e ritrova la Parola ogni volta che guardi il telefono. Download gratuito.",
     "offerDescription": "Download gratuito.",
     "operatingSystem": "iOS {minIOS} o versioni successive"
   },
@@ -48,7 +48,7 @@
       "lead": "Versetti biblici",
       "accent": "sulla tua schermata di blocco"
     },
-    "sub": "Scegli un versetto qualsiasi tra {translations} traduzioni e FaithWall lo imposta come sfondo della schermata di blocco del tuo iPhone. Lo cambi quando vuoi.",
+    "sub": "Scegli un versetto qualsiasi tra {translations} traduzioni e FaithWall te lo mette sulla schermata di blocco. Lo cambi quando vuoi.",
     "listedAs": "Sull’App Store si chiama {storeName}",
     "stageLabel": "Esempio di FaithWall: la schermata di blocco di un iPhone con un versetto biblico scelto e un widget sulla schermata Home che mostra il tuo versetto (può mostrare altri versetti se attivi «Ruota i versetti automaticamente»)",
     "labels": {
@@ -68,7 +68,7 @@
   "stats": {
     "installed": "Persone hanno installato FaithWall",
     "translations": "Traduzioni della Bibbia tra cui scegliere",
-    "rating": "Valutazione sull’App Store USA"
+    "rating": "Valutazione sull’App Store"
   },
   "features": {
     "eyebrow": "Funzioni",
@@ -79,7 +79,7 @@
     "tiles": {
       "lockScreen": {
         "title": "Il versetto che ti serve, sulla schermata di blocco",
-        "text": "Scegli un versetto per libro, capitolo e versetto, oppure cercalo, tra {translations} traduzioni. FaithWall lo imposta come sfondo e il versetto resta lì finché non ne scegli un altro. Con iOS 27 puoi anche attivarne uno nuovo ogni mattina."
+        "text": "Scegli un versetto per libro, capitolo e versetto, oppure cercalo, tra {translations} traduzioni. FaithWall te lo mette sulla schermata di blocco, e il versetto resta lì finché non ne scegli un altro. Con iOS 27 puoi anche attivarne uno nuovo ogni mattina."
       },
       "widget": {
         "title": "Un widget con il tuo versetto",

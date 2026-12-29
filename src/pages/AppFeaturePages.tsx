@@ -92,7 +92,7 @@ export function DailyVerseFeature() {
     <AppPage
       path="/features/daily-verse"
       title="The Daily Verse in FaithWall: iOS 27 and Older"
-      description="On iOS 27, FaithWall can put a new Bible verse on your wallpaper at 6:00 every morning. How you switch it on once, and what changes on older iPhones."
+      description="On iOS 27, FaithWall can put a new Bible verse on your Lock Screen at 6:00 every morning. How you switch it on once, and what changes on older iPhones."
       crumb="Daily verse"
       parent={PARENT}
       h1="A new verse every morning"

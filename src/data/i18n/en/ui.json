@@ -56,7 +56,7 @@
   "appStore": {
     "badgeAlt": "Download on the App Store",
     "getOnAppStore": "Get FaithWall on the App Store",
-    "rating": "{rating} on the {storefront} App Store"
+    "rating": "{rating} on the App Store"
   },
   "install": {
     "cardLabel": "Get FaithWall on iPhone",

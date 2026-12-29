@@ -56,7 +56,7 @@
   "appStore": {
     "badgeAlt": "Загрузите в App Store",
     "getOnAppStore": "Скачать FaithWall в App Store",
-    "rating": "{rating} в App Store ({storefront})"
+    "rating": "{rating} в App Store"
   },
   "install": {
     "cardLabel": "Установите FaithWall на iPhone",

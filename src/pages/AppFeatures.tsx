@@ -55,7 +55,7 @@ export default function AppFeatures() {
           Bible, or write your own words.
         </Row>
         <Row id="every-day" title="A new verse every morning" phone={<DailyVerse />} more={['/features/daily-verse', 'How the daily verse works']}>
-          On iOS 27, a new verse can be on your wallpaper at 6:00 every morning. You switch it on once. On older versions the
+          On iOS 27, a new verse can be on your Lock Screen at 6:00 every morning. You switch it on once. On older versions the
           widget changes by itself.
         </Row>
         <Row id="pictures" title="Pictures that fit the words" phone={<FaithWallpapers />} more={['/features/wallpapers', 'See the wallpapers']}>

@@ -5,7 +5,7 @@
     "imageAlt": "FaithWall – Bibelverse auf dem Sperrbildschirm deines iPhones"
   },
   "schema": {
-    "appDescription": "FaithWall ist eine iOS-App, die einen Bibelvers auf dem iPhone-Sperrbildschirm zeigt, als Hintergrundbild oder im Widget. Du wählst deinen Vers selbst und siehst Gottes Wort jedes Mal, wenn du auf dein Handy schaust. Kostenloser Download.",
+    "appDescription": "FaithWall ist eine iOS-App, die einen Bibelvers auf deinen iPhone-Sperrbildschirm bringt, groß oder als Widget. Du wählst deinen Vers selbst und siehst Gottes Wort jedes Mal, wenn du auf dein Handy schaust. Kostenloser Download.",
     "offerDescription": "Kostenloser Download.",
     "operatingSystem": "iOS {minIOS} oder neuer"
   },
@@ -48,7 +48,7 @@
       "lead": "Dein Bibelvers",
       "accent": "auf dem Sperrbildschirm"
     },
-    "sub": "Wähle einen beliebigen Vers aus {translations} Übersetzungen, und FaithWall macht ihn zum Hintergrundbild deines iPhone-Sperrbildschirms. Wechsle ihn, wann immer du willst.",
+    "sub": "Wähle einen beliebigen Vers aus {translations} Übersetzungen, und FaithWall bringt ihn auf deinen Sperrbildschirm. Wechsle ihn, wann immer du willst.",
     "listedAs": "Im App Store unter dem Namen {storeName}",
     "stageLabel": "FaithWall-Beispiel: ein iPhone-Sperrbildschirm mit einem gewählten Bibelvers und ein Home-Bildschirm-Widget, das deinen Vers zeigt (es kann andere Verse zeigen, wenn du „Verse automatisch wechseln“ einschaltest)",
     "labels": {
@@ -68,7 +68,7 @@
   "stats": {
     "installed": "Menschen haben FaithWall installiert",
     "translations": "Bibelübersetzungen zur Auswahl",
-    "rating": "Bewertung im US-App-Store"
+    "rating": "Bewertung im App Store"
   },
   "features": {
     "eyebrow": "Funktionen",
@@ -79,7 +79,7 @@
     "tiles": {
       "lockScreen": {
         "title": "Der Vers, den du brauchst, auf deinem Sperrbildschirm",
-        "text": "Wähle einen Vers nach Buch, Kapitel und Vers oder suche danach, in {translations} Übersetzungen. FaithWall legt ihn als Hintergrundbild fest, und er bleibt, bis du einen anderen wählst. Unter iOS 27 kannst du auch jeden Morgen einen neuen Vers einschalten."
+        "text": "Wähle einen Vers nach Buch, Kapitel und Vers oder suche danach, in {translations} Übersetzungen. FaithWall bringt ihn auf deinen Sperrbildschirm, und dort bleibt er, bis du einen anderen wählst. Unter iOS 27 kannst du auch jeden Morgen einen neuen Vers einschalten."
       },
       "widget": {
         "title": "Ein Widget, das deinen Vers zeigt",
