@@ -190,8 +190,12 @@ function PhoneStage({ enter }: { enter: boolean }) {
               <div aria-hidden="true" className="hero-rim" />
             </div>
             <picture className="hero-candle" data-hero-candle>
-              <source media={WIDE} srcSet="/app/hero/candle.webp" />
-              <img src={EMPTY} alt="" width={640} height={1336} decoding="async" />
+              <source
+                media={WIDE}
+                srcSet="/app/hero/pillar-720.webp 720w, /app/hero/pillar-1157.webp 1157w"
+                sizes="(min-width:1024px) 300px, 230px"
+              />
+              <img src={EMPTY} alt="" width={1157} height={2043} decoding="async" />
             </picture>
             <div aria-hidden="true" className="hero-flame" />
           </div>
