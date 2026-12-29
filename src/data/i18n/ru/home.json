@@ -41,7 +41,8 @@
       "text": "Придите ко Мне все труждающиеся и обремененные, и Я успокою вас"
     }
   ],
-  "usedBy": "{users} загрузок",
+  "usedBy": "{users} верующих",
+  "usedByOne": "{users} верующий",
   "getFaithWall": "Скачать FaithWall",
   "hero": {
     "title": {

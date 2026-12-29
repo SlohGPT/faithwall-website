@@ -41,7 +41,8 @@
       "text": "Venez à moi, vous tous qui vous fatiguez et qui êtes chargés, et moi, je vous donnerai du repos."
     }
   ],
-  "usedBy": "{users} téléchargements",
+  "usedBy": "{users} croyants",
+  "usedByOne": "{users} croyant",
   "getFaithWall": "Obtenir FaithWall",
   "hero": {
     "title": {

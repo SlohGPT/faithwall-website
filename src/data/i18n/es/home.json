@@ -41,7 +41,8 @@
       "text": "Venid á mí todos los que estáis trabajados y cargados, que yo os haré descansar."
     }
   ],
-  "usedBy": "{users} descargas",
+  "usedBy": "{users} creyentes",
+  "usedByOne": "{users} creyente",
   "getFaithWall": "Descargar FaithWall",
   "hero": {
     "title": {

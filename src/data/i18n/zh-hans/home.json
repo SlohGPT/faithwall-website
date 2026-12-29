@@ -41,7 +41,8 @@
       "text": "凡劳苦担重担的人可以到我这里来，我就使你们得安息。"
     }
   ],
-  "usedBy": "下载量{users}",
+  "usedBy": "{users}位信徒",
+  "usedByOne": "{users}位信徒",
   "getFaithWall": "下载FaithWall",
   "hero": {
     "title": {

@@ -41,7 +41,8 @@
       "text": "수고하고 무거운 짐진 자들아 다 내게로 오라 내가 너희를 쉬게 하리라"
     }
   ],
-  "usedBy": "다운로드 {users}",
+  "usedBy": "성도 {users}명",
+  "usedByOne": "성도 {users}명",
   "getFaithWall": "FaithWall 받기",
   "hero": {
     "title": {

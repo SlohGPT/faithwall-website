@@ -3,10 +3,10 @@ import { BookOpen, ChevronRight, Languages, Smartphone } from 'lucide-react';
 import AppStoreButton, { CTA_BUTTON_CLASS } from './AppStoreButton';
 import { RatingLine } from './AppNudge';
 import facts from '../data/facts.json';
-import { USER_FLOOR, USER_FLOOR_TEXT } from '../data/userCount';
+import { USER_COUNT, USER_COUNT_TEXT, proofLine } from '../data/userCount';
 import en from '../data/i18n/en/home.json';
 import { useShowcaseVerses } from '../data/showcaseVerses';
-import { useAppStoreUrl, useCopy, useNumberFormat } from '../i18n/LangContext';
+import { useAppStoreUrl, useCopy, useNumberFormat, useLang } from '../i18n/LangContext';
 import { fill, localNumber, splitAt } from '../i18n/format';
 import AppLockScreen from './showcase/AppLockScreen';
 import HomeScreenPhone from './showcase/HomeScreen';
@@ -258,7 +258,8 @@ export default function Hero() {
   const home = useCopy('home', en);
   const t = home.hero;
   const nf = useNumberFormat();
-  const users = nf ? `${localNumber(USER_FLOOR, 0, nf)}+` : USER_FLOOR_TEXT;
+  const users = nf ? localNumber(USER_COUNT, 0, nf) : USER_COUNT_TEXT;
+  const lang = useLang();
   const storeUrl = useAppStoreUrl()('web-home-hero');
   // the longer of the title's two lines sets its size on phones, so neither line wraps
   const chars = Math.max(t.title.lead.length, t.title.accent.length);
@@ -293,7 +294,7 @@ export default function Hero() {
                   />
                 ))}
               </div>
-              <span className="text-base font-medium text-white/70">{fill(home.usedBy, { users })}</span>
+              <span className="text-base font-medium text-white/70">{fill(proofLine(home, lang.code), { users })}</span>
             </div>
 
             <h1 className={`hero-h1 font-bold tracking-tight text-white${rise('[--n:1]')}`}>
