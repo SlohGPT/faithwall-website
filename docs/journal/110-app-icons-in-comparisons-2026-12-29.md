@@ -25,6 +25,10 @@ Karol: "in blogs like this don't be afraid to use logos, no? Either both or just
 
 - Asking for `/app-icons/youversion.webp` before the deploy was ready left Vercel's edge holding a 404 for that address: the `*.webp` header rule in `vercel.json` gives a one-year immutable cache to a 404 too. The file is now `youversion-bible.webp`. Do not ask for a new image address until its deploy is live.
 
+## Live
+
+Merged and pushed to main from the MacBook (the mini's keychain is locked over SSH). Checked on faithwall.app at 390 and 1280 px: two versus pages, a list article, the comparisons guide, its German version, the lock-screen apps page and the free-apps article answer 200; every icon file answers 200; no broken icon, no console errors, no sideways scrolling; layout shift 0 except one first load at 0.02. IndexNow `--all` sent.
+
 ## No icon (no sure match)
 
 - "Bible Verse Lock Screen: Faith App": the store has "Bible Verse Lock Screen: Faith" (Donald Latumahina), the page names no developer.
