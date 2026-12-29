@@ -59,7 +59,7 @@ function Bar({ title, onBack, onClose }: { title?: string; onBack: () => void; o
     <div className="fwd-bar">
       <button type="button" className="fwd-icon" onClick={onBack} aria-label={t.back}><Back /></button>
       <p className="fwd-bar-title">{title}</p>
-      <button type="button" className="fwd-icon" onClick={onClose} aria-label={t.close}><Close /></button>
+      <button type="button" className="tap fwd-icon" onClick={onClose} aria-label={t.close}><Close /></button>
     </div>
   );
 }
@@ -164,7 +164,7 @@ function Choose({ onPick, onList, onWrite, onOther, onClose }: { onPick: (v: Dem
             <p className="fwd-title">{t.change}</p>
             <p className="fwd-sub">{t.tapOne}</p>
           </div>
-          <button type="button" className="fwd-icon fwd-icon-dark" onClick={onClose} aria-label={t.close}><Close /></button>
+          <button type="button" className="tap fwd-icon fwd-icon-dark" onClick={onClose} aria-label={t.close}><Close /></button>
         </div>
         <div className="fwd-search">
           <button type="button" className="fwd-field" onClick={onOther}><Search /><span>{t.example}</span></button>

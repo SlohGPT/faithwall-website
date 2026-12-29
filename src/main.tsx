@@ -11,6 +11,9 @@ import './index.css';
 const postRoute = /^\/blog\/([^/]+)\/?$/.exec(window.location.pathname);
 if (postRoute) void preloadPost(postRoute[1]);
 
+// iOS shows :active (the press state) only on pages that listen for touches.
+document.addEventListener('touchstart', () => {}, { passive: true });
+
 const container = document.getElementById('root')!;
 
 const tree = (

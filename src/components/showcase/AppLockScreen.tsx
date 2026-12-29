@@ -17,7 +17,6 @@ export default function AppLockScreen({
   textColor,
   fade = 800,
   bold = false,
-  veil = false,
 }: {
   verse: ShowcaseVerse;
   wallpaper?: WallpaperVariant;
@@ -28,8 +27,6 @@ export default function AppLockScreen({
   fade?: number;
   /** The hero: the verse higher, larger and full white, readable on a small phone. */
   bold?: boolean;
-  /** A dark layer over the wallpaper, invisible until motion.css lifts it (the screen waking up). */
-  veil?: boolean;
 }) {
   const today = useLockDate();
   return (
@@ -45,7 +42,6 @@ export default function AppLockScreen({
       <CrossFade value={wallpaper} duration={fade}>
         {(w) => <Wallpaper variant={w} />}
       </CrossFade>
-      {veil && <div className="lc-veil" />}
       <CrossFade value={verse} duration={fade}>
         {(v) => <AppLockVerse text={v.text} reference={v.reference} color={textColor} onPhoto={wallpaper.startsWith('photo:')} bold={bold} />}
       </CrossFade>

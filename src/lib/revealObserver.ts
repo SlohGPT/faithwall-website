@@ -12,7 +12,6 @@ type Fire = (instant: boolean) => void;
 
 const armed = new Map<Element, Fire>();
 let io: IntersectionObserver | null = null;
-let lateIo: IntersectionObserver | null = null;
 let scrollTimer: number | undefined;
 let listening = false;
 let restored = false; // a back/forward cache restore happened: nothing arms any more
@@ -22,7 +21,6 @@ function fire(el: Element, instant: boolean) {
   if (!cb) return;
   armed.delete(el);
   io?.unobserve(el);
-  lateIo?.unobserve(el);
   cb(instant);
   if (armed.size === 0) stopListening();
 }
@@ -62,23 +60,20 @@ function stopListening() {
   window.removeEventListener('pageshow', onPageShow);
 }
 
-function create(rootMargin: string): IntersectionObserver {
-  return new IntersectionObserver(
-    (entries) => {
-      for (const e of entries) {
-        // Fully above the viewport counts too (a flick that jumped past it): it must never stay hidden.
-        const above = !!e.rootBounds && e.boundingClientRect.top < e.rootBounds.top;
-        if (e.isIntersecting || above) fire(e.target, e.boundingClientRect.top < window.innerHeight);
-      }
-    },
-    { rootMargin, threshold: 0 },
-  );
-}
-
-/** `late`: fire once the block is a little inside the viewport, for entrances that are meant to be seen. */
-function observer(late: boolean): IntersectionObserver {
-  if (late) return (lateIo ??= create('0px 0px -8% 0px'));
-  return (io ??= create('0px 0px 15% 0px'));
+function observer(): IntersectionObserver {
+  if (!io) {
+    io = new IntersectionObserver(
+      (entries) => {
+        for (const e of entries) {
+          // Fully above the viewport counts too (a flick that jumped past it): it must never stay hidden.
+          const above = !!e.rootBounds && e.boundingClientRect.top < e.rootBounds.top;
+          if (e.isIntersecting || above) fire(e.target, e.boundingClientRect.top < window.innerHeight);
+        }
+      },
+      { rootMargin: '0px 0px 15% 0px', threshold: 0 },
+    );
+  }
+  return io;
 }
 
 /** True when content must never be hidden or reset: no observer, reduced motion, a #hash landing, a back/forward load. */
@@ -100,14 +95,13 @@ export function belowTheFold(el: Element): boolean {
  * `instant` is true when the element is already inside the viewport at that moment (skip any stagger delay).
  * Returns a disarm function.
  */
-export function armOnApproach(el: Element, cb: Fire, late = false): () => void {
+export function armOnApproach(el: Element, cb: Fire): () => void {
   armed.set(el, cb);
   startListening();
-  observer(late).observe(el);
+  observer().observe(el);
   return () => {
     armed.delete(el);
     io?.unobserve(el);
-    lateIo?.unobserve(el);
     if (armed.size === 0) stopListening();
   };
 }

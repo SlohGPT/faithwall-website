@@ -1,4 +1,3 @@
-import type { CSSProperties } from 'react';
 import { useShowcaseVerses } from '../../data/showcaseVerses';
 import { APP_PHOTOS, type AppPhotoId } from '../../data/appPhotos';
 import AppLockScreen from './AppLockScreen';
@@ -19,8 +18,8 @@ export default function PhotoLockScreens({
   return (
     <div aria-hidden="true" className="mx-auto flex max-w-3xl items-start justify-center sm:gap-[3%]">
       {photos.map((id, i) => (
-        <div key={id} style={{ '--i': i } as CSSProperties} className={`lc-up w-[36%] max-w-[230px] sm:w-[30%] ${i === 1 ? 'relative z-10 -mx-[4%] sm:mx-0' : 'mt-6 sm:mt-10'}`}>
-          <AppLockScreen verse={verses[order[i]]} wallpaper={`photo:${APP_PHOTOS[id].file}`} veil />
+        <div key={id} className={`w-[36%] max-w-[230px] sm:w-[30%] ${i === 1 ? 'relative z-10 -mx-[4%] sm:mx-0' : 'mt-6 sm:mt-10'}`}>
+          <AppLockScreen verse={verses[order[i]]} wallpaper={`photo:${APP_PHOTOS[id].file}`} />
         </div>
       ))}
     </div>

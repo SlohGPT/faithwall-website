@@ -33,7 +33,7 @@ export default function TestimonialsAndFAQ() {
                             const index = faq.index;
                             const open = openIndex === index;
                             return (
-                                <Reveal key={index} delay={Math.min(index, 4) * 0.07}>
+                                <Reveal key={index} delay={Math.min(index, 3) * 0.06} y={12}>
                                     <GlassCard
                                         className={`overflow-hidden !rounded-2xl transition-colors duration-300 ${
                                             open ? '!border-brand/40 !bg-white/[0.05]' : 'hover:!border-white/15'
@@ -47,9 +47,7 @@ export default function TestimonialsAndFAQ() {
                                             aria-controls={`faq-answer-${index}`}
                                         >
                                             <span className={`flex items-center gap-3 font-medium transition-colors ${open ? 'text-white' : 'text-white/80 group-hover:text-white'}`}>
-                                                <span className="lc-draw contents">
-                                                    <FaqIcon index={index} />
-                                                </span>
+                                                <FaqIcon index={index} />
                                                 {faq.q}
                                             </span>
                                             <span
@@ -71,7 +69,7 @@ export default function TestimonialsAndFAQ() {
                                                 gridTemplateRows: open ? '1fr' : '0fr',
                                                 opacity: open ? 1 : 0,
                                                 visibility: open ? 'visible' : 'hidden',
-                                                transition: `grid-template-rows 300ms ease, opacity 300ms ease, visibility 0s linear ${open ? '0s' : '300ms'}`,
+                                                transition: `grid-template-rows 260ms cubic-bezier(.22,1,.36,1), opacity 200ms ease-out, visibility 0s linear ${open ? '0s' : '260ms'}`,
                                             }}
                                         >
                                             <div className="min-h-0 overflow-hidden">

@@ -1,4 +1,3 @@
-import type { CSSProperties } from 'react';
 import AppStoreButton, { CTA_BUTTON_CLASS } from './AppStoreButton';
 import InstallHandoff from './InstallHandoff';
 import { USER_FLOOR, USER_FLOOR_TEXT } from '../data/userCount';
@@ -22,8 +21,8 @@ export default function FinalCTA() {
   return (
     <section className="section-space relative bg-surface">
       <div className="container-main">
-        <Reveal kind="group">
-          <div className="lc-pic relative overflow-hidden rounded-[2rem] border border-brand/30 bg-surface-elevated">
+        <Reveal>
+          <div className="relative overflow-hidden rounded-[2rem] border border-brand/30 bg-surface-elevated">
             {/* coded backdrop: brand glow, faint crosses, a Lock Screen on the right */}
             <div aria-hidden="true" className="pointer-events-none absolute inset-0">
               <div className="absolute inset-0 bg-gradient-to-br from-brand/20 via-surface-card to-surface-elevated" />
@@ -35,12 +34,9 @@ export default function FinalCTA() {
             <div className="relative grid items-center gap-10 px-8 pt-16 sm:px-12 sm:pt-20 lg:grid-cols-[minmax(0,1.15fr)_minmax(0,0.85fr)] lg:gap-6 lg:px-20 lg:py-24">
               <div className="max-w-xl">
                 <h2 className="mb-6 text-3xl font-bold leading-tight tracking-tight text-white sm:text-4xl lg:text-5xl">
-                  <span className="lc-line" style={{ '--i': 2 } as CSSProperties}>
-                    <span>{t.title.lead}</span>
-                  </span>{' '}
-                  <span className="lc-line" style={{ '--i': 3 } as CSSProperties}>
-                    <span className="text-white/40">{t.title.accent}</span>
-                  </span>
+                  {t.title.lead}
+                  <br />
+                  <span className="text-white/40">{t.title.accent}</span>
                 </h2>
                 <p className="mb-8 text-lg leading-relaxed text-white/60">
                   {t.text}
@@ -68,7 +64,7 @@ export default function FinalCTA() {
 
               {/* the phone is cropped by the card's bottom edge */}
               <div aria-hidden="true" className="relative mx-auto h-[19rem] w-full max-w-[15rem] overflow-hidden sm:h-[22rem] lg:mx-0 lg:ml-auto lg:h-[26rem] lg:self-end lg:-mb-24 lg:max-w-[16rem]">
-                <div className="lc-up absolute inset-x-0 top-0 lg:top-4" style={{ '--i': 4 } as CSSProperties}>
+                <div className="absolute inset-x-0 top-0 lg:top-4">
                   <AppLockScreen verse={verses[4]} wallpaper="night" />
                 </div>
               </div>

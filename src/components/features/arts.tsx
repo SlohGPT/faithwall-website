@@ -22,24 +22,9 @@ export function LockScreensArt() {
   const verses = useShowcaseVerses();
   return (
     <div aria-hidden="true" className="absolute inset-0 flex items-start justify-center px-[2%] sm:gap-[3%]">
-      {LOCKS.map((l, i) => (
+      {LOCKS.map((l) => (
         <div key={l.wallpaper} className={`w-[35%] max-w-[240px] sm:w-[30%] ${l.className}`}>
-          <div className="lc-up relative" style={{ '--i': i } as CSSProperties}>
-            {i === 1 ? (
-              <>
-                <div className="lc-landing">
-                  <AppLockScreen verse={verses[l.verse]} wallpaper={l.wallpaper} />
-                </div>
-                {/* the verse as the app's list shows it, on its way onto this Lock Screen (motion.css) */}
-                <div className="lc-drop">
-                  <b>{verses[l.verse].reference}</b>
-                  <span>{verses[l.verse].text}</span>
-                </div>
-              </>
-            ) : (
-              <AppLockScreen verse={verses[l.verse]} wallpaper={l.wallpaper} />
-            )}
-          </div>
+          <AppLockScreen verse={verses[l.verse]} wallpaper={l.wallpaper} />
         </div>
       ))}
     </div>
@@ -105,14 +90,14 @@ export function WidgetsArt() {
     <div ref={ref} aria-hidden="true" className="absolute inset-0 flex items-start justify-center px-3 pt-4 sm:px-4">
       <div className="flex w-full max-w-[420px] items-start justify-center gap-[3%]">
         {/* Home Screen: small widget, app name under it */}
-        <div className="lc-up w-[48%]" style={{ '--i': 1 } as CSSProperties}>
+        <div className="w-[48%]">
           <span className={caption}>{t.homeScreen}</span>
           <DeviceMockup device="iphone" width={1290} height={2796} showUi uiTone="light" dateLabel="" variant="showcase" ui="home">
             <SmallWidgetHome verse={verse} />
           </DeviceMockup>
         </div>
         {/* Lock Screen: the clock, the accessory-rectangular widget under it */}
-        <div className="lc-up w-[48%]" style={{ '--i': 2 } as CSSProperties}>
+        <div className="w-[48%]">
           <span className={caption}>{t.lockScreen}</span>
           <LockWidgetPhone verse={verse} />
         </div>
@@ -128,12 +113,12 @@ export function ReminderArt() {
   const date = useLockDate();
   return (
     <div aria-hidden="true" className="absolute inset-0 flex justify-center px-4 pt-4 sm:px-6">
-      <div className="lc-up w-[66%] max-w-[250px]" style={{ '--i': 1 } as CSSProperties}>
+      <div className="w-[66%] max-w-[250px]">
         <DeviceMockup device="iphone" width={1290} height={2796} showUi uiTone="light" dateLabel={date} variant="showcase">
           <Wallpaper variant="photo:evening-shore" />
           <div className="absolute inset-0" style={{ background: 'rgba(0,0,0,0.3)' }} />
           <div
-            className="lc-notify fw-bdf absolute flex text-white"
+            className="fw-bdf absolute flex text-white"
             style={{
               left: '4cqw',
               right: '4cqw',
@@ -183,11 +168,9 @@ export function WallpapersArt() {
   const verses = useShowcaseVerses();
   return (
     <div aria-hidden="true" className="absolute inset-0">
-      {FAN.map((c, i) => (
+      {FAN.map((c) => (
         <div key={c.scene} className="absolute w-[34%] max-w-[150px]" style={c.style}>
-          <div className="lc-fan" style={{ '--i': i === 2 ? 0 : 2, '--fx': i === 0 ? '46%' : i === 1 ? '-46%' : '0%' } as CSSProperties}>
-            <AppLockScreen verse={verses[c.verse]} wallpaper={c.scene} />
-          </div>
+          <AppLockScreen verse={verses[c.verse]} wallpaper={c.scene} />
         </div>
       ))}
     </div>
