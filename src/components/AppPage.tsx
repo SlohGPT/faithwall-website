@@ -4,6 +4,7 @@ import Navigation from './Navigation';
 import Footer from './Footer';
 import StickyInstallBar from './StickyInstallBar';
 import Breadcrumbs from './Breadcrumbs';
+import appPages from '../data/appPages.json';
 
 const SITE = 'https://faithwall.app';
 export const APP_LINK = 'text-brand hover:text-brand-light underline underline-offset-2';
@@ -53,6 +54,7 @@ export default function AppPage({
         <title>{title}</title>
         <meta name="description" content={description} />
         <link rel="canonical" href={url} />
+        {!appPages.inGoogle && <meta name="googlebot" content="noindex" />}
         <meta property="og:type" content="website" />
         <meta property="og:url" content={url} />
         <meta property="og:title" content={title} />

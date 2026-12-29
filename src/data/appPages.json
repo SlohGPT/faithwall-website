@@ -1,0 +1,4 @@
+{
+  "_note": "/features, the four pages under it and /help. false = online for visitors, but out of Google (googlebot noindex, not in the sitemap): FaithWall's new-page brake since 2026-12-28 (journal 107). Set true, and give the six routes a new lastmod, when the brake is lifted.",
+  "inGoogle": false
+}

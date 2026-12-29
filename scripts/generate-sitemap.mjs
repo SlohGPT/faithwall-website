@@ -40,6 +40,10 @@ const STATIC_ROUTES = [
   { path: '/eula', lastmod: '2026-12-28', changefreq: 'monthly', priority: '0.3' },
 ];
 
+// The pages about the app stay out of the sitemap while they are closed to Google (src/data/appPages.json).
+const appPages = JSON.parse(readFileSync(join(root, 'src/data/appPages.json'), 'utf-8'));
+const isAppPage = (path) => path === '/help' || path === '/features' || path.startsWith('/features/');
+
 const pillarsData = JSON.parse(
   readFileSync(join(root, 'src/data/pillars.json'), 'utf-8')
 );
@@ -117,7 +121,7 @@ const newestPostDate = posts
   .pop();
 
 const blocks = [
-  ...STATIC_ROUTES.map((r) =>
+  ...STATIC_ROUTES.filter((r) => appPages.inGoogle || !isAppPage(r.path)).map((r) =>
     urlBlock(r.path, r.path === '/blog' ? newestPostDate : r.lastmod, r.changefreq, r.priority)
   ),
   ...verseWallpapers.verses.map((v) => urlBlock(`/wallpapers/${v.slug}`, '2026-12-19', 'monthly', '0.7')),
