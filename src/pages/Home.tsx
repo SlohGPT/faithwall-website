@@ -1,7 +1,6 @@
 import { Helmet } from 'react-helmet-async';
 import Navigation from '../components/Navigation';
 import Hero from '../components/Hero';
-import SocialProof from '../components/SocialProof';
 import Features from '../components/Features';
 import TryApp from '../components/TryApp';
 import EveryMorning from '../components/EveryMorning';
@@ -107,10 +106,9 @@ export default function Home() {
             </Helmet>
             <Navigation />
             <Hero />
-            <SocialProof />
-            <Seam />
+            {/* The hero draws its own hairline at the bottom, so no Seam here. */}
             {/* Below the fold: skipped by the renderer until near the viewport (hash jumps to #features, #how-it-works and
-                #faq still render their target). Never on SocialProof (near the fold) or FinalCTA (holds the install card). */}
+                #faq still render their target). Never on FinalCTA (holds the install card). */}
             <div className="cv-section cv-features"><Features /></div>
             <Seam />
             <TryApp />

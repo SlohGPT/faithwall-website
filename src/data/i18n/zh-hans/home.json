@@ -65,11 +65,6 @@
       "lockOrWidget": "锁屏壁纸或小组件"
     }
   },
-  "stats": {
-    "installed": "FaithWall安装人数",
-    "translations": "可选的圣经译本",
-    "rating": "App Store评分"
-  },
   "features": {
     "eyebrow": "功能",
     "title": {
