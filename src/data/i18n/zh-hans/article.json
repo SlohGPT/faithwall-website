@@ -10,5 +10,6 @@
   "comparisonTable": "对比表",
   "download": "下载",
   "stepName": "第{n}步",
-  "moreHeading": "更多FaithWall内容"
+  "moreHeading": "更多FaithWall内容",
+  "appIconAlt": "{app} 应用图标"
 }

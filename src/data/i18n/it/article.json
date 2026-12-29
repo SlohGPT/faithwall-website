@@ -10,5 +10,6 @@
   "comparisonTable": "Tabella di confronto",
   "download": "Scarica",
   "stepName": "Passo {n}",
-  "moreHeading": "Altro da FaithWall"
+  "moreHeading": "Altro da FaithWall",
+  "appIconAlt": "Icona dell’app {app}"
 }

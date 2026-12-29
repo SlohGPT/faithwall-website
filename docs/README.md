@@ -6,6 +6,8 @@ Session journal for this repo. One entry per session, append-only, numbered in o
 
 **Hero layout D live (journal 111):** on phones a larger title, spaces that group, the rating with the App Store symbol and five stars, the iPhone lower. Desktop and tablet only got the new rating line.
 
+
+- **App icons in comparison and list articles (entry 110).** Real icons in versus and list articles (all or none per list), FaithWall's on every closing box. Data: `src/data/appIcons.json`. Open: the Abbey paragraph on the lock-screen apps page looks out of date.
 - **Hero wording and rating (entry 109).** "FaithWall puts it on your Lock Screen" in ten languages; "4.6 on the App Store" from all countries together (143 ratings, average 4.59, rounded normally); the verse a little lower.
 - **Hero with real downloads (entry 108).** "6,300+ downloads", read at build time from the file the app reads and never lowered; store-name line gone; on small phones more of the drawn iPhone and its verse show.
 - **Site for FaithWall 3.0 online (entry 107).** Live since the release on 12-29: the drawn app on the home page in 10 languages, `/features` with four pages, `/help`, corrected daily-verse answers. The six app pages are closed to Google while new pages are paused (`src/data/appPages.json`).

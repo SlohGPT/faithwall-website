@@ -10,5 +10,6 @@
   "comparisonTable": "Сравнительная таблица",
   "download": "Скачать",
   "stepName": "Шаг {n}",
-  "moreHeading": "Ещё от FaithWall"
+  "moreHeading": "Ещё от FaithWall",
+  "appIconAlt": "Значок приложения {app}"
 }

@@ -1,5 +1,7 @@
 import { Link } from 'react-router-dom';
 import CoverPicture from './CoverPicture';
+import { AppIcons } from './AppIcon';
+import { cardApps } from '../lib/appIcons';
 import { CARD_WIDTHS } from '../lib/covers';
 import { clusterLabel } from '../lib/posts';
 import type { BlogPostListing } from '../types/blog';
@@ -45,6 +47,7 @@ export default function BlogCard({ post, index = 99, showExcerpt = true }: Props
         <p className="mt-1.5 text-[13px] leading-snug text-white/65 md:mt-3">
           {post.readTime} · {post.date}
         </p>
+        <AppIcons apps={cardApps(post.slug)} size={24} className="mt-2" />
       </div>
     </Link>
   );

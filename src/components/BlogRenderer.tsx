@@ -1,4 +1,4 @@
-import { Children, Fragment, isValidElement } from 'react';
+import { Children, Fragment, cloneElement, isValidElement } from 'react';
 import ReactMarkdown from 'react-markdown';
 import remarkGfm from 'remark-gfm';
 import { Link } from 'react-router-dom';
@@ -7,6 +7,8 @@ import AppStoreButton from './AppStoreButton';
 import AppNudge, { RatingLine } from './AppNudge';
 import InstallHandoff from './InstallHandoff';
 import LockScreenVerse from './LockScreenVerse';
+import AppIcon, { AppIcons } from './AppIcon';
+import { appsIn, appsInLabel, isAppList, namesAppWithoutIcon, versusApps } from '../lib/appIcons';
 import StatBlock from './StatBlock';
 import PostContents from './PostContents';
 import PostIllustration from './illustrations';
@@ -77,7 +79,8 @@ function tagAppStoreHref(href: string, campaign: string, store: (campaign?: stri
   return href.includes(`id${facts.appId}`) ? store(campaign) : href;
 }
 
-function Markdown({ text, campaign }: { text: string; campaign: string }) {
+/** `icons`: the article compares or lists apps, so table heads and first cells that name one get its icon. */
+function Markdown({ text, campaign, icons = false }: { text: string; campaign: string; icons?: boolean }) {
   const t = useCopy('article', enArticle);
   const store = useAppStoreUrl();
   const localized = useIsLocalized();
@@ -118,7 +121,39 @@ function Markdown({ text, campaign }: { text: string; campaign: string }) {
           </div>
         ),
         thead: ({ children }) => <thead>{children}</thead>,
-        th: ({ children }) => <th>{children}</th>,
+        th: ({ children }) => {
+          const apps = icons ? appsInLabel(allText(children)) : [];
+          if (apps.length === 0) return <th>{children}</th>;
+          return (
+            <th>
+              <span className="app-head">
+                <AppIcons apps={apps} size={32} />
+                <span>{children}</span>
+              </span>
+            </th>
+          );
+        },
+        tr: ({ children }) => {
+          const [first, ...others] = Children.toArray(children);
+          if (!icons || !isValidElement<{ children?: React.ReactNode }>(first)) return <tr>{children}</tr>;
+          // Head cells are drawn by `th` above; in body rows only the first cell names the app.
+          const head = (first.props as { node?: { tagName?: string } }).node?.tagName === 'th';
+          const apps = head ? [] : appsInLabel(allText(first.props.children));
+          if (apps.length === 0) return <tr>{children}</tr>;
+          return (
+            <tr>
+              {cloneElement(
+                first,
+                {},
+                <span className="app-cell">
+                  <AppIcons apps={apps} size={24} className="app-cell-icons" />
+                  <span className="min-w-0">{first.props.children}</span>
+                </span>,
+              )}
+              {others}
+            </tr>
+          );
+        },
         td: ({ children }) => {
           // "Yes ..." / "No ..." cells get a check or cross before the kept text.
           const yn = firstText(children).trim().match(/^(yes|no)(?![\w-])/i)?.[1].toLowerCase();
@@ -255,6 +290,7 @@ function EndCta({ section, campaign }: { section: Extract<BlogSection, { type: '
       data-nosnippet=""
       className="my-10 p-8 rounded-3xl bg-gradient-to-br from-brand/20 to-brand-dark/10 border border-brand/30 text-center"
     >
+      <AppIcon app="faithwall" size={64} className="mx-auto mb-4" />
       <h3 className="text-2xl md:text-3xl font-black text-white mb-3">{section.title}</h3>
       <p className="text-white/80 mb-4 max-w-[32rem] mx-auto">{section.description}</p>
       <div className="mb-6 space-y-1 text-[15px] leading-snug text-white/70">
@@ -295,6 +331,9 @@ export default function BlogRenderer({ sections, slug, title, pageType, inlineCo
   const illustrationAt = h2Indexes.length >= 3 ? h2Indexes[1] : h2Indexes[0];
 
   const isPost = pageType === 'blog';
+  // App icons: at headings, list rows and table rows of list articles; in the table heads of versus articles.
+  const list = isAppList(slug);
+  const tableIcons = list || versusApps(slug) !== undefined;
   const campaign = isPost ? 'web-blog-body' : 'web-pillar';
   const endCampaign = isPost ? 'web-blog-end' : 'web-pillar';
   const midCampaign = isPost ? 'web-blog-mid' : 'web-pillar';
@@ -332,7 +371,14 @@ export default function BlogRenderer({ sections, slug, title, pageType, inlineCo
                   id={h2.get(i)?.id}
                   className={`${section.level === 2 ? 'post-h2 scroll-mt-3' : 'post-h3'} font-bold text-white`}
                 >
-                  {section.text}
+                  {list && section.text.startsWith('Alternatives to ') && appsInLabel(section.text).length === 1 ? (
+                    <span className="flex items-center gap-3">
+                      <AppIcon app={appsInLabel(section.text)[0]} size={36} />
+                      <span>{section.text}</span>
+                    </span>
+                  ) : (
+                    section.text
+                  )}
                 </Tag>
               );
             }
@@ -340,7 +386,7 @@ export default function BlogRenderer({ sections, slug, title, pageType, inlineCo
             case 'paragraph':
               return (
                 <div className={BODY}>
-                  <Markdown campaign={campaign} text={section.text} />
+                  <Markdown campaign={campaign} text={section.text} icons={tableIcons} />
                 </div>
               );
 
@@ -410,11 +456,20 @@ export default function BlogRenderer({ sections, slug, title, pageType, inlineCo
                   <ul className="post-keylist">
                     {rows.map((row, idx) => {
                       const Icon = pickIcon(row.label, row.text);
+                      // One app in the label: its icon takes the row's icon place. Otherwise the apps the row
+                      // names sit in a small strip under its text.
+                      const about = list ? appsInLabel(row.label) : [];
+                      const own = about.length === 1 ? about[0] : undefined;
+                      const named = list && !own ? appsIn(section.items[idx]) : [];
                       return (
                         <li key={idx} className="post-keyrow">
-                          <span aria-hidden="true" className="post-keyicon">
-                            <Icon className="h-5 w-5" strokeWidth={1.75} />
-                          </span>
+                          {own ? (
+                            <AppIcon app={own} size={40} />
+                          ) : (
+                            <span aria-hidden="true" className="post-keyicon">
+                              <Icon className="h-5 w-5" strokeWidth={1.75} />
+                            </span>
+                          )}
                           <div className="min-w-0 flex-1">
                             {row.label && (
                               <div className="post-keylabel">
@@ -426,6 +481,7 @@ export default function BlogRenderer({ sections, slug, title, pageType, inlineCo
                                 <Markdown campaign={campaign} text={row.text} />
                               </div>
                             )}
+                            <AppIcons apps={named} size={28} className="mt-2.5" />
                           </div>
                         </li>
                       );
@@ -435,11 +491,20 @@ export default function BlogRenderer({ sections, slug, title, pageType, inlineCo
               }
               return (
                 <ul className="post-list list-disc list-outside space-y-2 pl-6 marker:text-brand">
-                  {section.items.map((item, idx) => (
-                    <li key={idx} className={`${BODY} pl-1`}>
-                      <Markdown campaign={campaign} text={item} />
-                    </li>
-                  ))}
+                  {section.items.map((item, idx) => {
+                    // An item that opens with one app's bold name gets that icon in place of the bullet.
+                    const lead = list ? item.match(/^\*\*([^*]+)\*\*/)?.[1] : undefined;
+                    const about = lead ? appsInLabel(lead) : [];
+                    return (
+                      <li key={idx} className={`${BODY} ${about.length === 1 ? 'app-item' : 'pl-1'}`}>
+                        {about.length === 1 && <AppIcon app={about[0]} size={32} className="app-item-icon" />}
+                        <Markdown campaign={campaign} text={item} />
+                        {list && about.length !== 1 && !namesAppWithoutIcon(item) && (
+                          <AppIcons apps={appsIn(item)} size={28} className="mt-2" />
+                        )}
+                      </li>
+                    );
+                  })}
                 </ul>
               );
             }
@@ -452,8 +517,11 @@ export default function BlogRenderer({ sections, slug, title, pageType, inlineCo
                       <span className="shrink-0 w-8 h-8 rounded-full bg-brand text-surface font-bold flex items-center justify-center text-sm">
                         {idx + 1}
                       </span>
-                      <div className="flex-1">
-                        <p className={`${BODY} !text-white font-bold`}>{item.name}</p>
+                      <div className="min-w-0 flex-1">
+                        <div className="flex items-center gap-3">
+                          {list && <AppIcons apps={appsInLabel(item.name.split(' — ')[0]).slice(0, 1)} size={40} className="shrink-0" />}
+                          <p className={`${BODY} !text-white font-bold`}>{item.name}</p>
+                        </div>
                         <div className={`${BODY} mt-1`}>
                           <Markdown campaign={campaign} text={item.description} />
                         </div>
