@@ -17,3 +17,8 @@ The iPhone's date does appear in German (and the other languages): it is filled 
 
 ## Open
 At 1280 px the third chip under the desktop phones is cut off in German ("Sperrbildschirm oder W..."). It was so before this change.
+
+## Later the same morning: the entry script was answering 404
+The deploy check asked for the new `/assets/index-*.js` before the deploy was live. The CDN in front of the site (Cloudflare) cached that 404 for a year, because the one-year header on `/assets/*` applies to errors too. Requests that carry an `Origin` header (Chrome does) got the file; requests without it got the 404. Fixed by giving the entry script a new address (`assets/index-v2-<hash>.js`, `vite.config.ts`, commit aef8ad4, merge e977a2e).
+
+**Rule for next time:** after a push, never request a new `/assets/` address until the deployment's status says success; check the status, or the page itself, not the file.
