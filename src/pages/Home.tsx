@@ -89,6 +89,8 @@ export default function Home() {
                 {verseSerif && (
                     <link rel="preload" as="font" type="font/woff2" href="/fonts/lora-semibold-latin.woff2" crossOrigin="anonymous" media="(min-width: 768px)" {...{ fetchpriority: 'low' }} />
                 )}
+                {/* From 744px the sunset on the hero phone is the largest thing painted; phones never load it. */}
+                <link rel="preload" as="image" type="image/webp" href="/app/hero/shore.webp" media="(min-width: 744px)" {...{ fetchpriority: 'high' }} />
                 <meta property="og:type" content="website" />
                 <meta property="og:url" content={url} />
                 <meta property="og:title" content={t.meta.title} />
