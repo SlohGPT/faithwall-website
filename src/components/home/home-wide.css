@@ -1,0 +1,270 @@
+/*
+ * The home page below the hero from 744px: every section a scene with its own ground, one thought, one big picture.
+ * FaithWall's world: linen with an olive shadow, a wooden table, light through a window, the sunset wallpapers,
+ * the app's orange once in the middle, morning over the hills, old Bible paper, and the candle once more at the end.
+ * Phones keep the page they have: nothing here applies below 744px.
+ */
+.fw-wide { display: none; }
+
+@media (min-width: 744px) {
+  .fw-wide { display: block; }
+  .fw-narrow { display: none !important; }
+  .fw-home { --cw: var(--hero-cw); --ink: #2b1a10; --amber: #efc184; --rust: #a8421a; --dark: #130b08; }
+  .fw-home > .h-px { display: none; }
+  /* the menu bar floats over light scenes too */
+  .fw-home .site-bar nav > div > div:first-child[style*='blur(24px)'] { background: rgba(22, 12, 7, 0.8) !important; }
+
+  .fw-home section h2 { font-size: clamp(2.5rem, 4vw, 4rem); line-height: 1.05; letter-spacing: -0.03em; text-wrap: balance; }
+  .fw-home section h2 > span { color: var(--amber); }
+  .fw-home .fw-left { text-align: left; margin-inline: 0; }
+  .fw-home .fw-left > p:first-child { justify-content: flex-start; }
+  .fw-home .fw-left > p:first-child > span { display: none; }
+  .fw-home .fw-left > p:not(:first-child) { margin-inline: 0; }
+
+  /* ---------- Features: five scenes ---------- */
+  .fw-home #features { padding-block: 0; overflow: hidden; background: var(--dark); }
+  .fw-home #features > .container-main { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); column-gap: 3rem; width: var(--cw); max-width: none; padding-inline: 0; overflow: visible; }
+  .fw-home #features > .container-main > .grid { display: contents; }
+  .fw-home #features article { background: none; border: 0; border-radius: 0; box-shadow: none; -webkit-backdrop-filter: none; backdrop-filter: none; overflow: visible; }
+  .fw-home #features .fw-art { overflow: visible; }
+  .fw-home #features .fw-art > div[aria-hidden] { display: none; }
+  .fw-home #features .fw-art > div:last-child { -webkit-mask-image: none !important; mask-image: none !important; }
+  .fw-home #features .fw-text { padding: 0; }
+  .fw-home #features .fw-text h3 { font-size: clamp(2.25rem, 3.6vw, 3.5rem); line-height: 1.12; letter-spacing: -0.02em; text-wrap: balance; }
+  .fw-home #features .fw-text > div { margin-top: 1.25rem; font-size: 1.1875rem; line-height: 1.6; max-width: 31rem; color: rgba(255, 255, 255, 0.78); }
+  .fw-home #features .fw-text a { font-size: 1.1875rem; color: var(--amber); }
+
+  /* 1. linen in the morning, an olive branch's shadow */
+  .fw-home #features .fw-linen { grid-area: 1 / 1 / 3 / 3; position: relative; margin-inline: calc(50% - 50vw); background: #f2e5cd; overflow: hidden; }
+  .fw-home #features .fw-linen img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 100% 0; }
+  .fw-home #features .fw-head { grid-area: 1 / 1; align-self: end; position: relative; margin: 0; padding-top: 6rem; }
+  .fw-home #features .fw-head > p:first-child { color: var(--rust); }
+  .fw-home #features .fw-head h2 { color: var(--ink); }
+  .fw-home #features .fw-head h2 > span { color: var(--rust); }
+  .fw-home #features .fw-s-lock, .fw-home #features .fw-s-lock > article { display: contents; }
+  .fw-home #features .fw-s-lock .fw-art { grid-area: 1 / 2 / 3 / 3; position: relative; height: 54rem; overflow: hidden; margin-bottom: 0; flex: none; }
+  .fw-home #features .fw-s-lock .fw-text { grid-area: 2 / 1; align-self: start; position: relative; padding: 3rem 0 7rem; }
+  .fw-home #features .fw-s-lock .fw-text h3 { color: var(--ink); font-size: 1.875rem; }
+  .fw-home #features .fw-s-lock .fw-text > div { color: rgba(43, 26, 16, 0.8); }
+  .fw-home #features .fw-s-lock .fw-art::before { content: ''; position: absolute; inset: 14rem -2rem 0; background: radial-gradient(closest-side, rgba(120, 70, 30, 0.22), transparent); }
+  .fw-home #features .fw-s-lock .fw-art { overflow: visible; clip-path: inset(-6rem -12rem 0 -2rem); }
+  .fw-home #features .fw-trio-lock > div { position: absolute; }
+  .fw-home #features .fw-trio-lock > div:nth-child(1) { width: 22.5rem; top: 4.5rem; left: 0; }
+  .fw-home #features .fw-trio-lock > div:nth-child(2) { width: 16.5rem; top: 10rem; left: 24rem; }
+
+  /* every other feature is a full-width scene of its own */
+  .fw-home #features .fw-s:not(.fw-s-lock) { grid-column: 1 / -1; position: relative; isolation: isolate; margin-inline: calc(50% - 50vw); overflow: hidden; }
+  .fw-home #features .fw-s:not(.fw-s-lock) > article { width: var(--cw); margin-inline: auto; height: auto; }
+  .fw-home #features .fw-ground { position: absolute; inset: 0; z-index: -1; overflow: hidden; }
+
+  /* 2. the widget on a wooden table */
+  .fw-home #features .fw-s-widget { background: linear-gradient(180deg, #1c0f07 0%, #43230b 58%, #221005 100%); }
+  .fw-home #features .fw-s-widget .fw-ground img { position: absolute; left: 0; bottom: 0; width: 100%; height: 17rem; object-fit: cover; object-position: 50% 0; }
+  .fw-home #features .fw-s-widget > article { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); column-gap: 5rem; align-items: center; min-height: 52rem; }
+  .fw-home #features .fw-s-widget .fw-art { height: 44rem; flex: none; }
+  .fw-home #features .fw-s-widget .fw-narrow { display: contents !important; }
+  .fw-home #features .fw-s-widget .fw-narrow > div > div { max-width: 41rem; gap: 3rem; justify-content: flex-start; padding-top: 2rem; }
+  .fw-home #features .fw-s-widget .fw-narrow > div > div > div { width: calc(50% - 1.5rem); max-width: 19rem; position: relative; }
+  .fw-home #features .fw-s-widget .fw-art span.block { font-size: 0.9375rem; margin-bottom: 1.125rem; color: rgba(255, 255, 255, 0.75); }
+  .fw-home #features .fw-s-widget .fw-narrow > div > div > div::after { content: ''; position: absolute; left: -12%; right: -12%; bottom: -1.5rem; height: 3rem; background: radial-gradient(closest-side, rgba(0, 0, 0, 0.75), transparent); z-index: -1; }
+
+  /* 3. window light on a warm wall, the reminder drawn large */
+  .fw-home #features .fw-s-reminders { background: linear-gradient(180deg, #a35c1f 0%, #6b3410 48%, #2b1307 100%); }
+  .fw-home #features .fw-s-reminders .fw-ground img { position: absolute; top: -4%; left: 4%; width: 92%; height: 104%; object-fit: cover; opacity: 0.24; -webkit-mask-image: radial-gradient(closest-side, #000 45%, transparent); mask-image: radial-gradient(closest-side, #000 45%, transparent); }
+  .fw-home #features .fw-s-reminders > article { display: flex; flex-direction: column; align-items: center; }
+  .fw-home #features .fw-s-reminders .fw-text { order: 1; text-align: center; padding-top: 6rem; }
+  .fw-home #features .fw-s-reminders .fw-text > div { margin-inline: auto; color: #fff; font-size: 1.25rem; }
+  .fw-home #features .fw-s-reminders .fw-art { order: 2; width: 100%; height: 38rem; flex: none; margin-top: 3.5rem; overflow: hidden; }
+  .fw-home #features .fw-reminder { position: relative; height: 100%; }
+  .fw-home #features .fw-reminder-phone { position: absolute; top: 0; left: calc(50% - 12.5rem); width: 25rem; }
+  .fw-home #features .fw-notification { position: absolute; top: 21.5rem; left: calc(50% - 21rem); width: 42rem; display: flex; gap: 1.25rem; padding: 1.5rem 1.75rem; border-radius: 2rem; background: rgba(245, 238, 230, 0.93); color: #1c1410; box-shadow: 0 2.5rem 5rem -1rem rgba(30, 10, 0, 0.65), 0 0.5rem 1.5rem rgba(30, 10, 0, 0.3); }
+  .fw-home #features .fw-notification img { width: 4rem; height: 4rem; border-radius: 1rem; flex: none; }
+  .fw-home #features .fw-notification > div { flex: 1; min-width: 0; font-size: 1.25rem; line-height: 1.35; }
+  .fw-home #features .fw-notification p { margin: 0; }
+  .fw-home #features .fw-notification p:first-child { display: flex; justify-content: space-between; font-size: 1rem; opacity: 0.6; margin-bottom: 0.25rem; }
+
+  /* 4. the wallpapers, edge to edge */
+  .fw-home #features .fw-s-wallpapers { background: var(--dark); }
+  .fw-home #features .fw-s-wallpapers > article { display: flex; flex-direction: column; align-items: center; }
+  .fw-home #features .fw-s-wallpapers .fw-text { order: 1; text-align: center; padding: 7rem 0 3.5rem; }
+  .fw-home #features .fw-s-wallpapers .fw-text > div { margin-inline: auto; }
+  .fw-home #features .fw-s-wallpapers .fw-art { order: 2; width: 100vw; height: 36rem; flex: none; }
+  .fw-home #features .fw-strip { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 3px; height: 100%; }
+  .fw-home #features .fw-strip img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 62%; }
+
+  /* 5. olive green: try the look before it is set */
+  .fw-home #features .fw-s-preview { background: radial-gradient(70% 80% at 72% 20%, rgba(255, 224, 160, 0.2), transparent 70%), linear-gradient(165deg, #454d30 0%, #262b19 60%, #1a1e11 100%); }
+  .fw-home #features .fw-s-preview > article { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); column-gap: 4rem; align-items: end; }
+  .fw-home #features .fw-s-preview .fw-text { grid-area: 1 / 1; align-self: center; }
+  .fw-home #features .fw-s-preview .fw-art { grid-area: 1 / 2; height: 46rem; margin-top: 5rem; overflow: hidden; }
+  .fw-home #features .fw-s-preview .fw-narrow { display: contents !important; }
+  .fw-home #features .fw-s-preview .fw-narrow > div { gap: 3.5rem; padding: 1rem 0 0; justify-content: flex-start; }
+  .fw-home #features .fw-s-preview .fw-narrow > div > div:first-child { width: 22.5rem; -webkit-mask-image: none !important; mask-image: none !important; }
+  .fw-home #features .fw-s-preview .fw-narrow > div > div:last-child { gap: 2.5rem; padding-top: 9rem; }
+  .fw-home #features .fw-s-preview [role='group'] > p { font-size: 0.9375rem; margin-bottom: 1rem; color: rgba(255, 255, 255, 0.75); }
+  .fw-home #features .fw-s-preview [role='group'] > div { gap: 0.875rem; }
+  .fw-home #features .fw-s-preview button { width: 3.25rem; height: 3.25rem; }
+  .fw-home #features .fw-s-preview button > span { width: 2.75rem; height: 2.75rem; }
+
+  /* ---------- Try it: the app's orange, once in the middle ---------- */
+  .fw-home #try-it { padding-block: 7rem; background: linear-gradient(168deg, #e26c31 0%, #d15327 42%, #a63816 100%); }
+  .fw-home #try-it > .container-main { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.75fr); column-gap: 3rem; align-items: center; width: var(--cw); max-width: none; padding-inline: 0; overflow: visible; }
+  .fw-home #try-it > .container-main > div:first-child { text-align: left; }
+  .fw-home #try-it > .container-main > div:first-child > p:first-child { justify-content: flex-start; color: #fff; }
+  .fw-home #try-it > .container-main > div:first-child > p:first-child > span { display: none; }
+  .fw-home #try-it h2 > span { color: #2a0d03; }
+  .fw-home #try-it h2 + p { color: #fff; font-size: 1.25rem; margin-inline: 0; }
+  .fw-home #try-it .fwd-stage { width: 100%; max-width: 48rem; margin-top: 0; gap: 2.5rem; }
+  .fw-home #try-it .fwd-under p { color: #fff; }
+
+  /* ---------- Every morning: first light over the hills ---------- */
+  .fw-home #every-morning { position: relative; isolation: isolate; overflow: hidden; padding-block: 0 7rem; background: var(--dark); }
+  .fw-home .fw-morning { position: absolute; z-index: -1; top: 0; left: 0; width: 100%; height: 68rem; }
+  .fw-home .fw-morning img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 0; }
+  .fw-home .fw-morning::after { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg, transparent 58%, rgba(19, 11, 8, 0.7) 82%, #130b08 100%); }
+  .fw-home #every-morning > .container-main { width: var(--cw); max-width: none; padding-inline: 0; overflow: visible; }
+  .fw-home #every-morning > .container-main > div:first-child { padding-top: 6.5rem; margin-bottom: 3.5rem; }
+  .fw-home #every-morning > .container-main > div:first-child > p:first-child { color: #6d2a0c; }
+  .fw-home #every-morning h2 { color: #241006; }
+  .fw-home #every-morning h2 > span { color: #83330e; }
+  .fw-home #every-morning h2 + p { color: #2a1408; font-size: 1.25rem; font-weight: 500; max-width: 36rem; }
+  .fw-home .fw-trio-morning-box { height: 45rem; }
+  .fw-home .fw-trio-morning { display: flex; justify-content: center; align-items: flex-start; gap: 3rem; }
+  .fw-home .fw-trio-morning > div { width: 19.5rem; margin-top: 3rem; }
+  .fw-home .fw-trio-morning > div:nth-child(2) { width: 21.5rem; margin-top: 0; }
+  .fw-home #every-morning .fw-note { max-width: 44rem; margin-top: 2.5rem; font-size: 1.125rem; color: rgba(255, 255, 255, 0.72); }
+  .fw-home #every-morning ul { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 2.5rem; margin-top: 4.5rem; }
+  .fw-home #every-morning li { background: none; border: 0; border-top: 1px solid rgba(239, 193, 132, 0.4); border-radius: 0 !important; box-shadow: none; padding: 1.5rem 0 0; -webkit-backdrop-filter: none; backdrop-filter: none; }
+  .fw-home #every-morning li > :not(h3):not(p) { display: none; }
+  .fw-home #every-morning li h3 { margin-top: 0; font-size: 1.375rem; }
+  .fw-home #every-morning li p { margin-top: 0.625rem; font-size: 1.125rem; color: rgba(255, 255, 255, 0.74); }
+  .fw-home #every-morning a { font-size: 1.125rem; color: var(--amber); }
+
+  /* ---------- How it works: old Bible paper ---------- */
+  .fw-home #how-it-works { padding-block: 5.5rem 0; background: radial-gradient(90% 60% at 20% 0%, #fbf3df 0%, transparent 70%), linear-gradient(180deg, #f1e4c6 0%, #e6d3ab 100%); color: var(--ink); }
+  .fw-home #how-it-works::before { content: ''; position: absolute; inset: 0; background: url(/app/hero/grain.png); opacity: 0.09; pointer-events: none; }
+  .fw-home #how-it-works > div[aria-hidden]:not(.fw-wide) { display: none; }
+  .fw-home .fw-bible { position: absolute; top: 4.5rem; right: calc(50% - var(--cw) / 2 - 1rem); width: 30rem; }
+  .fw-home .fw-bible img { width: 100%; height: auto; filter: drop-shadow(0 2rem 2rem rgba(80, 45, 15, 0.35)); }
+  .fw-home #how-it-works > .container-main { width: var(--cw); max-width: none; padding-inline: 0; overflow: visible; }
+  .fw-home #how-it-works > .container-main > div:first-child { text-align: left; max-width: 40rem; min-height: 14rem; margin-inline: 0; }
+  .fw-home #how-it-works > .container-main > div:first-child > p:first-child { justify-content: flex-start; color: var(--rust); }
+  .fw-home #how-it-works > .container-main > div:first-child > p:first-child > span { display: none; }
+  .fw-home #how-it-works h2 { color: var(--ink); }
+  .fw-home #how-it-works h2 > span { color: var(--rust); }
+  .fw-home #how-it-works ol { gap: 3rem; margin-top: 2rem; }
+  .fw-home #how-it-works article { background: none; border: 0; border-radius: 0; box-shadow: none; -webkit-backdrop-filter: none; backdrop-filter: none; }
+  .fw-home #how-it-works article > div:first-child { padding: 1.25rem 0 0; border-top: 1px solid rgba(120, 75, 30, 0.35); }
+  .fw-home #how-it-works article > div:first-child > div:first-child { margin-bottom: 0.25rem; }
+  .fw-home #how-it-works article > div:first-child > div:first-child > span:first-child { height: auto; min-width: 0; padding: 0; border: 0; background: none; font-family: 'FW Verse Serif', Georgia, serif; font-size: 5rem; line-height: 1; color: var(--rust); }
+  .fw-home #how-it-works article > div:first-child > div:first-child > span:last-child { display: none; }
+  .fw-home #how-it-works h3 { color: var(--ink); font-size: 1.5rem; }
+  .fw-home #how-it-works article > div:first-child p { color: rgba(43, 26, 16, 0.8); font-size: 1.125rem; }
+  .fw-home #how-it-works article > div:last-child { max-width: none; aspect-ratio: 1 / 1.4; margin-top: 2rem; }
+  .fw-home #how-it-works article > div:last-child > div:first-child { display: none; }
+  .fw-home #how-it-works article > div:last-child > div:last-child { width: 82%; top: 0.5rem; }
+
+  /* ---------- Common questions: a steeple at dusk beside them ---------- */
+  .fw-home #testimonials-faq { padding-block: 0; background: var(--dark); }
+  .fw-home #testimonials-faq > div[aria-hidden]:not(.fw-wide) { display: none; }
+  .fw-home .fw-faq-photo { position: absolute; top: 0; bottom: 0; left: 0; width: 40vw; }
+  .fw-home .fw-faq-photo img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 68%; }
+  .fw-home .fw-faq-photo::after { content: ''; position: absolute; inset: 0; background: linear-gradient(90deg, transparent 62%, #130b08 100%); }
+  .fw-home #testimonials-faq > .container-main { width: var(--cw); max-width: none; padding-inline: 0; }
+  .fw-home #faq { width: 57%; margin: 0 0 0 auto; max-width: none; padding-block: 8rem; min-height: 52rem; }
+  .fw-home #faq > :first-child { display: none; }
+  .fw-home #faq > div:nth-child(2) { text-align: left; margin-bottom: 2.5rem; }
+  .fw-home #faq > div:nth-child(2) > p:first-child { justify-content: flex-start; }
+  .fw-home #faq > div:nth-child(2) > p:first-child > span { display: none; }
+  .fw-home #faq > div:last-child > * { margin: 0; }
+  .fw-home #faq > div:last-child > * > * { background: none !important; border: 0; border-bottom: 1px solid rgba(239, 193, 132, 0.25); border-radius: 0 !important; box-shadow: none; -webkit-backdrop-filter: none; backdrop-filter: none; }
+  .fw-home #faq button { padding: 1.625rem 0; font-size: 1.3125rem; }
+  .fw-home #faq button > span:first-child > * { display: none; }
+  .fw-home #faq button > span:last-child { background: none; color: var(--amber); }
+  .fw-home #faq [role='region'] p { padding-inline: 0; font-size: 1.125rem; color: rgba(255, 255, 255, 0.74); }
+
+  /* ---------- The last call: the sea at sunrise, the candle once more ---------- */
+  .fw-home .fw-final { padding: 0; background: var(--dark); }
+  .fw-home .fw-final > .container-main { width: 100%; max-width: none; padding: 0; }
+  .fw-home .fw-final > .container-main > div > div { border: 0; border-radius: 0; background: var(--dark); }
+  .fw-home .fw-final > .container-main > div > div > div[aria-hidden]:not(.fw-wide) { display: none; }
+  .fw-home .fw-sunrise { position: absolute; inset: 0; }
+  .fw-home .fw-sunrise img { width: 124%; max-width: none; height: 100%; object-fit: cover; object-position: 50% 30%; }
+  .fw-home .fw-sunrise::after { content: ''; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(19, 11, 8, 0.9) 0%, rgba(19, 11, 8, 0.7) 36%, rgba(19, 11, 8, 0.12) 56%, rgba(19, 11, 8, 0) 70%), linear-gradient(180deg, rgba(19, 11, 8, 0) 60%, #130b08 100%); }
+  .fw-home .fw-final-grid { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); width: var(--cw); margin-inline: auto; padding: 0; gap: 3rem; min-height: 52rem; }
+  .fw-home .fw-final-grid > div:first-child { max-width: 34rem; padding-block: 6rem; }
+  .fw-home .fw-final-grid h2 { font-size: clamp(2.5rem, 4.2vw, 4.25rem); }
+  .fw-home .fw-final-grid > div:first-child > p { color: rgba(255, 255, 255, 0.86); font-size: 1.25rem; }
+  .fw-home .fw-last-box { align-self: stretch; position: relative; min-height: 50rem; }
+  .fw-home .fw-last { position: absolute; inset: 0; overflow: hidden; }
+  .fw-home .fw-last-phone { position: absolute; right: 0; top: 7rem; width: 25rem; }
+  .fw-home .fw-last-candle { position: absolute; width: 11.75rem; height: auto; right: 21.75rem; bottom: -5rem; filter: drop-shadow(1rem 0.75rem 1.5rem rgba(0, 0, 0, 0.65)); }
+  .fw-home .fw-last-flame { position: absolute; width: 18rem; height: 18rem; right: 18.6rem; bottom: 12.5rem; border-radius: 50%; mix-blend-mode: screen; background: radial-gradient(closest-side, rgba(255, 200, 120, 0.5), rgba(255, 150, 60, 0.18) 40%, transparent); }
+
+  /* ---------- Footer: the same edges ---------- */
+  .fw-home footer[data-site-footer] { background: var(--dark); border-color: rgba(239, 193, 132, 0.18); }
+  .fw-home footer[data-site-footer] > .container-main { width: var(--cw); max-width: none; padding-inline: 0; }
+}
+
+/* upright tablets and narrow windows: one column, the same scenes */
+@media (min-width: 744px) and (max-width: 1023px) {
+  .fw-home #features > .container-main { grid-template-columns: minmax(0, 1fr); }
+  .fw-home #features .fw-linen { grid-area: 1 / 1 / 4 / 2; }
+  .fw-home #features .fw-head { grid-area: 1 / 1; text-align: center; }
+  .fw-home #features .fw-head > p:first-child { justify-content: center; }
+  .fw-home #features .fw-s-lock .fw-text { grid-area: 2 / 1; text-align: center; padding: 2rem 0 2.5rem; }
+  .fw-home #features .fw-s-lock .fw-text > div { margin-inline: auto; }
+  .fw-home #features .fw-s-lock .fw-art { grid-area: 3 / 1; height: 40rem; }
+  .fw-home #features .fw-s-lock .fw-art::before { inset-block-start: 4rem; }
+  .fw-home #features .fw-s-lock .fw-art { clip-path: inset(-6rem -3rem 0); }
+  .fw-home #features .fw-trio-lock > div:nth-child(1) { width: 21rem; top: 1rem; left: calc(50% - 19rem); }
+  .fw-home #features .fw-trio-lock > div:nth-child(2) { width: 15.5rem; top: 6rem; left: calc(50% + 3.5rem); }
+
+  .fw-home #features .fw-s-widget > article, .fw-home #features .fw-s-preview > article { display: flex; flex-direction: column; align-items: center; column-gap: 0; min-height: 0; }
+  .fw-home #features .fw-s-widget .fw-text, .fw-home #features .fw-s-preview .fw-text { order: 1; text-align: center; padding-top: 5rem; }
+  .fw-home #features .fw-s-widget .fw-text > div, .fw-home #features .fw-s-preview .fw-text > div { margin-inline: auto; }
+  .fw-home #features .fw-s-widget .fw-art { order: 2; width: 100%; height: 42rem; margin-top: 2rem; }
+  .fw-home #features .fw-s-widget .fw-narrow > div > div { max-width: 36rem; justify-content: center; }
+  .fw-home #features .fw-s-preview .fw-art { width: 100%; height: 40rem; margin-top: 3rem; order: 2; }
+  .fw-home #features .fw-s-preview .fw-narrow > div { justify-content: center; }
+  .fw-home #features .fw-s-preview .fw-narrow > div > div:first-child { width: 20rem; }
+
+  .fw-home #features .fw-notification { left: calc(50% - 19rem); width: 38rem; }
+  .fw-home #features .fw-strip { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+  .fw-home #features .fw-strip img:nth-child(1), .fw-home #features .fw-strip img:nth-child(7) { display: none; }
+  .fw-home #features .fw-s-wallpapers .fw-art { height: 28rem; }
+
+  .fw-home #try-it > .container-main { grid-template-columns: minmax(0, 1fr); row-gap: 3rem; justify-items: center; }
+  .fw-home #try-it > .container-main > div:first-child { text-align: center; }
+  .fw-home #try-it > .container-main > div:first-child > p:first-child { justify-content: center; }
+  .fw-home #try-it h2 + p { margin-inline: auto; }
+  .fw-home #try-it > .container-main > div:last-child { width: 100%; }
+  .fw-home #try-it .fwd-stage { max-width: 40rem; }
+
+  .fw-home .fw-morning { height: 58rem; }
+  .fw-home .fw-trio-morning-box { height: 30rem; }
+  .fw-home .fw-trio-morning { gap: 1.25rem; }
+  .fw-home .fw-trio-morning > div { width: 29%; }
+  .fw-home .fw-trio-morning > div:nth-child(2) { width: 32%; }
+  .fw-home #every-morning ul { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+
+  .fw-home .fw-bible { width: 18rem; right: 2rem; }
+  .fw-home #how-it-works > .container-main > div:first-child { max-width: 26rem; }
+  .fw-home #how-it-works ol { gap: 1.5rem; }
+  .fw-home #how-it-works h3 { font-size: 1.375rem; }
+  .fw-home #how-it-works article > div:first-child p { font-size: 1rem; }
+
+  .fw-home .fw-faq-photo { bottom: auto; width: 100%; height: 24rem; }
+  .fw-home .fw-faq-photo::after { background: linear-gradient(180deg, transparent 40%, #130b08 100%); }
+  .fw-home #faq { width: 100%; padding-block: 22rem 6rem; min-height: 0; }
+
+  .fw-home .fw-final-grid { grid-template-columns: minmax(0, 1fr); text-align: center; justify-items: center; }
+  .fw-home .fw-final-grid > div:first-child { padding-block: 5rem 0; }
+  .fw-home .fw-final-grid > div:first-child > div > div { justify-content: center; }
+  .fw-home .fw-sunrise img { width: 100%; }
+  .fw-home .fw-sunrise::after { background: linear-gradient(180deg, rgba(19, 11, 8, 0.72) 0%, rgba(19, 11, 8, 0.35) 50%, #130b08 100%); }
+  .fw-home .fw-last-box { width: 100%; min-height: 34rem; }
+  .fw-home .fw-last-phone { right: calc(50% - 14rem); top: 0; width: 22rem; }
+  .fw-home .fw-last-candle { right: calc(50% + 4rem); width: 10rem; }
+  .fw-home .fw-last-flame { right: calc(50% + 0.9rem); bottom: 9rem; }
+}
