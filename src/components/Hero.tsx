@@ -169,7 +169,7 @@ function DayCounter({ index, count }: { index: number; count: number }) {
   );
 }
 
-function PhoneStage() {
+function PhoneStage({ enter }: { enter: boolean }) {
   const t = useCopy('home', en).hero;
   const verses = useShowcaseVerses();
   const { index, setPaused } = useWidgetLoop(verses.length);
@@ -181,7 +181,7 @@ function PhoneStage() {
     <div
       role="img"
       aria-label={t.stageLabel}
-      className="hero-stage animate-fade-in-slide"
+      className={`hero-stage${enter ? ' enter enter-screen [--dy:20px] [--n:5]' : ''}`}
       onPointerEnter={(e) => e.pointerType === 'mouse' && setPaused(true)}
       onPointerLeave={(e) => e.pointerType === 'mouse' && setPaused(false)}
       onFocusCapture={() => setPaused(true)}
@@ -246,7 +246,15 @@ function PhoneStage() {
 /** "Lock Screen" in each language (German is one word): on phones the two halves stay on one line. */
 const LOCK_PHRASE = /(Lock Screen|pantalla de bloqueo|tela de bloqueio|écran verrouillé|schermata di blocco|экран блокировки|锁屏|ekranie blokady|잠금 화면)/;
 
+/** The entrance plays on the first home page of a visit, not again when the visitor comes back to it. */
+let entered = false;
+
 export default function Hero() {
+  const [enter] = useState(() => !entered);
+  useEffect(() => {
+    entered = true;
+  }, []);
+  const rise = (n: string) => (enter ? ` enter ${n}` : '');
   const home = useCopy('home', en);
   const t = home.hero;
   const nf = useNumberFormat();
@@ -270,7 +278,7 @@ export default function Hero() {
       <div className="container-main relative">
         <div className="hero-fold">
           <div className="hero-text">
-            <div className="hero-pill inline-flex items-center gap-3 rounded-full border-2 border-brand/30 bg-surface-card py-2 pl-3 pr-4 animate-fade-up-d1 sm:gap-4 sm:py-2.5 sm:pl-4 sm:pr-5">
+            <div className={`hero-pill inline-flex items-center gap-3 rounded-full border-2 border-brand/30 bg-surface-card py-2 pl-3 pr-4 sm:gap-4 sm:py-2.5 sm:pl-4 sm:pr-5${rise('[--n:0]')}`}>
               <div className="flex -space-x-2.5">
                 {AVATARS.map((src) => (
                   <img
@@ -288,20 +296,20 @@ export default function Hero() {
               <span className="text-base font-medium text-white/70">{fill(home.usedBy, { users })}</span>
             </div>
 
-            <h1 className="hero-h1 font-bold tracking-tight text-white animate-fade-up-d2">
+            <h1 className={`hero-h1 font-bold tracking-tight text-white${rise('[--n:1]')}`}>
               {t.title.lead}
               <br />
               <span className="text-white/40">{t.title.accent}</span>
             </h1>
 
-            <p className="hero-sub max-w-xl text-balance text-white/60 animate-fade-up-d3">
+            <p className={`hero-sub max-w-xl text-balance text-white/60${rise('[--n:2]')}`}>
               {fill(t.sub, { translations: facts.translationCount })
                 .split(LOCK_PHRASE)
                 .map((part, i) => (i % 2 ? <span key={i} className="hero-keep">{part}</span> : part))}
             </p>
 
-            <div className="hero-action animate-fade-up-d4">
-              <div data-hero-cta className="hero-ctas flex flex-row flex-wrap items-center gap-x-4 gap-y-3">
+            <div className="hero-action">
+              <div data-hero-cta className={`hero-ctas flex flex-row flex-wrap items-center gap-x-4 gap-y-3${rise('[--n:3]')}`}>
                 <AppStoreButton size="cta" href={storeUrl} />
                 <a
                   href={storeUrl}
@@ -313,11 +321,11 @@ export default function Hero() {
                   <ChevronRight className="ml-1.5 hidden h-5 w-5 sm:block lg:h-6 lg:w-6" aria-hidden="true" />
                 </a>
               </div>
-              <RatingLine store className="hero-rating mt-2 text-sm text-white/80 md:mt-3" />
+              <RatingLine store className={`hero-rating mt-2 text-sm text-white/80 md:mt-3${rise('[--n:4]')}`} />
             </div>
           </div>
 
-          <PhoneStage />
+          <PhoneStage enter={enter} />
         </div>
       </div>
 

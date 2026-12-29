@@ -242,6 +242,7 @@ function PhoneLockUi({
 
       {/* Date and clock */}
       <div
+        data-lock-clock=""
         className="absolute inset-x-0 text-center"
         style={{
           top: android ? '9%' : `${(PHONE_SAFE_TOP * 100 * 0.3).toFixed(2)}%`,

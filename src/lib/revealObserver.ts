@@ -12,6 +12,12 @@ type Fire = (instant: boolean) => void;
 
 const armed = new Map<Element, Fire>();
 let io: IntersectionObserver | null = null;
+let lateIo: IntersectionObserver | null = null;
+/** Blocks that wait until this much of them is on screen (section entrances), instead of arriving early. */
+const late = new Set<Element>();
+const LATE = 0.12;
+let poppedAt = -1e9; // back or forward inside the site: the page is shown as it was, without entrances
+if (typeof window !== 'undefined') window.addEventListener('popstate', () => { poppedAt = performance.now(); });
 let scrollTimer: number | undefined;
 let listening = false;
 let restored = false; // a back/forward cache restore happened: nothing arms any more
@@ -21,6 +27,8 @@ function fire(el: Element, instant: boolean) {
   if (!cb) return;
   armed.delete(el);
   io?.unobserve(el);
+  lateIo?.unobserve(el);
+  late.delete(el);
   cb(instant);
   if (armed.size === 0) stopListening();
 }
@@ -28,7 +36,8 @@ function fire(el: Element, instant: boolean) {
 function flush() {
   const vh = window.innerHeight;
   for (const el of Array.from(armed.keys())) {
-    if (el.getBoundingClientRect().top < vh) fire(el, true);
+    const box = el.getBoundingClientRect();
+    if (box.top < vh - (late.has(el) ? box.height * LATE : 0)) fire(el, true);
   }
 }
 
@@ -76,9 +85,24 @@ function observer(): IntersectionObserver {
   return io;
 }
 
+function lateObserver(): IntersectionObserver {
+  if (!lateIo) {
+    lateIo = new IntersectionObserver(
+      (entries) => {
+        for (const e of entries) {
+          if (e.intersectionRatio >= LATE || e.boundingClientRect.bottom < 0) fire(e.target, true);
+        }
+      },
+      { threshold: [0, LATE] },
+    );
+  }
+  return lateIo;
+}
+
 /** True when content must never be hidden or reset: no observer, reduced motion, a #hash landing, a back/forward load. */
 export function neverHide(): boolean {
   if (restored || typeof IntersectionObserver === 'undefined') return true;
+  if (performance.now() - poppedAt < 1500) return true;
   if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return true;
   if (window.location.hash) return true;
   const nav = performance.getEntriesByType?.('navigation')?.[0] as PerformanceNavigationTiming | undefined;
@@ -95,13 +119,16 @@ export function belowTheFold(el: Element): boolean {
  * `instant` is true when the element is already inside the viewport at that moment (skip any stagger delay).
  * Returns a disarm function.
  */
-export function armOnApproach(el: Element, cb: Fire): () => void {
+export function armOnApproach(el: Element, cb: Fire, waitForIt = false): () => void {
   armed.set(el, cb);
   startListening();
-  observer().observe(el);
+  if (waitForIt) late.add(el);
+  (waitForIt ? lateObserver() : observer()).observe(el);
   return () => {
     armed.delete(el);
+    late.delete(el);
     io?.unobserve(el);
+    lateIo?.unobserve(el);
     if (armed.size === 0) stopListening();
   };
 }

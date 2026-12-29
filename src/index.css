@@ -108,6 +108,41 @@
   .site-bar :is(a, button) {
     scroll-margin-top: -100px;
   }
+  /* A calm press state on every button and link; the scale property, so it does not fight any transform. */
+  :where(a, button) {
+    transition: scale 120ms ease-out;
+  }
+  :is(a, button):active {
+    scale: .98;
+    transition: scale 120ms ease-out;
+  }
+  h1, h2, h3 {
+    text-wrap: balance;
+  }
+  /* A 44 px touch area for a control that is drawn smaller, without moving anything. */
+  :where(.tap) {
+    position: relative;
+  }
+  .tap::after {
+    content: "";
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    width: max(100%, 44px);
+    height: max(100%, 44px);
+    transform: translate(-50%, -50%);
+  }
+  @media (pointer: coarse) {
+    footer a {
+      display: inline-flex;
+      align-items: center;
+      min-height: 44px;
+      min-width: 44px;
+    }
+    footer ul > li {
+      margin-top: 0 !important;
+    }
+  }
 
   body {
     @apply antialiased bg-surface text-white font-sans;
@@ -211,6 +246,21 @@
     @apply py-20 sm:py-28 lg:py-36;
   }
 
+  /* A link to a section lands on its words, just below the bar, not on the empty space above them. */
+  section.section-space[id] {
+    scroll-margin-top: -5rem;
+  }
+  @media (min-width: 640px) {
+    section.section-space[id] {
+      scroll-margin-top: -7rem;
+    }
+  }
+  @media (min-width: 1024px) {
+    section.section-space[id] {
+      scroll-margin-top: -9rem;
+    }
+  }
+
   .card-glass {
     @apply bg-surface-card/90 backdrop-blur-sm border border-surface-border rounded-3xl;
   }
@@ -263,6 +313,17 @@
   @keyframes fadeInSlide {
     from { transform: translateX(20px) scale(0.97); }
     to { transform: translateX(0) scale(1); }
+  }
+  /* The entrance of the home page (29 Dec 2026): every part of the first screen does the same small thing, fade and
+     glide, 70 ms apart from top to bottom; then the clock and the verse come into the phone. From .01, not 0, so the
+     text counts as painted with the first frame. Not again on back and forward. */
+  @keyframes enter { from { opacity: .01; transform: translateY(var(--dy, 12px)); } }
+  @keyframes enterIn { from { opacity: 0; } }
+  .enter { animation: enter .8s cubic-bezier(.22, 1, .36, 1) calc(var(--n, 0) * 70ms) both; }
+  .enter-screen :is([data-lock-clock], [data-lock-verse]) { animation: enterIn .5s cubic-bezier(.22, 1, .36, 1) .75s both; }
+  .no-enter .enter, .no-enter .enter-screen :is([data-lock-clock], [data-lock-verse]) { animation: none; }
+  @media (prefers-reduced-motion: reduce) {
+    .enter, .enter-screen :is([data-lock-clock], [data-lock-verse]) { animation: none; }
   }
   .animate-fade-up { animation: fadeUp 0.6s cubic-bezier(0.22, 1, 0.36, 1) both; }
   .animate-fade-up-d1 { animation: fadeUp 0.6s cubic-bezier(0.22, 1, 0.36, 1) 0.1s both; }
