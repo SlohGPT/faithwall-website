@@ -40,7 +40,19 @@ export default function Near({ className = '', children }: { className?: string;
   );
 }
 
-/** A picture from public/app, filling its box. */
-export function Picture({ src, className = '' }: { src: string; className?: string }) {
-  return <img src={`/app/${src}.webp`} alt="" decoding="async" className={className} />;
+/**
+ * A picture from public/app, filling its box. With `widths` it has one file per width (name-1320.webp ...), so that a
+ * 2x screen gets real pixels and nobody downloads more than the screen can show; `sizes` is the width it is drawn at.
+ */
+export function Picture({ src, widths, sizes, className = '' }: { src: string; widths?: number[]; sizes?: string; className?: string }) {
+  return (
+    <img
+      srcSet={widths?.map((w) => `/app/${src}-${w}.webp ${w}w`).join(', ')}
+      sizes={sizes}
+      src={widths ? `/app/${src}-${widths[0]}.webp` : `/app/${src}.webp`}
+      alt=""
+      decoding="async"
+      className={className}
+    />
+  );
 }

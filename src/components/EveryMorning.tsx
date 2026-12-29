@@ -12,9 +12,9 @@ import { useCopy, useIsLocalized } from '../i18n/LangContext';
 
 /** The wide home page: three larger Lock Screens (the candle stays with the hero and the last call). */
 const MORNING = [
-  { photo: 'scenes/wp-rooted', verse: 2 },
-  { photo: 'scenes/wp-crosses', verse: 5 },
-  { photo: 'photos/still-waters', verse: 3 },
+  { photo: 'scenes/wp-firmly-rooted', verse: 2 },
+  { photo: 'scenes/wp-three-crosses', verse: 5 },
+  { photo: 'scenes/wp-evening-tide', verse: 3 },
 ];
 
 const ICONS: LucideIcon[] = [Smartphone, LifeBuoy, HeartHandshake, ImageIcon];
@@ -30,7 +30,7 @@ export default function EveryMorning() {
   return (
     <section id="every-morning" className="section-space bg-surface">
       <Near className="fw-morning">
-        <Picture src="scenes/morning" />
+        <Picture src="scenes/morning" widths={[2200, 3600, 5120]} sizes="(max-width:1700px) 1700px, 100vw" />
       </Near>
       <div className="container-main">
         <SectionHeading align="center" eyebrow={t.eyebrow} title={t.title.lead} muted={t.title.accent} className="mb-10 sm:mb-14">

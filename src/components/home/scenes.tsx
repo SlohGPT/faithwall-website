@@ -58,7 +58,16 @@ export function WallStrip() {
   return (
     <div className="fw-strip">
       {STRIP.map((name) => (
-        <img key={name} src={`/app/photos/${name}.webp`} alt="" width={540} height={1173} decoding="async" />
+        <img
+          key={name}
+          srcSet={`/app/photos/${name}.webp 540w, /app/scenes/wp-${name}.webp 760w`}
+          sizes="(min-width:1800px) 15vw, 270px"
+          src={`/app/photos/${name}.webp`}
+          alt=""
+          width={540}
+          height={1173}
+          decoding="async"
+        />
       ))}
     </div>
   );
@@ -72,7 +81,17 @@ export function LastPhone() {
       <div className="fw-last-phone">
         <AppLockScreen verse={verses[4]} wallpaper="night" photo={photo('hero/shore')} />
       </div>
-      <img src="/app/hero/candle.webp" alt="" width={640} height={1336} decoding="async" className="fw-last-candle" />
+      {/* the hero's candle */}
+      <img
+        srcSet="/app/hero/pillar-720.webp 720w, /app/hero/pillar-1157.webp 1157w"
+        sizes="210px"
+        src="/app/hero/pillar-720.webp"
+        alt=""
+        width={1157}
+        height={2043}
+        decoding="async"
+        className="fw-last-candle"
+      />
       <div className="fw-last-flame" />
     </div>
   );

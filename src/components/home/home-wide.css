@@ -35,8 +35,9 @@
   .fw-home #features .fw-text a { font-size: 1.1875rem; color: var(--amber); }
 
   /* 1. linen in the morning, an olive branch's shadow */
-  .fw-home #features .fw-linen { grid-area: 1 / 1 / 3 / 3; position: relative; margin-inline: calc(50% - 50vw); background: #f2e5cd; overflow: hidden; }
-  .fw-home #features .fw-linen img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 100% 0; }
+  .fw-home #features .fw-linen { grid-area: 1 / 1 / 3 / 3; position: relative; margin-inline: calc(50% - 50vw); background: linear-gradient(180deg, #e3c59d 0%, #f0d3ac 45%, #ecd2b0 100%); overflow: hidden; }
+  .fw-home #features .fw-linen img { position: absolute; top: 0; right: 0; width: 67.5rem; max-width: 100%; height: 100%; object-fit: cover; object-position: 100% 0; -webkit-mask-image: linear-gradient(90deg, transparent, #000 34%); mask-image: linear-gradient(90deg, transparent, #000 34%); }
+  .fw-home #features .fw-linen::after { content: ''; position: absolute; inset: 0; background: url(/app/hero/grain.png); opacity: 0.07; }
   .fw-home #features .fw-head { grid-area: 1 / 1; align-self: end; position: relative; margin: 0; padding-top: 6rem; }
   .fw-home #features .fw-head > p:first-child { color: var(--rust); }
   .fw-home #features .fw-head h2 { color: var(--ink); }
@@ -59,7 +60,7 @@
 
   /* 2. the widget on a wooden table */
   .fw-home #features .fw-s-widget { background: linear-gradient(180deg, #1c0f07 0%, #43230b 58%, #221005 100%); }
-  .fw-home #features .fw-s-widget .fw-ground img { position: absolute; left: 0; bottom: 0; width: 100%; height: 17rem; object-fit: cover; object-position: 50% 0; }
+  .fw-home #features .fw-table { position: absolute; left: 0; right: 0; bottom: 0; height: 16rem; background: url(/app/scenes/wood.webp) 50% 100% / 135rem 16rem repeat-x; }
   .fw-home #features .fw-s-widget > article { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); column-gap: 5rem; align-items: center; min-height: 52rem; }
   .fw-home #features .fw-s-widget .fw-art { height: 44rem; flex: none; }
   .fw-home #features .fw-s-widget .fw-narrow { display: contents !important; }
@@ -70,7 +71,7 @@
 
   /* 3. window light on a warm wall, the reminder drawn large */
   .fw-home #features .fw-s-reminders { background: linear-gradient(180deg, #a35c1f 0%, #6b3410 48%, #2b1307 100%); }
-  .fw-home #features .fw-s-reminders .fw-ground img { position: absolute; top: -4%; left: 4%; width: 92%; height: 104%; object-fit: cover; opacity: 0.24; -webkit-mask-image: radial-gradient(closest-side, #000 45%, transparent); mask-image: radial-gradient(closest-side, #000 45%, transparent); }
+  .fw-home #features .fw-s-reminders .fw-ground img { position: absolute; top: -4%; left: 50%; transform: translateX(-50%); width: min(96%, 102rem); max-width: none; height: 50rem; object-fit: cover; opacity: 0.24; -webkit-mask-image: radial-gradient(closest-side, #000 45%, transparent); mask-image: radial-gradient(closest-side, #000 45%, transparent); }
   .fw-home #features .fw-s-reminders > article { display: flex; flex-direction: column; align-items: center; }
   .fw-home #features .fw-s-reminders .fw-text { order: 1; text-align: center; padding-top: 6rem; }
   .fw-home #features .fw-s-reminders .fw-text > div { margin-inline: auto; color: #fff; font-size: 1.25rem; }
@@ -119,7 +120,7 @@
 
   /* ---------- Every morning: first light over the hills ---------- */
   .fw-home #every-morning { position: relative; isolation: isolate; overflow: hidden; padding-block: 0 7rem; background: var(--dark); }
-  .fw-home .fw-morning { position: absolute; z-index: -1; top: 0; left: 0; width: 100%; height: 68rem; }
+  .fw-home .fw-morning { position: absolute; z-index: -1; top: 0; left: 0; width: 100%; height: 60rem; }
   .fw-home .fw-morning img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 0; }
   .fw-home .fw-morning::after { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg, transparent 58%, rgba(19, 11, 8, 0.7) 82%, #130b08 100%); }
   .fw-home #every-morning > .container-main { width: var(--cw); max-width: none; padding-inline: 0; overflow: visible; }
@@ -167,7 +168,7 @@
   /* ---------- Common questions: a steeple at dusk beside them ---------- */
   .fw-home #testimonials-faq { padding-block: 0; background: var(--dark); }
   .fw-home #testimonials-faq > div[aria-hidden]:not(.fw-wide) { display: none; }
-  .fw-home .fw-faq-photo { position: absolute; top: 0; bottom: 0; left: 0; width: 40vw; }
+  .fw-home .fw-faq-photo { position: absolute; top: 0; bottom: 0; left: 0; width: min(40vw, 40rem); }
   .fw-home .fw-faq-photo img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 68%; }
   .fw-home .fw-faq-photo::after { content: ''; position: absolute; inset: 0; background: linear-gradient(90deg, transparent 62%, #130b08 100%); }
   .fw-home #testimonials-faq > .container-main { width: var(--cw); max-width: none; padding-inline: 0; }
@@ -183,23 +184,20 @@
   .fw-home #faq button > span:last-child { background: none; color: var(--amber); }
   .fw-home #faq [role='region'] p { padding-inline: 0; font-size: 1.125rem; color: rgba(255, 255, 255, 0.74); }
 
-  /* ---------- The last call: the sea at sunrise, the candle once more ---------- */
+  /* ---------- The last call: warm dark, the hero's candle once more ---------- */
   .fw-home .fw-final { padding: 0; background: var(--dark); }
   .fw-home .fw-final > .container-main { width: 100%; max-width: none; padding: 0; }
-  .fw-home .fw-final > .container-main > div > div { border: 0; border-radius: 0; background: var(--dark); }
+  .fw-home .fw-final > .container-main > div > div { border: 0; border-radius: 0; background: radial-gradient(52rem 46rem at 70% 70%, rgba(236, 150, 66, 0.4), rgba(206, 112, 42, 0.18) 35%, rgba(150, 76, 28, 0.06) 65%, transparent), var(--dark); }
   .fw-home .fw-final > .container-main > div > div > div[aria-hidden]:not(.fw-wide) { display: none; }
-  .fw-home .fw-sunrise { position: absolute; inset: 0; }
-  .fw-home .fw-sunrise img { width: 124%; max-width: none; height: 100%; object-fit: cover; object-position: 50% 30%; }
-  .fw-home .fw-sunrise::after { content: ''; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(19, 11, 8, 0.9) 0%, rgba(19, 11, 8, 0.7) 36%, rgba(19, 11, 8, 0.12) 56%, rgba(19, 11, 8, 0) 70%), linear-gradient(180deg, rgba(19, 11, 8, 0) 60%, #130b08 100%); }
   .fw-home .fw-final-grid { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); width: var(--cw); margin-inline: auto; padding: 0; gap: 3rem; min-height: 52rem; }
-  .fw-home .fw-final-grid > div:first-child { max-width: 34rem; padding-block: 6rem; }
+  .fw-home .fw-final-grid > div:first-child { max-width: 38rem; padding-block: 6rem; }
   .fw-home .fw-final-grid h2 { font-size: clamp(2.5rem, 4.2vw, 4.25rem); }
   .fw-home .fw-final-grid > div:first-child > p { color: rgba(255, 255, 255, 0.86); font-size: 1.25rem; }
   .fw-home .fw-last-box { align-self: stretch; position: relative; min-height: 50rem; }
   .fw-home .fw-last { position: absolute; inset: 0; overflow: hidden; }
   .fw-home .fw-last-phone { position: absolute; right: 0; top: 7rem; width: 25rem; }
-  .fw-home .fw-last-candle { position: absolute; width: 11.75rem; height: auto; right: 21.75rem; bottom: -5rem; filter: drop-shadow(1rem 0.75rem 1.5rem rgba(0, 0, 0, 0.65)); }
-  .fw-home .fw-last-flame { position: absolute; width: 18rem; height: 18rem; right: 18.6rem; bottom: 12.5rem; border-radius: 50%; mix-blend-mode: screen; background: radial-gradient(closest-side, rgba(255, 200, 120, 0.5), rgba(255, 150, 60, 0.18) 40%, transparent); }
+  .fw-home .fw-last-candle { position: absolute; width: 13rem; height: auto; right: 22rem; bottom: -5rem; filter: drop-shadow(1rem 0.75rem 1.5rem rgba(0, 0, 0, 0.65)); }
+  .fw-home .fw-last-flame { position: absolute; width: 18rem; height: 18rem; right: 19.5rem; bottom: 6.2rem; border-radius: 50%; mix-blend-mode: screen; background: radial-gradient(closest-side, rgba(255, 200, 120, 0.5), rgba(255, 150, 60, 0.18) 40%, transparent); animation: hero-flicker 7s ease-in-out infinite; }
 
   /* ---------- Footer: the same edges ---------- */
   .fw-home footer[data-site-footer] { background: var(--dark); border-color: rgba(239, 193, 132, 0.18); }
@@ -241,7 +239,7 @@
   .fw-home #try-it > .container-main > div:last-child { width: 100%; }
   .fw-home #try-it .fwd-stage { max-width: 40rem; }
 
-  .fw-home .fw-morning { height: 58rem; }
+  .fw-home .fw-morning { height: 52rem; }
   .fw-home .fw-trio-morning-box { height: 30rem; }
   .fw-home .fw-trio-morning { gap: 1.25rem; }
   .fw-home .fw-trio-morning > div { width: 29%; }
@@ -254,17 +252,18 @@
   .fw-home #how-it-works h3 { font-size: 1.375rem; }
   .fw-home #how-it-works article > div:first-child p { font-size: 1rem; }
 
-  .fw-home .fw-faq-photo { bottom: auto; width: 100%; height: 24rem; }
-  .fw-home .fw-faq-photo::after { background: linear-gradient(180deg, transparent 40%, #130b08 100%); }
-  .fw-home #faq { width: 100%; padding-block: 22rem 6rem; min-height: 0; }
+  .fw-home .fw-faq-photo { width: 30vw; }
+  .fw-home #faq { width: 66%; padding-block: 6rem; min-height: 0; }
 
   .fw-home .fw-final-grid { grid-template-columns: minmax(0, 1fr); text-align: center; justify-items: center; }
   .fw-home .fw-final-grid > div:first-child { padding-block: 5rem 0; }
   .fw-home .fw-final-grid > div:first-child > div > div { justify-content: center; }
-  .fw-home .fw-sunrise img { width: 100%; }
-  .fw-home .fw-sunrise::after { background: linear-gradient(180deg, rgba(19, 11, 8, 0.72) 0%, rgba(19, 11, 8, 0.35) 50%, #130b08 100%); }
   .fw-home .fw-last-box { width: 100%; min-height: 34rem; }
   .fw-home .fw-last-phone { right: calc(50% - 14rem); top: 0; width: 22rem; }
-  .fw-home .fw-last-candle { right: calc(50% + 4rem); width: 10rem; }
-  .fw-home .fw-last-flame { right: calc(50% + 0.9rem); bottom: 9rem; }
+  .fw-home .fw-last-candle { right: calc(50% + 5rem); width: 10rem; bottom: -3rem; }
+  .fw-home .fw-last-flame { right: calc(50% + 1rem); bottom: 3.5rem; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .fw-home .fw-last-flame { animation: none; }
 }

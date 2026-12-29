@@ -12,8 +12,8 @@ import { PhoneTrio, ReminderScene, WallStrip } from './home/scenes';
 
 /** The wide home page's Lock Screens: the app's photographs, larger than the phone grid's. */
 const LOCKS = [
-  { photo: 'scenes/wp-hills', verse: 1 },
-  { photo: 'scenes/wp-olive', verse: 3 },
+  { photo: 'scenes/wp-unto-the-hills', verse: 1 },
+  { photo: 'scenes/wp-olive-branch', verse: 3 },
 ];
 
 // Bento: >= 1024px [T1 T1 T2] / [T3 T4 T5]; 768-1023px [T1 T1] [T2 T3] [T4 T5]; phones one column.
@@ -63,7 +63,7 @@ export default function Features() {
           <FeatureTile
             title={t.tiles.widget.title}
             scene="widget"
-            ground={<Near className="fw-ground"><Picture src="scenes/wood" /></Near>}
+            ground={<Near className="fw-ground"><div className="fw-table" /></Near>}
             art={<div className="fw-narrow contents"><WidgetsArt /></div>}
             artClassName={ROW1_ART}
             delay={0.06}
@@ -72,7 +72,7 @@ export default function Features() {
           </FeatureTile>
 
           <FeatureTile title={t.tiles.reminders.title} scene="reminders"
-            ground={<Near className="fw-ground"><Picture src="scenes/window-light" /></Near>}
+            ground={<Near className="fw-ground"><Picture src="scenes/window-light" widths={[1650, 3300]} sizes="(min-width:1700px) 1632px, 96vw" /></Near>}
             art={
               <>
                 <div className="fw-narrow contents"><ReminderArt /></div>

@@ -24,7 +24,7 @@ export default function TestimonialsAndFAQ() {
             </div>
 
             <Near className="fw-faq-photo">
-                <Picture src="scenes/prayer" />
+                <Picture src="scenes/steeple" widths={[800, 1320]} sizes="40vw" />
             </Near>
 
             <div className="container-main relative">

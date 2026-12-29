@@ -2,7 +2,7 @@ import AppStoreButton, { CTA_BUTTON_CLASS } from './AppStoreButton';
 import InstallHandoff from './InstallHandoff';
 import { USER_COUNT, USER_COUNT_TEXT } from '../data/userCount';
 import en from '../data/i18n/en/home.json';
-import Near, { Picture } from './home/Near';
+import Near from './home/Near';
 import { LastPhone } from './home/scenes';
 import { useShowcaseVerses } from '../data/showcaseVerses';
 import { useAppStoreUrl, useCopy, useNumberFormat } from '../i18n/LangContext';
@@ -25,10 +25,6 @@ export default function FinalCTA() {
       <div className="container-main">
         <Reveal>
           <div className="relative overflow-hidden rounded-[2rem] border border-brand/30 bg-surface-elevated">
-            <Near className="fw-sunrise">
-              <Picture src="scenes/sunrise" />
-            </Near>
-
             {/* coded backdrop: brand glow, faint crosses, a Lock Screen on the right */}
             <div aria-hidden="true" className="pointer-events-none absolute inset-0">
               <div className="absolute inset-0 bg-gradient-to-br from-brand/20 via-surface-card to-surface-elevated" />
