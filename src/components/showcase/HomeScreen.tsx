@@ -101,7 +101,13 @@ const TILES: Tile[] = [
   {
     id: 'notes',
     background: `linear-gradient(180deg, #FFD60A 0, #FFD60A 27%, #fff 27%, #fff 100%)`,
-    glyph: null,
+    // the paper under the yellow band: the row of holes and three ruled lines
+    glyph: (
+      <svg viewBox="0 0 100 100" className="absolute inset-0 h-full w-full" aria-hidden="true">
+        <path d="M11 37H90" stroke="#c4c4c8" strokeWidth="4" strokeLinecap="round" strokeDasharray="0.1 8.7" />
+        <path d="M11 53H89M11 68H89M11 83H89" stroke="#d1d1d6" strokeWidth="3" />
+      </svg>
+    ),
   },
   { id: 'clock', background: '#000', glyph: <ClockGlyph /> },
   { id: 'faithwall', background: '#000', glyph: null }, // replaced by the real app icon

@@ -7,6 +7,7 @@ import CrossPattern from './ui/CrossPattern';
 import { ChooseVerseScreen, DownloadScreen, ReviewScreen } from './howitworks/AppScreens';
 import { useOnScreen } from './howitworks/useOnScreen';
 import en from '../data/i18n/en/home.json';
+import Near, { Picture } from './home/Near';
 import { useCopy } from '../i18n/LangContext';
 
 // The step copy is the site's wording (src/data/i18n/<lang>/home.json `howItWorks.steps`; the first step keeps its sentence exactly).
@@ -66,6 +67,10 @@ export default function HowItWorksAndPreview() {
             {/* soft seams into the neighbouring sections */}
             <div aria-hidden="true" className="pointer-events-none absolute inset-x-0 top-0 h-24 bg-gradient-to-b from-surface to-transparent" />
             <div aria-hidden="true" className="pointer-events-none absolute inset-x-0 bottom-0 h-24 bg-gradient-to-t from-surface to-transparent" />
+
+            <Near className="fw-bible">
+                <Picture src="scenes/bible" />
+            </Near>
 
             <div className="container-main relative z-10">
                 <SectionHeading eyebrow={t.eyebrow} title={t.title.lead} muted={t.title.accent} align="center" />

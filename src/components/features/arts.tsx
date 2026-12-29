@@ -37,11 +37,11 @@ export function LockScreensArt() {
 const WIDGET_LOOP_MS = 4500;
 
 /** A Home Screen with the small widget (2 x 2 cells) and its neighbouring app tiles. Fills a DeviceMockup screen. */
-function SmallWidgetHome({ verse }: { verse: ShowcaseVerse }) {
+function SmallWidgetHome({ verse, photo }: { verse: ShowcaseVerse; photo: string }) {
   return (
     <div className="absolute inset-0 overflow-hidden text-white" style={{ fontFamily: SYSTEM_FONT, borderRadius: 'inherit' }}>
       <div className="absolute" style={{ inset: '-6cqw', filter: 'blur(1.4cqw) saturate(1.05)' }}>
-        <Wallpaper variant="photo:evening-shore" />
+        <Wallpaper variant={`photo:${photo}`} />
       </div>
       <div className="absolute inset-0" style={{ background: 'rgba(0,0,0,0.3)' }} />
       <div
@@ -64,7 +64,7 @@ function SmallWidgetHome({ verse }: { verse: ShowcaseVerse }) {
   );
 }
 
-export function WidgetsArt() {
+export function WidgetsArt({ photo = 'evening-shore' }: { photo?: string }) {
   const t = useCopy('home', en).features.art;
   const verses = useShowcaseVerses();
   const reduced = usePrefersReducedMotion();
@@ -93,13 +93,13 @@ export function WidgetsArt() {
         <div className="w-[48%]">
           <span className={caption}>{t.homeScreen}</span>
           <DeviceMockup device="iphone" width={1290} height={2796} showUi uiTone="light" dateLabel="" variant="showcase" ui="home">
-            <SmallWidgetHome verse={verse} />
+            <SmallWidgetHome verse={verse} photo={photo} />
           </DeviceMockup>
         </div>
         {/* Lock Screen: the clock, the accessory-rectangular widget under it */}
         <div className="w-[48%]">
           <span className={caption}>{t.lockScreen}</span>
-          <LockWidgetPhone verse={verse} />
+          <LockWidgetPhone verse={verse} photo={photo} />
         </div>
       </div>
     </div>

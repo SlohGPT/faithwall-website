@@ -2,6 +2,7 @@ import { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { useHomeFaq } from '../data/homeFaq';
 import en from '../data/i18n/en/home.json';
+import Near, { Picture } from './home/Near';
 import { useCopy } from '../i18n/LangContext';
 import CrossPattern from './ui/CrossPattern';
 import GlowDisc from './ui/GlowDisc';
@@ -21,6 +22,10 @@ export default function TestimonialsAndFAQ() {
                 <GlowDisc className="-right-40 top-1/4 h-[520px] w-[520px]" rx={260} sigma={100} alpha={0.04} />
                 <CrossPattern focus="50% 10%" opacity={0.04} />
             </div>
+
+            <Near className="fw-faq-photo">
+                <Picture src="scenes/steeple" widths={[800, 1320]} sizes="40vw" />
+            </Near>
 
             <div className="container-main relative">
                 <div id="faq" className="mx-auto max-w-3xl">

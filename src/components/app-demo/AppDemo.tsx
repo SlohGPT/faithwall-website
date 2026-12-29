@@ -1,10 +1,11 @@
-import { useState, type ReactNode } from 'react';
+import { createContext, useContext, useState, type ReactNode } from 'react';
 import DeviceMockup from '../DeviceMockup';
 import { IosClock } from '../ios/IosLock';
 import en from '../../data/i18n/en/app-demo.json';
 import { useCopy } from '../../i18n/LangContext';
 import { useLockDate } from '../showcase/utils';
 import type { AppDemoState, DemoVerse, Page } from './useAppDemo';
+import { keepEnd } from '../../lib/keepEnd';
 import './app-demo.css';
 
 /**
@@ -16,6 +17,20 @@ import './app-demo.css';
  * What only the app can do (search, all books, text style, settings) answers a tap with one line under the phones.
  */
 const SHORE = '/app/photos/evening-shore.webp';
+/** Another of the app's photographs for the drawn Lock Screens from 744px (the home page sets it). */
+export const WidePhoto = createContext<string | undefined>(undefined);
+
+function LockPhoto({ className }: { className?: string }) {
+  const wide = useContext(WidePhoto);
+  const img = <img src={SHORE} alt="" width={540} height={1173} className={className} decoding="async" />;
+  if (!wide) return img;
+  return (
+    <picture>
+      <source media="(min-width:744px)" srcSet={`/app/photos/${wide}.webp 540w, /app/scenes/wp-${wide}.webp 760w`} sizes="340px" />
+      {img}
+    </picture>
+  );
+}
 const useWords = () => useCopy('app-demo', en).words;
 
 /* ---------- symbols, drawn after the app's ---------- */
@@ -68,7 +83,7 @@ function VerseCard({ verse, onPick }: { verse: DemoVerse; onPick: (v: DemoVerse)
   return (
     <button type="button" className="fwd-card" onClick={() => onPick(verse)}>
       <span className="fwd-card-ref">{verse.ref}</span>
-      <span className="fwd-card-text">{verse.text}</span>
+      <span className="fwd-card-text">{keepEnd(verse.text)}</span>
     </button>
   );
 }
@@ -107,7 +122,7 @@ export function DemoLockPhone({ demo }: { demo: AppDemoState }) {
   return (
     <div role="img" aria-label={`${t.onLock}: ${now.text} ${now.ref}`}>
       <DeviceMockup device="iphone" width={1290} height={2796} showUi uiTone="light" dateLabel={date} variant="showcase">
-        <img src={SHORE} alt="" width={540} height={1173} className="fwd-shore absolute inset-0 h-full w-full object-cover" decoding="async" />
+        <LockPhoto className="fwd-shore absolute inset-0 h-full w-full object-cover" />
         {was && <div key={`o${n}`} className="fwd-out"><WallpaperVerse verse={was} /></div>}
         <div key={n} className={was ? 'fwd-in' : undefined}><WallpaperVerse verse={now} /></div>
       </DeviceMockup>
@@ -118,7 +133,7 @@ export function DemoLockPhone({ demo }: { demo: AppDemoState }) {
 function LockPicture({ verse, date }: { verse: DemoVerse; date: string }) {
   return (
     <div className="fwd-pic fwd-shore">
-      <img src={SHORE} alt="" width={540} height={1173} decoding="async" />
+      <LockPhoto />
       <div className="ios-ui"><IosClock date={date} /></div>
       <WallpaperVerse verse={verse} />
     </div>

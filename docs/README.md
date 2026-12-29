@@ -4,6 +4,7 @@ Session journal for this repo. One entry per session, append-only, numbered in o
 
 ## Status (2026-12-29)
 
+- 29 Dec: everything below the hero as scenes on Mac and iPad, phones unchanged, journal 121, branch `site/pc-sections`, not published.
 - 29 Dec: the candle hero from 744 px (one big iPhone, a real candle, real sunset), phones unchanged, journal 120, branch `site/pc-hero`, to be published.
 - 29 Dec: language details fixed (menu, verse font, Korean breaks), journal 119, branch `fix/languages`.
 - 29 Dec: every drawn iPhone uses one measured kit (`src/components/ios/IosLock.tsx`), journal 118; on branch `site/native-phone`, to be published.
@@ -184,6 +185,7 @@ Session journal for this repo. One entry per session, append-only, numbered in o
 - [117 — The believers line without a pill, with a plus, 2026-12-29](journal/117-believers-line-2026-12-29.md): the four versions, the chosen one and its values.
 - [118 — The drawn iPhones look like a real one, 2026-12-29](journal/118-native-phone-2026-12-29.md): one measured set of status icons, date, clock and island for every drawn iPhone; date as iOS writes it; sunset without drawn bars
 - [119 — Every language: menu, verse font, Korean line breaks, 2026-12-29](journal/119-languages-2026-12-29.md): one-line menu in all ten, the verse in Lora or a matching serif everywhere, Korean breaks between words
+- [121 — Everything below the hero as scenes, 2026-12-29](journal/121-home-scenes-2026-12-29.md): a scene per section from 744 px, sharp pictures, phones as before
 - [120 — The candle hero from 744 px, 2026-12-29](journal/120-candle-hero-2026-12-29.md): one big iPhone and a candle instead of badges and two phones, verse in whole phrases, phones pixel for pixel as before
 - [01 — Weekly SEO refresh, 2026-10-19](journal/01-weekly-seo-refresh-2026-10-19.md): money-page drop dated to 09-30, p53 queued, new-URL hold, newest posts not indexed.
 - [02 — Merge gate, 2026-10-19](journal/02-merge-gate-2026-10-19.md): fallback post merged but held unpublished under the new-URL hold; gate cleared.

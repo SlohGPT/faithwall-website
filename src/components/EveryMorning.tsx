@@ -6,7 +6,16 @@ import { glassCardClass } from './ui/GlassCard';
 import SectionIcon from './visual-pages/SectionIcon';
 import PhotoLockScreens from './showcase/PhotoLockScreens';
 import en from '../data/i18n/en/home.json';
+import Near, { Picture } from './home/Near';
+import { PhoneTrio } from './home/scenes';
 import { useCopy, useIsLocalized } from '../i18n/LangContext';
+
+/** The wide home page: three larger Lock Screens (the candle stays with the hero and the last call). */
+const MORNING = [
+  { photo: 'scenes/wp-firmly-rooted', verse: 2 },
+  { photo: 'scenes/wp-three-crosses', verse: 5 },
+  { photo: 'scenes/wp-evening-tide', verse: 3 },
+];
 
 const ICONS: LucideIcon[] = [Smartphone, LifeBuoy, HeartHandshake, ImageIcon];
 
@@ -20,14 +29,22 @@ export default function EveryMorning() {
   const link = 'font-semibold text-brand transition-colors hover:text-brand-light';
   return (
     <section id="every-morning" className="section-space bg-surface">
+      <Near className="fw-morning">
+        <Picture src="scenes/morning" widths={[2200, 3600, 4667]} sizes="(max-width:1700px) 1700px, 100vw" />
+      </Near>
       <div className="container-main">
         <SectionHeading align="center" eyebrow={t.eyebrow} title={t.title.lead} muted={t.title.accent} className="mb-10 sm:mb-14">
           {t.text}
         </SectionHeading>
 
-        <PhotoLockScreens photos={['firmly-rooted', 'three-crosses', 'one-candle']} verses={[2, 5, 3]} />
+        <div className="fw-narrow contents">
+          <PhotoLockScreens photos={['firmly-rooted', 'three-crosses', 'one-candle']} verses={[2, 5, 3]} />
+        </div>
+        <Near className="fw-trio-morning-box">
+          <PhoneTrio shots={MORNING} className="fw-trio-morning" />
+        </Near>
 
-        <p className="mx-auto mt-8 max-w-xl text-center text-sm leading-relaxed text-white/60">{t.note}</p>
+        <p className="fw-note mx-auto mt-8 max-w-xl text-center text-sm leading-relaxed text-white/60">{t.note}</p>
 
         <ul className="mt-12 grid gap-4 sm:grid-cols-2">
           {t.cards.map((card, i) => (
