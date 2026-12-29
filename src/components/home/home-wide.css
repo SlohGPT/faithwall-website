@@ -133,6 +133,7 @@
   .fw-home .fw-trio-morning { display: flex; justify-content: center; align-items: flex-start; gap: 3rem; }
   .fw-home .fw-trio-morning > div { width: 19.5rem; margin-top: 3rem; }
   .fw-home .fw-trio-morning > div:nth-child(2) { width: 21.5rem; margin-top: 0; }
+  .fw-home .fw-trio-morning > div:nth-child(3) img { filter: brightness(0.8); }
   .fw-home #every-morning .fw-note { max-width: 44rem; margin-top: 2.5rem; font-size: 1.125rem; color: rgba(255, 255, 255, 0.72); }
   .fw-home #every-morning ul { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 2.5rem; margin-top: 4.5rem; }
   .fw-home #every-morning li { background: none; border: 0; border-top: 1px solid rgba(239, 193, 132, 0.4); border-radius: 0 !important; box-shadow: none; padding: 1.5rem 0 0; -webkit-backdrop-filter: none; backdrop-filter: none; }

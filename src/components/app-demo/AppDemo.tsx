@@ -107,7 +107,7 @@ export function DemoLockPhone({ demo }: { demo: AppDemoState }) {
   return (
     <div role="img" aria-label={`${t.onLock}: ${now.text} ${now.ref}`}>
       <DeviceMockup device="iphone" width={1290} height={2796} showUi uiTone="light" dateLabel={date} variant="showcase">
-        <img src={SHORE} alt="" width={540} height={1173} className="fwd-shore absolute inset-0 h-full w-full object-cover" decoding="async" />
+        <img srcSet={`${SHORE} 540w, /app/scenes/wp-evening-shore.webp 760w`} sizes="(min-width:744px) 340px, 1px" src={SHORE} alt="" width={540} height={1173} className="fwd-shore absolute inset-0 h-full w-full object-cover" decoding="async" />
         {was && <div key={`o${n}`} className="fwd-out"><WallpaperVerse verse={was} /></div>}
         <div key={n} className={was ? 'fwd-in' : undefined}><WallpaperVerse verse={now} /></div>
       </DeviceMockup>
