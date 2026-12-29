@@ -82,6 +82,7 @@ export function AppLockVerse({
   size,
   color = '#fff',
   onPhoto = false,
+  bold = false,
 }: {
   text: string;
   reference: string;
@@ -90,17 +91,19 @@ export function AppLockVerse({
   color?: string;
   /** The verse as FaithWall 3.0 sets it on a photograph: larger, with a deeper shadow and the reference without a dash. */
   onPhoto?: boolean;
+  /** The hero's verse: higher under the clock, larger, the reference in full white too. */
+  bold?: boolean;
 }) {
-  const s = size ?? appVerseSize(text) * (onPhoto ? 7.256 / APP_VERSE_MAX : 1);
+  const s = size ?? appVerseSize(text) * (onPhoto || bold ? 7.256 / APP_VERSE_MAX : 1);
   // 'FW Verse Serif' (Latin only) where the language's verses fit it, system serifs otherwise.
   const fontFamily = useVerseFont();
   return (
     <div
       className="absolute text-center"
       style={{
-        top: '30%',
-        left: '12%',
-        right: '12%',
+        top: bold ? '26%' : '30%',
+        left: bold ? '9%' : '12%',
+        right: bold ? '9%' : '12%',
         bottom: '21%',
         color,
         fontFamily,
@@ -115,7 +118,7 @@ export function AppLockVerse({
           marginTop: `${(0.3 * s).toFixed(3)}cqw`,
           fontSize: `${(0.78 * s).toFixed(3)}cqw`,
           lineHeight: 1.3,
-          opacity: onPhoto ? 1 : 0.78,
+          opacity: onPhoto || bold ? 1 : 0.78,
         }}
       >
         {onPhoto ? reference : `— ${reference}`}

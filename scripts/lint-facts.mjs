@@ -27,6 +27,7 @@ import { join, dirname, relative, sep } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { execFileSync } from 'node:child_process';
 import { lintI18n } from './lint-i18n.mjs';
+import { userFloor } from './user-count.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const facts = JSON.parse(readFileSync(join(ROOT, 'src/data/facts.json'), 'utf8'));
@@ -182,8 +183,8 @@ const WP_WIDGET_COMBO = /\b(?:run|runs|running|use|using|pair|combine|stack|laye
 const COUNT_CLAIMS = [
   ['translations', /(?<![\d,.])(\d{1,3})\+?\s+(?:Bible\s+)?translations\b/gi, facts.translationCount],
   ['languages', /(?<![\d,.])(\d{1,3})\+?\s+(?:interface\s+|app\s+|display\s+)?languages\b/gi, facts.uiLanguageCount],
-  // users floor (2026-11-17): "<N>+ people/users/…" or "over <N> people" about FaithWall must equal facts.userFloor
-  ['users', /(?:\b(?:over|more than)\s+(\d{1,3}(?:,\d{3})+|\d+)|(?<![\d,.])(\d{1,3}(?:,\d{3})+|\d+)\+)\s+(?:\w+\s+)?(?:people|users|believers|Christians|downloads|installs|customers)\b/gi, facts.userFloor],
+  // users floor (2026-11-17): "<N>+ people/users/…" or "over <N> people" about FaithWall must equal the number the build shows (user-count.mjs)
+  ['users', /(?:\b(?:over|more than)\s+(\d{1,3}(?:,\d{3})+|\d+)|(?<![\d,.])(\d{1,3}(?:,\d{3})+|\d+)\+)\s+(?:\w+\s+)?(?:people|users|believers|Christians|downloads|installs|customers)\b/gi, userFloor()],
 ];
 const COUNT_KEY = { translations: 'translationCount', languages: 'uiLanguageCount', users: 'userFloor' };
 

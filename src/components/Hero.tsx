@@ -3,9 +3,10 @@ import { BookOpen, ChevronRight, Languages, Smartphone } from 'lucide-react';
 import AppStoreButton, { CTA_BUTTON_CLASS } from './AppStoreButton';
 import { RatingLine } from './AppNudge';
 import facts from '../data/facts.json';
+import { USER_FLOOR, USER_FLOOR_TEXT } from '../data/userCount';
 import en from '../data/i18n/en/home.json';
 import { useShowcaseVerses } from '../data/showcaseVerses';
-import { useAppStoreUrl, useCopy, useIsLocalized, useLangSite, useNumberFormat } from '../i18n/LangContext';
+import { useAppStoreUrl, useCopy, useNumberFormat } from '../i18n/LangContext';
 import { fill, localNumber, splitAt } from '../i18n/format';
 import AppLockScreen from './showcase/AppLockScreen';
 import HomeScreenPhone from './showcase/HomeScreen';
@@ -56,6 +57,25 @@ const HERO_CSS = `
 .hero-chip-ico{display:inline-flex;align-items:center;justify-content:center;width:1.8em;height:1.8em;border-radius:999px;background:rgba(217,123,59,.2);color:#eea36b}
 .hero-chip-ico svg{width:1em;height:1em}
 .hero-fade{position:absolute;z-index:25;inset-inline:0;bottom:0;height:4.5rem;pointer-events:none}
+
+/* phones: tighter, so more of the drawn iPhone (the verse included) is on the first screen */
+@media (max-width:767px){
+  .hero{--gap:clamp(.625rem,calc(var(--svh)*1.6),1rem)}
+  .hero-fold{padding-top:calc(var(--nav) + .25rem)}
+  .hero-front{top:.25rem}
+  .hero-fade{height:2rem}
+  /* the two buttons stay side by side in the longer languages too */
+  .hero-ctas > a:last-child{padding-inline:.75rem;font-size:1rem}
+}
+/* short phones (a browser with its bars): the long languages need less height for the words */
+@media (max-width:767px) and (max-height:760px){
+  .hero{--gap:.625rem}
+  .hero-h1{font-size:clamp(1.75rem,7.4vw,2.5rem);line-height:1.08}
+  .hero-sub{font-size:.9375rem;line-height:1.42}
+}
+@media (max-width:767px) and (max-height:620px){
+  .hero-fade{height:.75rem}
+}
 
 @media (min-width:768px){
   .hero-text{padding-inline:1rem}
@@ -166,7 +186,7 @@ function PhoneStage() {
 
         {/* front phone: Lock Screen. The wallpaper is one verse the user picks, so it never changes here. */}
         <div className="hero-front" data-hero-front>
-          <AppLockScreen verse={lockVerse} wallpaper="dawn" />
+          <AppLockScreen verse={lockVerse} wallpaper="dawn" bold />
         </div>
 
         <div aria-hidden="true" className="hero-label hero-label-widget text-white/90">
@@ -208,12 +228,9 @@ function PhoneStage() {
 export default function Hero() {
   const home = useCopy('home', en);
   const t = home.hero;
-  const localized = useIsLocalized();
-  const site = useLangSite();
   const nf = useNumberFormat();
-  const users = nf ? `${localNumber(facts.userFloor, 0, nf)}+` : facts.userFloorText;
+  const users = nf ? `${localNumber(USER_FLOOR, 0, nf)}+` : USER_FLOOR_TEXT;
   const storeUrl = useAppStoreUrl()('web-home-hero');
-  const listedAs = splitAt(t.listedAs, 'storeName');
   return (
     <section data-hero className="hero relative overflow-hidden bg-surface">
       <style dangerouslySetInnerHTML={{ __html: HERO_CSS }} />
@@ -271,8 +288,7 @@ export default function Hero() {
                   <ChevronRight className="ml-1.5 hidden h-5 w-5 sm:block lg:h-6 lg:w-6" aria-hidden="true" />
                 </a>
               </div>
-              <RatingLine className="hero-rating mt-3 text-sm text-white/60" />
-              <p className="mt-1.5 text-sm text-white/50">{listedAs[0]}{localized ? site.store.name : facts.storeName}{listedAs[1]}</p>
+              <RatingLine className="hero-rating mt-2 text-sm text-white/60 md:mt-3" />
             </div>
           </div>
 
