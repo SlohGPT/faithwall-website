@@ -17,6 +17,9 @@ export const APPS = data.apps as Record<string, AppEntry>;
 const VERSUS = data.versus as unknown as Record<string, [string, string]>;
 const LISTS = data.lists as Record<string, string[]>;
 
+/** Icons are all or none: a row of them is left out when its text also names one of these. */
+export const namesAppWithoutIcon = (text: string): boolean => data.noIcon.some((name) => text.includes(name));
+
 /** The two apps of a versus article, or undefined. */
 export const versusApps = (slug: string): [string, string] | undefined => VERSUS[slug];
 

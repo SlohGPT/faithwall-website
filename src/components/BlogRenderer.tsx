@@ -8,7 +8,7 @@ import AppNudge, { RatingLine } from './AppNudge';
 import InstallHandoff from './InstallHandoff';
 import LockScreenVerse from './LockScreenVerse';
 import AppIcon, { AppIcons } from './AppIcon';
-import { APPS, appsIn, appsInLabel, isAppList, versusApps } from '../lib/appIcons';
+import { appsIn, appsInLabel, isAppList, namesAppWithoutIcon, versusApps } from '../lib/appIcons';
 import StatBlock from './StatBlock';
 import PostContents from './PostContents';
 import PostIllustration from './illustrations';
@@ -43,13 +43,6 @@ function allText(node: React.ReactNode): string {
   if (Array.isArray(node)) return node.map(allText).join('');
   if (isValidElement(node)) return allText((node.props as { children?: React.ReactNode }).children);
   return '';
-}
-
-/** A paragraph that opens with a bold "Job: App." is that app's own heading in a list article. */
-function paragraphApp(text: string): string | undefined {
-  const lead = text.match(/^\*\*[^*]*?:\s*([^*]+)\*\*/)?.[1];
-  if (!lead) return undefined;
-  return appsInLabel(lead).find((app) => APPS[app].match.some((name) => lead.startsWith(name)));
 }
 
 /** "Table: A / B / C" from the header row, so the scroll region has a name that says what it holds. */
@@ -390,15 +383,12 @@ export default function BlogRenderer({ sections, slug, title, pageType, inlineCo
               );
             }
 
-            case 'paragraph': {
-              const lead = list ? paragraphApp(section.text) : undefined;
+            case 'paragraph':
               return (
-                <div className={`${BODY} flow-root`}>
-                  {lead && <AppIcon app={lead} size={40} className="app-lead" />}
+                <div className={BODY}>
                   <Markdown campaign={campaign} text={section.text} icons={tableIcons} />
                 </div>
               );
-            }
 
             case 'callout':
               return (
@@ -509,7 +499,9 @@ export default function BlogRenderer({ sections, slug, title, pageType, inlineCo
                       <li key={idx} className={`${BODY} ${about.length === 1 ? 'app-item' : 'pl-1'}`}>
                         {about.length === 1 && <AppIcon app={about[0]} size={32} className="app-item-icon" />}
                         <Markdown campaign={campaign} text={item} />
-                        {list && about.length !== 1 && <AppIcons apps={appsIn(item)} size={28} className="mt-2" />}
+                        {list && about.length !== 1 && !namesAppWithoutIcon(item) && (
+                          <AppIcons apps={appsIn(item)} size={28} className="mt-2" />
+                        )}
                       </li>
                     );
                   })}

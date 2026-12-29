@@ -119,7 +119,7 @@ export default function CompareView({ config }: { config: CompareConfig }) {
   const url = `https://faithwall.app/${config.slug}`;
   const versus = versusApps(config.slug);
   // On the ranked page the second column stands for several apps: their icons take the place of one.
-  const others = versus ? [versus[1]] : cardApps(config.slug).filter((app) => app !== 'faithwall');
+  const others = versus ? [] : cardApps(config.slug).filter((app) => app !== 'faithwall');
   const docTitle = `${config.metaTitle} | FaithWall`;
 
   const breadcrumbSchema = {
@@ -256,18 +256,12 @@ export default function CompareView({ config }: { config: CompareConfig }) {
           {/* Logo header */}
           <div className="my-10 grid grid-cols-2 gap-4">
             <div className="rounded-2xl p-5 bg-surface-card border border-brand/30 text-center">
-              <AppIcon app="faithwall" size={48} className="mx-auto mb-3" />
+              {!versus && <AppIcon app="faithwall" size={48} className="mx-auto mb-3" />}
               <p className="font-bold text-white">FaithWall</p>
               <p className="text-xs text-white/65 mt-1">Lock-Screen Scripture</p>
             </div>
             <div className="rounded-2xl p-5 bg-surface-card border border-surface-border text-center">
-              {others.length > 0 ? (
-                <AppIcons apps={others} size={others.length > 1 ? 36 : 48} className="mb-3 min-h-[48px] justify-center" />
-              ) : (
-                <div className="w-12 h-12 mx-auto mb-3 rounded-xl bg-surface-elevated flex items-center justify-center text-white/80 font-bold text-xl">
-                  {config.competitorIcon}
-                </div>
-              )}
+              {others.length > 0 && <AppIcons apps={others} size={36} className="mb-3 min-h-[48px] justify-center" />}
               <p className="font-bold text-white">{config.competitorName}</p>
               <p className="text-xs text-white/65 mt-1">{config.competitorTagline}</p>
             </div>
@@ -374,10 +368,7 @@ export default function CompareView({ config }: { config: CompareConfig }) {
               <div className="space-y-4">
                 {config.copycatSection.items.map((item, i) => (
                   <div key={i} className="p-5 rounded-xl bg-surface-card border border-surface-border">
-                    <div className="flex items-center gap-3">
-                      <AppIcons apps={appsInLabel(item.name)} size={40} className="shrink-0" />
-                      <p className="font-bold text-white">{item.name}</p>
-                    </div>
+                    <p className="font-bold text-white">{item.name}</p>
                     <div className="text-white/75 leading-relaxed mt-1 text-sm">
                       <Inline text={item.note} />
                     </div>

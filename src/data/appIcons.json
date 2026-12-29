@@ -1,5 +1,6 @@
 {
-  "$note": "App icons in comparison and list articles (src/lib/appIcons.ts). Icons are Apple's own artwork from https://itunes.apple.com/lookup?id=<appStoreId>, saved at 160 px in public/app-icons/; no hotlinking. Add an app only when the store name and developer surely match. `match` = the names as the articles write them; `exact` = only when a label is just that name. `versus` = two-app articles (header with both icons, icons in table heads). `lists` = articles that list several apps (icons at headings, list rows and table rows); the value is what the blog card shows.",
+  "$note": "App icons in comparison and list articles (src/lib/appIcons.ts). Icons are Apple's own artwork from https://itunes.apple.com/lookup?id=<appStoreId>, saved at 160 px in public/app-icons/; no hotlinking. Add an app only when the store name and developer surely match. `match` = the names as the articles write them; `exact` = only when a label is just that name. `versus` = two-app articles (header with both icons, icons in table heads). `lists` = articles that list several apps (icons at headings, list rows and table rows); the value is what the blog card shows. Icons are all or none: a list where an app has no icon shows none (the overview rows are the exception); `noIcon` = such names.",
+  "noIcon": ["Google Images"],
   "apps": {
     "faithwall": {
       "name": "FaithWall",
@@ -219,30 +220,6 @@
       "appStoreId": 411711646,
       "developer": "Truth78",
       "match": ["Fighter Verses"]
-    },
-    "lockscreen-bible-verse-widget": {
-      "name": "Lockscreen Bible Verse Widget",
-      "icon": "/app-icons/lockscreen-bible-verse-widget.webp",
-      "appStoreId": 6746179879,
-      "developer": "Boss Web SRL",
-      "match": ["Lockscreen Bible Verse Widget"],
-      "exact": true
-    },
-    "daily-bible-verse-widget": {
-      "name": "Daily Bible Verse Widget",
-      "icon": "/app-icons/daily-bible-verse-widget.webp",
-      "appStoreId": 6739746345,
-      "developer": "Daniel Ni",
-      "match": ["Daily Bible Verse Widget"],
-      "exact": true
-    },
-    "faith-lock": {
-      "name": "Faith Lock",
-      "icon": "/app-icons/faith-lock.webp",
-      "appStoreId": 6754208209,
-      "developer": "Appbiz Studio, LLC",
-      "match": ["Faith Lock: Bible Prayer Focus"],
-      "exact": true
     }
   },
   "versus": {
@@ -259,7 +236,7 @@
     "christian-app-comparisons": ["faithwall", "youversion", "hallow", "lectio-365"],
     "best-bible-verse-lock-screen-apps": ["faithwall", "youversion", "glorify", "bible-gateway"],
     "best-prayer-app-for-iphone": ["faithwall", "hallow", "lectio-365", "abide"],
-    "free-christian-apps-iphone-comparison": ["faithwall", "youversion", "lectio-365"],
+    "free-christian-apps-iphone-comparison": [],
     "best-free-bible-app-iphone": ["faithwall", "youversion", "olive-tree", "bible-gateway"],
     "best-christian-wallpaper-app-iphone": ["faithwall", "christian-wallpapers", "holywall", "saintly"],
     "bible-memorization-apps-iphone": ["bible-memory-app", "remember-me", "verselocker", "verses"],
