@@ -2,5 +2,9 @@
   "enabled": false,
   "latest": "3.1",
   "nudgeBelow": "3.1",
-  "storeURL": "itms-apps://apps.apple.com/app/id6756815070"
+  "storeURL": "itms-apps://apps.apple.com/app/id6756815070",
+  "android": {
+    "enabled": false,
+    "nudgeBelowVersionCode": 0
+  }
 }
