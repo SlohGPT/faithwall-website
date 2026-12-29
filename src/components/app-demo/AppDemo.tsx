@@ -1,5 +1,6 @@
 import { useState, type ReactNode } from 'react';
 import DeviceMockup from '../DeviceMockup';
+import { IosClock } from '../ios/IosLock';
 import en from '../../data/i18n/en/app-demo.json';
 import { useCopy } from '../../i18n/LangContext';
 import { useLockDate } from '../showcase/utils';
@@ -118,7 +119,7 @@ function LockPicture({ verse, date }: { verse: DemoVerse; date: string }) {
   return (
     <div className="fwd-pic fwd-shore">
       <img src={SHORE} alt="" width={540} height={1173} decoding="async" />
-      <div className="fwd-pic-clock"><p>{date}</p><p>9:41</p></div>
+      <div className="ios-ui"><IosClock date={date} /></div>
       <WallpaperVerse verse={verse} />
     </div>
   );

@@ -156,6 +156,53 @@
 @layer components {
   /* Lock-screen verse figure. Sizes are design units of the covers' 860px-wide
      phone (script: scripts/build-blog-thumbnails.mjs); --u is one unit. */
+  /* The furniture of an iPhone screen (src/components/ios/IosLock.tsx), measured on an iPhone 17 Pro Lock Screen.
+     1cqw = 1 % of the screen width. */
+  .ios-ui { position: absolute; inset: 0; color: #fff; pointer-events: none; user-select: none; }
+  .ios-ui.ios-dark { color: #101010; }
+  .ios-island, .ios-status, .ios-time, .ios-date, .ios-clock, .ios-quick, .ios-home {
+    position: absolute;
+    margin: 0;
+    line-height: 1;
+    letter-spacing: 0;
+    white-space: nowrap;
+    font-family: -apple-system, BlinkMacSystemFont, system-ui, 'Segoe UI', Roboto, sans-serif;
+  }
+  .ios-island { left: 34.41cqw; top: 3.48cqw; width: 31.09cqw; height: 9.12cqw; border-radius: 5cqw; background: #000; }
+  .ios-status { right: 8.79cqw; top: 6.47cqw; width: 19.49cqw; height: 3.23cqw; }
+  .ios-status svg { display: block; width: 100%; height: 100%; }
+  .ios-time { left: 0; top: 5.96cqw; width: 34.41cqw; text-align: center; font-size: 4.23cqw; font-weight: 600; }
+  /* baseline at 25.62cqw; white that takes its tint from the wallpaper */
+  .ios-date { left: 0; right: 0; top: 20.94cqw; text-align: center; font-size: 5.47cqw; font-weight: 600; color: rgba(255, 255, 255, 0.92); text-shadow: 0 0.2cqw 1.8cqw rgba(16, 6, 44, 0.28); }
+  /* baseline at 50.25cqw; white glass, the wallpaper shows through a little */
+  .ios-clock {
+    left: 0;
+    right: 0;
+    top: 25.15cqw;
+    padding-left: 0.022em;
+    text-align: center;
+    font-size: 29.35cqw;
+    font-weight: 600;
+    letter-spacing: -0.022em;
+    color: transparent;
+    background: linear-gradient(176deg, rgba(255, 255, 255, 0.97) 8%, rgba(250, 246, 255, 0.92) 42%, rgba(244, 238, 255, 0.88) 66%, rgba(255, 255, 255, 0.95) 94%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    filter: drop-shadow(0 -0.12cqw 0 rgba(255, 255, 255, 0.55)) drop-shadow(0 0.5cqw 1.8cqw rgba(16, 6, 44, 0.3));
+  }
+  .ios-clock.is-solid { color: #fff; background: none; filter: drop-shadow(0 0.5cqw 1.8cqw rgba(16, 6, 44, 0.3)); }
+  .ios-date[data-gen]::before, .ios-clock[data-gen]::before { content: attr(data-gen); }
+  .ios-dark .ios-date { color: rgba(16, 16, 16, 0.82); text-shadow: none; }
+  .ios-dark .ios-clock { background-image: linear-gradient(176deg, rgba(16, 16, 16, 0.94), rgba(16, 16, 16, 0.84)); filter: none; }
+  /* 50 pt circles, centres 71 pt from the sides and 75 pt from the bottom */
+  .ios-quick { bottom: 12.44cqw; display: flex; align-items: center; justify-content: center; width: 12.44cqw; height: 12.44cqw; border-radius: 50%; color: #fff; background: rgba(14, 8, 34, 0.34); box-shadow: inset 0 0.12cqw 0 rgba(255, 255, 255, 0.14); -webkit-backdrop-filter: blur(3cqw) saturate(1.4); backdrop-filter: blur(3cqw) saturate(1.4); }
+  .ios-quick.is-left { left: 11.44cqw; }
+  .ios-quick.is-right { right: 11.44cqw; }
+  .ios-quick svg { width: 6cqw; height: 6cqw; }
+  .ios-dark .ios-quick { color: #101010; background: rgba(255, 255, 255, 0.55); }
+  .ios-home { left: 32.09cqw; bottom: 5.72cqw; width: 35.82cqw; height: 1.24cqw; border-radius: 1cqw; background: currentColor; }
+  .ios-home.is-low { bottom: 1.9cqw; }
+
   .lockfig {
     --w: 260px;
     --u: calc(var(--w) / 860);
@@ -180,10 +227,13 @@
     mask-image: linear-gradient(to bottom, #000 calc(100% - var(--u) * 260), transparent 100%);
   }
   .lockfig-screen {
+    position: relative;
+    container-type: inline-size;
     display: flex;
     flex-direction: column;
     align-items: center;
     padding-bottom: calc(var(--u) * 300);
+    padding-top: 61cqw;
     border-radius: calc(var(--u) * 108) calc(var(--u) * 108) 0 0;
     /* WebKit leaks composited children past overflow+radius: clip with the same radius, in its own stacking context. */
     clip-path: inset(0 round calc(var(--u) * 108) calc(var(--u) * 108) 0 0);
@@ -192,31 +242,12 @@
     font-family: 'DM Sans', system-ui, sans-serif;
     text-align: center;
   }
-  .lockfig-island {
-    margin-top: calc(var(--u) * 26);
-    width: calc(var(--u) * 210);
-    height: calc(var(--u) * 62);
-    border-radius: 9999px;
-    background: #000;
-  }
-  .lockfig-date {
-    margin-top: calc(var(--u) * 40);
-    font-size: calc(var(--u) * 40);
-    font-weight: 500;
-    line-height: 1;
-    opacity: 0.85;
-  }
-  .lockfig-date::before { content: 'Tuesday, March 10'; }
-  .lockfig-time {
-    font-size: calc(var(--u) * 232);
-    font-weight: 700;
-    letter-spacing: calc(var(--u) * -6);
-    line-height: 1;
-    margin-top: calc(var(--u) * 12);
-  }
-  .lockfig-time::before { content: '9:41'; }
+  /* Status icons, date and clock lie over the figure's screen; the verse starts below the clock. */
+  .lockfig-top { position: absolute; inset: 0; }
+  .lockfig-top .ios-date { color: inherit; text-shadow: none; }
+  .lockfig-top .ios-clock.is-solid { color: inherit; filter: none; }
   .lockfig-verse {
-    margin: calc(var(--u) * 56) 0 0;
+    margin: 0;
     padding: 0 calc(var(--u) * 62);
   }
   .lockfig-verse p {

@@ -1,5 +1,7 @@
 import type { CSSProperties } from 'react';
 import { pickLockPalette, lockVerseSize } from '../lib/lockScreenPalettes';
+import { IosClock, IosIsland, IosStatusBar } from './ios/IosLock';
+import { useLockDate } from './showcase/utils';
 import en from '../data/i18n/en/ui.json';
 import { useCopy } from '../i18n/LangContext';
 import { useVerseFont } from '../data/showcaseVerses';
@@ -9,13 +11,14 @@ import { splitAt } from '../i18n/format';
  * A verse block drawn as the top of an iPhone lock screen, in the same look as
  * the blog covers (see scripts/build-blog-thumbnails.mjs). Only the clock and
  * the verse show; the lower edge fades into the page. The date and the 9:41
- * clock are CSS-generated decoration, so the only real text is the verse, the
+ * clock are CSS-generated decoration (./ios/IosLock), so the only real text is the verse, the
  * reference and the caption. Geometry lives in src/index.css (.lockfig-*).
  */
 export default function LockScreenVerse({ text, reference }: { text: string; reference: string }) {
   const [captionBefore, captionAfter] = splitAt(useCopy('ui', en).lockfig.caption, 'reference');
   const pal = pickLockPalette(reference);
   const size = lockVerseSize(text);
+  const date = useLockDate();
 
   const screenStyle: CSSProperties = { background: pal.bg, color: pal.time };
   const verseStyle: CSSProperties = {
@@ -36,9 +39,11 @@ export default function LockScreenVerse({ text, reference }: { text: string; ref
     <figure className="lockfig">
       <div className="lockfig-phone">
         <div className="lockfig-screen" data-phone-screen="" style={screenStyle}>
-          <span className="lockfig-island" aria-hidden="true" />
-          <span className="lockfig-date" aria-hidden="true" />
-          <span className="lockfig-time" aria-hidden="true" />
+          <span className="lockfig-top" aria-hidden="true">
+            <IosStatusBar />
+            <IosClock date={date} solid generated />
+            <IosIsland />
+          </span>
           <blockquote className="lockfig-verse">
             <p style={verseStyle}>{text}</p>
           </blockquote>
