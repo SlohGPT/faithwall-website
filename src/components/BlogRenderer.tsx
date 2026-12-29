@@ -369,7 +369,7 @@ export default function BlogRenderer({ sections, slug, title, pageType, inlineCo
               return (
                 <Tag
                   id={h2.get(i)?.id}
-                  className={`${section.level === 2 ? 'post-h2 scroll-mt-3' : 'post-h3'} font-bold text-white`}
+                  className={`${section.level === 2 ? 'post-h2' : 'post-h3'} font-bold text-white`}
                 >
                   {list && section.text.startsWith('Alternatives to ') && appsInLabel(section.text).length === 1 ? (
                     <span className="flex items-center gap-3">
