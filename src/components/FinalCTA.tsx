@@ -2,8 +2,6 @@ import AppStoreButton, { CTA_BUTTON_CLASS } from './AppStoreButton';
 import InstallHandoff from './InstallHandoff';
 import { USER_COUNT, USER_COUNT_TEXT } from '../data/userCount';
 import en from '../data/i18n/en/home.json';
-import Near from './home/Near';
-import { LastPhone } from './home/scenes';
 import { useShowcaseVerses } from '../data/showcaseVerses';
 import { useAppStoreUrl, useCopy, useNumberFormat } from '../i18n/LangContext';
 import { localNumber, splitAt } from '../i18n/format';
@@ -21,7 +19,7 @@ export default function FinalCTA() {
   const nf = useNumberFormat();
   const users = `${nf ? localNumber(USER_COUNT, 0, nf) : USER_COUNT_TEXT}+`;
   return (
-    <section className="fw-final section-space relative bg-surface">
+    <section className="section-space relative bg-surface">
       <div className="container-main">
         <Reveal>
           <div className="relative overflow-hidden rounded-[2rem] border border-brand/30 bg-surface-elevated">
@@ -33,7 +31,7 @@ export default function FinalCTA() {
               <div className="absolute inset-0 bg-gradient-to-r from-surface/90 via-surface/55 to-transparent" />
             </div>
 
-            <div className="fw-final-grid relative grid items-center gap-10 px-8 pt-16 sm:px-12 sm:pt-20 lg:grid-cols-[minmax(0,1.15fr)_minmax(0,0.85fr)] lg:gap-6 lg:px-20 lg:py-24">
+            <div className="relative grid items-center gap-10 px-8 pt-16 sm:px-12 sm:pt-20 lg:grid-cols-[minmax(0,1.15fr)_minmax(0,0.85fr)] lg:gap-6 lg:px-20 lg:py-24">
               <div className="max-w-xl">
                 <h2 className="mb-6 text-3xl font-bold leading-tight tracking-tight text-white sm:text-4xl lg:text-5xl">
                   {t.title.lead}
@@ -65,14 +63,11 @@ export default function FinalCTA() {
               </div>
 
               {/* the phone is cropped by the card's bottom edge */}
-              <div aria-hidden="true" className="fw-narrow relative mx-auto h-[19rem] w-full max-w-[15rem] overflow-hidden sm:h-[22rem] lg:mx-0 lg:ml-auto lg:h-[26rem] lg:self-end lg:-mb-24 lg:max-w-[16rem]">
+              <div aria-hidden="true" className="relative mx-auto h-[19rem] w-full max-w-[15rem] overflow-hidden sm:h-[22rem] lg:mx-0 lg:ml-auto lg:h-[26rem] lg:self-end lg:-mb-24 lg:max-w-[16rem]">
                 <div className="absolute inset-x-0 top-0 lg:top-4">
                   <AppLockScreen verse={verses[4]} wallpaper="night" />
                 </div>
               </div>
-              <Near className="fw-last-box">
-                <LastPhone />
-              </Near>
             </div>
           </div>
         </Reveal>

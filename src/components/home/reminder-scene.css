@@ -1,0 +1,26 @@
+/* "Daily Verse Reminders" from 768px: window light on a warm wall, the reminder drawn large. Phones keep the tile. */
+.fw-near { display: none; }
+
+@media (min-width: 768px) {
+  .fw-near { display: block; }
+  .reminder-narrow { display: none !important; }
+  #features { overflow-x: clip; padding-bottom: 0; }
+  #features > .container-main { overflow: visible; }
+  .reminder-scene { order: 9; grid-column: 1 / -1; position: relative; isolation: isolate; margin: 5rem calc(50% - 50vw) 0; overflow: hidden; background: linear-gradient(180deg, #a35c1f 0%, #6b3410 48%, #2b1307 100%); }
+  .reminder-scene .reminder-ground { position: absolute; inset: 0; z-index: -1; overflow: hidden; }
+  .reminder-scene .reminder-ground img { position: absolute; top: -4%; left: 50%; transform: translateX(-50%); width: min(96%, 102rem); max-width: none; height: 50rem; object-fit: cover; opacity: 0.24; -webkit-mask-image: radial-gradient(closest-side, #000 45%, transparent); mask-image: radial-gradient(closest-side, #000 45%, transparent); }
+  .reminder-scene > article { display: flex; flex-direction: column; align-items: center; background: none; border: 0; border-radius: 0; box-shadow: none; -webkit-backdrop-filter: none; backdrop-filter: none; overflow: visible; }
+  .reminder-scene .tile-text { order: 1; text-align: center; padding: 6rem 1.5rem 0; }
+  .reminder-scene .tile-text h3 { font-size: clamp(2.25rem, 3.6vw, 3.5rem); line-height: 1.12; letter-spacing: -0.02em; text-wrap: balance; }
+  .reminder-scene .tile-text > div { margin: 1.25rem auto 0; max-width: 31rem; color: #fff; font-size: 1.25rem; line-height: 1.6; }
+  .reminder-scene .tile-art { order: 2; width: 100%; height: 38rem; flex: none; margin-top: 3.5rem; overflow: hidden; }
+  .reminder-scene .tile-art > div[aria-hidden] { display: none; }
+  .reminder-scene .tile-art > div:last-child { -webkit-mask-image: none !important; mask-image: none !important; }
+  .fw-reminder { position: relative; height: 100%; }
+  .fw-reminder-phone { position: absolute; top: 0; left: calc(50% - 12.5rem); width: 25rem; }
+  .fw-notification { position: absolute; top: 21.5rem; left: calc(50% - 21rem); width: 42rem; display: flex; gap: 1.25rem; padding: 1.5rem 1.75rem; border-radius: 2rem; background: rgba(245, 238, 230, 0.93); color: #1c1410; box-shadow: 0 2.5rem 5rem -1rem rgba(30, 10, 0, 0.65), 0 0.5rem 1.5rem rgba(30, 10, 0, 0.3); }
+  .fw-notification img { width: 4rem; height: 4rem; border-radius: 1rem; flex: none; }
+  .fw-notification > div { flex: 1; min-width: 0; font-size: 1.25rem; line-height: 1.35; }
+  .fw-notification p { margin: 0; }
+  .fw-notification p:first-child { display: flex; justify-content: space-between; font-size: 1rem; opacity: 0.6; margin-bottom: 0.25rem; }
+}

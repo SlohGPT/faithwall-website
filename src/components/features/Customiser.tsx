@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react';
+import { useState } from 'react';
 import en from '../../data/i18n/en/home.json';
 import { useShowcaseVerses } from '../../data/showcaseVerses';
 import { useCopy } from '../../i18n/LangContext';
@@ -21,10 +21,6 @@ export default function Customiser() {
   const verses = useShowcaseVerses();
   const [bg, setBg] = useState('faithwall');
   const [text, setText] = useState('white');
-  // The wide home page starts on a blue screen: the orange one would run into the orange "Try it" below it.
-  useEffect(() => {
-    if (window.matchMedia('(min-width:744px)').matches) setBg('midnight-blue');
-  }, []);
   const textColor = TEXTS.find((t) => t.id === text)!.color;
   const mask = 'linear-gradient(to bottom, #000 68%, transparent 100%)';
 

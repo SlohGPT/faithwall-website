@@ -14,7 +14,6 @@ export default function FeatureTile({
   fade = true,
   delay = 0,
   className = '',
-  scene,
   ground,
 }: {
   title: string;
@@ -28,16 +27,15 @@ export default function FeatureTile({
   fade?: boolean;
   delay?: number;
   className?: string;
-  /** The tile's scene on the wide home page (home/home-wide.css) and what lies behind it there. */
-  scene: string;
+  /** What lies behind the tile when it is a full-width scene (home/reminder-scene.css). */
   ground?: ReactNode;
 }) {
   const mask = 'linear-gradient(to bottom, #000 70%, transparent 100%)';
   return (
-    <Reveal delay={delay} className={`fw-s fw-s-${scene} ${className}`}>
+    <Reveal delay={delay} className={className}>
       {ground}
       <GlassCard as="article" className="group flex h-full flex-col overflow-hidden">
-        <div className={`fw-art relative overflow-hidden ${artClassName}`}>
+        <div className={`tile-art relative overflow-hidden ${artClassName}`}>
           <div
             aria-hidden="true"
             className="pointer-events-none absolute inset-0"
@@ -50,7 +48,7 @@ export default function FeatureTile({
             {art}
           </div>
         </div>
-        <div className="fw-text px-6 pb-7 pt-1 sm:px-7">
+        <div className="tile-text px-6 pb-7 pt-1 sm:px-7">
           <h3 className="text-xl font-bold tracking-tight text-white sm:text-[1.375rem]">{title}</h3>
           <div className="mt-2 max-w-xl space-y-2 text-[15px] leading-relaxed text-white/60">{children}</div>
         </div>

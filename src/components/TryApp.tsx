@@ -1,5 +1,5 @@
 import SectionHeading from './ui/SectionHeading';
-import { DemoAppPhone, DemoLockPhone, WidePhoto } from './app-demo/AppDemo';
+import { DemoAppPhone, DemoLockPhone } from './app-demo/AppDemo';
 import { useAppDemo } from './app-demo/useAppDemo';
 import en from '../data/i18n/en/app-demo.json';
 import { useCopy } from '../i18n/LangContext';
@@ -31,10 +31,7 @@ export default function TryApp() {
         <SectionHeading align="center" eyebrow={t.eyebrow} title={t.title} muted={t.accent}>
           {t.text}
         </SectionHeading>
-        {/* from 744px its own photograph: the sunset sea is kept for the hero and the end of the page */}
-        <WidePhoto.Provider value="steadfast">
-          <TryStage />
-        </WidePhoto.Provider>
+        <TryStage />
       </div>
     </section>
   );

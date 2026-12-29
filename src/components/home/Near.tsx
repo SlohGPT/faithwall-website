@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState, type ReactNode } from 'react';
 
 /**
- * Decoration for the wide home page (from 744px): pictures and big phones. Nothing is rendered or fetched on phones,
+ * Decoration for the wide home page (from 768px): pictures and big phones. Nothing is rendered or fetched on phones,
  * and on wider screens only when the place comes near. The box keeps its size from CSS, so nothing moves when it fills.
  */
 export default function Near({ className = '', children }: { className?: string; children: ReactNode }) {
@@ -11,7 +11,7 @@ export default function Near({ className = '', children }: { className?: string;
   useEffect(() => {
     const el = ref.current;
     if (!el) return;
-    const wide = window.matchMedia('(min-width:744px)');
+    const wide = window.matchMedia('(min-width:768px)');
     let seen: IntersectionObserver | undefined;
     const arm = () => {
       if (!wide.matches || seen) return;
@@ -34,7 +34,7 @@ export default function Near({ className = '', children }: { className?: string;
   }, []);
 
   return (
-    <div ref={ref} aria-hidden="true" className={`fw-wide ${className}`}>
+    <div ref={ref} aria-hidden="true" className={`fw-near ${className}`}>
       {on && children}
     </div>
   );
