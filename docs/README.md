@@ -4,6 +4,8 @@ Session journal for this repo. One entry per session, append-only, numbered in o
 
 ## Status (2026-12-29)
 
+**Numbers section removed (journal 112):** nothing between the hero and Features any more. Open: a chip under the desktop phones is cut off in German at 1280 px.
+
 **Hero layout D live (journal 111):** on phones a larger title, spaces that group, the rating with the App Store symbol and five stars, the iPhone lower. Desktop and tablet only got the new rating line.
 
 
@@ -250,6 +252,7 @@ Session journal for this repo. One entry per session, append-only, numbered in o
 - [99 — Overdue items p85 and p86, 2026-12-25](journal/99-overdue-p85-p86-2026-12-25.md): hub listing re-read, grief post folded into the anxiety post with a 308, why the verse page waits.
 - [100 — Merge gate, 2026-12-26](journal/100-merge-gate-2026-12-26.md): p108 fasting post, one verse claim fixed, merged, live, IndexNow --all.
 - [105 — App facts repaired, 2026-12-28](journal/105-app-facts-repair-2026-12-28.md): 34 translations, the widget's own list of 365 verses, new lint rule, p112 queued for the frozen page.
+- [112 — The numbers section under the hero is gone, 2026-12-29](journal/112-no-numbers-section-2026-12-29.md): what was removed and how the seam was checked.
 - [111 — The hero designed again: layout D, 2026-12-29](journal/111-hero-design-d-2026-12-29.md): three drawn layouts, the chosen mix, what was checked.
 - [109 — The hero again: wording, rating, verse, 2026-12-29](journal/109-hero-wording-rating-2026-12-29.md): the new positioning line; the worldwide rating and how it is rounded.
 - [108 — The hero: real downloads, more of the phone, 2026-12-29](journal/108-hero-real-downloads-2026-12-29.md): Karol's four changes; how the number is read and kept.
