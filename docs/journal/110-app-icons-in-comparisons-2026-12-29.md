@@ -21,6 +21,10 @@ Karol: "in blogs like this don't be afraid to use logos, no? Either both or just
 - All or none: a list where one app has no icon shows none. That took the icons out of the look-alike list on `/best-bible-verse-lock-screen-apps` (three of six had one) and out of the shortlist paragraphs and blog card of the free-apps article (Bible Recap). The overview rows on the comparisons guide stay as they are.
 - "Pinterest, Google Images and Canva" (wallpaper article) has no icon row; the other items of that list are single apps and keep theirs.
 
+## Publishing
+
+- Asking for `/app-icons/youversion.webp` before the deploy was ready left Vercel's edge holding a 404 for that address: the `*.webp` header rule in `vercel.json` gives a one-year immutable cache to a 404 too. The file is now `youversion-bible.webp`. Do not ask for a new image address until its deploy is live.
+
 ## No icon (no sure match)
 
 - "Bible Verse Lock Screen: Faith App": the store has "Bible Verse Lock Screen: Faith" (Donald Latumahina), the page names no developer.
@@ -38,3 +42,4 @@ Karol: "in blogs like this don't be afraid to use logos, no? Either both or just
 
 - Abbey: the page says to check abbeybible.com; that site now leads to an app called "The Bible Scrolls" (the same App Store id its Abbey link used, developer FERMAVE LLC). The paragraph about Abbey on `/best-bible-verse-lock-screen-apps` looks out of date. Its text was left as it is.
 - A new comparison or list article needs its line in `src/data/appIcons.json`, or it has no icons.
+- `vercel.json`: the image cache rules also cover 404 answers. Not changed here.

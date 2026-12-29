@@ -11,7 +11,7 @@
     },
     "youversion": {
       "name": "YouVersion",
-      "icon": "/app-icons/youversion.webp",
+      "icon": "/app-icons/youversion-bible.webp",
       "appStoreId": 282935706,
       "developer": "Life.Church",
       "match": ["YouVersion Bible App", "YouVersion", "Bible App"]
