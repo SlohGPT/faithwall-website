@@ -69,7 +69,7 @@ export default function TestimonialsAndFAQ() {
                                                 gridTemplateRows: open ? '1fr' : '0fr',
                                                 opacity: open ? 1 : 0,
                                                 visibility: open ? 'visible' : 'hidden',
-                                                transition: `grid-template-rows 300ms ease, opacity 300ms ease, visibility 0s linear ${open ? '0s' : '300ms'}`,
+                                                transition: `grid-template-rows 260ms cubic-bezier(.22,1,.36,1), opacity 200ms ease-out, visibility 0s linear ${open ? '0s' : '260ms'}`,
                                             }}
                                         >
                                             <div className="min-h-0 overflow-hidden">

@@ -15,7 +15,7 @@ function Row({ id, title, phone, more, children }: { id: string; title: string; 
     <section
       id={id}
       aria-labelledby={`${id}-h`}
-      className="group mt-20 grid scroll-mt-28 items-center gap-10 md:mt-28 md:grid-cols-2 md:gap-16"
+      className="group mt-20 grid items-center gap-10 md:mt-28 md:grid-cols-2 md:gap-16"
     >
       <div className="mx-auto w-[min(70vw,260px)] md:group-odd:order-2">{phone}</div>
       <div className="text-center md:text-left">

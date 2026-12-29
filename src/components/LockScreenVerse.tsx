@@ -99,6 +99,7 @@ export function AppLockVerse({
   const fontFamily = useVerseFont();
   return (
     <div
+      data-lock-verse=""
       className="absolute text-center"
       style={{
         top: bold ? '28.6%' : '30%',
