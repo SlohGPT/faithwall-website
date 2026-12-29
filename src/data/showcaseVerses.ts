@@ -38,23 +38,23 @@ export function useShowcaseVerses(): ShowcaseVerse[] {
 }
 
 /*
- * The verse serif ("FW Verse Serif", a Lora subset) and Gelasio hold Latin letters only (the unicode-range of their
- * @font-face rules in src/index.css). A verse with any other letter (Polish, Russian, Chinese, Korean) would mix two
- * typefaces inside one word, so a language whose showcase verses leave that range gets system serifs for all of them.
+ * The verse serif ("FW Verse Serif", see the @font-face rules in src/index.css) holds Latin, Latin Extended and Cyrillic
+ * from Lora, so every one of those languages is set like English. Chinese and Korean letters come from a Noto Serif cut
+ * to the showcase verses; digits and Latin letters inside them stay Lora's.
  */
 const VERSE_SERIF = "'FW Verse Serif', 'Gelasio', Georgia, serif";
-const SYSTEM_SERIF =
-  "Georgia, 'Times New Roman', 'Songti SC', 'Noto Serif CJK SC', 'Source Han Serif SC', 'AppleMyungjo', 'Noto Serif KR', 'Noto Serif', serif";
-// A letter outside the subset (spaces and stray punctuation do not decide: one fallback glyph there does not show).
-const OUTSIDE_VERSE_SERIF = /(?![A-Za-z\u00A0-\u00FF\u0152\u0153])\p{L}/u;
+const HAN_SERIF = "'FW Verse Serif', 'FW Verse Serif SC', 'Songti SC', 'Noto Serif CJK SC', SimSun, serif";
+const HANGUL_SERIF = "'FW Verse Serif', 'FW Verse Serif KR', 'AppleMyungjo', 'Noto Serif KR', Batang, serif";
+// A letter outside the Latin subset (spaces and stray punctuation do not decide: one fallback glyph there does not show).
+const OUTSIDE_LATIN = /(?![A-Za-z\u00A0-\u00FF\u0152\u0153])\p{L}/u;
 const fontCache = new WeakMap<object, boolean>();
 
-/** True when the page's showcase verses can be set in the verse serif (always on English pages). */
+/** True when the page's showcase verses need only the Latin file of the verse serif (what the home page preloads). */
 export function useVerseSerif(): boolean {
   const verses = useShowcaseVerses();
   let latin = fontCache.get(verses);
   if (latin === undefined) {
-    latin = !verses.some((v) => OUTSIDE_VERSE_SERIF.test(v.text + v.reference));
+    latin = !verses.some((v) => OUTSIDE_LATIN.test(v.text + v.reference));
     fontCache.set(verses, latin);
   }
   return latin;
@@ -62,5 +62,7 @@ export function useVerseSerif(): boolean {
 
 /** font-family of the Lock Screen verse in the mockups. */
 export function useVerseFont(): string {
-  return useVerseSerif() ? VERSE_SERIF : SYSTEM_SERIF;
+  const text = useShowcaseVerses()[0].text;
+  if (/\p{Script=Hangul}/u.test(text)) return HANGUL_SERIF;
+  return /\p{Script=Han}/u.test(text) ? HAN_SERIF : VERSE_SERIF;
 }

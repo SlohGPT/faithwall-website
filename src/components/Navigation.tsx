@@ -7,7 +7,9 @@ import { COMPARE_LINKS, GUIDE_LINKS, TOOL_LINKS, type SiteLink } from '../lib/si
 import en from '../data/i18n/en/ui.json';
 import { useAppStoreUrl, useCopy, useIsLocalized, usePagePath } from '../i18n/LangContext';
 
-const NAV_LINK = 'text-lg font-semibold text-white hover:text-white/70 transition-colors duration-300 px-3 xl:px-4 py-3 rounded-lg';
+const NAV_LINK = 'whitespace-nowrap text-lg font-semibold text-white hover:text-white/70 transition-colors duration-300 py-3 rounded-lg';
+// The translated menus carry longer words: smaller gaps, so no entry ever takes two lines (French needs 1,115 px).
+const navLink = (localized: boolean) => `${NAV_LINK} ${localized ? 'px-2.5' : 'px-3 xl:px-4'}`;
 const PANEL_LINK = 'block rounded-lg px-3 py-2.5 text-base font-semibold text-white/85 hover:bg-white/5 hover:text-white transition-colors';
 
 /** Page ids (src/data/i18n/routes.json) behind the Guides menu and the footer columns of a translated page. */
@@ -64,6 +66,7 @@ function useMenu(): MenuEntry[] {
  */
 function DeskGroup({ label, links, id }: { label: string; links: SiteLink[]; id: string }) {
   const [open, setOpen] = useState(false);
+  const localized = useIsLocalized();
   const wrapRef = useRef<HTMLDivElement>(null);
   const buttonRef = useRef<HTMLButtonElement>(null);
 
@@ -98,7 +101,7 @@ function DeskGroup({ label, links, id }: { label: string; links: SiteLink[]; id:
       <button
         ref={buttonRef}
         type="button"
-        className={`${NAV_LINK} inline-flex items-center gap-1.5`}
+        className={`${navLink(localized)} inline-flex items-center gap-1.5`}
         aria-expanded={open}
         aria-controls={id}
         onClick={() => setOpen((v) => !v)}
@@ -344,12 +347,12 @@ export default function Navigation() {
                 </Link>
 
                 <div className="flex items-center gap-6 ml-auto">
-                  <div className={`hidden ${nav.localized ? 'xl:flex' : 'lg:flex'} items-center gap-1 xl:gap-2`}>
+                  <div className={`hidden ${nav.localized ? 'xl:flex gap-0.5' : 'lg:flex gap-1 xl:gap-2'} items-center`}>
                     {menu.map((entry, i) =>
                       entry.kind === 'fold' ? (
                         <DeskGroup key={entry.name} id={`bar-group-${i}`} label={entry.name} links={entry.links} />
                       ) : (
-                        <Link key={entry.href} to={entry.href} className={NAV_LINK}>
+                        <Link key={entry.href} to={entry.href} className={navLink(nav.localized)}>
                           {entry.name}
                         </Link>
                       ),
@@ -360,7 +363,7 @@ export default function Navigation() {
                     href={storeUrl}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className={`hidden ${nav.localized ? 'xl:inline-flex' : 'lg:inline-flex'} items-center justify-center px-7 py-3 bg-white text-surface text-xl font-semibold rounded-full hover:bg-white/90 transition-colors duration-300`}
+                    className={`hidden ${nav.localized ? 'xl:inline-flex px-5' : 'lg:inline-flex px-7'} whitespace-nowrap items-center justify-center py-3 bg-white text-surface text-xl font-semibold rounded-full hover:bg-white/90 transition-colors duration-300`}
                   >
                     {t.getApp}
                   </a>
