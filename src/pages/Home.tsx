@@ -85,7 +85,7 @@ export default function Home() {
                 <link rel="canonical" href={url} />
                 {/* Lora subset: the Lock Screen verse in the hero phone is only in the first viewport on wide screens, so the
                     preload is wide-only and low priority; on phones the font loads when the verse is laid out.
-                    Left out where the language's verses are not set in it (see useVerseFont). */}
+                    Only the Latin file: other scripts load theirs when the verse is laid out (see useVerseSerif). */}
                 {verseSerif && (
                     <link rel="preload" as="font" type="font/woff2" href="/fonts/lora-semibold-latin.woff2" crossOrigin="anonymous" media="(min-width: 768px)" {...{ fetchpriority: 'low' }} />
                 )}

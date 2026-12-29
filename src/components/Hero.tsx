@@ -102,6 +102,10 @@ const HERO_CSS = `
   .hero-back{display:block}
   .hero-label{display:block}
 }
+/* longer words (translated pages): the widget's label ends before the front phone, so it never runs into the other one */
+@media (min-width:768px){
+  html:not([lang^='en']) .hero-label-widget{left:auto;right:calc(var(--H)*.43)}
+}
 
 @media (min-width:1024px) and (min-aspect-ratio:11/10){
   .hero-fold{flex-direction:row;align-items:center;justify-content:space-between;gap:clamp(2rem,3.5vw,4rem);padding-top:calc(var(--nav) + 1rem);padding-bottom:1.5rem}
@@ -116,7 +120,7 @@ const HERO_CSS = `
 
 /* the chip row needs room under the phones: tall enough viewports only */
 @media (min-width:1024px) and (min-aspect-ratio:11/10) and (min-height:781px){
-  .hero-chips{display:flex;position:absolute;z-index:30;left:0;right:0;bottom:calc(var(--H)*-.025);justify-content:space-between;gap:.5rem}
+  .hero-chips{display:flex;position:absolute;z-index:30;left:0;right:0;bottom:calc(var(--H)*-.025);justify-content:space-between;gap:.5rem;left:auto;width:max-content;min-width:100%}
 }
 `;
 

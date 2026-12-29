@@ -83,9 +83,10 @@
 }
 
 /* "FW Verse Serif": Lora SemiBold (SIL OFL 1.1), the serif the FaithWall app bundles, for the app-look Lock Screen verse in
-   the homepage mockups (AppLockVerse). One static wght=600 instance, Latin subset, same range as Gelasio. Lora's licence
-   reserves the name "Lora", so this modified copy carries its own name; glyphs are unchanged.
-   Rebuild: python3 scripts/fonts/build-verse-serif.py (source and licence in scripts/fonts/). */
+   the homepage mockups (AppLockVerse). One static wght=600 instance, one file per script; a page downloads only the one its
+   letters need. Chinese and Korean verses take their letters from Noto Serif SC / KR (same weight, only the characters of
+   the showcase verses). The licences reserve the old names, so these copies carry their own; glyphs are unchanged.
+   Rebuild: python3 scripts/fonts/build-verse-serif.py (sources and licences in scripts/fonts/). */
 @font-face {
   font-family: 'FW Verse Serif';
   font-style: normal;
@@ -94,8 +95,48 @@
   src: url('/fonts/lora-semibold-latin.woff2') format('woff2');
   unicode-range: U+0020-007E, U+00A0-00FF, U+0152-0153, U+2010-2015, U+2018-201F, U+2026, U+2212;
 }
+@font-face {
+  font-family: 'FW Verse Serif';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url('/fonts/lora-semibold-latin-ext.woff2') format('woff2');
+  unicode-range: U+0100-0151, U+0154-024F, U+1E00-1EFF;
+}
+@font-face {
+  font-family: 'FW Verse Serif';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url('/fonts/lora-semibold-cyrillic.woff2') format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+@font-face {
+  font-family: 'FW Verse Serif SC';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url('/fonts/verse-serif-sc.woff2') format('woff2');
+  unicode-range: U+2E80-9FFF, U+FF00-FFEF;
+}
+@font-face {
+  font-family: 'FW Verse Serif KR';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url('/fonts/verse-serif-kr.woff2') format('woff2');
+  unicode-range: U+1100-11FF, U+3130-318F, U+AC00-D7AF;
+}
 
 @layer base {
+  /* Korean breaks between words, never inside one. */
+  :lang(ko) { word-break: keep-all; overflow-wrap: break-word; }
+  /* Translated headlines: no single word left alone on the last line. Chinese verses: no line of one character. */
+  html:not([lang^='en']) :is(h1, h2) { text-wrap: balance; }
+  /* the hero title has a forced break, which stops balancing: balance its second half on its own */
+  html:not([lang^='en']) .hero-h1 > span { display: inline-block; text-wrap: balance; }
+  :is(:lang(zh), :lang(ko)) [data-lock-verse] p { text-wrap: balance; }
+
   html {
     /* Hash-target offset: the floating navigation is ~76px tall, give breathing room
        so anchor landings don't sit under it. ScrollManager respects this via
