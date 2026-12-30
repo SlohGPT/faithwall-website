@@ -83,9 +83,10 @@
 }
 
 /* "FW Verse Serif": Lora SemiBold (SIL OFL 1.1), the serif the FaithWall app bundles, for the app-look Lock Screen verse in
-   the homepage mockups (AppLockVerse). One static wght=600 instance, Latin subset, same range as Gelasio. Lora's licence
-   reserves the name "Lora", so this modified copy carries its own name; glyphs are unchanged.
-   Rebuild: python3 scripts/fonts/build-verse-serif.py (source and licence in scripts/fonts/). */
+   the homepage mockups (AppLockVerse). One static wght=600 instance, one file per script; a page downloads only the one its
+   letters need. Chinese and Korean verses take their letters from Noto Serif SC / KR (same weight, only the characters of
+   the showcase verses). The licences reserve the old names, so these copies carry their own; glyphs are unchanged.
+   Rebuild: python3 scripts/fonts/build-verse-serif.py (sources and licences in scripts/fonts/). */
 @font-face {
   font-family: 'FW Verse Serif';
   font-style: normal;
@@ -94,13 +95,94 @@
   src: url('/fonts/lora-semibold-latin.woff2') format('woff2');
   unicode-range: U+0020-007E, U+00A0-00FF, U+0152-0153, U+2010-2015, U+2018-201F, U+2026, U+2212;
 }
+@font-face {
+  font-family: 'FW Verse Serif';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url('/fonts/lora-semibold-latin-ext.woff2') format('woff2');
+  unicode-range: U+0100-0151, U+0154-024F, U+1E00-1EFF;
+}
+@font-face {
+  font-family: 'FW Verse Serif';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url('/fonts/lora-semibold-cyrillic.woff2') format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+@font-face {
+  font-family: 'FW Verse Serif SC';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url('/fonts/verse-serif-sc.woff2') format('woff2');
+  unicode-range: U+2E80-9FFF, U+FF00-FFEF;
+}
+@font-face {
+  font-family: 'FW Verse Serif KR';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url('/fonts/verse-serif-kr.woff2') format('woff2');
+  unicode-range: U+1100-11FF, U+3130-318F, U+AC00-D7AF;
+}
 
 @layer base {
+  /* Korean breaks between words, never inside one. */
+  :lang(ko) { word-break: keep-all; overflow-wrap: break-word; }
+  /* Translated headlines: no single word left alone on the last line. Chinese verses: no line of one character. */
+  html:not([lang^='en']) :is(h1, h2) { text-wrap: balance; }
+  /* the hero title has a forced break, which stops balancing: balance its second half on its own */
+  html:not([lang^='en']) .hero-h1 > span { display: inline-block; text-wrap: balance; }
+  :is(:lang(zh), :lang(ko)) [data-lock-verse] p { text-wrap: balance; }
+
   html {
-    /* Hash-target offset: fixed navigation is ~76px tall, give breathing room
+    /* Hash-target offset: the floating navigation is ~76px tall, give breathing room
        so anchor landings don't sit under it. ScrollManager respects this via
        scrollIntoView({ block: 'start' }). */
     scroll-padding-top: 100px;
+  }
+
+  /* The bar is sticky, so without this a browser scrolls the page up to move a focused bar control out of the
+     scroll padding above. Cancels that padding for the bar's own links and buttons. */
+  .site-bar :is(a, button) {
+    scroll-margin-top: -100px;
+  }
+  /* A calm press state on every button and link; the scale property, so it does not fight any transform. */
+  :where(a, button) {
+    transition: scale 120ms ease-out;
+  }
+  :is(a, button):active {
+    scale: .98;
+    transition: scale 120ms ease-out;
+  }
+  h1, h2, h3 {
+    text-wrap: balance;
+  }
+  /* A 44 px touch area for a control that is drawn smaller, without moving anything. */
+  :where(.tap) {
+    position: relative;
+  }
+  .tap::after {
+    content: "";
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    width: max(100%, 44px);
+    height: max(100%, 44px);
+    transform: translate(-50%, -50%);
+  }
+  @media (pointer: coarse) {
+    footer a {
+      display: inline-flex;
+      align-items: center;
+      min-height: 44px;
+      min-width: 44px;
+    }
+    footer ul > li {
+      margin-top: 0 !important;
+    }
   }
 
   body {
@@ -115,6 +197,53 @@
 @layer components {
   /* Lock-screen verse figure. Sizes are design units of the covers' 860px-wide
      phone (script: scripts/build-blog-thumbnails.mjs); --u is one unit. */
+  /* The furniture of an iPhone screen (src/components/ios/IosLock.tsx), measured on an iPhone 17 Pro Lock Screen.
+     1cqw = 1 % of the screen width. */
+  .ios-ui { position: absolute; inset: 0; color: #fff; pointer-events: none; user-select: none; }
+  .ios-ui.ios-dark { color: #101010; }
+  .ios-island, .ios-status, .ios-time, .ios-date, .ios-clock, .ios-quick, .ios-home {
+    position: absolute;
+    margin: 0;
+    line-height: 1;
+    letter-spacing: 0;
+    white-space: nowrap;
+    font-family: -apple-system, BlinkMacSystemFont, system-ui, 'Segoe UI', Roboto, sans-serif;
+  }
+  .ios-island { left: 34.41cqw; top: 3.48cqw; width: 31.09cqw; height: 9.12cqw; border-radius: 5cqw; background: #000; }
+  .ios-status { right: 8.79cqw; top: 6.47cqw; width: 19.49cqw; height: 3.23cqw; }
+  .ios-status svg { display: block; width: 100%; height: 100%; }
+  .ios-time { left: 0; top: 5.96cqw; width: 34.41cqw; text-align: center; font-size: 4.23cqw; font-weight: 600; }
+  /* baseline at 25.62cqw; white that takes its tint from the wallpaper */
+  .ios-date { left: 0; right: 0; top: 20.94cqw; text-align: center; font-size: 5.47cqw; font-weight: 600; color: rgba(255, 255, 255, 0.92); text-shadow: 0 0.2cqw 1.8cqw rgba(16, 6, 44, 0.28); }
+  /* baseline at 50.25cqw; white glass, the wallpaper shows through a little */
+  .ios-clock {
+    left: 0;
+    right: 0;
+    top: 25.15cqw;
+    padding-left: 0.022em;
+    text-align: center;
+    font-size: 29.35cqw;
+    font-weight: 600;
+    letter-spacing: -0.022em;
+    color: transparent;
+    background: linear-gradient(176deg, rgba(255, 255, 255, 0.97) 8%, rgba(250, 246, 255, 0.92) 42%, rgba(244, 238, 255, 0.88) 66%, rgba(255, 255, 255, 0.95) 94%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    filter: drop-shadow(0 -0.12cqw 0 rgba(255, 255, 255, 0.55)) drop-shadow(0 0.5cqw 1.8cqw rgba(16, 6, 44, 0.3));
+  }
+  .ios-clock.is-solid { color: #fff; background: none; filter: drop-shadow(0 0.5cqw 1.8cqw rgba(16, 6, 44, 0.3)); }
+  .ios-date[data-gen]::before, .ios-clock[data-gen]::before { content: attr(data-gen); }
+  .ios-dark .ios-date { color: rgba(16, 16, 16, 0.82); text-shadow: none; }
+  .ios-dark .ios-clock { background-image: linear-gradient(176deg, rgba(16, 16, 16, 0.94), rgba(16, 16, 16, 0.84)); filter: none; }
+  /* 50 pt circles, centres 71 pt from the sides and 75 pt from the bottom */
+  .ios-quick { bottom: 12.44cqw; display: flex; align-items: center; justify-content: center; width: 12.44cqw; height: 12.44cqw; border-radius: 50%; color: #fff; background: rgba(14, 8, 34, 0.34); box-shadow: inset 0 0.12cqw 0 rgba(255, 255, 255, 0.14); -webkit-backdrop-filter: blur(3cqw) saturate(1.4); backdrop-filter: blur(3cqw) saturate(1.4); }
+  .ios-quick.is-left { left: 11.44cqw; }
+  .ios-quick.is-right { right: 11.44cqw; }
+  .ios-quick svg { width: 6cqw; height: 6cqw; }
+  .ios-dark .ios-quick { color: #101010; background: rgba(255, 255, 255, 0.55); }
+  .ios-home { left: 32.09cqw; bottom: 5.72cqw; width: 35.82cqw; height: 1.24cqw; border-radius: 1cqw; background: currentColor; }
+  .ios-home.is-low { bottom: 1.9cqw; }
+
   .lockfig {
     --w: 260px;
     --u: calc(var(--w) / 860);
@@ -139,10 +268,13 @@
     mask-image: linear-gradient(to bottom, #000 calc(100% - var(--u) * 260), transparent 100%);
   }
   .lockfig-screen {
+    position: relative;
+    container-type: inline-size;
     display: flex;
     flex-direction: column;
     align-items: center;
     padding-bottom: calc(var(--u) * 300);
+    padding-top: 61cqw;
     border-radius: calc(var(--u) * 108) calc(var(--u) * 108) 0 0;
     /* WebKit leaks composited children past overflow+radius: clip with the same radius, in its own stacking context. */
     clip-path: inset(0 round calc(var(--u) * 108) calc(var(--u) * 108) 0 0);
@@ -151,31 +283,12 @@
     font-family: 'DM Sans', system-ui, sans-serif;
     text-align: center;
   }
-  .lockfig-island {
-    margin-top: calc(var(--u) * 26);
-    width: calc(var(--u) * 210);
-    height: calc(var(--u) * 62);
-    border-radius: 9999px;
-    background: #000;
-  }
-  .lockfig-date {
-    margin-top: calc(var(--u) * 40);
-    font-size: calc(var(--u) * 40);
-    font-weight: 500;
-    line-height: 1;
-    opacity: 0.85;
-  }
-  .lockfig-date::before { content: 'Tuesday, March 10'; }
-  .lockfig-time {
-    font-size: calc(var(--u) * 232);
-    font-weight: 700;
-    letter-spacing: calc(var(--u) * -6);
-    line-height: 1;
-    margin-top: calc(var(--u) * 12);
-  }
-  .lockfig-time::before { content: '9:41'; }
+  /* Status icons, date and clock lie over the figure's screen; the verse starts below the clock. */
+  .lockfig-top { position: absolute; inset: 0; }
+  .lockfig-top .ios-date { color: inherit; text-shadow: none; }
+  .lockfig-top .ios-clock.is-solid { color: inherit; filter: none; }
   .lockfig-verse {
-    margin: calc(var(--u) * 56) 0 0;
+    margin: 0;
     padding: 0 calc(var(--u) * 62);
   }
   .lockfig-verse p {
@@ -203,6 +316,21 @@
 
   .section-space {
     @apply py-20 sm:py-28 lg:py-36;
+  }
+
+  /* A link to a section lands on its words, just below the bar, not on the empty space above them. */
+  section.section-space[id] {
+    scroll-margin-top: -5rem;
+  }
+  @media (min-width: 640px) {
+    section.section-space[id] {
+      scroll-margin-top: -7rem;
+    }
+  }
+  @media (min-width: 1024px) {
+    section.section-space[id] {
+      scroll-margin-top: -9rem;
+    }
   }
 
   .card-glass {
@@ -258,6 +386,17 @@
     from { transform: translateX(20px) scale(0.97); }
     to { transform: translateX(0) scale(1); }
   }
+  /* The entrance of the home page (29 Dec 2026): every part of the first screen does the same small thing, fade and
+     glide, 70 ms apart from top to bottom; then the clock and the verse come into the phone. From .01, not 0, so the
+     text counts as painted with the first frame. Not again on back and forward. */
+  @keyframes enter { from { opacity: .01; transform: translateY(var(--dy, 12px)); } }
+  @keyframes enterIn { from { opacity: 0; } }
+  .enter { animation: enter .8s cubic-bezier(.22, 1, .36, 1) calc(var(--n, 0) * 70ms) both; }
+  .enter-screen :is([data-lock-clock], [data-lock-verse]) { animation: enterIn .5s cubic-bezier(.22, 1, .36, 1) .75s both; }
+  .no-enter .enter, .no-enter .enter-screen :is([data-lock-clock], [data-lock-verse]) { animation: none; }
+  @media (prefers-reduced-motion: reduce) {
+    .enter, .enter-screen :is([data-lock-clock], [data-lock-verse]) { animation: none; }
+  }
   .animate-fade-up { animation: fadeUp 0.6s cubic-bezier(0.22, 1, 0.36, 1) both; }
   .animate-fade-up-d1 { animation: fadeUp 0.6s cubic-bezier(0.22, 1, 0.36, 1) 0.1s both; }
   .animate-fade-up-d2 { animation: fadeUp 0.6s cubic-bezier(0.22, 1, 0.36, 1) 0.2s both; }
@@ -272,19 +411,15 @@
     .animate-fade-up-d6, .animate-fade-in-slide { animation: none; }
   }
 
-  /* Layered top padding for the fixed nav:
-       - base 1.25rem (mobile) / 1.5rem (desktop) — the design spec
-       - env(safe-area-inset-top) — covers the hardware notch when viewport-fit=cover
-       - var(--browser-top-inset) — covers the iOS Chrome / iOS 26 Liquid Glass
-         URL bar overlay (live-tracked via visualViewport in Navigation.tsx).
-     On environments where the browser reserves layout space for the URL bar
-     (Safari iOS classic, desktop) the var is 0 and the rule is a no-op. */
+  /* Top padding of the nav bar: 1.25rem (mobile) / 1.5rem (desktop) plus env(safe-area-inset-top) for the notch.
+     Nothing here may follow the scroll position or visualViewport: during an iOS pull-down both go negative, and a
+     value derived from them moves the bar and the hero apart. */
   .nav-safe-pt {
-    padding-top: calc(env(safe-area-inset-top, 0px) + var(--browser-top-inset, 0px) + 1.25rem);
+    padding-top: calc(env(safe-area-inset-top, 0px) + 1.25rem);
   }
   @media (min-width: 768px) {
     .nav-safe-pt {
-      padding-top: calc(env(safe-area-inset-top, 0px) + var(--browser-top-inset, 0px) + 1.5rem);
+      padding-top: calc(env(safe-area-inset-top, 0px) + 1.5rem);
     }
   }
 }
@@ -456,6 +591,14 @@
 .post-steps .post-text { padding-top: 1px; }
 
 /* Tables: scroll inside their own region, first column sticky, right-edge fade and "Swipe to compare" under 640 px. */
+/* App icons (src/components/AppIcon.tsx): iOS corners and a fine light border, so dark and light icons both stand out. */
+.app-icon { display: block; flex: none; border-radius: 22.5%; border: 1px solid rgba(255, 255, 255, 0.2); background: #1A1A24; box-shadow: 0 6px 16px -8px rgba(0, 0, 0, 0.8); }
+.app-cell { display: flex; align-items: flex-start; gap: 8px; }
+.app-cell > .app-cell-icons { flex: none; flex-direction: column; }
+.app-head { display: flex; flex-direction: column; align-items: flex-start; gap: 8px; }
+.app-item { position: relative; list-style: none; min-height: 40px; padding-left: 20px; }
+.app-item > .app-item-icon { position: absolute; left: -24px; top: 2px; }
+
 .post-table { position: relative; }
 .post-table-scroll {
   overflow-x: auto;
@@ -662,7 +805,7 @@
 
 /* === Nav, footer, a11y and home pass (2026-11-17) === */
 /* Home sections below the fold: the renderer skips them until they are near the viewport. Sizes are the measured heights
-   (auto remembers the real size after the first render). Not used on the hero, SocialProof, FinalCTA or anything holding an install card. */
+   (auto remembers the real size after the first render). Not used on the hero, FinalCTA or anything holding an install card. */
 .cv-section { content-visibility: auto; }
 .cv-features { contain-intrinsic-size: auto 1470px; }
 .cv-morning { contain-intrinsic-size: auto 1200px; }
@@ -691,17 +834,26 @@
   }
 }
 
-/* Stat counters: tabular figures, and the final value reserved as width (data-final is the same text) so the
-   number never changes the line's width while it counts. */
-.fw-count {
-  display: inline-block;
-  font-variant-numeric: tabular-nums;
+
+/* The menu's pill: dark glass, solid enough for white words over the lightest picture. It is the normal state, in the
+   prerendered page too; the small script in index.html takes it away (.at-top) while the page stands at its top. */
+.bar-pill {
+  background: rgba(10, 10, 12, 0.92);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3), 0 0 0 1px rgba(255, 255, 255, 0.05) inset;
 }
-.fw-count::after {
-  content: attr(data-final);
-  display: block;
-  height: 0;
-  overflow: hidden;
-  visibility: hidden;
-  pointer-events: none;
+@media (min-width: 768px) {
+  /* Mobile Safari composites several backdrop blurs slowly, so the glass is for wider screens only. */
+  .bar-pill {
+    background: rgba(10, 10, 12, 0.84);
+    -webkit-backdrop-filter: blur(24px);
+    backdrop-filter: blur(24px);
+  }
 }
+/* it fades only over the first screen; after a jump, a reload or fast scrolling it is there in the same frame */
+html.near-top .bar-pill { transition: opacity 0.4s ease; }
+html.at-top .bar-pill { opacity: 0; }
+/* a menu that does not float has no pill */
+@media (max-height: 480px) {
+  .bar-pill { opacity: 0; }
+}
+.bar-pill[data-off] { opacity: 0; }

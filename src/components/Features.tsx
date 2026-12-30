@@ -7,8 +7,11 @@ import facts from '../data/facts.json';
 import en from '../data/i18n/en/home.json';
 import { useCopy, useIsLocalized, usePagePath } from '../i18n/LangContext';
 import { fill } from '../i18n/format';
+import Near, { Picture } from './home/Near';
+import ReminderScene from './home/ReminderScene';
 
-// Bento: >= 1024px [T1 T1 T2] / [T3 T4 T5]; 768-1023px [T1 T1] [T2 T3] [T4 T5]; phones one column.
+// Bento: >= 1024px [T1 T1 T2] / [T4 T4 T5]; 768-1023px [T1 T1] [T2 T4] [T5 T5]; then T3 (reminders) as a full-width
+// scene from 768px (home/reminder-scene.css, Karol 2026-12-29). Phones: one column, T1 to T5.
 const ROW1_ART = 'h-[260px] sm:h-[340px]';
 // T1 is the wide tile: at lg its stage soaks up the height the longer widget text gives the row.
 const T1_ART = `${ROW1_ART} lg:h-auto lg:min-h-[340px] lg:flex-1`;
@@ -50,15 +53,31 @@ export default function Features() {
             <p>{t.tiles.widget.text}</p>
           </FeatureTile>
 
-          <FeatureTile title={t.tiles.reminders.title} art={<ReminderArt />} artClassName={ROW2_ART}>
+          <FeatureTile
+            className="reminder-scene"
+            title={t.tiles.reminders.title}
+            ground={
+              <Near className="reminder-ground">
+                <Picture src="scenes/window-light" widths={[1650, 3300]} sizes="(min-width:1700px) 1632px, 96vw" />
+              </Near>
+            }
+            art={
+              <>
+                <div className="reminder-narrow contents"><ReminderArt /></div>
+                <Near className="absolute inset-0"><ReminderScene /></Near>
+              </>
+            }
+            artClassName={ROW2_ART}
+          >
             <p>{t.tiles.reminders.text}</p>
           </FeatureTile>
 
-          <FeatureTile title={t.tiles.wallpapers.title} art={<WallpapersArt />} artClassName={ROW2_ART} delay={0.06}>
+          <FeatureTile className="lg:col-span-2" title={t.tiles.wallpapers.title} art={<WallpapersArt />} artClassName={ROW2_ART} delay={0.06}>
             <p>{t.tiles.wallpapers.text}</p>
           </FeatureTile>
 
           <FeatureTile
+            className="md:col-span-2 lg:col-span-1"
             title={t.tiles.preview.title}
             art={<Customiser />}
             artClassName={ROW2_ART}

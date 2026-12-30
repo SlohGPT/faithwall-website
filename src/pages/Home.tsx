@@ -1,7 +1,6 @@
 import { Helmet } from 'react-helmet-async';
 import Navigation from '../components/Navigation';
 import Hero from '../components/Hero';
-import SocialProof from '../components/SocialProof';
 import Features from '../components/Features';
 import TryApp from '../components/TryApp';
 import EveryMorning from '../components/EveryMorning';
@@ -86,10 +85,12 @@ export default function Home() {
                 <link rel="canonical" href={url} />
                 {/* Lora subset: the Lock Screen verse in the hero phone is only in the first viewport on wide screens, so the
                     preload is wide-only and low priority; on phones the font loads when the verse is laid out.
-                    Left out where the language's verses are not set in it (see useVerseFont). */}
+                    Only the Latin file: other scripts load theirs when the verse is laid out (see useVerseSerif). */}
                 {verseSerif && (
                     <link rel="preload" as="font" type="font/woff2" href="/fonts/lora-semibold-latin.woff2" crossOrigin="anonymous" media="(min-width: 768px)" {...{ fetchpriority: 'low' }} />
                 )}
+                {/* From 744px the sunset on the hero phone is the largest thing painted; phones never load it. */}
+                <link rel="preload" as="image" type="image/webp" href="/app/hero/shore.webp" media="(min-width: 744px)" {...{ fetchpriority: 'high' }} />
                 <meta property="og:type" content="website" />
                 <meta property="og:url" content={url} />
                 <meta property="og:title" content={t.meta.title} />
@@ -107,10 +108,9 @@ export default function Home() {
             </Helmet>
             <Navigation />
             <Hero />
-            <SocialProof />
-            <Seam />
+            {/* The hero draws its own hairline at the bottom, so no Seam here. */}
             {/* Below the fold: skipped by the renderer until near the viewport (hash jumps to #features, #how-it-works and
-                #faq still render their target). Never on SocialProof (near the fold) or FinalCTA (holds the install card). */}
+                #faq still render their target). Never on FinalCTA (holds the install card). */}
             <div className="cv-section cv-features"><Features /></div>
             <Seam />
             <TryApp />

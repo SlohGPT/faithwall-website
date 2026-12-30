@@ -4,7 +4,29 @@ Session journal for this repo. One entry per session, append-only, numbered in o
 
 ## Status (2026-12-29)
 
-- **Autopilot 12-29 (entry 110).** p100 pushed for the merge gate, not live yet: the prayer app roundup re-read against the App Store listings, stale facts fixed, a listing table, a daily-habit section and a Catholic answer added. New posts are paused (governor `brake`).
+- 29 Dec: the menu pill is there as soon as the page is (also after a reload mid-page) and solid on computers, journal 123, branch `site/menu-fix`, not published. The inner pages for Mac and iPad are parked (`site/pc-pages`).
+- 29 Dec: everything below the hero as scenes on Mac and iPad, phones unchanged, journal 121, branch `site/pc-sections`, not published.
+- 29 Dec: the candle hero from 744 px (one big iPhone, a real candle, real sunset), phones unchanged, journal 120, branch `site/pc-hero`, to be published.
+- 29 Dec: language details fixed (menu, verse font, Korean breaks), journal 119, branch `fix/languages`.
+- 29 Dec: every drawn iPhone uses one measured kit (`src/components/ios/IosLock.tsx`), journal 118; on branch `site/native-phone`, to be published.
+- **Believers line redrawn (entry 117).** No pill, three small faces, "6,437+ believers"; on branch `site/believers-line`.
+
+- **Believers, odd number (entry 116).** The proof line reads "6,437 believers" in ten languages, the real count made odd; on branch `site/believers`.
+
+- **Small entrance, short menu, phone details (entry 115).** On branch `site/light-comes-in`, waiting for Karol's look before it goes to main. The first screen fades and glides up once, the menu has fold-outs for Guides and Free tools, back returns to the place left.
+
+- **Pull-down at the top fixed (entry 114).** The bar is now sticky in the page flow and the script that padded it from visualViewport is gone, so bar and hero move as one during an iOS pull. Open: not tried in Chrome for iOS itself; the QuranWall site has the same fault.
+
+- **Autopilot 12-30 (entry 124).** p100 finished and pushed for the merge gate, not live yet: the prayer app roundup re-read against the App Store listings, stale facts fixed, a listing table, a daily-habit section and a Catholic answer added. The hub conflict that stopped the gate on 12-29 is resolved. New posts are paused (governor `brake`).
+
+- **Merge gate 12-29 (entry 113). NOT MERGED.** p100, the prayer app roundup (branch `claude/local-autopilot-20261229`), conflicts with main in this file only. The branch waits for the next autopilot run, which finishes it first.
+
+**Numbers section removed (journal 112):** nothing between the hero and Features any more. Open: a chip under the desktop phones is cut off in German at 1280 px.
+
+**Hero layout D live (journal 111):** on phones a larger title, spaces that group, the rating with the App Store symbol and five stars, the iPhone lower. Desktop and tablet only got the new rating line.
+
+
+- **App icons in comparison and list articles (entry 110).** Real icons in versus and list articles (all or none per list), FaithWall's on every closing box. Data: `src/data/appIcons.json`. Open: the Abbey paragraph on the lock-screen apps page looks out of date.
 - **Hero wording and rating (entry 109).** "FaithWall puts it on your Lock Screen" in ten languages; "4.6 on the App Store" from all countries together (143 ratings, average 4.59, rounded normally); the verse a little lower.
 - **Hero with real downloads (entry 108).** "6,300+ downloads", read at build time from the file the app reads and never lowered; store-name line gone; on small phones more of the drawn iPhone and its verse show.
 - **Site for FaithWall 3.0 online (entry 107).** Live since the release on 12-29: the drawn app on the home page in 10 languages, `/features` with four pages, `/help`, corrected daily-verse answers. The six app pages are closed to Google while new pages are paused (`src/data/appPages.json`).
@@ -160,6 +182,15 @@ Session journal for this repo. One entry per session, append-only, numbered in o
 
 ## Index
 
+- [114 — Pull-down at the top no longer pulls the page apart, 2026-12-29](journal/114-pull-down-at-top-2026-12-29.md): two causes, the sticky bar, how it was measured in the Simulator.
+- [115 — A small entrance, the short menu, phone details, 2026-12-29](journal/115-entrance-menu-details-2026-12-29.md): what was built on `site/light-comes-in`, how it was measured, the larger version that was dropped.
+- [116 — "Believers", and an odd number, 2026-12-29](journal/116-believers-2026-12-29.md): the proof line, how the number is made and linted.
+- [117 — The believers line without a pill, with a plus, 2026-12-29](journal/117-believers-line-2026-12-29.md): the four versions, the chosen one and its values.
+- [118 — The drawn iPhones look like a real one, 2026-12-29](journal/118-native-phone-2026-12-29.md): one measured set of status icons, date, clock and island for every drawn iPhone; date as iOS writes it; sunset without drawn bars
+- [119 — Every language: menu, verse font, Korean line breaks, 2026-12-29](journal/119-languages-2026-12-29.md): one-line menu in all ten, the verse in Lora or a matching serif everywhere, Korean breaks between words
+- [123 — The menu pill is there as soon as the page is, 2026-12-29](journal/123-menu-pill-2026-12-29.md): the pill in the prerendered page, hidden only at the top; solid enough over any section
+- [121 — Everything below the hero as scenes, 2026-12-29](journal/121-home-scenes-2026-12-29.md): a scene per section from 744 px, sharp pictures, phones as before
+- [120 — The candle hero from 744 px, 2026-12-29](journal/120-candle-hero-2026-12-29.md): one big iPhone and a candle instead of badges and two phones, verse in whole phrases, phones pixel for pixel as before
 - [01 — Weekly SEO refresh, 2026-10-19](journal/01-weekly-seo-refresh-2026-10-19.md): money-page drop dated to 09-30, p53 queued, new-URL hold, newest posts not indexed.
 - [02 — Merge gate, 2026-10-19](journal/02-merge-gate-2026-10-19.md): fallback post merged but held unpublished under the new-URL hold; gate cleared.
 - [03 — Local autopilot, 2026-10-20: p53](journal/03-autopilot-p53-2026-10-20.md): money-page passage that listed search phrasings rewritten as a reader question; verified, pushed for the merge gate.
@@ -247,12 +278,15 @@ Session journal for this repo. One entry per session, append-only, numbered in o
 - [99 — Overdue items p85 and p86, 2026-12-25](journal/99-overdue-p85-p86-2026-12-25.md): hub listing re-read, grief post folded into the anxiety post with a 308, why the verse page waits.
 - [100 — Merge gate, 2026-12-26](journal/100-merge-gate-2026-12-26.md): p108 fasting post, one verse claim fixed, merged, live, IndexNow --all.
 - [105 — App facts repaired, 2026-12-28](journal/105-app-facts-repair-2026-12-28.md): 34 translations, the widget's own list of 365 verses, new lint rule, p112 queued for the frozen page.
-- [110 — Autopilot: p100, the prayer app roundup, 2026-12-29](journal/110-autopilot-p100-prayer-roundup-2026-12-29.md): what was stale on `/blog/best-prayer-app-for-iphone`, what was added, how it was checked.
+- [113 — Merge gate, 2026-12-29](journal/113-merge-gate-2026-12-29.md): p100 not merged, conflict in the docs hub; what was checked and how to finish it.
+- [112 — The numbers section under the hero is gone, 2026-12-29](journal/112-no-numbers-section-2026-12-29.md): what was removed and how the seam was checked.
+- [111 — The hero designed again: layout D, 2026-12-29](journal/111-hero-design-d-2026-12-29.md): three drawn layouts, the chosen mix, what was checked.
 - [109 — The hero again: wording, rating, verse, 2026-12-29](journal/109-hero-wording-rating-2026-12-29.md): the new positioning line; the worldwide rating and how it is rounded.
 - [108 — The hero: real downloads, more of the phone, 2026-12-29](journal/108-hero-real-downloads-2026-12-29.md): Karol's four changes; how the number is read and kept.
 - [107 — The site for FaithWall 3.0 is online, 2026-12-29](journal/107-site-for-app-3-0-online-2026-12-29.md): merged and live; six app pages kept out of Google during the new-page pause; IndexNow 171 URLs.
 - [106 — The site for FaithWall 3.0](journal/106-site-for-app-2-6.md): every page against the app map, the usable drawn app on the home page, `/features` and its four pages, `/help`, app facts file, p113 to p117.
 - [104 — Merge gate, 2026-12-28](journal/104-merge-gate-2026-12-28.md): p110 good morning verses post, no fixes needed, merged, live, IndexNow --all.
+- [124 — Autopilot: p100, the prayer app roundup, 2026-12-29 and 12-30](journal/124-autopilot-p100-prayer-roundup-2026-12-29.md): what was stale on `/blog/best-prayer-app-for-iphone`, what was added, how it was checked, and the merge conflict fixed.
 - [101 — Merge gate, 2026-12-27](journal/101-merge-gate-2026-12-27.md): p109 strong women post, no fixes needed, merged, live, IndexNow --all.
 - [102 — Daily post p110, 2026-12-28](journal/102-daily-post-p110-2026-12-28.md): good morning verses post, pushed for the gate; p96 to p98 need a decision.
 - [96 — Merge gate, 2026-12-23](journal/96-merge-gate-2026-12-23.md): p103 Deuteronomy 6:5 post verified, merged, live, IndexNow --all.

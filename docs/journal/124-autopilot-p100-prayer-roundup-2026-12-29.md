@@ -1,4 +1,4 @@
-# 110 — Autopilot: p100, the prayer app roundup, 2026-12-29
+# 124 — Autopilot: p100, the prayer app roundup, 2026-12-29
 
 Session type: scheduled daily task `faithwall-seo-autopilot-local-2`, run on the Mac. The repo is public, so this entry describes search performance qualitatively.
 
@@ -35,3 +35,13 @@ Typecheck adds no error, build 177 of 177 prerendered, facts lint 0 FAIL (6 WARN
 
 - The merge gate lands the branch and sends IndexNow.
 - The ratings and update dates in the table are a dated snapshot; the next refresh of this page reads them again.
+
+## 2026-12-30: finished after the merge gate stopped it
+
+This entry was written as number 110 on 2026-12-29 and never reached main under that number; main got its own 110 the same morning (entry 113). It is 124 now, the next free number (122 is used on the unpublished branch `site/blog-look`).
+
+- **What stopped it.** A conflict in `docs/README.md` only. By today main had also changed `seo-priorities.json`, because the gate wrote its `GATE-FAILED` line there.
+- **What was done.** Main merged into the branch. The hub keeps both sides; this session's lines sit lower in the two lists, away from the spot where every session adds its own, so the same conflict is less likely. The queue file is main's version with p100 closed out again.
+- **Facts read again.** All six listings through Apple's US lookup on 2026-12-30: publisher, rating, rating count and iOS minimum still match the table. Pray.com shipped an update on 12-29, so its row, the read date in the text and `dateModified` moved.
+- **Checked on the merged tree.** Typecheck no new error, build 177 of 177, facts lint 0 FAIL (the same 6 WARN), duplicate check 0 FAIL, page checks 0 FAIL, 5 of 5 internal links resolve, app icons in the lists all or none.
+- **Next in the queue.** p111 (Olive Tree merge) is due and was not started. New posts stay paused (`brake`).

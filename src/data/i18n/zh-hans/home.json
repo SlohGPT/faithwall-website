@@ -41,7 +41,7 @@
       "text": "凡劳苦担重担的人可以到我这里来，我就使你们得安息。"
     }
   ],
-  "usedBy": "下载量{users}",
+  "usedBy": "{users}位信徒",
   "getFaithWall": "下载FaithWall",
   "hero": {
     "title": {
@@ -64,11 +64,6 @@
       "appLanguages": "{languages}种应用语言",
       "lockOrWidget": "锁屏壁纸或小组件"
     }
-  },
-  "stats": {
-    "installed": "FaithWall安装人数",
-    "translations": "可选的圣经译本",
-    "rating": "App Store评分"
   },
   "features": {
     "eyebrow": "功能",

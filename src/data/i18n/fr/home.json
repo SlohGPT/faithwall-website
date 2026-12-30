@@ -41,7 +41,7 @@
       "text": "Venez à moi, vous tous qui vous fatiguez et qui êtes chargés, et moi, je vous donnerai du repos."
     }
   ],
-  "usedBy": "{users} téléchargements",
+  "usedBy": "{users} croyants",
   "getFaithWall": "Obtenir FaithWall",
   "hero": {
     "title": {
@@ -64,11 +64,6 @@
       "appLanguages": "App en {languages} langues",
       "lockOrWidget": "Écran verrouillé ou widget"
     }
-  },
-  "stats": {
-    "installed": "Personnes ont installé FaithWall",
-    "translations": "Traductions de la Bible au choix",
-    "rating": "Note sur l’App Store"
   },
   "features": {
     "eyebrow": "Fonctionnalités",

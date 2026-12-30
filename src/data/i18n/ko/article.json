@@ -10,5 +10,6 @@
   "comparisonTable": "비교표",
   "download": "다운로드",
   "stepName": "{n}단계",
-  "moreHeading": "FaithWall 더 보기"
+  "moreHeading": "FaithWall 더 보기",
+  "appIconAlt": "{app} 앱 아이콘"
 }

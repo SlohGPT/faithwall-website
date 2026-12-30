@@ -7,6 +7,8 @@ import Navigation from './Navigation';
 import Footer from './Footer';
 import StickyInstallBar from './StickyInstallBar';
 import Breadcrumbs from './Breadcrumbs';
+import AppIcon, { AppIcons, VersusIcons } from './AppIcon';
+import { appsInLabel, cardApps, versusApps } from '../lib/appIcons';
 import AppStoreButton from './AppStoreButton';
 import AppNudge from './AppNudge';
 import { appStoreUrl } from '../lib/appStore';
@@ -115,6 +117,9 @@ function Inline({ text }: { text: string }) {
 
 export default function CompareView({ config }: { config: CompareConfig }) {
   const url = `https://faithwall.app/${config.slug}`;
+  const versus = versusApps(config.slug);
+  // On the ranked page the second column stands for several apps: their icons take the place of one.
+  const others = versus ? [] : cardApps(config.slug).filter((app) => app !== 'faithwall');
   const docTitle = `${config.metaTitle} | FaithWall`;
 
   const breadcrumbSchema = {
@@ -202,6 +207,7 @@ export default function CompareView({ config }: { config: CompareConfig }) {
             <h1 className="text-3xl md:text-5xl font-black text-white tracking-tight leading-tight">
               {config.title}
             </h1>
+            {versus && <VersusIcons apps={versus} className="mt-5" />}
             <div className="mt-6 flex flex-wrap items-center gap-x-5 gap-y-2 text-sm text-white/65">
               <span className="flex items-center gap-1.5">
                 <Calendar className="w-4 h-4" /> Last updated {formatDate(config.dateModified || config.datePublished)}
@@ -250,16 +256,12 @@ export default function CompareView({ config }: { config: CompareConfig }) {
           {/* Logo header */}
           <div className="my-10 grid grid-cols-2 gap-4">
             <div className="rounded-2xl p-5 bg-surface-card border border-brand/30 text-center">
-              <div className="w-12 h-12 mx-auto mb-3 rounded-xl bg-gradient-to-br from-brand to-brand-dark flex items-center justify-center text-white font-bold">
-                F
-              </div>
+              {!versus && <AppIcon app="faithwall" size={48} className="mx-auto mb-3" />}
               <p className="font-bold text-white">FaithWall</p>
               <p className="text-xs text-white/65 mt-1">Lock-Screen Scripture</p>
             </div>
             <div className="rounded-2xl p-5 bg-surface-card border border-surface-border text-center">
-              <div className="w-12 h-12 mx-auto mb-3 rounded-xl bg-surface-elevated flex items-center justify-center text-white/80 font-bold text-xl">
-                {config.competitorIcon}
-              </div>
+              {others.length > 0 && <AppIcons apps={others} size={36} className="mb-3 min-h-[48px] justify-center" />}
               <p className="font-bold text-white">{config.competitorName}</p>
               <p className="text-xs text-white/65 mt-1">{config.competitorTagline}</p>
             </div>
@@ -275,14 +277,33 @@ export default function CompareView({ config }: { config: CompareConfig }) {
               <thead className="bg-surface-elevated">
                 <tr>
                   <th className="py-3 px-4 text-white/70 font-semibold">Feature</th>
-                  <th className="py-3 px-4 text-white font-semibold">FaithWall</th>
-                  <th className="py-3 px-4 text-white font-semibold">{config.competitorName}</th>
+                  <th className="py-3 px-4 text-white font-semibold align-bottom">
+                    <span className="app-head">
+                      <AppIcon app="faithwall" size={32} />
+                      FaithWall
+                    </span>
+                  </th>
+                  <th className="py-3 px-4 text-white font-semibold align-bottom">
+                    <span className="app-head">
+                      {versus && <AppIcon app={versus[1]} size={32} />}
+                      {config.competitorName}
+                    </span>
+                  </th>
                 </tr>
               </thead>
               <tbody>
                 {config.comparisonRows.map((row, i) => (
                   <tr key={i} className="border-t border-surface-border">
-                    <td className="py-3 px-4 text-white/80 font-medium align-top">{row.feature}</td>
+                    <td className="py-3 px-4 text-white/80 font-medium align-top">
+                      {appsInLabel(row.feature).length === 1 ? (
+                        <span className="app-cell">
+                          <AppIcon app={appsInLabel(row.feature)[0]} size={24} />
+                          <span className="min-w-0">{row.feature}</span>
+                        </span>
+                      ) : (
+                        row.feature
+                      )}
+                    </td>
                     <td className="py-3 px-4 text-white/85 align-top">
                       <RowCell value={row.faithwall} />
                     </td>
@@ -395,6 +416,7 @@ export default function CompareView({ config }: { config: CompareConfig }) {
 
           {/* CTA */}
           <div data-hides-sticky className="my-10 p-8 rounded-3xl bg-gradient-to-br from-brand/20 to-brand-dark/10 border border-brand/30 text-center">
+            <AppIcon app="faithwall" size={64} className="mx-auto mb-4" />
             <h3 className="text-2xl md:text-3xl font-black text-white mb-3">{config.ctaTitle}</h3>
             <p className="text-white/80 mb-6 max-w-xl mx-auto">{config.ctaDescription}</p>
             <div className="flex justify-center">

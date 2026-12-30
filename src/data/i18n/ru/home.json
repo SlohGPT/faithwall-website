@@ -41,7 +41,7 @@
       "text": "Придите ко Мне все труждающиеся и обремененные, и Я успокою вас"
     }
   ],
-  "usedBy": "{users} загрузок",
+  "usedBy": "{users} верующих",
   "getFaithWall": "Скачать FaithWall",
   "hero": {
     "title": {
@@ -64,11 +64,6 @@
       "appLanguages": "Языков интерфейса: {languages}",
       "lockOrWidget": "Обои или виджет"
     }
-  },
-  "stats": {
-    "installed": "Установок FaithWall",
-    "translations": "Переводов Библии на выбор",
-    "rating": "Рейтинг в App Store"
   },
   "features": {
     "eyebrow": "Возможности",

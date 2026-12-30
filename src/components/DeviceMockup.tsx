@@ -1,6 +1,7 @@
 import type { CSSProperties, HTMLAttributes, ReactNode } from 'react';
 import { Camera, Flashlight } from 'lucide-react';
 import { PHONE_SAFE_BOTTOM, PHONE_SAFE_TOP } from '../lib/wallpaper';
+import { IosClock, IosHome, IosIsland, IosQuickButtons, IosStatusBar } from './ios/IosLock';
 
 /**
  * Pure CSS/SVG device frames for the wallpaper maker preview. No images are used.
@@ -16,7 +17,7 @@ import { PHONE_SAFE_BOTTOM, PHONE_SAFE_TOP } from '../lib/wallpaper';
 
 export type DeviceKind = 'iphone' | 'android' | 'desktop';
 export type UiTone = 'light' | 'dark';
-/** 'maker' = the wallpaper maker's preview (default). 'showcase' = the homepage mockups: no verse guide line, system clock font, full date, iOS status bar, round corners, polished frame. */
+/** 'maker' = the wallpaper maker's preview (default). 'showcase' = the homepage mockups: no verse guide line, system clock font, polished frame. iPhones are drawn with ./ios/IosLock in both. */
 export type MockupVariant = 'maker' | 'showcase';
 /** 'lock' = status icons, date, clock, flashlight, camera, home indicator (default). 'home' = status bar with the time, home indicator. */
 export type MockupUi = 'lock' | 'home';
@@ -106,78 +107,6 @@ function SideButton({
   );
 }
 
-// Dynamic Island geometry, in cqw of the screen width (see the island markup below).
-const ISLAND_W = 31;
-const ISLAND_TOP = 2.9;
-const ISLAND_H = 9.2;
-const ISLAND_CY = ISLAND_TOP + ISLAND_H / 2;
-const ISLAND_SIDE = (100 - ISLAND_W) / 2; // the space between the screen edge and the island
-
-/** Cellular bars, Wi-Fi (three arcs over a dot) and battery: the iOS status icons, in that order. */
-function StatusIcons() {
-  return (
-    <>
-      <svg viewBox="0 0 18 12" style={{ width: '4.6cqw', height: '3cqw', display: 'block' }} fill="currentColor">
-        <rect x="0" y="8" width="3" height="4" rx="0.8" />
-        <rect x="5" y="5.5" width="3" height="6.5" rx="0.8" />
-        <rect x="10" y="3" width="3" height="9" rx="0.8" />
-        <rect x="15" y="0" width="3" height="12" rx="0.8" />
-      </svg>
-      <svg viewBox="0 0 17 12" style={{ width: '4.4cqw', height: '3.1cqw', display: 'block' }} fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round">
-        <path d="M5.89 7.5A3.9 3.9 0 0 1 11.11 7.5" />
-        <path d="M4.15 5.57A6.5 6.5 0 0 1 12.85 5.57" />
-        <path d="M2.41 3.64A9.1 9.1 0 0 1 14.59 3.64" />
-        <circle cx="8.5" cy="10.4" r="1.15" fill="currentColor" stroke="none" />
-      </svg>
-      <svg viewBox="0 0 26 12" style={{ width: '7cqw', height: '3.2cqw', display: 'block' }} fill="none">
-        <rect x="0.5" y="0.5" width="21" height="11" rx="3.4" stroke="currentColor" opacity="0.5" />
-        <rect x="2" y="2" width="15" height="8" rx="2.2" fill="currentColor" />
-        <path d="M23.2 4.2v3.6c0.9-0.3 1.5-1.1 1.5-1.8s-0.6-1.5-1.5-1.8z" fill="currentColor" opacity="0.5" />
-      </svg>
-    </>
-  );
-}
-
-/**
- * The iOS status bar (showcase variant). Both groups sit on the Dynamic Island's centre line and are centred in the
- * space between the screen edge and the island, like iOS: the icons on the right, the time on the left (home UI only).
- */
-function ShowcaseStatusBar({ ink, time }: { ink: string; time: boolean }) {
-  const group = {
-    position: 'absolute',
-    top: `${ISLAND_CY}cqw`,
-    width: `${ISLAND_SIDE}cqw`,
-    transform: 'translateY(-50%)',
-    display: 'flex',
-    alignItems: 'center',
-    justifyContent: 'center',
-    color: ink,
-  } as const;
-  return (
-    <>
-      {time && (
-        <span
-          style={{
-            ...group,
-            left: 0,
-            fontFamily: SYSTEM_FONT,
-            fontSize: '4.3cqw',
-            fontWeight: 600,
-            lineHeight: 1,
-            letterSpacing: '-0.01em',
-            fontVariantNumeric: 'tabular-nums',
-          }}
-        >
-          9:41
-        </span>
-      )}
-      <span style={{ ...group, right: 0, gap: '1.3cqw' }}>
-        <StatusIcons />
-      </span>
-    </>
-  );
-}
-
 /** iPhone 16 Pro Camera Control: flush with the right edge, below the side button, darker and sapphire-like. */
 function CameraControl() {
   return (
@@ -197,7 +126,7 @@ function CameraControl() {
   );
 }
 
-/** Time, date, flashlight, camera and home indicator, placed in the wallpaper's safe zones. */
+/** Time, date, flashlight, camera and home indicator. The iPhone's are measured ones (./ios/IosLock). */
 function PhoneLockUi({
   kind,
   tone,
@@ -210,21 +139,40 @@ function PhoneLockUi({
   variant: MockupVariant;
 }) {
   const showcase = variant === 'showcase';
+  const guide = !showcase && (
+    // Where the verse starts (the maker's guide, not part of the homepage mockups)
+    <div
+      className="absolute inset-x-0"
+      style={{
+        top: `${PHONE_SAFE_TOP * 100}%`,
+        borderTop: `0.35cqw dashed ${tone === 'light' ? 'rgba(255,255,255,0.28)' : 'rgba(0,0,0,0.25)'}`,
+      }}
+    />
+  );
+  if (kind === 'iphone') {
+    return (
+      <div className={tone === 'light' ? 'ios-ui' : 'ios-ui ios-dark'} aria-hidden="true">
+        <IosStatusBar />
+        <div data-lock-clock="" className="absolute inset-0">
+          <IosClock date={dateLabel} />
+        </div>
+        {guide}
+        <IosQuickButtons />
+        <IosHome />
+      </div>
+    );
+  }
   const ink = tone === 'light' ? '#ffffff' : '#101010';
   const soft = tone === 'light' ? 'rgba(255,255,255,0.88)' : 'rgba(16,16,16,0.82)';
   const glassBg = tone === 'light' ? 'rgba(40,40,44,0.5)' : 'rgba(255,255,255,0.55)';
   const shadow = tone === 'light' ? '0 0.2cqw 1.6cqw rgba(0,0,0,0.25)' : '0 0.2cqw 1.6cqw rgba(255,255,255,0.3)';
-  const android = kind === 'android';
 
   return (
     <div className="pointer-events-none absolute inset-0 select-none" aria-hidden="true">
       {/* Status icons next to the camera cut-out */}
-      {showcase ? (
-        <ShowcaseStatusBar ink={ink} time={false} />
-      ) : (
         <div
           className="absolute flex items-center"
-          style={{ top: android ? '3.1cqw' : '4.6cqw', right: '8cqw', gap: '1.4cqw', color: ink }}
+          style={{ top: '3.1cqw', right: '8cqw', gap: '1.4cqw', color: ink }}
         >
           <svg viewBox="0 0 18 12" style={{ width: '4.6cqw', height: '3cqw' }} fill="currentColor">
             <rect x="0" y="8" width="3" height="4" rx="0.8" />
@@ -238,16 +186,16 @@ function PhoneLockUi({
             <rect x="23" y="4" width="2" height="4" rx="1" fill="currentColor" opacity="0.5" />
           </svg>
         </div>
-      )}
 
       {/* Date and clock */}
       <div
+        data-lock-clock=""
         className="absolute inset-x-0 text-center"
         style={{
-          top: android ? '9%' : `${(PHONE_SAFE_TOP * 100 * 0.3).toFixed(2)}%`,
+          top: '9%',
           color: soft,
           textShadow: shadow,
-          fontFamily: showcase ? SYSTEM_FONT : ROUNDED_FONT,
+          fontFamily: ROUNDED_FONT,
         }}
       >
         <p
@@ -257,7 +205,6 @@ function PhoneLockUi({
             fontWeight: 600,
             lineHeight: 1.2,
             minHeight: '5.4cqw',
-            ...(showcase ? { whiteSpace: 'nowrap' as const } : null),
           }}
         >
           {dateLabel}
@@ -267,11 +214,11 @@ function PhoneLockUi({
             margin: 0,
             marginTop: '-0.6cqw',
             fontSize: '25cqw',
-            fontWeight: android ? 300 : 700,
+            fontWeight: 300,
             lineHeight: 1,
             letterSpacing: '-0.02em',
             color: ink,
-            opacity: android ? 0.95 : 0.9,
+            opacity: 0.95,
             fontVariantNumeric: 'tabular-nums',
           }}
         >
@@ -279,16 +226,7 @@ function PhoneLockUi({
         </p>
       </div>
 
-      {/* Where the verse starts (the maker's guide, not part of the homepage mockups) */}
-      {!showcase && (
-        <div
-          className="absolute inset-x-0"
-          style={{
-            top: `${PHONE_SAFE_TOP * 100}%`,
-            borderTop: `0.35cqw dashed ${tone === 'light' ? 'rgba(255,255,255,0.28)' : 'rgba(0,0,0,0.25)'}`,
-          }}
-        />
-      )}
+      {guide}
 
       {/* Flashlight and camera */}
       {[
@@ -329,13 +267,18 @@ function PhoneLockUi({
 }
 
 /** Home Screen chrome: the 9:41 time on the left of the Dynamic Island, signal and battery on the right, home indicator. */
-function PhoneHomeUi({ tone, variant }: { tone: UiTone; variant: MockupVariant }) {
+function PhoneHomeUi({ kind, tone }: { kind: 'iphone' | 'android'; tone: UiTone }) {
+  if (kind === 'iphone') {
+    return (
+      <div className={tone === 'light' ? 'ios-ui' : 'ios-ui ios-dark'} aria-hidden="true">
+        <IosStatusBar time />
+        <IosHome low />
+      </div>
+    );
+  }
   const ink = tone === 'light' ? '#ffffff' : '#101010';
   return (
     <div className="pointer-events-none absolute inset-0 select-none" aria-hidden="true">
-      {variant === 'showcase' ? (
-        <ShowcaseStatusBar ink={ink} time />
-      ) : (
       <div
         className="absolute flex items-center justify-between"
         style={{ top: '3.4cqw', height: '8.2cqw', left: '9cqw', right: '8cqw', color: ink, fontFamily: SYSTEM_FONT }}
@@ -357,7 +300,6 @@ function PhoneHomeUi({ tone, variant }: { tone: UiTone; variant: MockupVariant }
           </svg>
         </span>
       </div>
-      )}
       <span
         className="absolute left-1/2 -translate-x-1/2 rounded-full"
         style={{ bottom: '1.9cqw', width: '34cqw', height: '1.3cqw', background: ink, opacity: 0.85 }}
@@ -479,9 +421,9 @@ export default function DeviceMockup({
   const iphone = device === 'iphone';
   const showcase = variant === 'showcase';
   // Frame, black bezel, screen radius (all in cqw of the whole device width).
-  const frameGap = iphone ? 1.1 : 0.9;
-  const bezel = iphone ? 2.3 : 1.7;
-  const screenRadius = iphone ? 13.2 : 8.4;
+  const frameGap = iphone ? 1.48 : 0.9;
+  const bezel = iphone ? 2.22 : 1.7;
+  const screenRadius = iphone ? 14.63 : 8.4;
   const bezelRadius = screenRadius + bezel;
   const frameRadius = bezelRadius + frameGap;
 
@@ -533,29 +475,13 @@ export default function DeviceMockup({
               }}
             >
               {children}
-              {showUi && ui === 'home' && <PhoneHomeUi tone={uiTone} variant={variant} />}
+              {showUi && ui === 'home' && <PhoneHomeUi kind={iphone ? 'iphone' : 'android'} tone={uiTone} />}
               {showUi && ui !== 'home' && (
                 <PhoneLockUi kind={iphone ? 'iphone' : 'android'} tone={uiTone} dateLabel={dateLabel} variant={variant} />
               )}
               {/* Dynamic Island / punch-hole camera (always visible, like the real hardware) */}
               {iphone ? (
-                <span
-                  aria-hidden="true"
-                  className="pointer-events-none absolute left-1/2 -translate-x-1/2 rounded-full bg-black"
-                  style={{ top: '2.9cqw', width: '31cqw', height: '9.2cqw', boxShadow: '0 0 0 0.15cqw rgba(255,255,255,0.04)' }}
-                >
-                  <span
-                    className="absolute rounded-full"
-                    style={{
-                      right: '2.6cqw',
-                      top: '50%',
-                      width: '3.6cqw',
-                      height: '3.6cqw',
-                      transform: 'translateY(-50%)',
-                      background: 'radial-gradient(circle at 35% 35%, #1b2236 0%, #090a10 60%)',
-                    }}
-                  />
-                </span>
+                <IosIsland />
               ) : (
                 <span
                   aria-hidden="true"

@@ -41,7 +41,7 @@
       "text": "Come unto me, all ye that labour and are heavy laden, and I will give you rest."
     }
   ],
-  "usedBy": "{users} downloads",
+  "usedBy": "{users} believers",
   "getFaithWall": "Get FaithWall",
   "hero": {
     "title": {
@@ -64,11 +64,6 @@
       "appLanguages": "{languages} app languages",
       "lockOrWidget": "Lock Screen or widget"
     }
-  },
-  "stats": {
-    "installed": "People have installed FaithWall",
-    "translations": "Bible translations to pick from",
-    "rating": "App Store rating"
   },
   "features": {
     "eyebrow": "Features",

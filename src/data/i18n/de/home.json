@@ -41,7 +41,7 @@
       "text": "Kommet her zu mir alle, die ihr mühselig und beladen seid, so will ich euch erquicken!"
     }
   ],
-  "usedBy": "{users} Downloads",
+  "usedBy": "{users} Gläubige",
   "getFaithWall": "FaithWall laden",
   "hero": {
     "title": {
@@ -64,11 +64,6 @@
       "appLanguages": "App in {languages} Sprachen",
       "lockOrWidget": "Sperrbildschirm oder Widget"
     }
-  },
-  "stats": {
-    "installed": "Menschen haben FaithWall installiert",
-    "translations": "Bibelübersetzungen zur Auswahl",
-    "rating": "Bewertung im App Store"
   },
   "features": {
     "eyebrow": "Funktionen",

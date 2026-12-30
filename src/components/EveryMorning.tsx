@@ -41,8 +41,8 @@ export default function EveryMorning() {
 
         {!localized && (
           <p className="mt-10 flex flex-wrap justify-center gap-x-8 gap-y-3 text-center">
-            <Link to="/features" className={link}>{t.links.features} →</Link>
-            <Link to="/help" className={link}>{t.links.help} →</Link>
+            <Link to="/features" className={`tap ${link}`}>{t.links.features} →</Link>
+            <Link to="/help" className={`tap ${link}`}>{t.links.help} →</Link>
           </p>
         )}
       </div>

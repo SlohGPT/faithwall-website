@@ -41,7 +41,7 @@
       "text": "Vinde a mim todos vós que estais cansados e sobrecarregados, e eu vos farei descansar."
     }
   ],
-  "usedBy": "{users} downloads",
+  "usedBy": "{users} fiéis",
   "getFaithWall": "Baixar o FaithWall",
   "hero": {
     "title": {
@@ -64,11 +64,6 @@
       "appLanguages": "App em {languages} idiomas",
       "lockOrWidget": "Papel de parede ou widget"
     }
-  },
-  "stats": {
-    "installed": "Pessoas instalaram o FaithWall",
-    "translations": "Traduções da Bíblia para escolher",
-    "rating": "Avaliação na App Store"
   },
   "features": {
     "eyebrow": "Recursos",

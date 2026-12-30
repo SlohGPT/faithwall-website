@@ -101,7 +101,7 @@ export default function AppPage({
 
 export function AppSection({ id, title, children, aside }: { id: string; title: string; children: ReactNode; aside?: ReactNode }) {
   return (
-    <section id={id} aria-labelledby={`${id}-h`} className="mt-16 scroll-mt-28 md:mt-20">
+    <section id={id} aria-labelledby={`${id}-h`} className="mt-16 md:mt-20">
       <h2 id={`${id}-h`} className="text-2xl md:text-3xl font-bold text-white tracking-tight [text-wrap:balance]">{title}</h2>
       <div className={aside ? 'mt-4 gap-10 md:flex md:items-start' : 'mt-4'}>
         <div className="min-w-0 max-w-2xl flex-1 space-y-4 leading-relaxed text-white/70">{children}</div>

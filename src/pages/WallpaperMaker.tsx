@@ -1,5 +1,6 @@
 import { useCallback, useDeferredValue, useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
 import { Helmet } from 'react-helmet-async';
+import { formatLockDate } from '../components/showcase/utils';
 import { Link } from 'react-router-dom';
 import {
   Shuffle,
@@ -372,9 +373,7 @@ export default function WallpaperMaker() {
 
   // The lock-screen mockup shows the visitor's own date. Client-only, so the prerendered HTML stays static.
   useEffect(() => {
-    setDateLabel(
-      new Date().toLocaleDateString(localized ? lang.htmlLang : 'en-US', { weekday: 'long', month: 'long', day: 'numeric' })
-    );
+    setDateLabel(formatLockDate(new Date(), localized ? lang.htmlLang : 'en-US'));
   }, [localized, lang.htmlLang]);
 
   // Open the file chooser when the "Your photo" chip is picked with no photo yet.

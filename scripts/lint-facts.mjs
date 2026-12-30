@@ -27,7 +27,7 @@ import { join, dirname, relative, sep } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { execFileSync } from 'node:child_process';
 import { lintI18n } from './lint-i18n.mjs';
-import { userFloor } from './user-count.mjs';
+import { floorOf, oddOf, userCount, userFloor } from './user-count.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const facts = JSON.parse(readFileSync(join(ROOT, 'src/data/facts.json'), 'utf8'));
@@ -183,10 +183,12 @@ const WP_WIDGET_COMBO = /\b(?:run|runs|running|use|using|pair|combine|stack|laye
 const COUNT_CLAIMS = [
   ['translations', /(?<![\d,.])(\d{1,3})\+?\s+(?:Bible\s+)?translations\b/gi, facts.translationCount],
   ['languages', /(?<![\d,.])(\d{1,3})\+?\s+(?:interface\s+|app\s+|display\s+)?languages\b/gi, facts.uiLanguageCount],
+  // the proof line's number (2026-12-29): a bare "<N> believers" (four digits or more) is the exact number of the home page
+  ['count', /(?<![\d,.])(?<!\b(?:over|than)\s)(\d{1,3}(?:,\d{3})+|\d{4,})\s+believers\b/gi, userCount()], // without the plus; with it, see below,
   // users floor (2026-11-17): "<N>+ people/users/…" or "over <N> people" about FaithWall must equal the number the build shows (user-count.mjs)
   ['users', /(?:\b(?:over|more than)\s+(\d{1,3}(?:,\d{3})+|\d+)|(?<![\d,.])(\d{1,3}(?:,\d{3})+|\d+)\+)\s+(?:\w+\s+)?(?:people|users|believers|Christians|downloads|installs|customers)\b/gi, userFloor()],
 ];
-const COUNT_KEY = { translations: 'translationCount', languages: 'uiLanguageCount', users: 'userFloor' };
+const COUNT_KEY = { translations: 'translationCount', languages: 'uiLanguageCount', users: 'userFloor', count: 'userCount' };
 
 // subscription-mention (2026-11-17, Karol): the site never says FaithWall needs a subscription, costs money, has a trial,
 // an in-app purchase or a paywall. HARD rule in --all, --diff, --dist and --prompts. Brand or no brand.
@@ -276,7 +278,10 @@ function lintText(text, out) {
       for (const [what, re, want] of COUNT_CLAIMS) {
         if (want === undefined) continue;
         for (const m of s.matchAll(re)) {
-          if (Number((m[1] ?? m[2]).replace(/,/g, '')) !== want) out.push({ id: 'count-mismatch', s: `${m[0]} (facts.json ${COUNT_KEY[what]} is ${want}): ${s.replace(/\s+/g, ' ').slice(0, 150)}` });
+          const n = Number((m[1] ?? m[2]).replace(/,/g, ''));
+          // the proof line's own form, "6,437+ believers", is as true as the floor "6,400+"
+          if (what === 'users' && n === userCount() && /\+\s+(?:\w+\s+)?believers$/i.test(m[0])) continue;
+          if (n !== want) out.push({ id: 'count-mismatch', s: `${m[0]} (facts.json ${COUNT_KEY[what]} is ${want}): ${s.replace(/\s+/g, ' ').slice(0, 150)}` });
         }
       }
     }
@@ -563,6 +568,20 @@ function* walkJsonLdNodes(v) {
 
 const typesOf = (n) => [].concat(n['@type'] || []);
 
+const SITE_LANGS = JSON.parse(readFileSync(join(ROOT, 'src/data/i18n/site.json'), 'utf8')).languages;
+
+/** The proof line of a language's home page (Hero and final card) shows today's number and no other. Null when it does. */
+function proofLineProblem(lang, html, count = userCount()) {
+  const number = SITE_LANGS[lang].number; // English has none and keeps its own format
+  const shown = !number ? count.toLocaleString('en-US')
+    : count >= (number.groupFrom ?? 1000) ? String(count).replace(/\B(?=(\d{3})+(?!\d))/g, number.group) : String(count);
+  const copy = JSON.parse(readFileSync(join(ROOT, `src/data/i18n/${lang}/home.json`), 'utf8'));
+  const want = copy.usedBy.replace('{users}', `${shown}+`);
+  const text = html.replace(/<!--[\s\S]*?-->/g, '').replace(/<[^>]+>/g, '').replace(/&nbsp;/g, '\u00a0');
+  const times = [...text.matchAll(new RegExp(`(?<!\\d[.,\\u00a0]?)${want.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}`, 'g'))].length;
+  return times >= 2 ? null : `the proof line "${want}" is on the page ${times} of 2 times`;
+}
+
 function runDist() {
   const DIST = join(ROOT, 'dist');
   if (!existsSync(DIST)) { fail('dist-missing', 'dist/', 'dist/ does not exist: run `npm run build` first'); return; }
@@ -712,6 +731,13 @@ function runDist() {
     if (mid.get(f) > 0) fail('dist-held', f, 'held page carries a mid install card');
   }
   for (const [f, n] of mid) if (n > 1) fail('dist-mid-count', f, `${n} mid install cards (max 1)`);
+
+  // (8) the proof line of the home pages
+  for (const lang of Object.keys(SITE_LANGS)) {
+    const r = lang === 'en' ? 'dist/index.html' : `dist/${lang}/index.html`;
+    const why = existsSync(join(ROOT, r)) ? proofLineProblem(lang, readFileSync(join(ROOT, r), 'utf8')) : 'home page not in dist';
+    if (why) fail('dist-proof-line', r, why);
+  }
 
   console.log(`dist: ${htmlFiles.length} html files, ${linkCount} App Store links, ${apps.length} app node(s), ${held.length} held pages checked`);
 }
@@ -984,7 +1010,35 @@ function selfTest() {
     ['Hallow lets you schedule a lock screen that changes every day.', 'wallpaper-automatic', false],
     ['Give that Focus its own lock screen in iOS, and your lock screen switches when the Focus starts.', 'wallpaper-automatic', false],
   ];
+  // the proof line's number: only the exact one passes, "N+" stays the floor
+  const exact = userCount().toLocaleString('en-US');
+  cases.push(
+    [`FaithWall has ${exact} believers.`, 'count-mismatch', false],
+    ['FaithWall has 7,001 believers.', 'count-mismatch', true],
+    ['FaithWall has 6,438 believers.', 'count-mismatch', true],
+    ['FaithWall has over 6,400 believers.', 'count-mismatch', userFloor() !== 6400],
+    ['About 3,000 believers were added that day.', 'count-mismatch', false],
+    [`FaithWall has ${exact}+ believers.`, 'count-mismatch', false],
+    ['FaithWall has 6,400+ believers.', 'count-mismatch', userFloor() !== 6400],
+    ['FaithWall has 7,001+ believers.', 'count-mismatch', true],
+    ['FaithWall has 6,438+ believers.', 'count-mismatch', true],
+    [`FaithWall has ${exact}+ downloads.`, 'count-mismatch', userCount() !== userFloor()],
+  );
   let bad = 0;
+  const page = (line) => `<span>${line}</span><p><span>${line}</span></p>`;
+  const proof = [
+    ['en', page('6,437+ believers'), 6437, true], ['de', page('6.437+ Gläubige'), 6437, true], ['fr', page('6\u00a0437+ croyants'), 6437, true],
+    ['pl', page('6437+ wierzących'), 6437, true], ['ru', page('6441+ верующих'), 6441, true], ['ko', page('성도 6,437+명'), 6437, true],
+    ['en', page('6,437 believers'), 6437, false], ['en', page('7,001+ believers'), 6437, false], ['en', page('16,437+ believers'), 6437, false],
+    ['en', page('6,438+ believers'), 6437, false], ['en', page('6,400+ downloads'), 6437, false], ['de', page('6.439+ Gläubige'), 6437, false],
+  ];
+  if (SITE_LANGS.fr.number.group !== '\u00a0') proof[2][1] = page(`6${SITE_LANGS.fr.number.group}437+ croyants`);
+  for (const [lang, html, count, ok] of proof) {
+    if ((proofLineProblem(lang, html, count) === null) !== ok) { bad++; console.log(`SELF-TEST FAIL proof line ${lang} expected ${ok ? 'pass' : 'fail'}: ${html}`); }
+  }
+  const odd = [[6437, 6437], [6438, 6437], [6400, 6399], [0, 0], ['6437', 0]];
+  for (const [n, want] of odd) if (oddOf(n) !== want) { bad++; console.log(`SELF-TEST FAIL oddOf(${n}) is ${oddOf(n)}, not ${want}`); }
+  if (floorOf(6399) !== 6300 || userCount() % 2 !== 1) { bad++; console.log('SELF-TEST FAIL floorOf / userCount'); }
   for (const [text, id, want, doc] of cases) {
     FW_DOC = !!doc;
     const found = [];
@@ -1030,7 +1084,7 @@ function selfTest() {
     }
   }
   PROSE_DL_ON = false; PROSE_DL_EXEMPT = false;
-  console.log(`lint-facts self-test: ${cases.length + 4 + 7 + 1 + proseCases.length * 2} checks, ${bad} failed`);
+  console.log(`lint-facts self-test: ${cases.length + 4 + 7 + 1 + proseCases.length * 2 + proof.length + odd.length + 1} checks, ${bad} failed`);
   process.exit(bad ? 1 : 0);
 }
 

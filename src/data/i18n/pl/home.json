@@ -41,7 +41,7 @@
       "text": "Przyjdźcie do mnie wszyscy, którzy jesteście spracowani i obciążeni, a ja wam dam odpoczynek."
     }
   ],
-  "usedBy": "{users} pobrań",
+  "usedBy": "{users} wierzących",
   "getFaithWall": "Pobierz FaithWall",
   "hero": {
     "title": {
@@ -64,11 +64,6 @@
       "appLanguages": "Aplikacja w {languages} językach",
       "lockOrWidget": "Ekran blokady lub widżet"
     }
-  },
-  "stats": {
-    "installed": "osób zainstalowało FaithWall",
-    "translations": "przekłady Biblii do wyboru",
-    "rating": "ocena w App Store"
   },
   "features": {
     "eyebrow": "Funkcje",

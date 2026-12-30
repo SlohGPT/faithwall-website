@@ -11,5 +11,6 @@
   "comparisonTable": "Comparison table",
   "download": "Download",
   "stepName": "Step {n}",
-  "moreHeading": "More from FaithWall"
+  "moreHeading": "More from FaithWall",
+  "appIconAlt": "{app} app icon"
 }

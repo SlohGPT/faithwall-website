@@ -41,7 +41,7 @@
       "text": "수고하고 무거운 짐진 자들아 다 내게로 오라 내가 너희를 쉬게 하리라"
     }
   ],
-  "usedBy": "다운로드 {users}",
+  "usedBy": "성도 {users}명",
   "getFaithWall": "FaithWall 받기",
   "hero": {
     "title": {
@@ -64,11 +64,6 @@
       "appLanguages": "앱 언어 {languages}개",
       "lockOrWidget": "잠금 화면 배경화면 또는 위젯"
     }
-  },
-  "stats": {
-    "installed": "FaithWall을 설치한 사람",
-    "translations": "고를 수 있는 성경 번역본",
-    "rating": "App Store 평점"
   },
   "features": {
     "eyebrow": "기능",

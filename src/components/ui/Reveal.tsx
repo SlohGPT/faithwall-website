@@ -13,34 +13,31 @@ interface RevealProps {
 
 type RevealState = 'visible' | 'hidden' | 'shown';
 
-const DURATION_MS = 500;
+const DURATION_MS = 700;
 const EASE = 'cubic-bezier(0.22,1,0.36,1)';
 const MAX_DELAY_S = 0.18;
 
 /**
  * One-time reveal. It renders VISIBLE on the server and on the first client render (so the prerendered HTML,
  * crawlers, no-JS and print all show the content). After mount, only if motion is allowed and the element is
- * below the fold, it is hidden and fades/rises in once as it nears the viewport (shared observer, 15% early, plus a
+ * below the fold, it is hidden and fades/rises in once when 12 % of it is on screen (shared observer, plus a
  * scrollend fallback: see lib/revealObserver). Content that is already in view or above it is never hidden, nor is
  * anything on a #hash, back/forward or reduced-motion load. Transform and opacity only.
  */
 export default function Reveal({ children, delay = 0, y = 14, className, as: Tag = 'div' }: RevealProps) {
   const ref = useRef<HTMLElement | null>(null);
   const [state, setState] = useState<RevealState>('visible');
-  const [instant, setInstant] = useState(false);
 
   useEffect(() => {
     const el = ref.current;
     if (!el || neverHide() || !belowTheFold(el)) return; // in view (or above it) already: leave it alone
     setState('hidden');
-    return armOnApproach(el, (now) => {
-      setInstant(now);
-      setState('shown');
-    });
+    // What is already passed or in the middle of the screen (a flick, a jump) is simply there.
+    return armOnApproach(el, () => setState(el.getBoundingClientRect().top < window.innerHeight * 0.5 ? 'visible' : 'shown'), true);
   }, []);
 
   const rise = Math.min(16, Math.max(12, y));
-  const wait = instant ? 0 : Math.min(MAX_DELAY_S, Math.max(0, delay));
+  const wait = Math.min(MAX_DELAY_S, Math.max(0, delay));
 
   const style: CSSProperties | undefined =
     state === 'visible'

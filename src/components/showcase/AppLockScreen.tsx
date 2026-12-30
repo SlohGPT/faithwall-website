@@ -17,6 +17,7 @@ export default function AppLockScreen({
   textColor,
   fade = 800,
   bold = false,
+  photo,
 }: {
   verse: ShowcaseVerse;
   wallpaper?: WallpaperVariant;
@@ -27,6 +28,8 @@ export default function AppLockScreen({
   fade?: number;
   /** The hero: the verse higher, larger and full white, readable on a small phone. */
   bold?: boolean;
+  /** A real photograph over the wallpaper, fetched only where `media` matches (elsewhere the wallpaper shows). */
+  photo?: { src: string; media: string };
 }) {
   const today = useLockDate();
   return (
@@ -42,6 +45,16 @@ export default function AppLockScreen({
       <CrossFade value={wallpaper} duration={fade}>
         {(w) => <Wallpaper variant={w} />}
       </CrossFade>
+      {photo && (
+        <picture>
+          <source media={photo.media} srcSet={photo.src} />
+          <img
+            src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7"
+            alt=""
+            className="absolute inset-0 hidden h-full w-full object-cover min-[744px]:block"
+          />
+        </picture>
+      )}
       <CrossFade value={verse} duration={fade}>
         {(v) => <AppLockVerse text={v.text} reference={v.reference} color={textColor} onPhoto={wallpaper.startsWith('photo:')} bold={bold} />}
       </CrossFade>

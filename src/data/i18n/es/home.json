@@ -41,7 +41,7 @@
       "text": "Venid á mí todos los que estáis trabajados y cargados, que yo os haré descansar."
     }
   ],
-  "usedBy": "{users} descargas",
+  "usedBy": "{users} creyentes",
   "getFaithWall": "Descargar FaithWall",
   "hero": {
     "title": {
@@ -64,11 +64,6 @@
       "appLanguages": "App en {languages} idiomas",
       "lockOrWidget": "Fondo o widget"
     }
-  },
-  "stats": {
-    "installed": "Personas han instalado FaithWall",
-    "translations": "Traducciones de la Biblia para elegir",
-    "rating": "Valoración en el App Store"
   },
   "features": {
     "eyebrow": "Funciones",

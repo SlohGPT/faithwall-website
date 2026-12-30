@@ -1,6 +1,6 @@
 import AppStoreButton, { CTA_BUTTON_CLASS } from './AppStoreButton';
 import InstallHandoff from './InstallHandoff';
-import { USER_FLOOR, USER_FLOOR_TEXT } from '../data/userCount';
+import { USER_COUNT, USER_COUNT_TEXT } from '../data/userCount';
 import en from '../data/i18n/en/home.json';
 import { useShowcaseVerses } from '../data/showcaseVerses';
 import { useAppStoreUrl, useCopy, useNumberFormat } from '../i18n/LangContext';
@@ -17,7 +17,7 @@ export default function FinalCTA() {
   const storeUrl = useAppStoreUrl()('web-site');
   const [usedByBefore, usedByAfter] = splitAt(home.usedBy, 'users');
   const nf = useNumberFormat();
-  const users = nf ? `${localNumber(USER_FLOOR, 0, nf)}+` : USER_FLOOR_TEXT;
+  const users = `${nf ? localNumber(USER_COUNT, 0, nf) : USER_COUNT_TEXT}+`;
   return (
     <section className="section-space relative bg-surface">
       <div className="container-main">

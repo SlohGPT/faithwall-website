@@ -41,7 +41,7 @@
       "text": "Venite a me, voi tutti che siete travagliati ed aggravati, e io vi darò riposo."
     }
   ],
-  "usedBy": "{users} download",
+  "usedBy": "{users} credenti",
   "getFaithWall": "Scarica FaithWall",
   "hero": {
     "title": {
@@ -64,11 +64,6 @@
       "appLanguages": "App in {languages} lingue",
       "lockOrWidget": "Sfondo o widget"
     }
-  },
-  "stats": {
-    "installed": "Persone hanno installato FaithWall",
-    "translations": "Traduzioni della Bibbia tra cui scegliere",
-    "rating": "Valutazione sull’App Store"
   },
   "features": {
     "eyebrow": "Funzioni",

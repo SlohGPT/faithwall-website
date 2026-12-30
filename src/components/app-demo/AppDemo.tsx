@@ -1,5 +1,6 @@
 import { useState, type ReactNode } from 'react';
 import DeviceMockup from '../DeviceMockup';
+import { IosClock } from '../ios/IosLock';
 import en from '../../data/i18n/en/app-demo.json';
 import { useCopy } from '../../i18n/LangContext';
 import { useLockDate } from '../showcase/utils';
@@ -59,7 +60,7 @@ function Bar({ title, onBack, onClose }: { title?: string; onBack: () => void; o
     <div className="fwd-bar">
       <button type="button" className="fwd-icon" onClick={onBack} aria-label={t.back}><Back /></button>
       <p className="fwd-bar-title">{title}</p>
-      <button type="button" className="fwd-icon" onClick={onClose} aria-label={t.close}><Close /></button>
+      <button type="button" className="tap fwd-icon" onClick={onClose} aria-label={t.close}><Close /></button>
     </div>
   );
 }
@@ -118,7 +119,7 @@ function LockPicture({ verse, date }: { verse: DemoVerse; date: string }) {
   return (
     <div className="fwd-pic fwd-shore">
       <img src={SHORE} alt="" width={540} height={1173} decoding="async" />
-      <div className="fwd-pic-clock"><p>{date}</p><p>9:41</p></div>
+      <div className="ios-ui"><IosClock date={date} /></div>
       <WallpaperVerse verse={verse} />
     </div>
   );
@@ -164,7 +165,7 @@ function Choose({ onPick, onList, onWrite, onOther, onClose }: { onPick: (v: Dem
             <p className="fwd-title">{t.change}</p>
             <p className="fwd-sub">{t.tapOne}</p>
           </div>
-          <button type="button" className="fwd-icon fwd-icon-dark" onClick={onClose} aria-label={t.close}><Close /></button>
+          <button type="button" className="tap fwd-icon fwd-icon-dark" onClick={onClose} aria-label={t.close}><Close /></button>
         </div>
         <div className="fwd-search">
           <button type="button" className="fwd-field" onClick={onOther}><Search /><span>{t.example}</span></button>

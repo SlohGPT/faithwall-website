@@ -48,10 +48,11 @@ export default function SectionHeading({
       </p>
       <H id={id} className="text-[2rem] font-bold leading-[1.08] tracking-tight text-white [text-wrap:balance] min-[400px]:text-4xl sm:text-5xl">
         {title}
+        {/* a block, not a <br>: browsers balance neither line of a title that has a forced break */}
         {muted && (
           <>
-            <br />
-            <span className="text-white/40">{muted}</span>
+            {' '}
+            <span className="block text-white/40">{muted}</span>
           </>
         )}
       </H>
