@@ -79,19 +79,6 @@
       "layout": "closeup"
     },
     {
-      "slug": "bible-app-vs-olive-tree",
-      "ref": "Proverbs 4:7",
-      "palette": "dusk",
-      "hook": "Daily reading or *deep study*?",
-      "tag": "Compare",
-      "icon": "Scale",
-      "badge": "Bible App vs Olive Tree",
-      "text": "Wisdom is the principal thing; therefore get wisdom: and with all thy getting get understanding.",
-      "file": "/blog-thumbnails/proverbs-4-7-bible-verse-iphone-wallpaper.jpg",
-      "alt": "iPhone lock screen showing Proverbs 4:7 (KJV) as a wallpaper",
-      "layout": "duo"
-    },
-    {
       "slug": "bible-memorization-apps-iphone",
       "ref": "Psalm 119:11",
       "palette": "dark-gradient",

@@ -23,6 +23,8 @@ Session journal for this repo. One entry per session, append-only, numbered in o
 
 **Hero layout D live (journal 111):** on phones a larger title, spaces that group, the rating with the App Store symbol and five stars, the iPhone lower. Desktop and tablet only got the new rating line.
 
+- **Autopilot 01-02 (entry 125).** p111 done and pushed for the merge gate, not live yet: the Olive Tree post folded into `/blog/best-bible-study-app-iphone-2026` (new at-a-glance table from today's listings, 308 from the old URL), stale Bible Gateway and Logos prices fixed. The p100 branch was already fixed on 12-30 and waits for the gate. New posts paused (governor `brake`).
+
 
 - **App icons in comparison and list articles (entry 110).** Real icons in versus and list articles (all or none per list), FaithWall's on every closing box. Data: `src/data/appIcons.json`. Open: the Abbey paragraph on the lock-screen apps page looks out of date.
 - **Hero wording and rating (entry 109).** "FaithWall puts it on your Lock Screen" in ten languages; "4.6 on the App Store" from all countries together (143 ratings, average 4.59, rounded normally); the verse a little lower.
@@ -287,6 +289,7 @@ Session journal for this repo. One entry per session, append-only, numbered in o
 - [101 — Merge gate, 2026-12-27](journal/101-merge-gate-2026-12-27.md): p109 strong women post, no fixes needed, merged, live, IndexNow --all.
 - [102 — Daily post p110, 2026-12-28](journal/102-daily-post-p110-2026-12-28.md): good morning verses post, pushed for the gate; p96 to p98 need a decision.
 - [96 — Merge gate, 2026-12-23](journal/96-merge-gate-2026-12-23.md): p103 Deuteronomy 6:5 post verified, merged, live, IndexNow --all.
+- [125 — Autopilot: p111, the Olive Tree post merged into the study-app page, 2027-01-02](journal/125-autopilot-p111-olive-tree-merge-2027-01-02.md): what was stale, the fold, how it was checked, why the p100 branch was left as it is.
 - [95 — Stuck post and gate rule, 2026-12-22](journal/95-stuck-post-and-gate-rule-2026-12-22.md): the 12-21 branch repaired and queued as p103; the gate's conflict rule now covers the list files.
 - [103 — Weekly SEO refresh, 2026-12-28](journal/103-weekly-seo-refresh-2026-12-28.md): core-update step down, wait; p111 queued, p96 to p98 on hold, no new post from the refresh.
 - [94 — Merge gate, 2026-12-22](journal/94-merge-gate-2026-12-22.md): p102 Nehemiah 8:10 post verified, merged, live, IndexNow --all; the 12-21 branch still blocked by list-file conflicts.
